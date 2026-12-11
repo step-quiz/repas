@@ -77,6 +77,8 @@ prova("guia.step-quiz.net/#r1.repas.<base64url>, i es llegeix igual", () => {
   assert.strictEqual(tornat.nota, "àé−");
   assert.deepStrictEqual(tornat.preguntes.map(p => p.id), ["b", "a"]);
   assert.strictEqual(JSON.stringify([tornat.visible, tornat.pauses]), JSON.stringify([400, [75]]));
+  assert.strictEqual("https://guia.step-quiz.net/#r1." + G.textRetorn(d), G.adrecaRetorn(d), "el missatge (millora C) porta el mateix text que l'adreça");
+  assert.strictEqual(G.ORIGEN_GUIA, "https://guia.step-quiz.net");
 });
 
 process.exit(resum() ? 0 : 1);

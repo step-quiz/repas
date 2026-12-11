@@ -31,6 +31,8 @@ window.RE_GUIA = (function () {
 
   var CLAU = "repas-eso:guia";
   var DESTI = "https://guia.step-quiz.net/";
+  var ORIGEN_GUIA = "https://guia.step-quiz.net";
+  var ESPERA_ACK = 1500;       // ms: sense resposta de la Maryam, es torna per l'adreça
   var PAUSA_MIN = 60;          // s: una pausa és un tram visible sense tocar res d'1 minut o més
   var MAX_HORES = 3;           // una obertura caduca: l'endemà el botó ja no hi és
   var MAX_PAGINES = 200;
@@ -114,7 +116,9 @@ window.RE_GUIA = (function () {
     return btoa(bytes).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
   }
 
-  function adrecaRetorn(dades) { return DESTI + "#r1.repas." + base64url(JSON.stringify(dades)); }
+  /* El que porta l'adreça després de «#r1.»; també és el que s'envia per missatge (millora C). */
+  function textRetorn(dades) { return "repas." + base64url(JSON.stringify(dades)); }
+  function adrecaRetorn(dades) { return DESTI + "#r1." + textRetorn(dades); }
 
   function dadesRetorn(ob, items, ara) {
     var t = sumaPagines(ob.pag);
@@ -139,7 +143,8 @@ window.RE_GUIA = (function () {
   var pur = {
     testimoniValid: testimoniValid, creaRellotge: creaRellotge, pregunta: pregunta,
     preguntes: preguntes, sumaPagines: sumaPagines, base64url: base64url,
-    adrecaRetorn: adrecaRetorn, dadesRetorn: dadesRetorn, obertura: obertura,
+    adrecaRetorn: adrecaRetorn, textRetorn: textRetorn, dadesRetorn: dadesRetorn, obertura: obertura,
+    ORIGEN_GUIA: ORIGEN_GUIA,
     CLAU: CLAU, MAX_HORES: MAX_HORES
   };
 
@@ -199,16 +204,47 @@ window.RE_GUIA = (function () {
   function items() { return (window.RE && window.RE.llegeix(ob.full).items) || {}; }
 
   function pinta() {
-    if (!boto) return;
+    if (!boto || boto.disabled) return;          // ja s'està tornant (o ja s'ha tornat)
     var n = preguntes(items(), ob.ids, ob.t0).length;
     boto.textContent = "Torna a la Maryam · " + n + (n === 1 ? " fet" : " fets");
   }
 
+  /* «Torna a la Maryam». Si la pestanya de la Maryam que ha obert aquesta encara hi és (window.opener), li envia
+     el resultat per missatge; quan ella respon que l'ha rebut, aquesta pestanya es tanca (o, si el navegador no ho
+     deixa perquè s'hi ha navegat, diu que ja es pot tancar). Sense resposta en 1,5 s, o sense la Maryam, torna per
+     l'adreça #r1 com abans: el pla B. L'obertura s'esborra en tots dos casos. */
   function torna() {
     if (!apunta()) { if (boto) boto.remove(); return; }
-    var adreca = adrecaRetorn(dadesRetorn(ob, items(), Date.now()));
-    esborra();
-    location.href = adreca;
+    var dades = dadesRetorn(ob, items(), Date.now());
+    var adreca = adrecaRetorn(dades);
+    var op = window.opener;
+    if (!op || op.closed) { esborra(); location.href = adreca; return; }
+    boto.disabled = true;
+    var fet = false;
+    function escolta(e) {
+      if (e.origin !== ORIGEN_GUIA || !e.data || e.data.tipus !== "guia-ack" || e.data.tk !== dades.tk) return;
+      fet = true;
+      window.removeEventListener("message", escolta);
+      esborra();
+      window.close();
+      setTimeout(function () {
+        if (window.closed || !boto) return;
+        boto.textContent = "La Maryam ja ho té. Pots tancar aquesta pestanya.";
+        boto.className = "re-maryam re-maryam-fet";
+      }, 300);
+    }
+    window.addEventListener("message", escolta);
+    try {
+      op.postMessage({ tipus: "guia-retorn", r1: textRetorn(dades) }, ORIGEN_GUIA);
+    } catch (e) {
+      esborra(); location.href = adreca; return;
+    }
+    setTimeout(function () {
+      if (fet) return;
+      window.removeEventListener("message", escolta);
+      esborra();
+      location.href = adreca;
+    }, ESPERA_ACK);
   }
 
   ["pointerdown", "keydown", "touchstart", "wheel"].forEach(function (ev) {
@@ -231,7 +267,8 @@ window.RE_GUIA = (function () {
       ".re-maryam{position:fixed;right:16px;bottom:16px;z-index:50;font:inherit;font-weight:600;" +
       "color:#fff;background:#6D28D9;border:2px solid #111;border-radius:999px;padding:.7rem 1.2rem;" +
       "box-shadow:0 4px 14px rgba(0,0,0,.18);cursor:pointer}" +
-      ".re-maryam:hover{background:#5B21B6}.re-maryam:focus-visible{outline:3px solid #111;outline-offset:3px}" +
+      ".re-maryam:hover{background:#5B21B6}.re-maryam:disabled{cursor:default}" +
+      ".re-maryam-fet{background:#fff;color:#111;cursor:default}.re-maryam:focus-visible{outline:3px solid #111;outline-offset:3px}" +
       "@media print{.re-maryam{display:none}}";
     document.head.appendChild(estil);
     boto = document.createElement("button");
@@ -242,7 +279,10 @@ window.RE_GUIA = (function () {
     document.body.appendChild(boto);
     apunta();
     pinta();
-    setInterval(function () { if (apunta()) pinta(); else if (boto) boto.remove(); }, 5000);
+    setInterval(function () {
+      if (boto && boto.disabled) return;
+      if (apunta()) pinta(); else if (boto) boto.remove();
+    }, 5000);
   }
   if (document.body) munta(); else document.addEventListener("DOMContentLoaded", munta);
 
