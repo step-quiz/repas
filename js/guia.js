@@ -37,6 +37,13 @@ window.RE_GUIA = (function () {
   var MAX_HORES = 3;           // una obertura caduca: l'endemà el botó ja no hi és
   var MAX_PAGINES = 200;
   var ETIQUETA = /^[A-Z][A-Z0-9_]{0,39}$/;
+  /* La icona de la Maryam: 力 (esforç), la mateixa forma que a guia (js/ui/screen.js): el botó es reconeix d'un
+     cop d'ull. Cap tipus de lletra xinesa. */
+  var ICONA =
+    '<svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true" focusable="false" style="flex:none">' +
+    '<circle cx="12" cy="12" r="11" fill="#fff" stroke="#111014" stroke-width="1.5"/>' +
+    '<path d="M5.5 8.7H17.6V16.3Q17.6 19.6 14.2 19M11.4 4.2V9.8Q10.9 15.9 5 19.2" fill="none" stroke="#6D28D9" ' +
+    'stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 
   function testimoniValid(t) { return typeof t === "string" && /^[0-9A-Z]{8}$/.test(t); }
   function enter(x) { return Math.max(0, Math.min(86400, Math.round(+x || 0))); }
@@ -206,7 +213,7 @@ window.RE_GUIA = (function () {
   function pinta() {
     if (!boto || boto.disabled) return;          // ja s'està tornant (o ja s'ha tornat)
     var n = preguntes(items(), ob.ids, ob.t0).length;
-    boto.textContent = "Torna a la Maryam · " + n + (n === 1 ? " fet" : " fets");
+    boto.innerHTML = ICONA + "<span>Torna a la Maryam · " + n + (n === 1 ? " fet" : " fets") + "</span>";
   }
 
   /* «Torna a la Maryam». Si la pestanya de la Maryam que ha obert aquesta encara hi és (window.opener), li envia
@@ -265,7 +272,8 @@ window.RE_GUIA = (function () {
     var estil = document.createElement("style");
     estil.textContent =
       ".re-maryam{position:fixed;right:16px;bottom:16px;z-index:50;font:inherit;font-weight:600;" +
-      "color:#fff;background:#6D28D9;border:2px solid #111;border-radius:999px;padding:.7rem 1.2rem;" +
+      "display:inline-flex;align-items:center;gap:10px;" +
+      "color:#fff;background:#6D28D9;border:5px solid #FACC15;border-radius:999px;padding:.55rem 1.2rem .55rem .6rem;" +
       "box-shadow:0 4px 14px rgba(0,0,0,.18);cursor:pointer}" +
       ".re-maryam:hover{background:#5B21B6}.re-maryam:disabled{cursor:default}" +
       ".re-maryam-fet{background:#fff;color:#111;cursor:default}.re-maryam:focus-visible{outline:3px solid #111;outline-offset:3px}" +
