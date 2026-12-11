@@ -236,7 +236,7 @@ window.RE_GUIA = (function () {
       window.close();
       setTimeout(function () {
         if (window.closed || !boto) return;
-        boto.textContent = "La Maryam ja ho té. Pots tancar aquesta pestanya.";
+        boto.textContent = "La Maryam ja té la informació: pots tancar aquesta pestanya";
         boto.className = "re-maryam re-maryam-fet";
       }, 300);
     }
