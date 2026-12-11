@@ -130,6 +130,8 @@ A l'arrel només hi ha el lloc que es publica i el que cal per treballar-hi.
     js/codi.js            codi de verificació: generació I lectura
     js/codi-ui.js         el panell del codi que veu l'alumne
     js/desa-local.js      Desa / Carrega / Copia la feina i l'avís en tancar
+    js/guia.js            «Torna a la Maryam»: només si la Maryam (guia.step-quiz.net)
+                          obre el full amb &guia=<testimoni> (vegeu la capçalera del fitxer)
     js/codi-taules.js     GENERAT — taules del codi (ordre d'ítems i etiquetes)
     css/estil.css         tot l'estil del lloc
     vendor/katex/         KaTeX servit en local (no CDN): un filtre de centre
