@@ -20,10 +20,11 @@
        fals. Un exercici que ja estava fet abans és repàs i no hi compta.
    Després, l'obertura s'esborra.
 
-   El rellotge (temps visible i pauses de 60 s o més sense tocar res) és la
-   mateixa regla que guia/js/io/rellotge.js. Cada càrrega de pàgina hi desa el
-   seu tros (`pag[<id de la càrrega>]`), i el total és la suma: passar d'una
-   pàgina a una altra no compta dues vegades.
+   El rellotge (temps visible i pauses de 60 s o més sense tocar res, com a
+   molt 1.000) és la mateixa regla que guia/js/io/rellotge.js: ho comprova
+   tests/contracte-guia.test.js amb els casos de prova de la guia. Cada
+   càrrega de pàgina hi desa el seu tros (`pag[<id de la càrrega>]`), i el
+   total és la suma: passar d'una pàgina a una altra no compta dues vegades.
 
    Sense `guia` a l'adreça i sense obertura desada, aquest fitxer no fa res: ni
    el registre ni el codi de verificació no en saben res. */
@@ -44,6 +45,7 @@ window.RE_GUIA = (function () {
   var PAUSA_MIN = 60;          // s: una pausa és un tram visible sense tocar res d'1 minut o més
   var MAX_HORES = 3;           // una obertura caduca: l'endemà el botó ja no hi és
   var MAX_PAGINES = 200;
+  var MAX_PAUSES = 1000;       // la Maryam rebutja un retorn amb més pauses
   var ETIQUETA = /^[A-Z][A-Z0-9_]{0,39}$/;
   /* La icona de la Maryam: 力 (esforç), la mateixa forma que a guia (js/ui/screen.js): el botó es reconeix d'un
      cop d'ull. Cap tipus de lletra xinesa. */
@@ -59,18 +61,21 @@ window.RE_GUIA = (function () {
   /* ── el rellotge d'una pàgina (pur: `ara` en ms) ──────────────────────── */
   function creaRellotge(ara, visible) {
     var vis = 0, pauses = [], des = visible ? ara : null, toc = ara;
+    /* Es comparen els segons arrodonits: 59,5 s és una pausa de 60, com a la Maryam. */
+    function pausa(t) { return Math.round((t - toc) / 1000); }
+    function apunta(t) {
+      if (pausa(t) >= PAUSA_MIN && pauses.length < MAX_PAUSES) pauses.push(pausa(t));
+    }
     function tancaTram(t) {
       if (des === null) return;
       vis += (t - des) / 1000;
-      var p = (t - toc) / 1000;
-      if (p >= PAUSA_MIN && pauses.length < 1000) pauses.push(Math.round(p));
+      apunta(t);
       des = null;
     }
     return {
       toca: function (t) {
         if (des === null) return;
-        var p = (t - toc) / 1000;
-        if (p >= PAUSA_MIN && pauses.length < 1000) pauses.push(Math.round(p));
+        apunta(t);
         toc = t;
       },
       visible: function (t, si) {
@@ -80,8 +85,7 @@ window.RE_GUIA = (function () {
         var v = vis, ps = pauses.slice();
         if (des !== null) {
           v += (t - des) / 1000;
-          var p = (t - toc) / 1000;
-          if (p >= PAUSA_MIN) ps.push(Math.round(p));
+          if (pausa(t) >= PAUSA_MIN && ps.length < MAX_PAUSES) ps.push(pausa(t));
         }
         return { visible: Math.round(v), pauses: ps };
       }
@@ -123,7 +127,7 @@ window.RE_GUIA = (function () {
       v += pag[k].visible || 0;
       ps = ps.concat(pag[k].pauses || []);
     });
-    return { visible: enter(v), pauses: ps.slice(0, 1000).map(enter) };
+    return { visible: enter(v), pauses: ps.slice(0, MAX_PAUSES).map(enter) };
   }
 
   function base64url(text) {

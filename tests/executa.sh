@@ -72,6 +72,7 @@ node tests/desa_local.test.js || fallades=1
 echo
 echo "── JavaScript: «Torna a la Maryam» (mode guia) ───────────────"
 node tests/guia.test.js || fallades=1
+node tests/contracte-guia.test.js || fallades=1
 
 echo
 echo "── JavaScript: mini-examen de 3 setmanes ─────────────────────"

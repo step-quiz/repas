@@ -133,7 +133,9 @@ A l'arrel només hi ha el lloc que es publica i el que cal per treballar-hi.
     js/guia.js            «Torna a la Maryam»: només si la Maryam (guia.step-quiz.net)
                           obre el full amb &guia=<testimoni> (vegeu la capçalera del fitxer);
                           a la còpia de GitHub (step-quiz.github.io/repas/), torna a la
-                          Maryam de GitHub (step-quiz.github.io/guia/): destiDe, origenDe
+                          Maryam de GitHub (step-quiz.github.io/guia/): destiDe, origenDe.
+                          El rellotge i l'adreça de tornada es proven amb els casos de prova
+                          de la guia: tests/contracte-guia.json (còpia exacta, no s'edita aquí)
     js/codi-taules.js     GENERAT — taules del codi (ordre d'ítems i etiquetes)
     css/estil.css         tot l'estil del lloc
     vendor/katex/         KaTeX servit en local (no CDN): un filtre de centre
