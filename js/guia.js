@@ -11,6 +11,7 @@
 
    El botó porta la mateixa pestanya a
      https://guia.step-quiz.net/#r1.repas.<base64url del JSON>
+   (a les còpies de GitHub, https://step-quiz.github.io/guia/#r1.repas.…: destiDe)
    amb el que la Maryam espera (guia/ARCHITECTURE.md §7.2):
      tk, act ("full5.primer_grau"), durada, visible, pauses,
      preguntes: un element per cada exercici del bloc RESPOST PER PRIMER COP
@@ -30,8 +31,15 @@ window.RE_GUIA = (function () {
   "use strict";
 
   var CLAU = "repas-eso:guia";
-  var DESTI = "https://guia.step-quiz.net/";
-  var ORIGEN_GUIA = "https://guia.step-quiz.net";
+  /* A quina Maryam es torna (13/12/2026): quan Cloudflare no serveix step-quiz.net, el David fa servir les còpies
+     de GitHub Pages (step-quiz.github.io/repas/, /guia/…). Un full torna sempre a la Maryam del seu propi domini:
+     des de step-quiz.github.io, a step-quiz.github.io/guia/; si no, a guia.step-quiz.net. Res més. */
+  var MIRALL = "step-quiz.github.io";
+  function destiDe(host) { return host === MIRALL ? "https://step-quiz.github.io/guia/" : "https://guia.step-quiz.net/"; }
+  function origenDe(host) { return host === MIRALL ? "https://step-quiz.github.io" : "https://guia.step-quiz.net"; }
+  var HOST = typeof location !== "undefined" && location ? location.hostname : "";
+  var DESTI = destiDe(HOST);
+  var ORIGEN_GUIA = origenDe(HOST);
   var ESPERA_ACK = 1500;       // ms: sense resposta de la Maryam, es torna per l'adreça
   var PAUSA_MIN = 60;          // s: una pausa és un tram visible sense tocar res d'1 minut o més
   var MAX_HORES = 3;           // una obertura caduca: l'endemà el botó ja no hi és
@@ -151,7 +159,7 @@ window.RE_GUIA = (function () {
     testimoniValid: testimoniValid, creaRellotge: creaRellotge, pregunta: pregunta,
     preguntes: preguntes, sumaPagines: sumaPagines, base64url: base64url,
     adrecaRetorn: adrecaRetorn, textRetorn: textRetorn, dadesRetorn: dadesRetorn, obertura: obertura,
-    ORIGEN_GUIA: ORIGEN_GUIA,
+    ORIGEN_GUIA: ORIGEN_GUIA, destiDe: destiDe, origenDe: origenDe,
     CLAU: CLAU, MAX_HORES: MAX_HORES
   };
 

@@ -79,6 +79,11 @@ prova("guia.step-quiz.net/#r1.repas.<base64url>, i es llegeix igual", () => {
   assert.strictEqual(JSON.stringify([tornat.visible, tornat.pauses]), JSON.stringify([400, [75]]));
   assert.strictEqual("https://guia.step-quiz.net/#r1." + G.textRetorn(d), G.adrecaRetorn(d), "el missatge (millora C) porta el mateix text que l'adreça");
   assert.strictEqual(G.ORIGEN_GUIA, "https://guia.step-quiz.net");
+  // les còpies de GitHub Pages (13/12/2026): cada full torna a la Maryam del seu propi domini
+  assert.strictEqual(G.destiDe("step-quiz.github.io"), "https://step-quiz.github.io/guia/");
+  assert.strictEqual(G.origenDe("step-quiz.github.io"), "https://step-quiz.github.io");
+  assert.strictEqual(G.destiDe("repas.step-quiz.net"), "https://guia.step-quiz.net/");
+  assert.strictEqual(G.origenDe("exemple.github.io"), "https://guia.step-quiz.net");
 });
 
 process.exit(resum() ? 0 : 1);
