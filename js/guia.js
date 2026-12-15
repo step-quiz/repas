@@ -18,6 +18,10 @@
        des de l'obertura, tal com el desa el registre (nucli.js): net → 1
        intent; pista → 1 intent amb ajuda; segon → 2 intents; fallat → encert
        fals. Un exercici que ja estava fet abans és repàs i no hi compta.
+       Per a l'analitzador de la Maryam (no per decidir), cada pregunta porta
+       també, si n'hi ha: `pistes` (quantes ha obert), `opcions` (ha demanat
+       «Mostra'm les opcions») i `resolucio` (ha obert la resolució durant
+       aquesta obertura; es desa a l'obertura, no al registre).
    Després, l'obertura s'esborra.
 
    El rellotge (temps visible i pauses de 60 s o més sense tocar res, com a
@@ -93,7 +97,7 @@ window.RE_GUIA = (function () {
   }
 
   /* ── què es porta a la Maryam (pur) ───────────────────────────────────── */
-  function pregunta(id, it) {
+  function pregunta(id, it, vistes) {
     var e = it.estat;
     if (e !== "net" && e !== "pista" && e !== "segon" && e !== "fallat") return null;
     var p = {
@@ -106,18 +110,21 @@ window.RE_GUIA = (function () {
       .filter(function (x) { return ETIQUETA.test(x); }).slice(0, 20);
     if (errs.length) p.errors = errs;
     if (/^[\w.-]{1,40}$/.test(id)) p.id = id;
+    if ((it.npis || 0) > 0) p.pistes = Math.min(20, Math.round(it.npis));
+    if (it.opc) p.opcions = true;
+    if (vistes && vistes.indexOf(id) >= 0) p.resolucio = true;
     return p;
   }
 
   /* Els exercicis de `ids` (o tots, si és null) respostos per primer cop a
      partir de `t0`, en l'ordre en què es van respondre. */
-  function preguntes(items, ids, t0) {
+  function preguntes(items, ids, t0, vistes) {
     var llista = (ids || Object.keys(items || {})).filter(function (id) {
       var it = items[id];
       return it && it.tf && it.tf >= t0 && !it.imp;
     });
     llista.sort(function (a, b) { return items[a].tf - items[b].tf; });
-    return llista.map(function (id) { return pregunta(id, items[id]); })
+    return llista.map(function (id) { return pregunta(id, items[id], vistes); })
       .filter(Boolean).slice(0, 100);
   }
 
@@ -147,7 +154,7 @@ window.RE_GUIA = (function () {
       durada: enter((ara - ob.t0) / 1000),
       visible: t.visible,
       pauses: t.pauses,
-      preguntes: preguntes(items, ob.ids, ob.t0)
+      preguntes: preguntes(items, ob.ids, ob.t0, ob.res)
     };
   }
 
@@ -221,6 +228,18 @@ window.RE_GUIA = (function () {
   }
 
   function items() { return (window.RE && window.RE.llegeix(ob.full).items) || {}; }
+
+  /* «Mostra la resolució» (practica.html, #veure) d'aquest exercici: s'apunta a l'obertura. */
+  document.addEventListener("click", function (e) {
+    if (!e.target || !e.target.closest || !e.target.closest("#veure")) return;
+    var q = new URLSearchParams(location.search).get("q");
+    var actual = llegeix();
+    if (!q || !actual || actual.tk !== ob.tk) return;
+    actual.res = actual.res || [];
+    if (actual.res.indexOf(q) < 0 && actual.res.length < 200) actual.res.push(q);
+    desa(actual);
+    ob = actual;
+  }, true);
 
   function pinta() {
     if (!boto || boto.disabled) return;          // ja s'està tornant (o ja s'ha tornat)

@@ -136,6 +136,10 @@ A l'arrel només hi ha el lloc que es publica i el que cal per treballar-hi.
                           Maryam de GitHub (step-quiz.github.io/guia/): destiDe, origenDe.
                           El rellotge i l'adreça de tornada es proven amb els casos de prova
                           de la guia: tests/contracte-guia.json (còpia exacta, no s'edita aquí)
+                          Des de la versió 65 de la guia, cada pregunta porta també quantes
+                          pistes s'han obert (pistes), si s'han demanat les opcions (opcions)
+                          i si s'ha obert la resolució (resolucio): per a l'analitzador de la
+                          Maryam, només si n'hi ha. Sense &guia=, res no canvia.
     js/codi-taules.js     GENERAT — taules del codi (ordre d'ítems i etiquetes)
     css/estil.css         tot l'estil del lloc
     vendor/katex/         KaTeX servit en local (no CDN): un filtre de centre

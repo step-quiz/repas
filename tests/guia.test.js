@@ -61,6 +61,13 @@ prova("net → 1 intent; segon → 2; pista → 1 amb ajuda; fallat → encert f
   assert.deepStrictEqual([per.c.encert, per.c.intents, per.c.ajuda], [true, 1, true]);
   assert.deepStrictEqual([per.d.encert, per.d.intents, per.d.errors], [false, 2, ["JERARQUIA", "JERARQUIA"]]);
 });
+prova("per a l'analitzador: quantes pistes, les opcions i la resolució, només si n'hi ha", () => {
+  const R = G.preguntes({ ...items, a: { ...items.a, opc: 1 } }, ["a", "b", "c", "d"], T0, ["d"]);
+  const per = Object.fromEntries(R.map(p => [p.id, p]));
+  assert.deepStrictEqual([per.c.pistes, per.a.opcions, per.d.resolucio], [2, true, true]);
+  assert.deepStrictEqual([per.a.pistes, per.b.opcions, per.b.resolucio], [undefined, undefined, undefined]);
+  assert.ok(!("pistes" in P[0]) && !("resolucio" in P[0]), "sense resolucions vistes, cap camp de més");
+});
 prova("sense llista d'exercicis (bloc no trobat), tot el full", () => {
   assert.strictEqual(G.preguntes(items, null, T0).length, 5);
 });
