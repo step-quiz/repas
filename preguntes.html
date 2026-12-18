@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Preguntes — Repàs d'ESO</title>
+<link rel="stylesheet" href="css/estil.css">
+<link rel="stylesheet" href="vendor/katex/katex.min.css">
+<script defer src="vendor/katex/katex.min.js"></script>
+<script defer src="vendor/katex/contrib/auto-render.min.js"></script>
+<!-- Només per a la Maryam (guia.step-quiz.net): preguntes.html?f=5&ids=76a,77b&guia=<testimoni>.
+     Una pregunta per pantalla, les quatre opcions a la vista, cap pista, UN SOL INTENT (decisió del David,
+     18/12/2026: amb quatre opcions, un segon intent deixaria un 50 % d'encertar a l'atzar). No toca el registre
+     ni el progrés de repas. En acabar, «Torna a la Maryam» amb el retorn #r1.repas de sempre (js/preguntes.js). -->
+</head>
+<body>
+<main class="embolcall" id="main">
+  <section class="targeta">
+    <div class="capcalera-ex"><span class="codi" id="compte"></span></div>
+    <p class="encap" id="encap"></p>
+    <div class="enunciat" id="enunciat"></div>
+    <figure class="figura-cont" id="figura" hidden></figure>
+    <div class="opcions" id="opcions" role="group" aria-labelledby="enunciat"></div>
+    <div class="veredicte" id="veredicte" aria-live="polite"></div>
+    <div class="accions"><button class="btn" id="seguent" hidden>Següent</button></div>
+  </section>
+</main>
+<script src="js/calendari.js"></script>
+<script src="js/teoria.js"></script>
+<script src="js/nucli.js"></script>
+<script src="js/preguntes.js"></script>
+</body>
+</html>

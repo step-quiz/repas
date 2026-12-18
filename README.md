@@ -112,6 +112,7 @@ A l'arrel només hi ha el lloc que es publica i el que cal per treballar-hi.
     resultat.html         diagnosi del test
     itinerari.html        recorregut personalitzat
     analitzador-repas.html  GENERAT — eina del professorat, autònoma
+    preguntes.html        només per a la Maryam: preguntes soltes d'opcions (js/preguntes.js)
 
     js/nucli.js           progrés a localStorage, mapa de caselles, KaTeX
     js/inici.js           controlador del Nivell 0 (taula FULLS)
@@ -140,6 +141,15 @@ A l'arrel només hi ha el lloc que es publica i el que cal per treballar-hi.
                           pistes s'han obert (pistes), si s'han demanat les opcions (opcions)
                           i si s'ha obert la resolució (resolucio): per a l'analitzador de la
                           Maryam, només si n'hi ha. Sense &guia=, res no canvia.
+    js/preguntes.js       preguntes.html?f=N&ids=…&n=K&guia=<testimoni> (desembre de 2026,
+                          revisió «Encaix de repas» del David): K de les preguntes de la
+                          llista (les tria el testimoni), una per pantalla, les quatre
+                          opcions a la vista, sense pistes i amb UN SOL INTENT (amb quatre
+                          opcions, un segon intent seria endevinar entre tres). En triar, el
+                          diagnòstic de l'opció; al final «Torna a la Maryam» (#r1.repas, act
+                          «preguntes», cada pregunta amb el seu id i l'etiqueta de l'error).
+                          No toca el registre ni el progrés de repas. Sense &guia=, no fa res.
+                          Proves: tests/preguntes.test.js.
     js/codi-taules.js     GENERAT — taules del codi (ordre d'ítems i etiquetes)
     css/estil.css         tot l'estil del lloc
     vendor/katex/         KaTeX servit en local (no CDN): un filtre de centre
