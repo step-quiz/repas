@@ -141,6 +141,11 @@ A l'arrel només hi ha el lloc que es publica i el que cal per treballar-hi.
                           pistes s'han obert (pistes), si s'han demanat les opcions (opcions)
                           i si s'ha obert la resolució (resolucio): per a l'analitzador de la
                           Maryam, només si n'hi ha. Sense &guia=, res no canvia.
+                          Amb &ids=91,92,… (19/12/2026, revisió «Coherència de tots els
+                          temes» de la Maryam, E2 i P2), la Maryam tria quins exercicis
+                          del full es fan, també d'un altre bloc: només aquests compten i
+                          tornen (delBloc), full.html els destaca dins del bloc (hub.js) i
+                          «Següent» i «Anterior» passen només per ells (practica.js).
     js/preguntes.js       preguntes.html?f=N&ids=…&n=K&guia=<testimoni> (desembre de 2026,
                           revisió «Encaix de repas» del David): K de les preguntes de la
                           llista (les tria el testimoni), una per pantalla, les quatre

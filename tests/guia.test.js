@@ -15,7 +15,7 @@ const G = ctx.window.RE_GUIA;
 
 seccio("L'obertura (l'adreça que fa la Maryam)");
 prova("full, bloc i testimoni", () => {
-  assert.deepStrictEqual({ ...G.obertura("?full=5&bloc=primer_grau&guia=ABCD2345") }, { tk: "ABCD2345", full: 5, bloc: "primer_grau" });
+  assert.deepStrictEqual({ ...G.obertura("?full=5&bloc=primer_grau&guia=ABCD2345") }, { tk: "ABCD2345", full: 5, bloc: "primer_grau", tria: null });
 });
 prova("sense testimoni vàlid o sense full vàlid, res", () => {
   for (const q of ["?full=5&guia=1", "?full=5", "?full=13&guia=ABCD2345", "?guia=ABCD2345&full=x", "?full=5&guia=abcd2345"])
@@ -23,6 +23,27 @@ prova("sense testimoni vàlid o sense full vàlid, res", () => {
 });
 prova("un bloc estrany es descarta (tot el full)", () => {
   assert.strictEqual(G.obertura("?full=5&bloc=<x>&guia=ABCD2345").bloc, null);
+});
+
+seccio("Els exercicis triats (&ids=, E2 i P2 de la revisió de la Maryam, 19/12/2026)");
+prova("la tria de l'adreça, en ordre; els codis estranys es descarten", () => {
+  assert.deepStrictEqual([...G.obertura("?full=7&bloc=problemes&ids=146,147,<x>,128a&guia=ABCD2345").tria], ["146", "147", "128a"]);
+  assert.strictEqual(G.obertura("?full=7&bloc=problemes&ids=&guia=ABCD2345").tria, null);
+});
+const FULL = { full: 7, blocs: [{ id: "triangles", items: ["124b", "128a", "129"] }, { id: "problemes", items: ["146", "147", "148a"] }] };
+prova("només els triats que són al full, en l'ordre de la tria, també d'un altre bloc", () => {
+  assert.deepStrictEqual([...G.delBloc(FULL, "problemes", ["147", "146", "128a", "999"])], ["147", "146", "128a"]);
+  assert.deepStrictEqual([...G.delBloc(FULL, "problemes", null)], ["146", "147", "148a"]);
+});
+prova("sense bloc, d'arreu del full", () => {
+  assert.deepStrictEqual([...G.delBloc(FULL, null, ["146", "128a", "999"])], ["146", "128a"]);
+});
+prova("només compten els triats", () => {
+  const items = { "146": { estat: "net", tf: 2000 }, "148a": { estat: "net", tf: 2100 } };
+  assert.deepStrictEqual(G.preguntes(items, G.delBloc(FULL, "problemes", ["146", "147"]), 1000).length, 1);
+});
+prova("sense obertura (sense guia), cap tria", () => {
+  assert.strictEqual(G.tria(), null);
 });
 
 seccio("El rellotge (temps visible i pauses)");

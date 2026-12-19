@@ -23,6 +23,10 @@
   var ids = [].concat.apply([], D.blocs.map(function (b) { return b.items; }));
   var params = new URLSearchParams(location.search);
   var qid = params.get("q") || ids[0];
+  /* Amb els exercicis que la Maryam ha triat (&ids=, js/guia.js), «Següent» i «Anterior» passen només per ells,
+     i després del darrer es torna al full */
+  var triats = window.RE_GUIA && window.RE_GUIA.tria && window.RE_GUIA.tria();
+  if (triats && triats.ids.indexOf(qid) >= 0) ids = triats.ids;
   var deLitinerari = params.get("origen") === "itinerari";
   /* Un ?q= que no existeix en aquest full queia en silenci al primer
      exercici: qui seguia un enllaç antic (o d'un altre full) es trobava el

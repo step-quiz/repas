@@ -30,6 +30,11 @@
    càrrega de pàgina hi desa el seu tros (`pag[<id de la càrrega>]`), i el
    total és la suma: passar d'una pàgina a una altra no compta dues vegades.
 
+   Els problemes triats (19/12/2026, revisió «Coherència de tots els temes» de la Maryam, E2 i P2): amb
+   `&ids=91,92,94` a més de `guia`, la Maryam tria quins exercicis del bloc es fan (`ob.tria`). Llavors només
+   compten aquests (els fets i el retorn), full.html els destaca dins del bloc (hub.js) i «Següent» i
+   «Anterior» de practica.html passen només per ells (practica.js). Sense `guia`, `ids` no fa res.
+
    Sense `guia` a l'adreça i sense obertura desada, aquest fitxer no fa res: ni
    el registre ni el codi de verificació no en saben res. */
 window.RE_GUIA = (function () {
@@ -158,18 +163,34 @@ window.RE_GUIA = (function () {
     };
   }
 
-  /* L'obertura que diu l'adreça: { tk, full, bloc } o null. */
+  /* L'obertura que diu l'adreça: { tk, full, bloc, tria } o null (tria: els exercicis de `ids`, o null). */
   function obertura(search) {
     var q = new URLSearchParams(search || "");
     var tk = q.get("guia"), full = q.get("full"), bloc = q.get("bloc");
     if (!testimoniValid(tk) || !/^([1-9]|1[0-2])$/.test(full || "")) return null;
-    return { tk: tk, full: +full, bloc: /^[\w-]{1,40}$/.test(bloc || "") ? bloc : null };
+    var tria = (q.get("ids") || "").split(",").filter(function (x) { return /^[\w]{1,8}$/.test(x); }).slice(0, 60);
+    return { tk: tk, full: +full, bloc: /^[\w-]{1,40}$/.test(bloc || "") ? bloc : null, tria: tria.length ? tria : null };
+  }
+
+  /* Els exercicis d'un bloc (o de tot el full, sense bloc) que compten; amb tria, els triats que són al full, en
+     l'ordre de la tria (de qualsevol bloc: la Maryam hi pot afegir un problema d'un altre bloc, com el 128a dels
+     triangles als problemes del full 7); D: les dades del full (window.FULL) o el seu índex (window.FULL_INDEX). */
+  function delBloc(D, bloc, tria) {
+    if (!D || !D.blocs) return null;
+    if (tria) bloc = null;
+    var tots = bloc
+      ? ((D.blocs.filter(function (x) { return x.id === bloc; })[0] || {}).items || null)
+      : D.blocs.reduce(function (a, b) { return a.concat(b.items || []); }, []);
+    if (!tots) return null;
+    tots = tots.map(function (x) { return typeof x === "string" ? x : x.id; });
+    return tria ? tria.filter(function (id) { return tots.indexOf(id) >= 0; }) : tots;
   }
 
   var pur = {
     testimoniValid: testimoniValid, creaRellotge: creaRellotge, pregunta: pregunta,
     preguntes: preguntes, sumaPagines: sumaPagines, base64url: base64url,
-    adrecaRetorn: adrecaRetorn, textRetorn: textRetorn, dadesRetorn: dadesRetorn, obertura: obertura,
+    adrecaRetorn: adrecaRetorn, textRetorn: textRetorn, dadesRetorn: dadesRetorn, obertura: obertura, delBloc: delBloc,
+    tria: function () { return null; },
     ORIGEN_GUIA: ORIGEN_GUIA, destiDe: destiDe, origenDe: origenDe,
     CLAU: CLAU, MAX_HORES: MAX_HORES
   };
@@ -191,7 +212,7 @@ window.RE_GUIA = (function () {
   var nova = obertura(location.search);
   var ob = llegeix();
   if (nova && !(ob && ob.tk === nova.tk)) {
-    ob = { tk: nova.tk, t0: ara, full: nova.full, bloc: nova.bloc, ids: null, pag: {} };
+    ob = { tk: nova.tk, t0: ara, full: nova.full, bloc: nova.bloc, tria: nova.tria, ids: null, pag: {} };
     desa(ob);
   }
   if (!ob || !testimoniValid(ob.tk) || ara - ob.t0 > MAX_HORES * 3600 * 1000) {
@@ -201,6 +222,12 @@ window.RE_GUIA = (function () {
   var fullAqui = new URLSearchParams(location.search).get("full") || "1";
   if (+fullAqui !== +ob.full) return pur;      // un altre full: aquí no hi ha botó
 
+  /* Els exercicis que la Maryam ha triat d'aquest full (&ids=), amb el bloc: { bloc, ids } o null */
+  pur.tria = function () {
+    var ids = ob.tria && delBloc(window.FULL || window.FULL_INDEX, ob.bloc, ob.tria);
+    return ids && ids.length ? { bloc: ob.bloc, ids: ids } : null;
+  };
+
   var pagina = ara.toString(36) + Math.random().toString(36).slice(2, 6);
   var rellotge = creaRellotge(ara, !document.hidden);
   var boto = null;
@@ -208,10 +235,8 @@ window.RE_GUIA = (function () {
   /* Els exercicis del bloc, de les dades del full (full.html) o del seu índex (practica.html). */
   function idsDelBloc() {
     var D = window.FULL || window.FULL_INDEX;
-    if (!D || +D.full !== +ob.full || !D.blocs) return null;
-    if (!ob.bloc) return D.blocs.reduce(function (a, b) { return a.concat(b.items || []); }, []);
-    var b = D.blocs.filter(function (x) { return x.id === ob.bloc; })[0];
-    return b ? (b.items || []).map(function (x) { return typeof x === "string" ? x : x.id; }) : null;
+    if (!D || +D.full !== +ob.full) return null;
+    return delBloc(D, ob.bloc, ob.tria || null);
   }
 
   function apunta() {

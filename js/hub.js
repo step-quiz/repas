@@ -18,6 +18,10 @@
 
   var D = window.FULL, $ = function (s) { return document.querySelector(s); };
   var blocDestacat = new URLSearchParams(location.search).get("bloc");
+  /* Els exercicis que la Maryam ha triat del bloc (&ids= amb &guia=, js/guia.js): el bloc destacat compta i obre
+     només aquests, i ho diu */
+  var triats = window.RE_GUIA && window.RE_GUIA.tria && window.RE_GUIA.tria();
+  if (triats) blocDestacat = triats.bloc || blocDestacat;
 
   document.title = D.titol + " — Repàs d'ESO";
   $("#titol-full").textContent = D.titol;
@@ -77,6 +81,11 @@
     var cont = $("#blocs");
     cont.innerHTML = "";
     D.blocs.forEach(function (b, i) {
+      var nomes = triats && b.id === blocDestacat ? triats.ids : null;
+      if (nomes) b = Object.assign({}, b, {
+        items: nomes,
+        descripcio: "La Maryam n'ha triat " + nomes.length + ": " + nomes.join(", ") + ". " + b.descripcio
+      });
       var ok = b.items.filter(function (id) {
         var e = (p[id] || {}).estat;
         return e === "net" || e === "pista" || e === "segon";
