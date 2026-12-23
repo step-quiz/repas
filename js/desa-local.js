@@ -273,7 +273,8 @@ window.RE_DESA = (function () {
   function inici() {
     if (!window.RE || !window.RE_TAULES || !window.RE_CODI || !window.RE_CODI_UI) return;
     munta();
-    enganxaAvis();
+    /* amb la Maryam, sense botons del codi (css/estil.css) i sense l'avís que els ofereix */
+    if (!(window.RE_GUIA && window.RE_GUIA.activa && window.RE_GUIA.activa())) enganxaAvis();
   }
 
   if (document.readyState === "loading") {

@@ -1940,8 +1940,8 @@ Q("94", 94, "", B5, tipus="A",
      "Comprova-ho: d'aquí a 12 anys tindria $21$, i fa 6 anys "
      "tenia $3$; el triple de $3$ és $9$, no $21$."),
    D("$21$ anys", "EXPONENT_MULTIPLICAT",
-     "Aquesta seria l'edat d'aquí a 12 anys amb la resposta "
-     "correcta, no l'edat ACTUAL que demana l'enunciat."),
+     "Comprova-ho: d'aquí a 12 anys en tindries $33$, i fa 6 anys "
+     "en tenies $15$. $33$ no és el triple de $15$."),
    D("$30$ anys", "ORDRE_RESTA",
      "Comprova-ho: d'aquí a 12 anys tindria $42$, i fa 6 anys "
      "tenia $24$; el triple de $24$ no és $42$.")],

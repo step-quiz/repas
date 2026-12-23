@@ -61,6 +61,10 @@
      o s'havien obert pistes, això segueix comptant ara. Recarregar deixa de
      ser una manera de tornar a començar. */
   var reg = RE.item(D.full, item.id);
+  /* Amb la Maryam, un exercici que ja estava respost d'un altre dia es torna a fer de nou i li compta: els intents i
+     les pistes són els d'aquesta obertura (js/guia.js, refet). El registre no canvia. */
+  var refet = window.RE_GUIA && window.RE_GUIA.refet && window.RE_GUIA.refet(item.id);
+  if (refet) reg = refet.dades;
   var pistes = reg.npis || 0;            /* pistes ja obertes, de sempre */
   var mostrades = 0;                     /* pistes visibles en aquesta pàgina */
   var intents = reg.nint || 0;           /* intents ja gastats, de sempre */
@@ -113,7 +117,7 @@
   /* La sortida de debò. Si és per «Següent» i l'exercici no està respost,
      es deixa anotat abans de marxar. */
   function marxa(desti, tipus) {
-    if (tipus === "seguent" && !tancat && !repas) RE.marcaSeguent(D.full, item.id);
+    if (tipus === "seguent" && !tancat && !repas && !refet) RE.marcaSeguent(D.full, item.id);
     location.href = desti;
   }
 
@@ -271,7 +275,8 @@
     /* Es desa el NOMBRE de pistes obertes, no un increment: qui ja n'havia
        obert dues i torna a la pàgina pot rellegir-les sense que el comptador
        es dispari, i tampoc no el pot posar a zero recarregant. */
-    if (!repas) pistes = RE.pista(D.full, item.id, mostrades);
+    if (refet && !repas) pistes = refet.pista(mostrades);
+    else if (!repas) pistes = RE.pista(D.full, item.id, mostrades);
     if (mostrades >= item.pistes.length) {
       $("#pista").disabled = true;
       $("#pista").textContent = "No queden més pistes";
@@ -320,7 +325,7 @@
       triada = pos;
       marca(pos);
       $("#comprova").disabled = false;
-      if (!repas) RE.marcaTriada(D.full, item.id, orig);
+      if (!repas && !refet) RE.marcaTriada(D.full, item.id, orig);
     };
     caixa.appendChild(b);
   });
@@ -354,7 +359,8 @@
   $("#mostra").onclick = function () {
     $("#mostra").hidden = true;
     $("#zona-resposta").hidden = false;
-    if (!repas) RE.marcaOpcions(D.full, item.id);
+    if (refet && !repas) refet.opcions();
+    else if (!repas) RE.marcaOpcions(D.full, item.id);
     var op = $("#opcions");
     if (op.scrollIntoView) op.scrollIntoView({ behavior: "smooth", block: "center" });
   };
@@ -381,7 +387,8 @@
        carregat. Aquí només es pinta el resultat. */
     if (!encert) RE.apuntaError(D.full, item.id, k.err[orig]);
     var r = RE.intent(D.full, item.id, encert);
-    intents = (RE.item(D.full, item.id).nint) || intents + 1;
+    if (refet && !repas) r = refet.intent(encert, encert ? null : k.err[orig]);
+    intents = refet ? intents + 1 : (RE.item(D.full, item.id).nint) || intents + 1;
     /* Queda un segon intent si el registre encara no s'ha tancat I aquesta
        pantalla tampoc no ha gastat els dos intents. La segona condició no és
        redundant: si el navegador no deixa desar res (mode privat estricte,

@@ -6,7 +6,8 @@
    Aquí es desa aquella obertura (testimoni, hora, full, bloc) al localStorage
    d'aquest web ("repas-eso:guia"), perquè l'alumne passa del full a cada
    exercici i l'adreça dels exercicis ja no porta `guia`. Mentre dura (com a
-   molt MAX_HORES), cada pàgina d'aquell full mostra un botó fix
+   molt MAX_HORES; si la Maryam la torna a obrir més tard, continua amb el que
+   ja s'hi havia fet), cada pàgina d'aquell full mostra un botó fix
    «Torna a la Maryam · N fets».
 
    El botó porta la mateixa pestanya a
@@ -14,10 +15,11 @@
    (a les còpies de GitHub, https://step-quiz.github.io/guia/#r1.repas.…: destiDe)
    amb el que la Maryam espera (guia/ARCHITECTURE.md §7.2):
      tk, act ("full5.primer_grau"), durada, visible, pauses,
-     preguntes: un element per cada exercici del bloc RESPOST PER PRIMER COP
-       des de l'obertura, tal com el desa el registre (nucli.js): net → 1
-       intent; pista → 1 intent amb ajuda; segon → 2 intents; fallat → encert
-       fals. Un exercici que ja estava fet abans és repàs i no hi compta.
+     preguntes: un element per cada exercici del bloc respost des de
+       l'obertura, tal com el desa el registre (nucli.js): net → 1 intent;
+       pista → 1 intent amb ajuda; segon → 2 intents; fallat → encert fals.
+       Un exercici que ja estava fet abans es torna a fer de nou i també hi
+       compta (`refets`, a l'obertura; al registre no canvia res).
        Per a l'analitzador de la Maryam (no per decidir), cada pregunta porta
        també, si n'hi ha: `pistes` (quantes ha obert), `opcions` (ha demanat
        «Mostra'm les opcions») i `resolucio` (ha obert la resolució durant
@@ -33,7 +35,8 @@
    Els problemes triats (19/12/2026, revisió «Coherència de tots els temes» de la Maryam, E2 i P2): amb
    `&ids=91,92,94` a més de `guia`, la Maryam tria quins exercicis del bloc es fan (`ob.tria`). Llavors només
    compten aquests (els fets i el retorn), full.html els destaca dins del bloc (hub.js) i «Següent» i
-   «Anterior» de practica.html passen només per ells (practica.js). Sense `guia`, `ids` no fa res.
+   «Anterior» de practica.html passen només per ells (practica.js). Quan l'obre la Maryam, full.html va
+   directament al primer exercici pendent del que ha demanat (hub.js). Sense `guia`, `ids` no fa res.
 
    Sense `guia` a l'adreça i sense obertura desada, aquest fitxer no fa res: ni
    el registre ni el codi de verificació no en saben res. */
@@ -52,7 +55,8 @@ window.RE_GUIA = (function () {
   var ORIGEN_GUIA = origenDe(HOST);
   var ESPERA_ACK = 1500;       // ms: sense resposta de la Maryam, es torna per l'adreça
   var PAUSA_MIN = 60;          // s: una pausa és un tram visible sense tocar res d'1 minut o més
-  var MAX_HORES = 3;           // una obertura caduca: l'endemà el botó ja no hi és
+  var MAX_HORES = 3;           // una obertura caduca: l'endemà el botó ja no hi és, si no la torna a obrir la Maryam
+  var MAX_DIES = 14;           // el que s'hi havia fet es guarda aquests dies, per si la torna a obrir
   var MAX_PAGINES = 200;
   var MAX_PAUSES = 1000;       // la Maryam rebutja un retorn amb més pauses
   var ETIQUETA = /^[A-Z][A-Z0-9_]{0,39}$/;
@@ -121,16 +125,37 @@ window.RE_GUIA = (function () {
     return p;
   }
 
-  /* Els exercicis de `ids` (o tots, si és null) respostos per primer cop a
-     partir de `t0`, en l'ordre en què es van respondre. */
-  function preguntes(items, ids, t0, vistes) {
-    var llista = (ids || Object.keys(items || {})).filter(function (id) {
-      var it = items[id];
-      return it && it.tf && it.tf >= t0 && !it.imp;
-    });
-    llista.sort(function (a, b) { return items[a].tf - items[b].tf; });
-    return llista.map(function (id) { return pregunta(id, items[id], vistes); })
+  /* Si l'exercici s'ha respost per primer cop a partir de `t0` (no abans, ni importat d'un codi). */
+  function primerCop(it, t0) { return !!(it && it.tf && it.tf >= t0 && !it.imp); }
+
+  /* Els exercicis de `ids` (o tots, si és null) respostos a partir de `t0`, en l'ordre en què es van respondre: els
+     d'aquest primer cop, tal com els desa el registre, i els que ja estaven respostos d'abans i s'han tornat a fer en
+     aquesta obertura (`refets`: ob.refets, amb els mateixos camps). */
+  function preguntes(items, ids, t0, vistes, refets) {
+    items = items || {}; refets = refets || {};
+    function de(id) {
+      if (primerCop(items[id], t0)) return items[id];
+      var r = refets[id];
+      if (!r || !r.tf) return null;
+      var seg = ((items[id] || {}).tact || 0) - (r.tact0 || 0);
+      return Object.assign({}, r, { tact: seg > 0 ? seg : 0 });
+    }
+    var tots = Object.keys(items).concat(Object.keys(refets).filter(function (id) { return !items[id]; }));
+    var llista = (ids || tots).filter(de);
+    llista.sort(function (a, b) { return de(a).tf - de(b).tf; });
+    return llista.map(function (id) { return pregunta(id, de(id), vistes); })
       .filter(Boolean).slice(0, 100);
+  }
+
+  /* El primer exercici que toca fer: el primer sense resoldre (ni al registre ni en aquesta obertura); si tots ho
+     estan, el primer que encara no s'ha fet en aquesta obertura; si no, el primer. `fets`: els ids d'aquesta obertura. */
+  function pendent(items, ids, fets) {
+    var nous = ids.filter(function (id) { return fets.indexOf(id) < 0; });
+    var senseResoldre = nous.filter(function (id) {
+      var e = ((items || {})[id] || {}).estat;
+      return e !== "net" && e !== "pista" && e !== "segon";
+    });
+    return senseResoldre[0] || nous[0] || ids[0];
   }
 
   function sumaPagines(pag) {
@@ -159,7 +184,7 @@ window.RE_GUIA = (function () {
       durada: enter((ara - ob.t0) / 1000),
       visible: t.visible,
       pauses: t.pauses,
-      preguntes: preguntes(items, ob.ids, ob.t0, ob.res)
+      preguntes: preguntes(items, ob.ids, ob.t0, ob.res, ob.refets)
     };
   }
 
@@ -188,9 +213,9 @@ window.RE_GUIA = (function () {
 
   var pur = {
     testimoniValid: testimoniValid, creaRellotge: creaRellotge, pregunta: pregunta,
-    preguntes: preguntes, sumaPagines: sumaPagines, base64url: base64url,
+    preguntes: preguntes, pendent: pendent, sumaPagines: sumaPagines, base64url: base64url,
     adrecaRetorn: adrecaRetorn, textRetorn: textRetorn, dadesRetorn: dadesRetorn, obertura: obertura, delBloc: delBloc,
-    tria: function () { return null; },
+    tria: function () { return null; }, activa: function () { return false; }, refet: function () { return null; },
     ORIGEN_GUIA: ORIGEN_GUIA, destiDe: destiDe, origenDe: origenDe,
     CLAU: CLAU, MAX_HORES: MAX_HORES
   };
@@ -214,9 +239,15 @@ window.RE_GUIA = (function () {
   if (nova && !(ob && ob.tk === nova.tk)) {
     ob = { tk: nova.tk, t0: ara, full: nova.full, bloc: nova.bloc, tria: nova.tria, ids: null, pag: {} };
     desa(ob);
+  } else if (nova && ara - (ob.renovada || ob.t0) > MAX_HORES * 3600 * 1000) {
+    /* La mateixa obertura, caducada, que la Maryam torna a obrir («Torna a obrir l'activitat»): segueix amb el que ja
+       s'hi havia fet (t0 no canvia). */
+    ob.renovada = ara;
+    desa(ob);
   }
-  if (!ob || !testimoniValid(ob.tk) || ara - ob.t0 > MAX_HORES * 3600 * 1000) {
-    if (ob) esborra();
+  var quan = ob ? ob.renovada || ob.t0 : 0;
+  if (!ob || !testimoniValid(ob.tk) || ara - quan > MAX_HORES * 3600 * 1000) {
+    if (ob && !(ara - quan < MAX_DIES * 24 * 3600 * 1000)) esborra();
     return pur;
   }
   var fullAqui = new URLSearchParams(location.search).get("full") || "1";
@@ -226,6 +257,50 @@ window.RE_GUIA = (function () {
   pur.tria = function () {
     var ids = ob.tria && delBloc(window.FULL || window.FULL_INDEX, ob.bloc, ob.tria);
     return ids && ids.length ? { bloc: ob.bloc, ids: ids } : null;
+  };
+
+  /* Amb la Maryam, el codi propi de repas no hi surt (css/estil.css): l'analitzador de la Maryam no el pot llegir. */
+  document.documentElement.classList.add("amb-maryam");
+  pur.activa = function () { return true; };
+  pur.nova = !!nova;                           // l'adreça porta &guia=: ve de la Maryam ara mateix
+  pur.bloc = ob.bloc;
+  pur.fets = function (nomesBe) {              // els ids fets en aquesta obertura (o només els que han sortit)
+    return preguntes(items(), ob.ids, ob.t0, null, ob.refets)
+      .filter(function (p) { return !nomesBe || p.encert; }).map(function (p) { return p.id; });
+  };
+  pur.primer = function (ids) { return pendent(items(), ids, pur.fets()); };
+
+  /* Un exercici que ja estava respost abans d'aquesta obertura (o importat d'un codi) es torna a fer de nou: dos
+     intents, pistes i opcions compten per a la Maryam. El registre de repas segueix la seva regla i no se n'assabenta. */
+  pur.refet = function (id) {
+    var it = items()[id];
+    if (!it || !it.estat || it.estat === "vist" || primerCop(it, ob.t0)) return null;
+    if (ob.ids && ob.ids.indexOf(id) < 0) return null;
+    function canvia(fn) {
+      var actual = llegeix();
+      if (actual && actual.tk === ob.tk) ob = actual;
+      ob.refets = ob.refets || {};
+      var r = ob.refets[id] = ob.refets[id] || { tact0: it.tact || 0 };
+      fn(r);
+      desa(ob);
+      return r;
+    }
+    return {
+      dades: canvia(function () {}),
+      pista: function (n) { return canvia(function (r) { r.npis = Math.max(r.npis || 0, n); }).npis; },
+      opcions: function () { canvia(function (r) { r.opc = 1; }); },
+      intent: function (encert, etiqueta) {
+        var r = canvia(function (r) {
+          r.nint = (r.nint || 0) + 1;
+          if (etiqueta) r.errs = (r.errs || []).concat(etiqueta).slice(-12);
+          r.estat = window.RE.estatDe(r.nint, r.npis || 0, encert);
+          r.tancat = encert || r.nint >= 2 ? 1 : 0;
+          if (!r.tf) r.tf = Date.now();
+        });
+        pinta();
+        return { estat: r.estat, repas: false, tancat: !!r.tancat };
+      }
+    };
   };
 
   var pagina = ara.toString(36) + Math.random().toString(36).slice(2, 6);
@@ -268,7 +343,7 @@ window.RE_GUIA = (function () {
 
   function pinta() {
     if (!boto || boto.disabled) return;          // ja s'està tornant (o ja s'ha tornat)
-    var n = preguntes(items(), ob.ids, ob.t0).length;
+    var n = preguntes(items(), ob.ids, ob.t0, null, ob.refets).length;
     boto.innerHTML = ICONA + "<span>Torna a la Maryam · " + n + (n === 1 ? " fet" : " fets") + "</span>";
   }
 

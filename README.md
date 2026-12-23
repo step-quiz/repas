@@ -146,6 +146,14 @@ A l'arrel només hi ha el lloc que es publica i el que cal per treballar-hi.
                           del full es fan, també d'un altre bloc: només aquests compten i
                           tornen (delBloc), full.html els destaca dins del bloc (hub.js) i
                           «Següent» i «Anterior» passen només per ells (practica.js).
+                          Des del 23/12/2026 (revisió «Auditoria en quatre passades» del
+                          David): full.html, obert per la Maryam, va directament al primer
+                          pendent del que ha demanat; un exercici d'un altre dia es torna a
+                          fer de nou i li compta (refets, a l'obertura; el registre i el codi
+                          de repas no canvien); una obertura caducada que la Maryam torna a
+                          obrir continua amb el que ja s'hi havia fet; els botons del codi de
+                          repas i l'avís en tancar no hi són (classe amb-maryam).
+                          Proves: tests/guia.test.js i tests/guia_navegador.test.js.
     js/preguntes.js       preguntes.html?f=N&ids=…&n=K&guia=<testimoni> (desembre de 2026,
                           revisió «Encaix de repas» del David): K de les preguntes de la
                           llista (les tria el testimoni), una per pantalla, les quatre
@@ -157,6 +165,8 @@ A l'arrel només hi ha el lloc que es publica i el que cal per treballar-hi.
                           Proves: tests/preguntes.test.js.
     js/codi-taules.js     GENERAT — taules del codi (ordre d'ítems i etiquetes)
     css/estil.css         tot l'estil del lloc
+    vendor/lletres/       Bricolage Grotesque i Figtree (llicència OFL, d'@fontsource-variable),
+                          servides en local: cap petició a Google des del navegador de l'alumne
     vendor/katex/         KaTeX servit en local (no CDN): un filtre de centre
                           el bloqueja i el LaTeX en cru no és llegible per a
                           un alumne d'ESO. Per actualitzar-lo: `npm pack

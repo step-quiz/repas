@@ -21,18 +21,27 @@
   /* Els exercicis que la Maryam ha triat del bloc (&ids= amb &guia=, js/guia.js): el bloc destacat compta i obre
      només aquests, i ho diu */
   var triats = window.RE_GUIA && window.RE_GUIA.tria && window.RE_GUIA.tria();
-  if (triats) blocDestacat = triats.bloc || blocDestacat;
+  var deMaryam = !!(window.RE_GUIA && window.RE_GUIA.activa && window.RE_GUIA.activa());
+  if (deMaryam) blocDestacat = window.RE_GUIA.bloc || blocDestacat;
+
+  /* Obert per la Maryam: directament al primer pendent del que ha demanat, sense passar per la llista del full */
+  var blocMaryam = deMaryam && D.blocs.filter(function (b) { return b.id === blocDestacat; })[0];
+  var demanats = triats ? triats.ids : blocMaryam ? blocMaryam.items : null;
+  if (demanats && window.RE_GUIA.nova) {
+    location.replace(adreca(window.RE_GUIA.primer(demanats)));
+    return;
+  }
 
   document.title = D.titol + " — Repàs d'ESO";
   $("#titol-full").textContent = D.titol;
   $("#subtitol-full").textContent = D.subtitol;
   if ($("#etiqueta-full")) $("#etiqueta-full").textContent = "Full " + D.full;
 
-  function ves(id) {
-    location.href = "practica.html?full=" + D.full + "&q=" + encodeURIComponent(id);
-  }
+  function adreca(id) { return "practica.html?full=" + D.full + "&q=" + encodeURIComponent(id); }
+  function ves(id) { location.href = adreca(id); }
 
   function primerPendent(ids) {
+    if (demanats) return window.RE_GUIA.primer(ids);
     for (var i = 0; i < ids.length; i++) {
       var e = RE.estat(D.full, ids[i]);
       if (e !== "net" && e !== "pista" && e !== "segon") return ids[i];
@@ -57,6 +66,7 @@
      al 4. Ara, si hi ha algun exercici a mitges, va al més recent; si no,
      al primer pendent, com abans. */
   function onContinuar() {
+    if (demanats) return { id: primerPendent(demanats) };
     var ult = RE.aMitges(D.full)[0];
     if (ult) return { id: ult.id, aMitges: ult };
     return { id: primerPendent(D.items.map(function (i) { return i.id; })) };
@@ -86,10 +96,15 @@
         items: nomes,
         descripcio: "La Maryam n'ha triat " + nomes.length + ": " + nomes.join(", ") + ". " + b.descripcio
       });
+      /* Al bloc que ha demanat la Maryam, els resolts en aquesta obertura: els d'un altre dia es tornen a fer */
+      var araBe = deMaryam && b.id === blocDestacat ? window.RE_GUIA.fets(true) : null;
       var ok = b.items.filter(function (id) {
+        if (araBe) return araBe.indexOf(id) >= 0;
         var e = (p[id] || {}).estat;
         return e === "net" || e === "pista" || e === "segon";
       }).length;
+      /* El bloc que ha demanat la Maryam: sense «nivell avançat» ni «deixar-lo per al final» */
+      if (deMaryam && b.id === blocDestacat && b.avancat) b = Object.assign({}, b, { avancat: false });
       var el = document.createElement("button");
       el.className = "bloc" + (b.id === blocDestacat ? " destacat" : "")
                    + (b.avancat ? " avancat" : "");

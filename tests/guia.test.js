@@ -93,6 +93,27 @@ prova("sense llista d'exercicis (bloc no trobat), tot el full", () => {
   assert.strictEqual(G.preguntes(items, null, T0).length, 5);
 });
 
+seccio("Tornats a fer un altre dia (23/12/2026)");
+const registre = { a: { estat: "net", tf: 100, nint: 1, tact: 90 }, b: { estat: "segon", tf: 200, nint: 2, tact: 60, errs: ["VELL"] }, c: { estat: "net", tf: 1400, tact: 20 } };
+const refets = {
+  b: { estat: "segon", tf: 1300, nint: 2, tancat: 1, errs: ["SIGNE_SUMA"], tact0: 15 },
+  c: { estat: "fallat", tf: 1500, nint: 2, tact0: 0 },
+  a: { tact0: 90, npis: 1 }                     // obert, sense respondre
+};
+prova("un exercici ja fet abans que es torna a fer compta, amb els intents, errors i temps d'ara", () => {
+  const R = G.preguntes(registre, ["a", "b", "c"], T0, null, refets);
+  assert.deepStrictEqual(R.map(p => p.id), ["b", "c"]);
+  assert.strictEqual(JSON.stringify(R[0]), JSON.stringify({ encert: true, intents: 2, ajuda: false, segons: 45, errors: ["SIGNE_SUMA"], id: "b" }));
+  assert.ok(R[1].encert, "el que s'ha respost per primer cop avui mana");
+  assert.strictEqual(G.preguntes(registre, ["a", "b", "c"], T0).length, 1, "sense refets, com sempre");
+});
+prova("el pendent: primer el que no s'ha resolt mai, després el que no s'ha fet avui, si no el primer", () => {
+  assert.strictEqual(G.pendent({ a: { estat: "net" }, b: { estat: "fallat" } }, ["a", "b", "c"], []), "b");
+  assert.strictEqual(G.pendent({ a: { estat: "net" }, b: { estat: "fallat" } }, ["a", "b", "c"], ["b"]), "c");
+  assert.strictEqual(G.pendent({ a: { estat: "net" }, b: { estat: "net" } }, ["a", "b"], ["a"]), "b");
+  assert.strictEqual(G.pendent({ a: { estat: "net" }, b: { estat: "net" } }, ["a", "b"], ["a", "b"]), "a");
+});
+
 seccio("L'adreça de tornada");
 prova("guia.step-quiz.net/#r1.repas.<base64url>, i es llegeix igual", () => {
   const ob = { tk: "ABCD2345", t0: T0, full: 5, bloc: "primer_grau", ids: ["a", "b"], pag: { x: { visible: 400, pauses: [75] } } };
