@@ -7,21 +7,45 @@
    per tant no es detectaria sol. */
 "use strict";
 const fs = require("fs");
+const os = require("os");
 const path = require("path");
+const { execFileSync } = require("child_process");
 const { assert, seccio, prova, resum } = require("./arnes.js");
 
 const ARREL = path.join(__dirname, "..");
 const MAPA = path.join(ARREL, "data", "teoria.json");
 
-/* El llibre és un repositori separat. Si no és al costat, les comprovacions
-   que el necessiten se salten dient-ho, en comptes de fallar: qui treballa
-   només a `repas` no ha de tenir la suite en vermell per això. */
+/* El llibre és un repositori separat. Es fa servir el que hi hagi al costat
+   i, si no n'hi ha cap, se'n baixa una còpia mínima (només els índexs, uns
+   200 KB) a una carpeta temporal. Sense xarxa:
+     - a l'ordinador, les comprovacions que el necessiten se salten dient-ho:
+       qui treballa sense connexió no ha de tenir la suite en vermell;
+     - a GitHub (CI=true) FALLA. Abans allà se saltava sempre, i catorze
+       enllaços van quedar apuntant a l'activitat equivocada sense que ningú
+       se n'adonés. */
+const REPO_LLIBRE = "https://github.com/step-quiz/llibre";
 const CANDIDATS = [
   path.join(ARREL, "..", "llibre-main"),
   path.join(ARREL, "..", "llibre"),
   path.join(ARREL, "..", "..", "llibre", "llibre-main")
 ];
-const LLIBRE = CANDIDATS.find(p => fs.existsSync(path.join(p, "contingut")));
+function baixaLlibre() {
+  const desti = path.join(fs.mkdtempSync(path.join(os.tmpdir(), "llibre-")), "llibre");
+  const git = (...args) => execFileSync("git", args,
+    { stdio: "pipe", timeout: 60000, env: { ...process.env, GIT_TERMINAL_PROMPT: "0" } });
+  for (let intent = 1; intent <= 3; intent++) {
+    try {
+      fs.rmSync(desti, { recursive: true, force: true });
+      git("clone", "--quiet", "--depth", "1", "--filter=blob:none", "--no-checkout", REPO_LLIBRE, desti);
+      git("-C", desti, "sparse-checkout", "set", "--no-cone",
+        "/contingut/*/course.json", "/contingut/*/pdfs/manifest.json");
+      git("-C", desti, "checkout", "--quiet");
+      return desti;
+    } catch (e) { /* un tall de xarxa: es torna a provar */ }
+  }
+  return null;
+}
+const LLIBRE = CANDIDATS.find(p => fs.existsSync(path.join(p, "contingut"))) || baixaLlibre();
 
 const mapa = JSON.parse(fs.readFileSync(MAPA, "utf8"));
 
@@ -82,9 +106,12 @@ prova("els blocs mapats existeixen de debò al banc", () => {
     assert.ok(B[i], "l'ítem " + i + " no existeix al banc"));
 });
 
-if (!LLIBRE) {
-  console.log("\n\u001b[33m⊘ Les comprovacions contra el llibre se salten: no s'ha"
-    + " trobat el repositori del llibre al costat.\u001b[0m");
+if (!LLIBRE && process.env.CI) {
+  prova("el llibre es pot baixar per comprovar-hi els enllaços", () =>
+    assert.fail("no s'ha pogut baixar " + REPO_LLIBRE + ". Si és un tall de xarxa, torna a llançar les proves."));
+} else if (!LLIBRE) {
+  console.log("\n\u001b[33m⊘ Les comprovacions contra el llibre se salten: no és al"
+    + " costat i no s'ha pogut baixar.\u001b[0m");
 } else {
   seccio("Cada enllaç va a parar a un lloc real del llibre");
 

@@ -50,7 +50,7 @@ SymPy (`pip install sympy`).
 | `codi_ui.test.js` | 6 | El que el botó Codi diu a l'alumne: quants exercicis porta i quants se'n demanen, sense trams |
 | `desa_local.test.js` | 17 | Desa, Carrega (sempre «afegeix») i Copia la feina, i l'avís en tancar sense haver desat |
 | `mini_examen*.test.js` | — | Quatre bateries del mini-examen estàndard |
-| `teoria.test.js` | 3 | Els enllaços al llibre (se salten sense el repositori del llibre al costat) |
+| `teoria.test.js` | 11 | Els enllaços al llibre: si no és al costat, se'n baixa els índexs. Sense xarxa se salten a l'ordinador i fallen a GitHub |
 | `video.test.js` | 19 | El mapa de vídeos i els botons Teoria / Vídeo pintats de debò |
 | `analitzador.test.js` | 111 | L'analitzador amb un DOM real: la nota única del tram, els 20 últims, el mini-examen i les baixades |
 | `test_a11y.js` | 41 | Accessibilitat de `practica.html` i `diagnostic.html`: radiogroup, aria-checked, regions en viu, roving tabindex, fletxes |

@@ -327,39 +327,39 @@
       "nota": "Verificat contra el text de l'activitat (10/10/2026): totes vuit porten exponent negatiu (pendent §5 de REVISIO-TEORIA-PENDENTS)."
     },
     "66": {
-      "curs": "4eso-apl",
-      "ud": 11,
-      "act": 2,
-      "titol": "Apèndix — Trencar un polinomi en trossos",
-      "nota": "Verificat contra el text de l'activitat (10/10/2026): regla de Ruffini pas a pas. És l'únic lloc del llibre on surt: «Monomis i polinomis» (3r U5 A2) no parla de dividir. És un apèndix opcional de 4t d'aplicades."
+      "curs": "4eso",
+      "ud": 3,
+      "act": 5,
+      "titol": "Ruffini i les arrels d'un polinomi",
+      "nota": "Revisat 23/12/2026 (el llibre s'havia renumerat): la regla de Ruffini s'explica i s'aplica aquí. L'apèndix 11.2 de 4t A, on anava abans, ja no existeix."
     },
     "67": {
-      "curs": "4eso-apl",
-      "ud": 11,
-      "act": 2,
-      "titol": "Apèndix — Trencar un polinomi en trossos",
-      "nota": "Verificat contra el text de l'activitat (10/10/2026): regla de Ruffini pas a pas. És l'únic lloc del llibre on surt: «Monomis i polinomis» (3r U5 A2) no parla de dividir. És un apèndix opcional de 4t d'aplicades."
+      "curs": "4eso",
+      "ud": 3,
+      "act": 5,
+      "titol": "Ruffini i les arrels d'un polinomi",
+      "nota": "Revisat 23/12/2026 (el llibre s'havia renumerat): la regla de Ruffini s'explica i s'aplica aquí. L'apèndix 11.2 de 4t A, on anava abans, ja no existeix."
     },
     "68": {
-      "curs": "4eso-apl",
-      "ud": 11,
-      "act": 2,
-      "titol": "Apèndix — Trencar un polinomi en trossos",
-      "nota": "Verificat contra el text de l'activitat (10/10/2026): regla de Ruffini pas a pas. És l'únic lloc del llibre on surt: «Monomis i polinomis» (3r U5 A2) no parla de dividir. És un apèndix opcional de 4t d'aplicades."
+      "curs": "4eso",
+      "ud": 3,
+      "act": 5,
+      "titol": "Ruffini i les arrels d'un polinomi",
+      "nota": "Revisat 23/12/2026 (el llibre s'havia renumerat): la regla de Ruffini s'explica i s'aplica aquí. L'apèndix 11.2 de 4t A, on anava abans, ja no existeix."
     },
     "69": {
-      "curs": "4eso-apl",
-      "ud": 11,
-      "act": 2,
-      "titol": "Apèndix — Trencar un polinomi en trossos",
-      "nota": "Verificat contra el text de l'activitat (10/10/2026): regla de Ruffini pas a pas. És l'únic lloc del llibre on surt: «Monomis i polinomis» (3r U5 A2) no parla de dividir. És un apèndix opcional de 4t d'aplicades."
+      "curs": "4eso",
+      "ud": 3,
+      "act": 5,
+      "titol": "Ruffini i les arrels d'un polinomi",
+      "nota": "Revisat 23/12/2026 (el llibre s'havia renumerat): la regla de Ruffini s'explica i s'aplica aquí. L'apèndix 11.2 de 4t A, on anava abans, ja no existeix."
     },
     "331": {
-      "curs": "4eso-apl",
-      "ud": 11,
-      "act": 2,
-      "titol": "Apèndix — Trencar un polinomi en trossos",
-      "nota": "Verificat contra el text de l'activitat (10/10/2026): regla de Ruffini pas a pas. És l'únic lloc del llibre on surt: «Monomis i polinomis» (3r U5 A2) no parla de dividir. És un apèndix opcional de 4t d'aplicades."
+      "curs": "4eso",
+      "ud": 3,
+      "act": 5,
+      "titol": "Ruffini i les arrels d'un polinomi",
+      "nota": "Revisat 23/12/2026 (el llibre s'havia renumerat): la regla de Ruffini s'explica i s'aplica aquí. L'apèndix 11.2 de 4t A, on anava abans, ja no existeix."
     },
     "82": {
       "curs": "4eso-apl",
@@ -392,9 +392,9 @@
     "167": {
       "curs": "4eso",
       "ud": 7,
-      "act": 3,
+      "act": 4,
       "titol": "Resoldre triangles rectangles",
-      "nota": "Verificat contra el text de l'activitat (10/10/2026): amb angles d'elevació és trigonometria (tangent); abans anava a «Mesurar amb l'ombra» (pendent §3 de REVISIO-TEORIA-PENDENTS)."
+      "nota": "Revisat 23/12/2026 (el llibre s'havia renumerat): amb angles d'elevació és trigonometria (tangent)."
     },
     "208": {
       "curs": "3eso",
@@ -434,23 +434,23 @@
     "216": {
       "curs": "4eso",
       "ud": 5,
-      "act": 3,
+      "act": 4,
       "titol": "Vèrtex, eix i punts de tall",
-      "nota": "Verificat contra el text de l'activitat (10/10/2026): vèrtex, eix i talls amb els eixos."
+      "nota": "Revisat 23/12/2026 (el llibre s'havia renumerat): vèrtex, eix i talls amb els eixos."
     },
     "338": {
       "curs": "4eso",
       "ud": 5,
-      "act": 2,
+      "act": 3,
       "titol": "L'efecte dels coeficients",
-      "nota": "Verificat contra el text de l'activitat (10/10/2026): el signe de a diu cap on obre."
+      "nota": "Revisat 23/12/2026 (el llibre s'havia renumerat): el signe de a diu cap on obre."
     },
     "304": {
       "curs": "4eso",
       "ud": 5,
-      "act": 4,
+      "act": 5,
       "titol": "Estudiar i interpretar una paràbola",
-      "nota": "Verificat contra el text de l'activitat (10/10/2026): interpretar el vèrtex en un context (màxim d'una àrea)."
+      "nota": "Revisat 23/12/2026 (el llibre s'havia renumerat): interpretar el vèrtex en un context (màxim d'una àrea)."
     },
     "239": {
       "curs": "3eso",
@@ -483,15 +483,15 @@
     "256": {
       "curs": "4eso",
       "ud": 10,
-      "act": 3,
+      "act": 4,
       "titol": "Mesurar l'atzar",
-      "nota": "Verificat contra el text de l'activitat (10/10/2026): P(A o B) amb la intersecció: unió de successos i diagrames de Venn."
+      "nota": "Revisat 23/12/2026 (el llibre s'havia renumerat): P(A o B) amb la intersecció: unió de successos i diagrames de Venn."
     },
     "265": {
       "curs": "4eso",
       "ud": 9,
       "act": 3,
-      "titol": "Mitjana ponderada i taules de dues variables",
+      "titol": "Mitjana ponderada, dades agrupades i taules de dues variables",
       "nota": "Verificat contra el text de l'activitat (10/10/2026): mitjana ponderada amb pesos en percentatge, com l'exercici resolt 18."
     }
   },
@@ -591,16 +591,16 @@
     "funcions_quadratiques": {
       "curs": "4eso",
       "ud": 5,
-      "act": 2,
+      "act": 3,
       "titol": "L'efecte dels coeficients",
-      "nota": "Verificat contra el text de l'activitat (10/10/2026): què fan a i c: orientació, obertura i desplaçament. Talls, vèrtex i eix (216) van a l'A3."
+      "nota": "Revisat 23/12/2026 (el llibre s'havia renumerat): què fan a i c: orientació, obertura i desplaçament. Talls, vèrtex i eix (216) van a l'A4."
     },
     "parabola_produccio": {
       "curs": "4eso",
       "ud": 5,
-      "act": 3,
+      "act": 4,
       "titol": "Vèrtex, eix i punts de tall",
-      "nota": "Verificat contra el text de l'activitat (10/10/2026): vèrtex, eix i talls de y = ax² + bx + c. «Cap on obre» (338) va a l'A2 i el problema del corral (304), a l'A4."
+      "nota": "Revisat 23/12/2026 (el llibre s'havia renumerat): vèrtex, eix i talls de y = ax² + bx + c. «Cap on obre» (338) va a l'A3 i el problema del corral (304), a l'A5."
     },
     "concepte_funcio": {
       "curs": "3eso",
@@ -633,16 +633,16 @@
     "probabilitat_condicionada": {
       "curs": "4eso",
       "ud": 10,
-      "act": 4,
+      "act": 5,
       "titol": "Experiments compostos",
-      "nota": "Verificat contra el text de l'activitat (10/10/2026): és l'activitat que parla de dependència i probabilitat condicionada."
+      "nota": "Revisat 23/12/2026 (el llibre s'havia renumerat): és l'activitat que parla de dependència i probabilitat condicionada."
     },
     "probabilitat_composta": {
       "curs": "4eso",
       "ud": 10,
-      "act": 4,
+      "act": 5,
       "titol": "Experiments compostos",
-      "nota": "Verificat contra el text de l'activitat (10/10/2026): arbre de probabilitat, producte pel camí, amb i sense reposició."
+      "nota": "Revisat 23/12/2026 (el llibre s'havia renumerat): arbre de probabilitat, producte pel camí, amb i sense reposició."
     },
     "laplace": {
       "curs": "3eso",

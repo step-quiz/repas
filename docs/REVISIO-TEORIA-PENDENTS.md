@@ -12,6 +12,10 @@ comprovació concreta que les tanca.
 
 Aquí queda el que segueix obert, més tres afirmacions que hem hagut de descartar.
 
+> **23/12/2026.** El llibre s'havia renumerat (4t B, unitats 3, 5, 7 i 10; 4t A, unitat 11) i
+> catorze entrades apuntaven a l'activitat anterior: corregides. `tests/teoria.test.js` ara es
+> baixa els índexs del llibre quan no el té al costat, o sigui que a GitHub ho comprova a cada canvi.
+
 > **Estat a 10/10/2026, amb el llibre consultat** (vegeu la Fase 9 de
 > `REVISIO-PISTES-I-ENLLACOS.md`):
 >
