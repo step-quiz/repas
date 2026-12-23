@@ -220,18 +220,13 @@ Q("75a", 75, "a", B1, tipus="A",
   enunciat=r"$6(x+11) = 40 + 6(x+2)$",
   correcta=sense_solucio_tex(),
   distractors=[D(x_tex(F(-52, 6)), "PARENTESI_NO_DISTRIBUIT",
-     "Si tot just canviessis de banda sense distribuir bé el parèntesi et "
-     "sortiria un valor, però revisa: en desenvolupar els dos parèntesis, "
-     "els termes amb $x$ es cancel·len i queda una igualtat numèrica "
-     "falsa ($66\\ne52$), així que l'equació no té solució."),
+     "Treu els dos parèntesis i passa els termes amb $x$ a "
+     "l'esquerra. Quants en queden?"),
    D(x_tex(F(0, 1)), "TERME_OBLIDAT_OPERACIO",
-     "$x=0$ no compleix l'equació original: substitueix-lo i comprova que "
-     "els dos costats no coincideixen. En realitat els termes amb $x$ es "
-     "cancel·len i queda una igualtat falsa: no hi ha solució."),
+     "Posa $0$ en lloc de la $x$: els dos costats donen el mateix?"),
    D(x_tex(F(52, 66)), "JERARQUIA",
-     "Has operat els números abans de distribuir correctament els "
-     "parèntesis. Desenvolupa primer $6(x+11)$ i $6(x+2)$ per separat; "
-     "veuràs que els termes amb $x$ s'anul·len i queda una igualtat falsa.")],
+     "Treu primer els dos parèntesis i mira què passa amb els "
+     "termes amb $x$.")],
   pistes=["Distribueix el $6$ a dins de cada parèntesi abans de res.",
    "Un cop distribuïts els parèntesis, agrupa els termes amb $x$ a un "
    "costat i els números a l'altre."],
@@ -247,8 +242,8 @@ Q("75b", 75, "b", B1, tipus="A",
   enunciat=r"$2(x-17) = x - 3(12-2x)$",
   correcta=x_tex(F(2, 5)),
   distractors=[D(x_tex(F(-2, 5)), "SIGNE_FINAL",
-     "El resultat final té el signe canviat: revisa el pas en què "
-     "agrupes els termes independents a un costat."),
+     "Revisa els signes: els dels termes que canvien de costat i el "
+     "de l'última divisió."),
    D(x_tex(F(2, 11)), "MENYS_PARENTESI",
      "En distribuir $-3(12-2x)$ el signe $-$ ha d'afectar els DOS "
      "termes de dins: $-3\\cdot12=-36$ i $-3\\cdot(-2x)=+6x$."),
@@ -260,7 +255,8 @@ Q("75b", 75, "b", B1, tipus="A",
    "Un cop sense parèntesis, agrupa els termes amb $x$ a un costat i "
    "els números a l'altre."],
   resolucio=["$2(x-17)=x-3(12-2x) \\;\\Longrightarrow\\; 2x-34=x-36+6x$",
-   "$2x-34=7x-36 \\;\\Longrightarrow\\; -34+36=7x-2x \\;\\Longrightarrow\\; 2=5x$",
+   "$2x-34=7x-36 \\;\\Longrightarrow\\; 2x-7x=-36+34 "
+     "\\;\\Longrightarrow\\; -5x=-2$",
    "$x=\\dfrac{2}{5}$"],
   ex_text=E75)
 
@@ -289,18 +285,17 @@ Q("75d", 75, "d", B1, tipus="A",
   enunciat=r"$120 = 2x - (15-7x)$",
   correcta=x_tex(F(15, 1)),
   distractors=[D(x_tex(F(15, 9)), "AILLAMENT_INCOMPLET",
-     "Has arribat a $135=9x$ però encara no has dividit els dos "
-     "costats per $9$: falta l'últim pas."),
+     "Has perdut un nombre pel camí: on és el $120$?"),
    D(x_tex(F(-15, 1)), "MENYS_PARENTESI",
-     "Revisa el signe: $-(15-7x)=-15+7x$, el $-$ canvia el signe "
-     "dels DOS termes de dins, no només del primer."),
+     "Revisa els signes: els dels termes que canvien de costat i el "
+     "de l'última divisió."),
    D(x_tex(F(105, 9)), "TERME_OBLIDAT_OPERACIO",
-     "S'ha perdut un terme en agrupar; revisa un per un els números "
-     "que passen a l'altre costat.")],
+     "El $-15$ canvia de signe quan passa a l'altre costat.")],
   pistes=["El $-$ davant del parèntesi $(15-7x)$ afecta els dos termes de dins.",
    "Un cop distribuït, agrupa tots els termes amb $x$ a un costat."],
   resolucio=["$120=2x-(15-7x) \\;\\Longrightarrow\\; 120=2x-15+7x$",
-   "$120+15=9x \\;\\Longrightarrow\\; 135=9x$",
+   "Gira la igualtat: $9x-15=120 \\;\\Longrightarrow\\; 9x=120+15 "
+     "\\;\\Longrightarrow\\; 9x=135$",
    "$x=15$"],
   ex_text=E75)
 
@@ -309,8 +304,8 @@ Q("75e", 75, "e", B1, tipus="A",
   enunciat=r"$5(x+4) = 7(x-2)$",
   correcta=x_tex(F(17, 1)),
   distractors=[D(x_tex(F(-17, 1)), "SIGNE_FINAL",
-     "El resultat té el signe canviat: revisa a quin costat has "
-     "passat els termes amb $x$ i quin signe els correspon."),
+     "Revisa els signes: els dels termes que canvien de costat i el "
+     "de l'última divisió."),
    D(x_tex(F(6, 2)), "TERME_OBLIDAT_OPERACIO",
      "Revisa que has distribuït bé els DOS parèntesis abans "
      "d'agrupar: $5(x+4)=5x+20$ i $7(x-2)=7x-14$."),
@@ -320,7 +315,7 @@ Q("75e", 75, "e", B1, tipus="A",
   pistes=["Distribueix els dos parèntesis per separat.",
    "Agrupa els termes amb $x$ a un costat i els números a l'altre."],
   resolucio=["$5(x+4)=7(x-2) \\;\\Longrightarrow\\; 5x+20=7x-14$",
-   "$20+14=7x-5x \\;\\Longrightarrow\\; 34=2x$",
+   "$5x-7x=-14-20 \\;\\Longrightarrow\\; -2x=-34$",
    "$x=17$"],
   ex_text=E75)
 
@@ -329,14 +324,13 @@ Q("75f", 75, "f", B1, tipus="A",
   enunciat=r"$3(x+7) - 6 = 2(x+8)$",
   correcta=x_tex(F(1, 1)),
   distractors=[D(x_tex(F(31, 1)), "SIGNE_TERME_INDEPENDENT",
-     "Revisa el signe del $-6$: no forma part del parèntesi, ja ve "
-     "restant directament i s'ha de mantenir tal qual en agrupar."),
+     "El $15$ de l'esquerra canvia de signe quan passa a la dreta."),
    D(x_tex(F(-1, 1)), "SIGNE_FINAL",
-     "El resultat té el signe canviat: torna a revisar el pas final, "
-     "$3x-2x=16-15$."),
+     "Revisa els signes: els dels termes que canvien de costat i el "
+     "de l'última divisió."),
    D(x_tex(F(37, 5)), "TERME_OBLIDAT_OPERACIO",
-     "S'ha perdut algun terme independent pel camí; revisa'ls tots "
-     "un per un abans d'aïllar $x$.")],
+     "Revisa els signes: els dels termes que canvien de costat i el "
+     "de l'última divisió.")],
   pistes=["Distribueix el parèntesi de l'esquerra ($3$) i el de la dreta ($2$).",
    "El $-6$ no forma part de cap parèntesi: es queda tal qual en agrupar."],
   resolucio=["$3(x+7)-6=2(x+8) \\;\\Longrightarrow\\; 3x+21-6=2x+16$",
@@ -356,6 +350,46 @@ casos_76 = [
     ("e", F(9, 3), F(-5, 1), F(-5, 3)),
     ("f", F(-3, 2), F(-25, 1), F(50, 3)),
 ]
+# Els missatges de cada resposta de l'exercici 76 (revisats pel David el 23/12/2026): orienten sense dir el resultat.
+DIAG_76 = {
+    ("a", r"$x=3$"):
+        r"El que val $3$ no és la $x$, sinó $\frac{x}{5}$.",
+    ("a", r"$x=-15$"):
+        r"$\frac{x}{5}$ és positiu. Quin signe ha de tenir la $x$?",
+    ("a", r"$x=16$"):
+        r"Revisa el càlcul: quant és $5$ vegades $3$?",
+    ("b", r"$x=-41$"):
+        r"Revisa el càlcul: quant és $2$ vegades $-21$?",
+    ("b", r"$x=-21$"):
+        r"El que val $-21$ no és la $x$, sinó $\frac{x}{2}$.",
+    ("b", r"$x=42$"):
+        r"La meitat de la $x$ és negativa. Quin signe ha de tenir la $x$?",
+    ("c", r"$x=4$"):
+        r"El que val $4$ no és la $x$, sinó $\frac{-2x}{3}$. Comença per treure el denominador.",
+    ("c", r"$x=6$"):
+        r"Compte amb el signe: la $x$ va multiplicada per $-2$, no per $2$.",
+    ("c", r"$x=-2$"):
+        r"T'has deixat el denominador: multiplica primer els dos costats per $3$.",
+    ("d", r"$x=4$"):
+        r"T'has deixat el denominador: multiplica primer els dos costats per $4$.",
+    ("d", r"$x=-16$"):
+        r"En aquesta equació no hi ha cap nombre negatiu. Pot sortir una $x$ negativa?",
+    ("d", r"$x=28$"):
+        r"El que val $28$ no és la $x$, sinó $\frac{7x}{4}$. Comença per treure el denominador.",
+    ("e", r"$x=-5$"):
+        r"El que val $-5$ no és la $x$, sinó $3x$. Et falta un pas.",
+    ("e", r"$x=-\dfrac{2}{3}$"):
+        r"Revisa el càlcul: a la dreta hi ha $-5$, no $-2$.",
+    ("e", r"$x=\dfrac{5}{3}$"):
+        r"$3x$ és negatiu. Quin signe ha de tenir la $x$?",
+    ("f", r"$x=\dfrac{25}{3}$"):
+        r"T'has deixat el denominador: multiplica primer els dos costats per $2$.",
+    ("f", r"$x=-25$"):
+        r"El que val $-25$ no és la $x$, sinó $\frac{-3x}{2}$. Comença per treure el denominador.",
+    ("f", r"$x=-\dfrac{50}{3}$"):
+        r"Compte amb el signe en dividir: menys entre menys, què dona?",
+}
+
 for letra, coef, dreta, correcta in casos_76:
     num, den = coef.numerator, coef.denominator
     # "1x" i "x/1" són correctes però no els escriu ningú: el generador els
@@ -428,16 +462,11 @@ for letra, coef, dreta, correcta in casos_76:
     d1, d2, d3 = finals[:3]
     Q("76" + letra, 76, letra, B1, tipus="A", enunciat=enun, correcta=x_tex(correcta),
       distractors=[D(x_tex(d1), "DENOMINADOR_NO_ELIMINAT",
-         "Has dividit pel nombre que acompanya la $x$, però t'has saltat "
-         "el denominador: de $\\dfrac{ax}{b}=c$ surt primer $ax=b\\cdot c$, "
-         "i només llavors es divideix per $a$."),
+         DIAG_76[letra, x_tex(d1)]),
        D(x_tex(d2), "ENTER_MULTIPLICA_DENOMINADOR",
-         "En passar el denominador a l'altre costat, multiplica TOT el "
-         "membre de la dreta, no només una part."),
+         DIAG_76[letra, x_tex(d2)]),
        D(x_tex(d3), "SIGNE_FINAL",
-         "Revisa els signes: si el numerador del coeficient de $x$ és "
-         "negatiu, el resultat final n'hereta el signe segons la regla "
-         "dels signes del quocient.")],
+         DIAG_76[letra, x_tex(d3)])],
       pistes=pistes_76,
       resolucio=passos_76,
       ex_text=E76)
@@ -450,14 +479,13 @@ Q("77a", 77, "a", B1, tipus="A",
   enunciat=r"$\dfrac{x-2}{5} = 1$",
   correcta=x_tex(F(7, 1)),
   distractors=[D(x_tex(F(3, 1)), "PRODUCTE_CREUAT",
-     "Per treure el denominador cal multiplicar els DOS costats per $5$: "
-     "$x-2=5$, no dividir el $2$ per $5$."),
+     "T'has deixat el denominador: multiplica primer els dos "
+     "costats per $5$."),
    D(x_tex(F(-3, 1)), "SIGNE_FINAL",
-     "Revisa el signe en aïllar $x$: de $x-2=5$ es passa el $-2$ "
-     "sumant a l'altre costat."),
+     "A l'esquerra, la $x$ té un $-2$ al costat. Com passa a la "
+     "dreta?"),
    D(x_tex(F(1, 5)), "INVERTIDA",
-     "No cal invertir res: multiplica els dos costats per $5$ per "
-     "eliminar el denominador i després aïlla $x$.")],
+     "El $5$ divideix: per treure'l, es multiplica.")],
   pistes=["Multiplica els dos costats per $5$ per eliminar el denominador.",
    "A l'esquerra et queda tot el numerador, $x-2$. Aïlla la $x$ i "
    "comprova el resultat substituint-lo a l'equació."],
@@ -471,8 +499,8 @@ Q("77b", 77, "b", B1, tipus="A",
      "En passar el $15$ a l'altre costat, revisa el signe: "
      "$3x=-42-15$."),
    D(x_tex(F(19, 1)), "SIGNE_FINAL",
-     "El resultat té el signe canviat: revisa el pas final, "
-     "$3x=-57$ dona una $x$ negativa."),
+     "Revisa els signes: els dels termes que canvien de costat i el "
+     "de l'última divisió."),
    D(x_tex(F(-3, 1)), "ENTER_MULTIPLICA_DENOMINADOR",
      "Quan multipliques els dos costats per $6$, el $-7$ de la dreta "
      "també es multiplica sencer: $6\\cdot(-7)=-42$.")],
@@ -486,13 +514,12 @@ Q("77c", 77, "c", B1, tipus="A",
   enunciat=r"$\dfrac{3x}{2} + 20 = x + 25$",
   correcta=x_tex(F(10, 1)),
   distractors=[D(x_tex(F(90, 1)), "TERME_OBLIDAT_OPERACIO",
-     "En multiplicar tota l'equació pel m.c.m., cal multiplicar CADA "
-     "terme, incloent-hi els que ja no tenen denominador."),
+     "El $40$ de l'esquerra canvia de signe quan passa a la dreta."),
    D(x_tex(F(-10, 1)), "SIGNE_FINAL",
-     "Revisa el signe final: de $x=50-40$ surt un resultat positiu."),
+     "Revisa els signes: els dels termes que canvien de costat i el "
+     "de l'última divisió."),
    D(x_tex(F(2, 1)), "ARITMETICA_PAS_INTERMEDI",
-     "Després de multiplicar per $2$ i agrupar, revisa l'aritmètica "
-     "del pas $3x-2x=50-40$.")],
+     "El $2x$ de la dreta canvia de signe quan passa a l'esquerra.")],
   pistes=["Multiplica tota l'equació pel m.c.m.$(2,1)=2$ per eliminar el "
    "denominador.",
    "Un cop sense fraccions, agrupa termes amb $x$ i números per separat."],
@@ -505,14 +532,12 @@ Q("77d", 77, "d", B1, tipus="A",
   enunciat=r"$\dfrac{3x}{4} - 1 = 12 - 3x$",
   correcta=x_tex(F(52, 15)),
   distractors=[D(x_tex(F(52, 3)), "FACTOR_COMU_INCOMPLET",
-     "Després d'agrupar tens $15x=52$: el $15$ prové de $3+12$, "
-     "revisa aquest pas de suma dels coeficients de $x$."),
+     "Has perdut un terme amb $x$: a la dreta també n'hi ha un."),
    D(x_tex(F(13, 3)), "SIGNE_TERME_INDEPENDENT",
-     "Revisa el signe en passar el $-4$ i el $48$ al mateix costat: "
-     "$48+4=52$."),
+     "Has perdut un terme amb $x$: a l'esquerra també n'hi ha un."),
    D(x_tex(F(-52, 15)), "SIGNE_FINAL",
-     "El resultat té el signe canviat; revisa que els dos costats "
-     "de l'equació $15x=52$ siguin positius.")],
+     "Revisa els signes: els dels termes que canvien de costat i el "
+     "de l'última divisió.")],
   pistes=["Multiplica tota l'equació pel m.c.m.$(4,1)=4$.",
    "Agrupa tots els termes amb $x$ a un costat (compte amb el $-3x$ "
    "de la dreta, que passa sumant)."],
@@ -530,15 +555,13 @@ Q("78a", 78, "a", B1, tipus="A",
   enunciat=r"$\dfrac{3x}{5} + 7 = \dfrac{2x}{6} + 9$",
   correcta=x_tex(F(15, 2)),
   distractors=[D(x_tex(F(1, 2)), "NUMERADORS_SENSE_AJUSTAR",
-     "En passar de denominador $5$ (o $6$) al comú $30$, cada "
-     "numerador s'ha de multiplicar pel mateix factor que el seu "
-     "denominador: $\\frac{3x}{5}\\to\\frac{18x}{30}$, no $\\frac{3x}{30}$."),
+     "Revisa el primer pas: en multiplicar per $30$, quant val cada "
+     "terme?"),
    D(x_tex(F(60, 28)), "SIMPLIFICACIO_INCOMPLETA",
-     "Has arribat a $8x=60$, però encara no has simplificat la "
-     "fracció $\\frac{60}{8}$ al màxim: divideix numerador i "
-     "denominador entre $4$."),
+     "El $10x$ de la dreta canvia de signe quan passa a l'esquerra."),
    D(x_tex(F(-15, 2)), "SIGNE_FINAL",
-     "El resultat té el signe canviat: $8x=60$ dona una $x$ positiva.")],
+     "Revisa els signes: els dels termes que canvien de costat i el "
+     "de l'última divisió.")],
   pistes=["El m.c.m.$(5,6)=30$: multiplica tota l'equació per $30$.",
    "Un cop sense denominadors, agrupa termes amb $x$ i números."],
   resolucio=[r"M.c.m.$(5,6)=30$: $\dfrac{3x}{5}+7=\dfrac{2x}{6}+9 "
@@ -554,14 +577,14 @@ Q("78b", 78, "b", B1, tipus="A",
      "Revisa quants termes amb $x$ queden en total a la dreta: "
      "$15x-x=14x$, no $16x$."),
    D(x_tex(F(-10, 1)), "SIGNE_TERME_INDEPENDENT",
-     "Revisa el signe del $138$: en multiplicar $3\\cdot(5x-46)$ el "
-     "resultat és $15x-138$, i aquest $-138$ passa sumant a l'esquerra."),
+     "Revisa els signes: els dels termes que canvien de costat i el "
+     "de l'última divisió."),
    D(x_tex(F(136, 14)), "ARITMETICA_PAS_INTERMEDI",
-     "Revisa l'aritmètica final: $2+138=140$, i $140:14=10$ exacte.")],
+     "El $2$ de l'esquerra canvia de signe quan passa a la dreta.")],
   pistes=["Multiplica els dos costats per $3$ per eliminar el denominador.",
    "Agrupa tots els termes amb $x$ a un costat."],
   resolucio=[r"$\dfrac{x+2}{3}=5x-46 \;\Longrightarrow\; x+2=15x-138$",
-   "$2+138=15x-x \\;\\Longrightarrow\\; 140=14x$", "$x=10$"],
+   "$x-15x=-138-2 \\;\\Longrightarrow\\; -14x=-140$", "$x=10$"],
   ex_text=E78)
 
 Q("78c", 78, "c", B1, tipus="A",
@@ -571,7 +594,8 @@ Q("78c", 78, "c", B1, tipus="A",
      "Revisa que has agrupat bé els termes amb $x$: $10x-2x-5x=3x$, "
      "no un altre coeficient."),
    D(x_tex(F(-6, 1)), "SIGNE_FINAL",
-     "El resultat té el signe canviat: $3x=18$ dona una $x$ positiva."),
+     "Revisa els signes: els dels termes que canvien de costat i el "
+     "de l'última divisió."),
    D(x_tex(F(2, 1)), "NUMERADORS_SENSE_AJUSTAR",
      "En multiplicar pel m.c.m.$(5,2)=10$, cada terme s'ha de "
      "multiplicar pel factor que li correspon segons el seu propi "
@@ -589,7 +613,8 @@ Q("78d", 78, "d", B1, tipus="A",
   enunciat=r"$\dfrac{x+8}{2} - \dfrac{x-4}{6} = 2$",
   correcta=x_tex(F(-8, 1)),
   distractors=[D(x_tex(F(8, 1)), "SIGNE_FINAL",
-     "Revisa el signe final: de $2x=-16$ surt una $x$ negativa."),
+     "Revisa els signes: els dels termes que canvien de costat i el "
+     "de l'última divisió."),
    D(x_tex(F(-4, 1)), "MENYS_PARENTESI",
      "En distribuir $-(x-4)$ (que ve de $-\\frac{x-4}{6}\\cdot6$), el "
      "signe $-$ afecta els dos termes: $-x+4$, no només el primer."),
@@ -609,7 +634,8 @@ Q("78e", 78, "e", B1, tipus="A",
   enunciat=r"$\dfrac{x-5}{5} + \dfrac{8-x}{2} + \dfrac{2x-10}{2} = 3$",
   correcta=x_tex(F(50, 7)),
   distractors=[D(x_tex(F(-50, 7)), "SIGNE_FINAL",
-     "Revisa el signe final: $7x=50$ dona una $x$ positiva."),
+     "Revisa els signes: els dels termes que canvien de costat i el "
+     "de l'última divisió."),
    D(x_tex(F(30, 7)), "TERME_OBLIDAT_OPERACIO",
      "En agrupar els números de l'esquerra revisa un a un: "
      "$-10+40-50=-20$, no un altre valor."),
@@ -629,7 +655,8 @@ Q("78f", 78, "f", B1, tipus="A",
   enunciat=r"$\dfrac{x-10}{2} - \dfrac{x-20}{4} - \dfrac{x-30}{3} = 5$",
   correcta=x_tex(F(60, 1)),
   distractors=[D(x_tex(F(-60, 1)), "SIGNE_FINAL",
-     "Revisa el signe final: de $-x=-60$ surt una $x$ positiva."),
+     "Revisa els signes: els dels termes que canvien de costat i el "
+     "de l'última divisió."),
    D(x_tex(F(180, 1)), "SIGNE_TERME_INDEPENDENT",
      "Revisa el pas $-x+120=60$: el $120$ ha de restar a banda i "
      "banda, no sumar-se dues vegades."),
@@ -652,7 +679,8 @@ Q("79a", 79, "a", B1, tipus="A",
   enunciat=r"$\dfrac{2x-10}{3} - \dfrac{3(x-12)}{4} = -1$",
   correcta=x_tex(F(80, 1)),
   distractors=[D(x_tex(F(-80, 1)), "SIGNE_FINAL",
-     "Revisa el signe final: de $-x=-80$ surt una $x$ positiva."),
+     "Revisa els signes: els dels termes que canvien de costat i el "
+     "de l'última divisió."),
    D(x_tex(F(148, 4)), "DISTRIBUCIO_INCOMPLETA",
      "En distribuir $-3\\cdot3(x-12)$, el factor $9$ ha de "
      "multiplicar els DOS termes del parèntesi: $9x-108$."),
@@ -671,7 +699,8 @@ Q("79b", 79, "b", B1, tipus="A",
   enunciat=r"$\dfrac{-3x-3}{5} = 3 - 4(x+2)$",
   correcta=x_tex(F(-22, 17)),
   distractors=[D(x_tex(F(22, 17)), "SIGNE_FINAL",
-     "Revisa el signe: $17x=-22$ dona una $x$ negativa."),
+     "Revisa els signes: els dels termes que canvien de costat i el "
+     "de l'última divisió."),
    D(x_tex(F(-28, 17)), "MENYS_PARENTESI",
      "En distribuir $-4(x+2)$, el signe $-$ afecta els dos termes: "
      "$-4x-8$, no només el primer."),
@@ -691,10 +720,10 @@ Q("79c", 79, "c", B1, tipus="A",
   enunciat=r"$\dfrac{2x-5}{5} + \dfrac{x+1}{4} = 20 - x$",
   correcta=x_tex(F(415, 33)),
   distractors=[D(x_tex(F(-415, 33)), "SIGNE_FINAL",
-     "Revisa el signe final: $33x=415$ dona una $x$ positiva."),
+     "Revisa els signes: els dels termes que canvien de costat i el "
+     "de l'última divisió."),
    D(x_tex(F(400, 33)), "TERME_OBLIDAT_OPERACIO",
-     "Revisa la suma dels números a l'esquerra: $-20+5=-15$, i "
-     "després $400+15=415$."),
+     "Revisa la suma dels nombres de l'esquerra: $-20+5$."),
    D(x_tex(F(415, 13)), "GRAUS_MAL_AGRUPATS",
      "Revisa la suma dels coeficients de $x$ al pas final: "
      "$13x+20x=33x$, no un altre coeficient.")],
@@ -711,7 +740,8 @@ Q("79d", 79, "d", B1, tipus="A",
   enunciat=r"$\dfrac{3-x}{7} - x = \dfrac{3+2(x-1)}{14}$",
   correcta=x_tex(F(5, 18)),
   distractors=[D(x_tex(F(-5, 18)), "SIGNE_FINAL",
-     "Revisa el signe final: $-18x=-5$ dona una $x$ positiva."),
+     "Revisa els signes: els dels termes que canvien de costat i el "
+     "de l'última divisió."),
    D(x_tex(F(5, 14)), "DISTRIBUCIO_INCOMPLETA",
      "Revisa el terme $2(x-1)$ dins del numerador de la dreta: "
      "$2x-2$, i després $3+2x-2=2x+1$."),
@@ -730,15 +760,13 @@ Q("79e", 79, "e", B1, tipus="A",
   enunciat=r"$\dfrac{4x-6}{10} + 2x = 21 - \dfrac{3(x+1)}{12}$",
   correcta=x_tex(F(427, 53)),
   distractors=[D(x_tex(F(-427, 53)), "SIGNE_FINAL",
-     "Revisa el signe final: $159x=1281$ dona una $x$ positiva."),
+     "Revisa els signes: els dels termes que canvien de costat i el "
+     "de l'última divisió."),
    D("$x=\\dfrac{405}{53}$", "SIGNE_TERME_INDEPENDENT",
-     "Revisa el terme independent: el $-36$ de l'esquerra passa a "
-     "l'altre membre SUMANT, $1245+36=1281$. Amb $159x=1215$ "
-     "sortiria aquest valor, però l'equació dona $159x=1281$."),
+     "El $-36$ de l'esquerra canvia de signe quan passa a la dreta."),
    D("$x=\\dfrac{427}{159}$", "SIMPLIFICACIO_PARCIAL",
-     "Has simplificat només el numerador i no el denominador: "
-     "$\\frac{1281}{159}$ s'ha de dividir per $3$ als DOS costats "
-     "de la fracció per arribar a $\\frac{427}{53}$.")],
+     "En simplificar una fracció, es divideixen el numerador i el "
+     "denominador.")],
   pistes=["El m.c.m.$(10,1,12)=60$: multiplica tota l'equació per $60$.",
    "Un cop sense denominadors, agrupa termes amb $x$ i números, i "
    "simplifica la fracció final al màxim."],
@@ -1877,13 +1905,13 @@ Q("91", 91, "", B5, tipus="A",
      "VEREDICTE_INVERTIT",
      "L'enunciat diu que l'anell val MÉS que l'estoig (per "
      "$10\\,000$ €), no que valguin el mateix.")],
-  pistes=["Anomena $a$ el preu de l'anell i $e$ el de l'estoig, i planteja "
-   "el sistema amb les dues condicions.",
-   "Substitueix $a=e+10\\,000$ a la primera equació."],
-  resolucio=["Sistema: $a+e=10\\,200,\\quad a=e+10\\,000$",
-   "Substituint: $(e+10\\,000)+e=10\\,200 \\;\\Longrightarrow\\; "
-   "2e=200 \\;\\Longrightarrow\\; e=100$",
-   "$a=100+10\\,000=10\\,100$"],
+  pistes=["Anomena $x$ el preu de l'estoig. L'anell val $10\\,000$ € més: "
+     "$x+10\\,000$.",
+   "Entre tots dos valen $10\\,200$ €: planteja l'equació "
+     "$(x+10\\,000)+x=10\\,200$."],
+  resolucio=["$(x+10\\,000)+x=10\\,200 \\;\\Longrightarrow\\; 2x+10\\,000=10\\,200$",
+   "$2x=200 \\;\\Longrightarrow\\; x=100$",
+   "L'estoig val $100$ € i l'anell, $100+10\\,000=10\\,100$ €."],
   ex_text="")
 
 Q("92", 92, "", B5, tipus="A",
@@ -1918,18 +1946,17 @@ Q("93", 93, "", B5, tipus="A",
      "Comprova la primera condició: $12-8=4$ (hi quadra), però "
      "revisa la segona: d'aquí a 3 anys sumarien $15+11=26$, no $20$."),
    D("En Miquel té $8$ anys i l'Ignasi, $4$ anys", "SIGNE_FINAL",
-     "Comprova-ho: d'aquí a 3 anys sumarien $11+7=18$, no $20$; "
-     "revisa el plantejament del sistema."),
+     "Comprova-ho: d'aquí a 3 anys sumarien $11+7=18$, no $20$."),
    D("En Miquel té $10$ anys i l'Ignasi, $6$ anys", "DESPLACAMENT_INDEX",
      "Comprova-ho: d'aquí a 3 anys sumarien $13+9=22$, no $20$; "
      "revisa l'equació que expressa \"d'aquí a 3 anys\".")],
-  pistes=["Anomena $m$ l'edat d'en Miquel i $i$ la de l'Ignasi. La primera "
-   "condició dona $m=i+4$.",
-   "La segona condició, \"al cap de 3 anys sumaran 20\", és "
-   "$(m+3)+(i+3)=20$."],
-  resolucio=["Sistema: $m=i+4,\\quad (m+3)+(i+3)=20$",
-   "Substituint: $(i+4+3)+(i+3)=20 \\;\\Longrightarrow\\; 2i+10=20$",
-   "$i=5$; per tant $m=5+4=9$"],
+  pistes=["Anomena $x$ l'edat de l'Ignasi. En Miquel té $4$ anys més: "
+     "$x+4$.",
+   "D'aquí a $3$ anys, l'Ignasi tindrà $x+3$ anys i en Miquel, "
+     "$x+7$. Entre tots dos han de sumar $20$: $(x+3)+(x+7)=20$."],
+  resolucio=["$(x+3)+(x+7)=20 \\;\\Longrightarrow\\; 2x+10=20$",
+   "$2x=10 \\;\\Longrightarrow\\; x=5$",
+   "L'Ignasi té $5$ anys i en Miquel, $5+4=9$ anys."],
   ex_text="")
 
 Q("94", 94, "", B5, tipus="A",
@@ -1949,7 +1976,7 @@ Q("94", 94, "", B5, tipus="A",
    "12 anys\" és $e+12$.",
    "Planteja l'equació: $e+12=3(e-6)$."],
   resolucio=["$e+12=3(e-6) \\;\\Longrightarrow\\; e+12=3e-18$",
-   "$12+18=3e-e \\;\\Longrightarrow\\; 30=2e$", "$e=15$ anys"],
+   "$e-3e=-18-12 \\;\\Longrightarrow\\; -2e=-30$", "$e=15$ anys"],
   ex_text="")
 
 Q("95", 95, "", B5, tipus="A",
@@ -2025,7 +2052,7 @@ Q("97", 97, "", B5, tipus="A",
    "anys, i la germana, $2+x$.",
    "Planteja l'equació \"el doble\": $8+x=2(2+x)$."],
   resolucio=["$8+x=2(2+x) \\;\\Longrightarrow\\; 8+x=4+2x$",
-   "$8-4=2x-x$", "$x=4$ anys"],
+   "$x-2x=4-8 \\;\\Longrightarrow\\; -x=-4$", "$x=4$ anys"],
   ex_text="")
 
 Q("98", 98, "", B5, tipus="A",
@@ -2041,17 +2068,16 @@ Q("98", 98, "", B5, tipus="A",
      "i l'Elena $10$; $15$ no és el doble de $10$."),
    D("L'edat d'en Tomàs no es pot determinar amb aquestes dades",
      "PROGRESSIO_INVENTADA",
-     "El sistema de dues equacions (diferència d'edats i relació "
-     "\"fa 10 anys\") té solució única: no cal descartar el "
-     "problema.")],
-  pistes=["Anomena $t$ l'edat d'en Tomàs i $e$ la de l'Elena. La primera "
-   "condició dona $t=e+5$.",
-   "\"Fa 10 anys\" és $t-10$ i $e-10$; la segona condició diu que "
-   "el primer és el doble del segon: $t-10=2(e-10)$."],
-  resolucio=["Sistema: $t=e+5,\\quad t-10=2(e-10)$",
-   "Substituint: $(e+5)-10=2(e-10) \\;\\Longrightarrow\\; "
-   "e-5=2e-20$",
-   "$-5+20=2e-e \\;\\Longrightarrow\\; e=15$; per tant $t=15+5=20$"],
+     "Amb les dues condicions surt una equació, i aquella equació "
+     "té una sola solució.")],
+  pistes=["Anomena $x$ l'edat de l'Elena. En Tomàs té $5$ anys més: "
+     "$x+5$.",
+   "Fa $10$ anys, l'Elena tenia $x-10$ anys i en Tomàs, "
+     "$x+5-10=x-5$. L'edat d'en Tomàs era el doble: $x-5=2(x-10)$."],
+  resolucio=["$x-5=2(x-10) \\;\\Longrightarrow\\; x-5=2x-20$",
+   "$x-2x=-20+5 \\;\\Longrightarrow\\; -x=-15 \\;\\Longrightarrow\\; "
+     "x=15$",
+   "L'Elena té $15$ anys i en Tomàs, $15+5=20$ anys."],
   ex_text="")
 
 Q("99", 99, "", B5, tipus="A",
@@ -2131,10 +2157,10 @@ E350 = ("Resol aquesta equació de primer grau desfent l'única operació que "
 Q("350a", 350, "a", B1, tipus="A",
   enunciat=r"$x+7=12$",
   correcta="$x=5$",
-  distractors=[DT("$x=19$", "OPERACIO_INVERSA",
-      extra="El $7$ SUMA: per desfer-ho, es resta. $12-7$, no $12+7$."),
+  distractors=[D("$x=19$", "OPERACIO_INVERSA",
+      "El $7$ suma: per desfer-ho, es resta."),
    D("$x=-5$", "SIGNE_FINAL",
-     "Has fet $7-12$. És $12-7$: comprova-ho, $5+7=12$."),
+     "Has fet la resta al revés. De quin nombre cal restar?"),
    DT(r"$x=\dfrac{12}{7}$", "OPERACIO_INVERSA",
       extra="El $7$ no multiplica la $x$: s'hi suma. Es desfà restant.")],
   pistes=["Quina operació fa el $7$ amb la $x$?",
@@ -2145,12 +2171,12 @@ Q("350a", 350, "a", B1, tipus="A",
 Q("350b", 350, "b", B1, tipus="A",
   enunciat=r"$3x=21$",
   correcta="$x=7$",
-  distractors=[DT("$x=63$", "OPERACIO_INVERSA",
-      extra="El $3$ MULTIPLICA: per desfer-ho, es divideix. $21:3$, no $21\\cdot3$."),
+  distractors=[D("$x=63$", "OPERACIO_INVERSA",
+      "El $3$ multiplica: per desfer-ho, es divideix."),
    DT("$x=18$", "OPERACIO_INVERSA",
       extra="El $3$ no se suma a la $x$: la multiplica. Es desfà dividint."),
    D(r"$x=\dfrac{1}{7}$", "INVERTIDA",
-     "Has fet $3:21$. És $21:3$: comprova-ho, $3\\cdot7=21$.")],
+     "Has fet la divisió al revés. Quin nombre cal dividir?")],
   pistes=["Quina operació fa el $3$ amb la $x$?",
    "Divideix per $3$ els dos costats."],
   resolucio=[r"$x=\dfrac{21}{3}=7$", r"Comprovació: $3\cdot7=21$"],
