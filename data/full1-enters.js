@@ -523,7 +523,7 @@ window.FULL = {
     "Dins del claudàtor queda $-5 + 14$."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDEsICJkaWFnIjogWyIkM14zJCDDqXMgJDNcXGNkb3QgM1xcY2RvdCAzID0gMjckLCBubyAkM1xcY2RvdCAzID0gOSQgbmkgJDNcXGNkb3QgMyQgdmVnYWRlcyBsJ2V4cG9uZW50LiIsICIiLCAiSGFzIGRpdmlkaXQgYWwgcmV2w6lzOiDDqXMgJDI3IDogOSQsIG5vICQ5IDogMjckLiIsICIkLTUgKyAxNCQgw6lzICQrOSQ6IGVsIHBvc2l0aXUgw6lzIG3DqXMgZ3JhbiBlbiB2YWxvciBhYnNvbHV0LiJdLCAiZXJyIjogWyJQT1RFTkNJQV9NVUxUSVBMSUNBIiwgIiIsICJESVZJU0lPX0lOVkVSVElEQSIsICJTSUdORV9TVU1BIl0sICJyZXMiOiBbIiQoKzMpXjMgPSAyNyQgXFxxdWFkIGkgXFxxdWFkICQoLTcpXFxjZG90KC0yKSA9ICsxNCQiLCAiJFstNSArIDE0XSA9IDkkIiwgIiQyNyA6IDkgPSAzJCJdfQ=="
+   "clau": "eyJvayI6IDEsICJkaWFnIjogWyIkM14zJCDDqXMgJDNcXGNkb3QgM1xcY2RvdCAzPTI3JCwgbm8gJDNcXGNkb3QgMz05JC4iLCAiIiwgIkhhcyBkaXZpZGl0IGFsIHJldsOpczogw6lzICQyNyA6IDkkLCBubyAkOSA6IDI3JC4iLCAiJC01ICsgMTQkIMOpcyAkKzkkOiBlbCBwb3NpdGl1IMOpcyBtw6lzIGdyYW4gZW4gdmFsb3IgYWJzb2x1dC4iXSwgImVyciI6IFsiUE9URU5DSUFfTVVMVElQTElDQSIsICIiLCAiRElWSVNJT19JTlZFUlRJREEiLCAiU0lHTkVfU1VNQSJdLCAicmVzIjogWyIkKCszKV4zID0gMjckIFxccXVhZCBpIFxccXVhZCAkKC03KVxcY2RvdCgtMikgPSArMTQkIiwgIiRbLTUgKyAxNF0gPSA5JCIsICIkMjcgOiA5ID0gMyQiXX0="
   },
   {
    "id": "3d",
@@ -577,11 +577,11 @@ window.FULL = {
    "tipus": "B",
    "dif": 4,
    "encapcalament": "Troba l'error. En cada cadena d'igualtats hi ha un pas equivocat: tria quin és.",
-   "enunciat": "$-9 - (-8) - (-7 - 2) = -9 + 8 + 7 - 2 = -1 + 7 - 2 = -6 - 2 = -8$",
+   "enunciat": "$-9 - (-8) - (-7 - 2) = -9 + 8 + 7 - 2 = -1 + 7 - 2 = 6 - 2 = 4$",
    "opcions": [
     "En canviar el signe del parèntesi, el $-2$ ha de passar a $+2$.",
     "Calia calcular primer $(-7-2) = -5$.",
-    "No hi ha cap error: el resultat és $-8$.",
+    "No hi ha cap error: el resultat és $4$.",
     "$-(-8)$ hauria de ser $-8$."
    ],
    "pistes": [
@@ -589,7 +589,7 @@ window.FULL = {
     "$-(-7-2)$ és $+7+2$, no $+7-2$."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDAsICJkaWFnIjogWyIiLCAiJC03LTIkIMOpcyAkLTkkLCBubyAkLTUkOiBlbHMgZG9zIHRlcm1lcyBzw7NuIG5lZ2F0aXVzIGkgc2Ugc3VtZW4gZW4gdmFsb3IgYWJzb2x1dC4iLCAiRWwgY2FudmkgZGUgc2lnbmUgZGVsIHBhcsOobnRlc2kgw6lzIGluY29tcGxldCwgaSBhaXjDsiBjYW52aWEgZWwgcmVzdWx0YXQuIiwgIiQtKC04KSA9ICs4JCDDqXMgY29ycmVjdGU6IHJlc3RhciB1biBuZWdhdGl1IMOpcyBzdW1hci4iXSwgImVyciI6IFsiIiwgIlNVTUFfTkVHQVRJVVMiLCAiQ0FQX0VSUk9SIiwgIlJFU1RBX05FR0FUSVUiXSwgInJlcyI6IFsiJC0oLTcgLSAyKSA9ICs3ICsgMiQiLCAiJC05ICsgOCArIDcgKyAyID0gOCQiLCAiRWwgcmVzdWx0YXQgY29ycmVjdGUgw6lzICQ4JCwgbm8gJC04JC4iXX0="
+   "clau": "eyJvayI6IDAsICJkaWFnIjogWyIiLCAiJC03LTIkIMOpcyAkLTkkLCBubyAkLTUkOiBlbHMgZG9zIHRlcm1lcyBzw7NuIG5lZ2F0aXVzIGkgc2Ugc3VtZW4gZW4gdmFsb3IgYWJzb2x1dC4iLCAiRWwgY2FudmkgZGUgc2lnbmUgZGVsIHBhcsOobnRlc2kgw6lzIGluY29tcGxldCwgaSBhaXjDsiBjYW52aWEgZWwgcmVzdWx0YXQuIiwgIiQtKC04KSA9ICs4JCDDqXMgY29ycmVjdGU6IHJlc3RhciB1biBuZWdhdGl1IMOpcyBzdW1hci4iXSwgImVyciI6IFsiIiwgIlNVTUFfTkVHQVRJVVMiLCAiQ0FQX0VSUk9SIiwgIlJFU1RBX05FR0FUSVUiXSwgInJlcyI6IFsiJC0oLTcgLSAyKSA9ICs3ICsgMiQiLCAiJC05ICsgOCArIDcgKyAyID0gOCQiLCAiRWwgcmVzdWx0YXQgY29ycmVjdGUgw6lzICQ4JCwgbm8gJDQkLiJdfQ=="
   },
   {
    "id": "4c",

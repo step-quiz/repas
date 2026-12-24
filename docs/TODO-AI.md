@@ -383,10 +383,14 @@ sheets per round, each round with its own sentence-by-sentence review artifact b
 **What to look for, from what was found:** a value the explanation does not produce (recompute the wrong calculation); a
 generic `TAX` text glued by `DT()` that talks about another topic; a message that calls wrong a method that gives the
 right answer; a hint or `res` that shows a false chain of equalities.
-**Already seen and not fixed (start here):** `161` option 16 m («surt de $8\cdot2$») and `164` option 6,67 m
-(«$6:1{,}5\cdot1{,}67$»), whose explanations do not come from a real mistake; `244`, two wrong options worth 20; the
-«El resultat té el signe canviat. Revisa quin dels dos termes és més gran en valor absolut.» of `SIGNE_FINAL` outside
-sums of integers.
+**Round 1 (2026-12-24): sheets 1 and 2 read in full**, plus `161`, `164` and `244`: 93 items changed (58 messages or values
+rewritten, 62 repeated or misplaced tails cut). Main causes, to look for in the next rounds: `SIGNE_FINAL` («Revisa quin dels
+dos termes és més gran en valor absolut») where both terms have the same sign or the error is a bracket; a `DT()` extra that
+already says everything, followed by a generic text that repeats or contradicts it (`FACTOR_OBLIDAT`, `NOUS_I_ZEROS`,
+`REGLA_NOMES_QUOCIENT`); «Has restat en l'ordre equivocat» where nothing is subtracted; values needing two errors when the
+message names one. The items of sheet 1 come from generators (`FQ` in `c_fraccions.py`, where a text starting with `PROPI` is
+the whole message; `item_periodic`, `item_tipus`, `item_mcm`): fix the generator, never `data/`.
+**Next:** sheets 3 and 4, then in order (5–12; sheet 12's options are already clean, its messages are not read in full).
 
 ## Invariants — do not break these
 

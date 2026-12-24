@@ -193,7 +193,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="it"><div class="cap"><span class="cod">3c</span><span class="tip">tipus A · dificultat 3 (encadenada)</span></div>
 <div class="enun">$(+3)^3 : [-5 + (-7) \cdot (-2)]$</div>
 <ol class="op"><li><span class="ok">$3$</span> — resposta correcta</li>
-<li>$1$<br><span class="err">POTENCIA_MULTIPLICA</span><span class="fb">$3^3$ és $3\cdot 3\cdot 3 = 27$, no $3\cdot 3 = 9$ ni $3\cdot 3$ vegades l'exponent.</span></li>
+<li>$1$<br><span class="err">POTENCIA_MULTIPLICA</span><span class="fb">$3^3$ és $3\cdot 3\cdot 3=27$, no $3\cdot 3=9$.</span></li>
 <li>$-3$<br><span class="err">SIGNE_SUMA</span><span class="fb">$-5 + 14$ és $+9$: el positiu és més gran en valor absolut.</span></li>
 <li>$\dfrac{1}{3}$<br><span class="err">DIVISIO_INVERTIDA</span><span class="fb">Has dividit al revés: és $27 : 9$, no $9 : 27$.</span></li>
 </ol>
@@ -222,14 +222,14 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>$(-3) + (-5) - (-8) = -3 - 5 + 8$</li><li>$= -8 + 8 = 0$</li><li>El resultat final coincideix, però el desenvolupament del full és incorrecte: escriu $-8$ on hi ha d'anar $+8$.</li></ol>
 </div>
 <div class="it"><div class="cap"><span class="cod">4b</span><span class="tip">tipus B · dificultat 4 (completa)</span></div>
-<div class="enun">$-9 - (-8) - (-7 - 2) = -9 + 8 + 7 - 2 = -1 + 7 - 2 = -6 - 2 = -8$</div>
+<div class="enun">$-9 - (-8) - (-7 - 2) = -9 + 8 + 7 - 2 = -1 + 7 - 2 = 6 - 2 = 4$</div>
 <ol class="op"><li><span class="ok">En canviar el signe del parèntesi, el $-2$ ha de passar a $+2$.</span> — resposta correcta</li>
 <li>$-(-8)$ hauria de ser $-8$.<br><span class="err">RESTA_NEGATIU</span><span class="fb">$-(-8) = +8$ és correcte: restar un negatiu és sumar.</span></li>
 <li>Calia calcular primer $(-7-2) = -5$.<br><span class="err">SUMA_NEGATIUS</span><span class="fb">$-7-2$ és $-9$, no $-5$: els dos termes són negatius i se sumen en valor absolut.</span></li>
-<li>No hi ha cap error: el resultat és $-8$.<br><span class="err">CAP_ERROR</span><span class="fb">El canvi de signe del parèntesi és incomplet, i això canvia el resultat.</span></li>
+<li>No hi ha cap error: el resultat és $4$.<br><span class="err">CAP_ERROR</span><span class="fb">El canvi de signe del parèntesi és incomplet, i això canvia el resultat.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>El signe $-$ davant d'un parèntesi canvia el signe de tots els termes de dins.</li><li>$-(-7-2)$ és $+7+2$, no $+7-2$.</li></ol>
-<p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>$-(-7 - 2) = +7 + 2$</li><li>$-9 + 8 + 7 + 2 = 8$</li><li>El resultat correcte és $8$, no $-8$.</li></ol>
+<p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>$-(-7 - 2) = +7 + 2$</li><li>$-9 + 8 + 7 + 2 = 8$</li><li>El resultat correcte és $8$, no $4$.</li></ol>
 </div>
 <div class="it"><div class="cap"><span class="cod">4c</span><span class="tip">tipus B · dificultat 4 (completa)</span></div>
 <div class="enun">$5 - [-6 + 7 - (-2)] = 5 + 6 - 7 + 2 = 11 - 5 = 6$</div>
@@ -452,7 +452,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="enun">$12$, $-9$, $10$</div>
 <ol class="op"><li><span class="ok">$180$</span> — resposta correcta</li>
 <li>$1$<br><span class="err">MCD_EN_LLOC_DE_MCM</span><span class="fb">Això és el m.c.d., el divisor comú més gran. El m.c.m. és un múltiple: ha de ser més gran o igual que tots els nombres.</span></li>
-<li>$1080$<br><span class="err">PRODUCTE</span><span class="fb">Multiplicar-los sempre dona un múltiple comú, però no el més petit (només coincideix si el m.c.d. és $1$).</span></li>
+<li>$1080$<br><span class="err">PRODUCTE</span><span class="fb">Has multiplicat els tres nombres. Això dona un múltiple comú, però no el més petit.</span></li>
 <li>$12$<br><span class="err">EL_MES_GRAN</span><span class="fb">El més gran només és el m.c.m. si és múltiple de tots els altres.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Descompon cada nombre en factors primers. El signe no hi compta: treballa amb $12$, $9$ i $10$.</li><li>$12=2^{2}\cdot 3$, $9=3^{2}$, $10=2\cdot 5$. Agafa TOTS els factors, comuns i no comuns, elevats al major exponent.</li></ol>
@@ -463,7 +463,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="enun">$-4$, $18$, $27$</div>
 <ol class="op"><li><span class="ok">$108$</span> — resposta correcta</li>
 <li>$1$<br><span class="err">MCD_EN_LLOC_DE_MCM</span><span class="fb">Això és el m.c.d., el divisor comú més gran. El m.c.m. és un múltiple: ha de ser més gran o igual que tots els nombres.</span></li>
-<li>$1944$<br><span class="err">PRODUCTE</span><span class="fb">Multiplicar-los sempre dona un múltiple comú, però no el més petit (només coincideix si el m.c.d. és $1$).</span></li>
+<li>$1944$<br><span class="err">PRODUCTE</span><span class="fb">Has multiplicat els tres nombres. Això dona un múltiple comú, però no el més petit.</span></li>
 <li>$27$<br><span class="err">EL_MES_GRAN</span><span class="fb">El més gran només és el m.c.m. si és múltiple de tots els altres.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Descompon cada nombre en factors primers. El signe no hi compta: treballa amb $4$, $18$ i $27$.</li><li>$4=2^{2}$, $18=2\cdot 3^{2}$, $27=3^{3}$. Agafa TOTS els factors, comuns i no comuns, elevats al major exponent.</li></ol>
@@ -474,7 +474,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="enun">$-8$, $30$, $24$</div>
 <ol class="op"><li><span class="ok">$120$</span> — resposta correcta</li>
 <li>$2$<br><span class="err">MCD_EN_LLOC_DE_MCM</span><span class="fb">Això és el m.c.d., el divisor comú més gran. El m.c.m. és un múltiple: ha de ser més gran o igual que tots els nombres.</span></li>
-<li>$5760$<br><span class="err">PRODUCTE</span><span class="fb">Multiplicar-los sempre dona un múltiple comú, però no el més petit (només coincideix si el m.c.d. és $1$).</span></li>
+<li>$5760$<br><span class="err">PRODUCTE</span><span class="fb">Has multiplicat els tres nombres. Això dona un múltiple comú, però no el més petit.</span></li>
 <li>$30$<br><span class="err">EL_MES_GRAN</span><span class="fb">El més gran només és el m.c.m. si és múltiple de tots els altres.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Descompon cada nombre en factors primers. El signe no hi compta: treballa amb $8$, $30$ i $24$.</li><li>$8=2^{3}$, $30=2\cdot 3\cdot 5$, $24=2^{3}\cdot 3$. Agafa TOTS els factors, comuns i no comuns, elevats al major exponent.</li></ol>
@@ -485,7 +485,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="enun">$5$, $-10$, $25$</div>
 <ol class="op"><li><span class="ok">$50$</span> — resposta correcta</li>
 <li>$5$<br><span class="err">MCD_EN_LLOC_DE_MCM</span><span class="fb">Això és el m.c.d., el divisor comú més gran. El m.c.m. és un múltiple: ha de ser més gran o igual que tots els nombres.</span></li>
-<li>$1250$<br><span class="err">PRODUCTE</span><span class="fb">Multiplicar-los sempre dona un múltiple comú, però no el més petit (només coincideix si el m.c.d. és $1$).</span></li>
+<li>$1250$<br><span class="err">PRODUCTE</span><span class="fb">Has multiplicat els tres nombres. Això dona un múltiple comú, però no el més petit.</span></li>
 <li>$25$<br><span class="err">EL_MES_GRAN</span><span class="fb">El més gran només és el m.c.m. si és múltiple de tots els altres.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Descompon cada nombre en factors primers. El signe no hi compta: treballa amb $5$, $10$ i $25$.</li><li>$5=5$, $10=2\cdot 5$, $25=5^{2}$. Agafa TOTS els factors, comuns i no comuns, elevats al major exponent.</li></ol>
@@ -510,7 +510,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <ol class="op"><li><span class="ok">$12$ i $18$</span> — resposta correcta</li>
 <li>$6$ i $12$<br><span class="err">MCM_INCORRECTE</span><span class="fb">El m.c.d. sí que és $6$, però el m.c.m. és $12$, no $36$.</span></li>
 <li>$18$ i $36$<br><span class="err">MCD_INCORRECTE</span><span class="fb">El m.c.m. sí que és $36$, però el m.c.d. és $18$, no $6$.</span></li>
-<li>$6$ i $30$<br><span class="err">CAP_DELS_DOS</span><span class="fb">El m.c.d. és $6$, però el m.c.m. és $30$: el $30$ no és múltiple de… revisa que el m.c.m. ha de contenir $2^{2}\cdot 3^{2}$.</span></li>
+<li>$6$ i $30$<br><span class="err">CAP_DELS_DOS</span><span class="fb">El m.c.d. sí que és $6$, però el m.c.m. és $30$, no $36$.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Es compleix sempre que $\operatorname{m.c.d.}\cdot\operatorname{m.c.m.} = a\cdot b$.</li><li>Aquí $6\cdot 36 = 216$, o sigui que el producte dels dos nombres ha de ser $216$.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>$\operatorname{m.c.d.}(a,b)\cdot \operatorname{m.c.m.}(a,b) = a\cdot b = 6\cdot 36 = 216$</li><li>$12\cdot 18 = 216$ \quad i \quad $\operatorname{m.c.d.}(12,18) = 6$, $\operatorname{m.c.m.}(12,18) = 36$</li><li>També serveix el parell $6$ i $36$.</li></ol>
@@ -531,7 +531,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="enun">Els llibres d'una prestatgeria es poden col·locar en piles de $4$, $6$ i $9$ llibres sense que en sobri cap. Quina és la quantitat més petita de llibres que hi pot haver?</div>
 <ol class="op"><li><span class="ok">$36$</span> — resposta correcta</li>
 <li>$1$<br><span class="err">MCD_EN_LLOC_DE_MCM</span><span class="fb">Això és el m.c.d., el divisor comú més gran. El m.c.m. és un múltiple: ha de ser més gran o igual que tots els nombres.</span></li>
-<li>$216$<br><span class="err">PRODUCTE</span><span class="fb">Multiplicar-los sempre dona un múltiple comú, però no el més petit (només coincideix si el m.c.d. és $1$).</span></li>
+<li>$216$<br><span class="err">PRODUCTE</span><span class="fb">Has multiplicat els tres nombres. Això dona un múltiple comú, però no el més petit.</span></li>
 <li>$9$<br><span class="err">EL_MES_GRAN</span><span class="fb">El més gran només és el m.c.m. si és múltiple de tots els altres.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>El nombre de llibres s'ha de poder repartir en piles de $4$, de $6$ i de $9$ sense que en sobri cap: ha de ser MÚLTIPLE dels tres alhora. El més petit és el m.c.m.</li><li>$4=2^2$, $6=2\cdot3$ i $9=3^2$: agafa cada factor primer que hi surti, amb l'exponent més gran.</li></ol>
@@ -640,7 +640,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <ol class="op"><li><span class="ok">No, perquè $5\cdot 8 \ne 4\cdot 15$.</span> — resposta correcta</li>
 <li>Sí, perquè els productes creuats donen el mateix.<br><span class="err">PRODUCTES_CREUATS</span><span class="fb">Comprova-ho: $5\cdot 8 = 40$ i $4\cdot 15 = 60$. No coincideixen.</span></li>
 <li>Sí, perquè d'una a l'altra s'hi suma el mateix.<br><span class="err">RAONAMENT_ADDITIU</span><span class="fb">Has passat d'una fracció a l'altra sumant. Dues fraccions són equivalents quan es passa d'una a l'altra MULTIPLICANT els dos termes pel mateix nombre.</span></li>
-<li>Sí, perquè totes dues es poden simplificar.<br><span class="err">CRITERI_FALS</span><span class="fb">Que dues fraccions es puguin simplificar no vol dir que siguin equivalents: cal que totes dues simplifiquin a la MATEIXA fracció irreductible.</span></li>
+<li>Sí, perquè totes dues es poden simplificar.<br><span class="err">CRITERI_FALS</span><span class="fb">Cap de les dues no es pot simplificar. I com que són fraccions irreductibles diferents, no són equivalents.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Dues fraccions són equivalents si els productes creuats coincideixen: $\dfrac{a}{b} = \dfrac{c}{d}$ quan $a\cdot d = b\cdot c$.</li><li>Aquí compara $5\cdot 8$ amb $4\cdot 15$.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>Productes creuats: $5\cdot 8 = 40$ \quad i \quad $4\cdot 15 = 60$</li><li>No coincideixen, o sigui que no són equivalents.</li></ol>
@@ -650,7 +650,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <ol class="op"><li><span class="ok">No, perquè $8\cdot 10 \ne 5\cdot 24$.</span> — resposta correcta</li>
 <li>Sí, perquè els productes creuats donen el mateix.<br><span class="err">PRODUCTES_CREUATS</span><span class="fb">Comprova-ho: $8\cdot 10 = 80$ i $5\cdot 24 = 120$. No coincideixen.</span></li>
 <li>Sí, perquè d'una a l'altra s'hi suma el mateix.<br><span class="err">RAONAMENT_ADDITIU</span><span class="fb">Has passat d'una fracció a l'altra sumant. Dues fraccions són equivalents quan es passa d'una a l'altra MULTIPLICANT els dos termes pel mateix nombre.</span></li>
-<li>Sí, perquè totes dues es poden simplificar.<br><span class="err">CRITERI_FALS</span><span class="fb">Que dues fraccions es puguin simplificar no vol dir que siguin equivalents: cal que totes dues simplifiquin a la MATEIXA fracció irreductible.</span></li>
+<li>Sí, perquè totes dues es poden simplificar.<br><span class="err">CRITERI_FALS</span><span class="fb">$\dfrac{8}{5}$ no es pot simplificar, i $\dfrac{24}{10}$ se simplifica a $\dfrac{12}{5}$. No és la mateixa fracció.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Dues fraccions són equivalents si els productes creuats coincideixen: $\dfrac{a}{b} = \dfrac{c}{d}$ quan $a\cdot d = b\cdot c$.</li><li>Aquí compara $8\cdot 10$ amb $5\cdot 24$. Si et costa, simplifica totes dues fraccions i compara-les.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>Productes creuats: $8\cdot 10 = 80$ \quad i \quad $5\cdot 24 = 120$</li><li>No coincideixen, o sigui que no són equivalents: simplificades, són $\dfrac{8}{5}$ i $\dfrac{12}{5}$.</li></ol>
@@ -670,7 +670,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <ol class="op"><li><span class="ok">No, perquè $72\cdot 115 \ne 25\cdot 123$.</span> — resposta correcta</li>
 <li>Sí, perquè els productes creuats donen el mateix.<br><span class="err">PRODUCTES_CREUATS</span><span class="fb">Comprova-ho: $72\cdot 115 = 8280$ i $25\cdot 123 = 3075$. No coincideixen.</span></li>
 <li>Sí, perquè d'una a l'altra s'hi suma el mateix.<br><span class="err">RAONAMENT_ADDITIU</span><span class="fb">Has passat d'una fracció a l'altra sumant. Dues fraccions són equivalents quan es passa d'una a l'altra MULTIPLICANT els dos termes pel mateix nombre.</span></li>
-<li>Sí, perquè totes dues es poden simplificar.<br><span class="err">CRITERI_FALS</span><span class="fb">Que dues fraccions es puguin simplificar no vol dir que siguin equivalents: cal que totes dues simplifiquin a la MATEIXA fracció irreductible.</span></li>
+<li>Sí, perquè totes dues es poden simplificar.<br><span class="err">CRITERI_FALS</span><span class="fb">Cap de les dues no es pot simplificar. I com que són fraccions irreductibles diferents, no són equivalents.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Dues fraccions són equivalents si els productes creuats coincideixen: $\dfrac{a}{b} = \dfrac{c}{d}$ quan $a\cdot d = b\cdot c$.</li><li>Aquí compara $72\cdot 115$ amb $25\cdot 123$.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>Productes creuats: $72\cdot 115 = 8280$ \quad i \quad $25\cdot 123 = 3075$</li><li>No coincideixen, o sigui que no són equivalents.</li></ol>
@@ -701,7 +701,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <ol class="op"><li><span class="ok">$11$</span> — resposta correcta</li>
 <li>No es pot simplificar, perquè $11$ és primer.<br><span class="err">NO_SIMPLIFICABLE</span><span class="fb">Sí que es pot: encara que el denominador sigui primer, pot ser un factor del numerador. Comprova sempre si el denominador divideix el numerador. Aquí $121 = 11^{2}$.</span></li>
 <li>$\dfrac{1}{11}$<br><span class="err">INVERTIDA</span><span class="fb">Has invertit la fracció. Simplificar no canvia quin terme és a dalt i quin a baix.</span></li>
-<li>$110$<br><span class="err">SIMPLIFICAR_RESTANT</span><span class="fb">Has restat $121-11$. Simplificar és DIVIDIR els dos termes pel mateix nombre. Simplificar és DIVIDIR el numerador i el denominador pel mateix nombre, no restar-los. Restant canvies el valor de la fracció.</span></li>
+<li>$110$<br><span class="err">SIMPLIFICAR_RESTANT</span><span class="fb">Has restat $121-11$. Simplificar és DIVIDIR el numerador i el denominador pel mateix nombre, no restar-los. Restant canvies el valor de la fracció.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>$121$ és el quadrat d'un nombre: de quin?</li><li>Escriu $121$ com a producte i simplifica el factor que comparteix amb el denominador. Si a baix queda un $1$, la fracció és un nombre enter.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>$\dfrac{121}{11} = \dfrac{11\cdot 11}{11} = 11$</li><li>El resultat és un enter: la fracció irreductible és $\dfrac{11}{1} = 11$.</li></ol>
@@ -712,7 +712,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <ol class="op"><li><span class="ok">$-\dfrac{23}{9}$</span> — resposta correcta</li>
 <li>$\dfrac{1}{9}$<br><span class="err">ENTER_AL_NUMERADOR</span><span class="fb">Has sumat l'enter directament al numerador. Un enter és una fracció de denominador $1$: cal reduir-lo a denominador comú abans de sumar.</span></li>
 <li>$\dfrac{23}{9}$<br><span class="err">SIGNE_FINAL</span><span class="fb">El resultat té el signe canviat. Revisa quin dels dos termes és més gran en valor absolut.</span></li>
-<li>$-\dfrac{31}{9}$<br><span class="err">SIGNE_SUMA</span><span class="fb">Revisa el signe del terme que se suma: sumar un negatiu fa disminuir.</span></li>
+<li>$-\dfrac{31}{9}$<br><span class="err">SIGNE_SUMA</span><span class="fb">El $\dfrac{4}{9}$ se suma, no es resta: $-\dfrac{27}{9}+\dfrac{4}{9}$.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Escriu l'enter com una fracció amb el mateix denominador que l'altra: aquí, $9$.</li><li>$-3=-\dfrac{27}{9}$: el signe es manté. Ara suma els numeradors.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>$-3 = -\dfrac{27}{9}$, o sigui $-\dfrac{27}{9} + \dfrac{4}{9}$.</li><li>Resultat: $-\dfrac{23}{9}$</li></ol>
@@ -721,8 +721,8 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="enun">$8 - \left(-\dfrac{2}{5}\right)$</div>
 <ol class="op"><li><span class="ok">$\dfrac{42}{5}$</span> — resposta correcta</li>
 <li>$\dfrac{38}{5}$<br><span class="err">RESTA_NEGATIU</span><span class="fb">Restar un nombre negatiu és sumar-ne l'oposat: $a-(-b) = a+b$.</span></li>
-<li>$\dfrac{6}{5}$<br><span class="err">ENTER_AL_NUMERADOR</span><span class="fb">Has sumat l'enter directament al numerador. Un enter és una fracció de denominador $1$: cal reduir-lo a denominador comú abans de sumar.</span></li>
-<li>$-\dfrac{42}{5}$<br><span class="err">SIGNE_FINAL</span><span class="fb">El resultat té el signe canviat. Revisa quin dels dos termes és més gran en valor absolut.</span></li>
+<li>$2$<br><span class="err">ENTER_AL_NUMERADOR</span><span class="fb">Has sumat l'enter directament al numerador. Un enter és una fracció de denominador $1$: cal reduir-lo a denominador comú abans de sumar.</span></li>
+<li>$-\dfrac{42}{5}$<br><span class="err">SIGNE_FINAL</span><span class="fb">En treure el parèntesi queda $8+\dfrac{2}{5}$: els dos termes són positius, i el resultat també.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Primer el doble signe: restar $-\dfrac{2}{5}$ és sumar $\dfrac{2}{5}$.</li><li>Escriu el $8$ amb denominador $5$ i suma els numeradors.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>Restar $-\dfrac{2}{5}$ és sumar $\dfrac{2}{5}$: $\dfrac{40}{5}+\dfrac{2}{5}$.</li><li>Resultat: $\dfrac{42}{5}$</li></ol>
@@ -732,7 +732,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <ol class="op"><li><span class="ok">$-\dfrac{59}{7}$</span> — resposta correcta</li>
 <li>$\dfrac{53}{7}$<br><span class="err">SIGNE_SUMA</span><span class="fb">Revisa el signe del terme que se suma: sumar un negatiu fa disminuir.</span></li>
 <li>$-\dfrac{11}{7}$<br><span class="err">ENTER_AL_NUMERADOR</span><span class="fb">Has sumat l'enter directament al numerador. Un enter és una fracció de denominador $1$: cal reduir-lo a denominador comú abans de sumar.</span></li>
-<li>$\dfrac{59}{7}$<br><span class="err">SIGNE_FINAL</span><span class="fb">El resultat té el signe canviat. Revisa quin dels dos termes és més gran en valor absolut.</span></li>
+<li>$\dfrac{59}{7}$<br><span class="err">SIGNE_FINAL</span><span class="fb">Els dos termes són negatius: el resultat també.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Sumar $(-8)$ és el mateix que restar $8$.</li><li>Escriu el $8$ amb denominador $7$ i opera els numeradors, cadascun amb el seu signe.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>$-8 = -\dfrac{56}{7}$.</li><li>Resultat: $-\dfrac{59}{7}$</li></ol>
@@ -742,7 +742,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <ol class="op"><li><span class="ok">$\dfrac{33}{4}$</span> — resposta correcta</li>
 <li>$-\dfrac{23}{4}$<br><span class="err">RESTA_NEGATIU</span><span class="fb">Restar un nombre negatiu és sumar-ne l'oposat: $a-(-b) = a+b$.</span></li>
 <li>$3$<br><span class="err">ENTER_AL_NUMERADOR</span><span class="fb">Has sumat l'enter directament al numerador. Un enter és una fracció de denominador $1$: cal reduir-lo a denominador comú abans de sumar.</span></li>
-<li>$-\dfrac{33}{4}$<br><span class="err">SIGNE_FINAL</span><span class="fb">El resultat té el signe canviat. Revisa quin dels dos termes és més gran en valor absolut.</span></li>
+<li>$-\dfrac{33}{4}$<br><span class="err">SIGNE_FINAL</span><span class="fb">En treure el parèntesi queda $\dfrac{5}{4}+7$: els dos termes són positius, i el resultat també.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Primer el doble signe: restar $-7$ és sumar $7$.</li><li>Escriu el $7$ amb denominador $4$ i suma els numeradors.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>$7 = \dfrac{28}{4}$.</li><li>Resultat: $\dfrac{33}{4}$</li></ol>
@@ -752,7 +752,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <ol class="op"><li><span class="ok">$-\dfrac{22}{3}$</span> — resposta correcta</li>
 <li>$\dfrac{14}{3}$<br><span class="err">SIGNE_SUMA</span><span class="fb">Revisa el signe del terme que se suma: sumar un negatiu fa disminuir.</span></li>
 <li>$-\dfrac{10}{3}$<br><span class="err">ENTER_AL_NUMERADOR</span><span class="fb">Has sumat l'enter directament al numerador. Un enter és una fracció de denominador $1$: cal reduir-lo a denominador comú abans de sumar.</span></li>
-<li>$\dfrac{22}{3}$<br><span class="err">SIGNE_FINAL</span><span class="fb">El resultat té el signe canviat. Revisa quin dels dos termes és més gran en valor absolut.</span></li>
+<li>$\dfrac{22}{3}$<br><span class="err">SIGNE_FINAL</span><span class="fb">Els dos termes són negatius: el resultat també.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Sumar $(-6)$ és el mateix que restar $6$.</li><li>Escriu el $6$ amb denominador $3$ i opera els numeradors: tots dos termes són negatius.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>$-6 = -\dfrac{18}{3}$.</li><li>Resultat: $-\dfrac{22}{3}$</li></ol>
@@ -814,7 +814,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <ol class="op"><li><span class="ok">$-\dfrac{32}{15}$</span> — resposta correcta</li>
 <li>$\dfrac{38}{15}$<br><span class="err">MENYS_PARENTESI</span><span class="fb">El signe $-$ davant d'un parèntesi canvia el signe de TOTS els termes de dins, no només del primer.</span></li>
 <li>$-\dfrac{7}{8}$<br><span class="err">SUMA_NUMERADORS</span><span class="fb">Has sumat numeradors amb numeradors i denominadors amb denominadors. Per sumar o restar fraccions cal reduir-les primer a denominador comú.</span></li>
-<li>$\dfrac{32}{15}$<br><span class="err">SIGNE_FINAL</span><span class="fb">Has restat a l'inrevés. El resultat té el signe canviat. Revisa quin dels dos termes és més gran en valor absolut.</span></li>
+<li>$\dfrac{32}{15}$<br><span class="err">SIGNE_FINAL</span><span class="fb">Has restat a l'inrevés.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Resol primer cada parèntesi per separat.</li><li>Redueix a denominador comú: multiplica cada numerador pel mateix nombre que el seu denominador.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>Calculem cada tros: $\dfrac{1}{2}+\dfrac{3}{6} = 1$ \quad $\dfrac{4}{5}+\dfrac{7}{3} = \dfrac{47}{15}$</li><li>Queda $1 - \dfrac{47}{15}$.</li><li>Resultat: $-\dfrac{32}{15}$</li></ol>
@@ -824,7 +824,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <ol class="op"><li><span class="ok">$\dfrac{317}{105}$</span> — resposta correcta</li>
 <li>$-\dfrac{5}{6}$<br><span class="err">SUMA_NUMERADORS</span><span class="fb">Has sumat numeradors amb numeradors i denominadors amb denominadors. Per sumar o restar fraccions cal reduir-les primer a denominador comú.</span></li>
 <li>$\dfrac{5}{7}$<br><span class="err">NUMERADORS_SENSE_AJUSTAR</span><span class="fb">Amb denominador $105$: $\dfrac{23}{15} = \dfrac{161}{105}$, no $\dfrac{23}{105}$. Has posat el denominador comú correcte, però has copiat els numeradors tal qual. Cada numerador s'ha de multiplicar pel mateix nombre que el seu denominador.</span></li>
-<li>$\dfrac{1}{21}$<br><span class="err">SIGNE_FINAL</span><span class="fb">El segon parèntesi se suma, no es resta. El resultat té el signe canviat. Revisa quin dels dos termes és més gran en valor absolut.</span></li>
+<li>$\dfrac{1}{21}$<br><span class="err">SIGNE_FINAL</span><span class="fb">El segon parèntesi se suma, no es resta.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Resol primer cada parèntesi per separat.</li><li>Redueix a denominador comú: multiplica cada numerador pel mateix nombre que el seu denominador.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>Calculem cada tros: $\dfrac{7}{3}-\dfrac{4}{5} = \dfrac{23}{15}$ \quad $\dfrac{6}{5}+\dfrac{2}{7} = \dfrac{52}{35}$</li><li>Resultat: $\dfrac{317}{105}$</li></ol>
@@ -834,7 +834,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <ol class="op"><li><span class="ok">$\dfrac{19}{10}$</span> — resposta correcta</li>
 <li>$\dfrac{11}{10}$<br><span class="err">MENYS_PARENTESI</span><span class="fb">El signe $-$ davant d'un parèntesi canvia el signe de TOTS els termes de dins, no només del primer.</span></li>
 <li>$\dfrac{10}{7}$<br><span class="err">SUMA_NUMERADORS</span><span class="fb">Has sumat numeradors amb numeradors i denominadors amb denominadors. Per sumar o restar fraccions cal reduir-les primer a denominador comú.</span></li>
-<li>$\dfrac{21}{10}$<br><span class="err">SIGNE_FINAL</span><span class="fb">El claudàtor se suma quan hauria de restar-se. El resultat té el signe canviat. Revisa quin dels dos termes és més gran en valor absolut.</span></li>
+<li>$\dfrac{21}{10}$<br><span class="err">SIGNE_FINAL</span><span class="fb">El claudàtor se suma quan hauria de restar-se.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Comença pel parèntesi de més endins.</li><li>$\dfrac{4}{3}$ i $-\dfrac{1}{3}$ es poden ajuntar de seguida.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>Calculem cada tros: $\dfrac{1}{2}+\dfrac{2}{5} = \dfrac{9}{10}$ \quad $\dfrac{4}{3}-\dfrac{9}{10}-\dfrac{1}{3} = \dfrac{1}{10}$</li><li>Queda $2 - \dfrac{1}{10}$.</li><li>Resultat: $\dfrac{19}{10}$</li></ol>
@@ -853,8 +853,8 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="enun">$\left(\dfrac{6}{5} - \dfrac{1}{15}\right) + 2 - \left(\dfrac{1}{2} - \dfrac{1}{3} + \dfrac{5}{6}\right)$</div>
 <ol class="op"><li><span class="ok">$\dfrac{32}{15}$</span> — resposta correcta</li>
 <li>$\dfrac{4}{3}$<br><span class="err">NUMERADORS_SENSE_AJUSTAR</span><span class="fb">Amb denominador $15$: $\dfrac{6}{5} = \dfrac{18}{15}$. Has posat el denominador comú correcte, però has copiat els numeradors tal qual. Cada numerador s'ha de multiplicar pel mateix nombre que el seu denominador.</span></li>
-<li>$\dfrac{62}{15}$<br><span class="err">SIGNE_FINAL</span><span class="fb">L'últim parèntesi es resta. El resultat té el signe canviat. Revisa quin dels dos termes és més gran en valor absolut.</span></li>
-<li>$\dfrac{412}{165}$<br><span class="err">SUMA_NUMERADORS</span><span class="fb">Has sumat numeradors amb numeradors i denominadors amb denominadors. Per sumar o restar fraccions cal reduir-les primer a denominador comú.</span></li>
+<li>$\dfrac{62}{15}$<br><span class="err">SIGNE_FINAL</span><span class="fb">L'últim parèntesi es resta.</span></li>
+<li>$\dfrac{442}{165}$<br><span class="err">SUMA_NUMERADORS</span><span class="fb">Has sumat numeradors amb numeradors i denominadors amb denominadors. Per sumar o restar fraccions cal reduir-les primer a denominador comú.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Resol primer cada parèntesi per separat.</li><li>Redueix a denominador comú: multiplica cada numerador pel mateix nombre que el seu denominador.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>Calculem cada tros: $\dfrac{6}{5}-\dfrac{1}{15} = \dfrac{17}{15}$ \quad $\dfrac{1}{2}-\dfrac{1}{3}+\dfrac{5}{6} = 1$</li><li>Resultat: $\dfrac{32}{15}$</li></ol>
@@ -864,7 +864,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <ol class="op"><li><span class="ok">$\dfrac{49}{60}$</span> — resposta correcta</li>
 <li>$-\dfrac{91}{60}$<br><span class="err">MENYS_PARENTESI</span><span class="fb">El signe $-$ davant d'un parèntesi canvia el signe de TOTS els termes de dins, no només del primer.</span></li>
 <li>$\dfrac{11}{24}$<br><span class="err">SUMA_NUMERADORS</span><span class="fb">Has sumat numeradors amb numeradors i denominadors amb denominadors. Per sumar o restar fraccions cal reduir-les primer a denominador comú.</span></li>
-<li>$\dfrac{3}{20}$<br><span class="err">SIGNE_FINAL</span><span class="fb">L'últim parèntesi val $-\dfrac{1}{3}$ i es resta: $-\left(-\dfrac{1}{3}\right) = +\dfrac{1}{3}$. El resultat té el signe canviat. Revisa quin dels dos termes és més gran en valor absolut.</span></li>
+<li>$\dfrac{3}{20}$<br><span class="err">SIGNE_FINAL</span><span class="fb">L'últim parèntesi val $-\dfrac{1}{3}$ i es resta: $-\left(-\dfrac{1}{3}\right) = +\dfrac{1}{3}$.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>L'últim parèntesi dona un nombre negatiu: vigila el doble signe.</li><li>$\dfrac{5}{6}-\dfrac{7}{6} = -\dfrac{1}{3}$, i restar-lo és sumar $\dfrac{1}{3}$.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>Calculem cada tros: $\dfrac{1}{3}+\dfrac{2}{5} = \dfrac{11}{15}$ \quad $\dfrac{5}{6}-\dfrac{7}{6} = -\dfrac{1}{3}$</li><li>Resultat: $\dfrac{49}{60}$</li></ol>
@@ -874,7 +874,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="enun">$\dfrac{1}{3} - 2 - \left(-\dfrac{4}{9}\right)$</div>
 <ol class="op"><li><span class="ok">$-\dfrac{11}{9}$</span> — resposta correcta</li>
 <li>$-\dfrac{19}{9}$<br><span class="err">RESTA_NEGATIU</span><span class="fb">Restar un nombre negatiu és sumar-ne l'oposat: $a-(-b) = a+b$.</span></li>
-<li>$\dfrac{1}{3}$<br><span class="err">ENTER_AL_NUMERADOR</span><span class="fb">Has sumat l'enter directament al numerador. Un enter és una fracció de denominador $1$: cal reduir-lo a denominador comú abans de sumar.</span></li>
+<li>$\dfrac{1}{9}$<br><span class="err">ENTER_AL_NUMERADOR</span><span class="fb">Has sumat l'enter directament al numerador. Un enter és una fracció de denominador $1$: cal reduir-lo a denominador comú abans de sumar.</span></li>
 <li>$\dfrac{11}{9}$<br><span class="err">SIGNE_FINAL</span><span class="fb">El resultat té el signe canviat. Revisa quin dels dos termes és més gran en valor absolut.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Restar una fracció negativa és sumar-la.</li><li>Denominador comú $9$: $\dfrac{3}{9} - \dfrac{18}{9} + \dfrac{4}{9}$.</li></ol>
@@ -885,7 +885,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <ol class="op"><li><span class="ok">$\dfrac{39}{10}$</span> — resposta correcta</li>
 <li>$\dfrac{51}{10}$<br><span class="err">MENYS_PARENTESI</span><span class="fb">El signe $-$ davant d'un parèntesi canvia el signe de TOTS els termes de dins, no només del primer.</span></li>
 <li>$\dfrac{11}{10}$<br><span class="err">PARENTESI_NO_DISTRIBUIT</span><span class="fb">No has canviat cap signe en treure el parèntesi. Restar un parèntesi vol dir restar-ne tots els termes.</span></li>
-<li>$-\dfrac{39}{10}$<br><span class="err">SIGNE_FINAL</span><span class="fb">El resultat té el signe canviat. Revisa quin dels dos termes és més gran en valor absolut.</span></li>
+<li>$-\dfrac{39}{10}$<br><span class="err">SIGNE_FINAL</span><span class="fb">El parèntesi val $-\dfrac{7}{5}$, i restar un negatiu és sumar: el resultat és positiu.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Resol primer el parèntesi, o distribueix-hi el signe menys.</li><li>$-2+\dfrac{3}{5} = -\dfrac{7}{5}$, i restar-ho és sumar $\dfrac{7}{5}$.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>Calculem cada tros: $-2+\dfrac{3}{5} = -\dfrac{7}{5}$</li><li>Resultat: $\dfrac{39}{10}$</li></ol>
@@ -904,8 +904,8 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="enun">$-7 + \left(-\dfrac{3}{2} + \dfrac{1}{7}\right)$</div>
 <ol class="op"><li><span class="ok">$-\dfrac{117}{14}$</span> — resposta correcta</li>
 <li>$-\dfrac{75}{14}$<br><span class="err">SIGNE_SUMA</span><span class="fb">Revisa el signe del terme que se suma: sumar un negatiu fa disminuir.</span></li>
-<li>$-\dfrac{121}{14}$<br><span class="err">SIGNE_SUMA</span><span class="fb">L'últim terme del parèntesi és $+\dfrac{1}{7}$. Revisa el signe del terme que se suma: sumar un negatiu fa disminuir.</span></li>
-<li>$\dfrac{117}{14}$<br><span class="err">SIGNE_FINAL</span><span class="fb">El resultat té el signe canviat. Revisa quin dels dos termes és més gran en valor absolut.</span></li>
+<li>$-\dfrac{121}{14}$<br><span class="err">SIGNE_SUMA</span><span class="fb">L'últim terme del parèntesi és $+\dfrac{1}{7}$: se suma, no es resta.</span></li>
+<li>$\dfrac{117}{14}$<br><span class="err">SIGNE_FINAL</span><span class="fb">El $-7$ i el parèntesi són negatius: el resultat també.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>El parèntesi va precedit d'un $+$: els signes de dins no canvien.</li><li>Denominador comú $14$.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>Calculem cada tros: $-\dfrac{3}{2}+\dfrac{1}{7} = -\dfrac{19}{14}$</li><li>Resultat: $-\dfrac{117}{14}$</li></ol>
@@ -955,7 +955,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="enun">$\dfrac{4}{5} \cdot \dfrac{10}{8} + \left(\dfrac{-3}{2}\right)$</div>
 <ol class="op"><li><span class="ok">$-\dfrac{1}{2}$</span> — resposta correcta</li>
 <li>$-\dfrac{43}{50}$<br><span class="err">PRODUCTE_CREUAT</span><span class="fb">Per multiplicar fraccions es fa numerador per numerador i denominador per denominador. Creuar-los és el que es fa per COMPARAR-les, no per multiplicar-les.</span></li>
-<li>$\dfrac{5}{2}$<br><span class="err">SUMA_EN_LLOC_RESTA</span><span class="fb">Sumar un nombre negatiu és restar-lo.</span></li>
+<li>$\dfrac{5}{2}$<br><span class="err">SUMA_EN_LLOC_RESTA</span><span class="fb">Sumar $-\dfrac{3}{2}$ és restar $\dfrac{3}{2}$.</span></li>
 <li>$\dfrac{1}{2}$<br><span class="err">SIGNE_FINAL</span><span class="fb">El resultat té el signe canviat. Revisa quin dels dos termes és més gran en valor absolut.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Primer la multiplicació, després la suma o la resta.</li><li>$\dfrac{4}{5}\cdot\dfrac{10}{8}$: simplifica abans de multiplicar (el $4$ amb el $8$ i el $10$ amb el $5$). Després suma-hi $-\dfrac{3}{2}$.</li></ol>
@@ -966,7 +966,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <ol class="op"><li><span class="ok">$-\dfrac{157}{60}$</span> — resposta correcta</li>
 <li>$\dfrac{67}{60}$<br><span class="err">SIGNE_PRODUCTE</span><span class="fb">Revisa la regla dels signes del producte: signes diferents donen resultat negatiu.</span></li>
 <li>$-\dfrac{29}{27}$<br><span class="err">PRODUCTE_CREUAT</span><span class="fb">Per multiplicar fraccions es fa numerador per numerador i denominador per denominador. Creuar-los és el que es fa per COMPARAR-les, no per multiplicar-les.</span></li>
-<li>$-\dfrac{67}{60}$<br><span class="err">SUMA_EN_LLOC_RESTA</span><span class="fb">Sumar un nombre negatiu és restar-lo.</span></li>
+<li>$-\dfrac{67}{60}$<br><span class="err">SUMA_EN_LLOC_RESTA</span><span class="fb">Sumar $-\dfrac{3}{4}$ és restar $\dfrac{3}{4}$.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Primer la multiplicació, després la suma o la resta.</li><li>$\dfrac{7}{9}\cdot\left(-\dfrac{12}{5}\right)$ és negatiu, i pots simplificar el $12$ amb el $9$. Després suma-hi $-\dfrac{3}{4}$ amb denominador comú.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>Calculem cada tros: $\dfrac{7}{9}\cdot\dfrac{-12}{5} = -\dfrac{28}{15}$</li><li>Resultat: $-\dfrac{157}{60}$</li></ol>
@@ -1007,7 +1007,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <ol class="op"><li><span class="ok">$-\dfrac{26}{5}$</span> — resposta correcta</li>
 <li>$-\dfrac{22}{15}$<br><span class="err">SIGNE_PRODUCTE</span><span class="fb">Revisa la regla dels signes del producte: signes diferents donen resultat negatiu.</span></li>
 <li>$-\dfrac{53}{15}$<br><span class="err">ENTER_MULTIPLICA_DENOMINADOR</span><span class="fb">En multiplicar un enter per una fracció, l'enter multiplica NOMÉS el numerador; el denominador no canvia.</span></li>
-<li>$\dfrac{26}{5}$<br><span class="err">SIGNE_FINAL</span><span class="fb">El resultat té el signe canviat. Revisa quin dels dos termes és més gran en valor absolut.</span></li>
+<li>$\dfrac{26}{5}$<br><span class="err">SIGNE_FINAL</span><span class="fb">El primer producte és negatiu, i el segon es resta: el resultat és negatiu.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Primer les dues multiplicacions, després la resta.</li><li>$2\cdot\dfrac{5}{3}$: l'enter multiplica només el numerador. Els dos productes tenen denominadors $15$ i $3$: el comú és $15$.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>Calculem cada tros: $\dfrac{-7}{3}\cdot\dfrac{4}{5} = -\dfrac{28}{15}$ \quad $2\cdot\dfrac{5}{3} = \dfrac{10}{3}$</li><li>Resultat: $-\dfrac{26}{5}$</li></ol>
@@ -1228,7 +1228,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <ol class="op"><li><span class="ok">$13$</span> — resposta correcta</li>
 <li>$\dfrac{433}{30}$<br><span class="err">NO_RESTA_ANTEPERIODE</span><span class="fb">Al numerador cal RESTAR la part que no es repeteix: tot el nombre sense coma, menys la part anterior al període.</span></li>
 <li>$\dfrac{1299}{100}$<br><span class="err">TRACTAT_COM_EXACTE</span><span class="fb">Has posat només potències de $10$ al denominador. Això val per als decimals exactes; si hi ha període, el denominador ha de dur nous.</span></li>
-<li>$\dfrac{13}{11}$<br><span class="err">NOUS_I_ZEROS</span><span class="fb">Has posat un nou de més. Al denominador van tants NOUS com xifres té el període, i tants ZEROS com xifres té l'anteperíode. Aquí ho tens intercanviat.</span></li>
+<li>$\dfrac{13}{11}$<br><span class="err">NOUS_I_ZEROS</span><span class="fb">Has posat un nou de més. Al denominador van tants NOUS com xifres té el període, i tants ZEROS com xifres té l'anteperíode.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Numerador: tot el nombre sense la coma MENYS la part que no es repeteix. Denominador: un $9$ per cada xifra del període i un $0$ per cada xifra de l'anteperíode.</li><li>Aquí el període és «9» i l'anteperíode, «9»: el denominador porta un $9$ i un $0$.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>Nombre sencer sense coma: $1299$. Part anterior al període: $129$.</li><li>Denominador: $1$ nou i $1$ zero $\rightarrow 90$</li><li>$12{,}9\overline{9} = \dfrac{1299 - 129}{90} = \dfrac{1170}{90}$</li><li>Simplificant: $13$</li></ol>
@@ -1239,7 +1239,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <ol class="op"><li><span class="ok">$\dfrac{107}{45}$</span> — resposta correcta</li>
 <li>$\dfrac{79}{30}$<br><span class="err">NO_RESTA_ANTEPERIODE</span><span class="fb">Al numerador cal RESTAR la part que no es repeteix: tot el nombre sense coma, menys la part anterior al període.</span></li>
 <li>$\dfrac{237}{100}$<br><span class="err">TRACTAT_COM_EXACTE</span><span class="fb">Has posat només potències de $10$ al denominador. Això val per als decimals exactes; si hi ha període, el denominador ha de dur nous.</span></li>
-<li>$\dfrac{107}{495}$<br><span class="err">NOUS_I_ZEROS</span><span class="fb">Has posat un nou de més. Al denominador van tants NOUS com xifres té el període, i tants ZEROS com xifres té l'anteperíode. Aquí ho tens intercanviat.</span></li>
+<li>$\dfrac{107}{495}$<br><span class="err">NOUS_I_ZEROS</span><span class="fb">Has posat un nou de més. Al denominador van tants NOUS com xifres té el període, i tants ZEROS com xifres té l'anteperíode.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Numerador: tot el nombre sense la coma MENYS la part que no es repeteix. Denominador: un $9$ per cada xifra del període i un $0$ per cada xifra de l'anteperíode.</li><li>Aquí el període és «7» i l'anteperíode, «3»: el denominador porta un $9$ i un $0$.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>Nombre sencer sense coma: $237$. Part anterior al període: $23$.</li><li>Denominador: $1$ nou i $1$ zero $\rightarrow 90$</li><li>$2{,}3\overline{7} = \dfrac{237 - 23}{90} = \dfrac{214}{90}$</li><li>Simplificant: $\dfrac{107}{45}$</li></ol>
@@ -1269,7 +1269,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <ol class="op"><li><span class="ok">$\dfrac{3833}{90}$</span> — resposta correcta</li>
 <li>$\dfrac{2129}{45}$<br><span class="err">NO_RESTA_ANTEPERIODE</span><span class="fb">Al numerador cal RESTAR la part que no es repeteix: tot el nombre sense coma, menys la part anterior al període.</span></li>
 <li>$\dfrac{2129}{50}$<br><span class="err">TRACTAT_COM_EXACTE</span><span class="fb">Has posat només potències de $10$ al denominador. Això val per als decimals exactes; si hi ha període, el denominador ha de dur nous.</span></li>
-<li>$\dfrac{3833}{990}$<br><span class="err">NOUS_I_ZEROS</span><span class="fb">Has posat un nou de més. Al denominador van tants NOUS com xifres té el període, i tants ZEROS com xifres té l'anteperíode. Aquí ho tens intercanviat.</span></li>
+<li>$\dfrac{3833}{990}$<br><span class="err">NOUS_I_ZEROS</span><span class="fb">Has posat un nou de més. Al denominador van tants NOUS com xifres té el període, i tants ZEROS com xifres té l'anteperíode.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Numerador: tot el nombre sense la coma MENYS la part que no es repeteix. Denominador: un $9$ per cada xifra del període i un $0$ per cada xifra de l'anteperíode.</li><li>Aquí el període és «8» i l'anteperíode, «5»: el denominador porta un $9$ i un $0$.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>Nombre sencer sense coma: $4258$. Part anterior al període: $425$.</li><li>Denominador: $1$ nou i $1$ zero $\rightarrow 90$</li><li>$42{,}5\overline{8} = \dfrac{4258 - 425}{90} = \dfrac{3833}{90}$</li><li>Simplificant: $\dfrac{3833}{90}$</li></ol>
@@ -1278,8 +1278,8 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="enun">$0{,}\overline{8}$</div>
 <ol class="op"><li><span class="ok">$\dfrac{8}{9}$</span> — resposta correcta</li>
 <li>$\dfrac{4}{5}$<br><span class="err">TRACTAT_COM_EXACTE</span><span class="fb">Has posat només potències de $10$ al denominador. Això val per als decimals exactes; si hi ha període, el denominador ha de dur nous.</span></li>
-<li>$\dfrac{8}{99}$<br><span class="err">NOUS_I_ZEROS</span><span class="fb">Has posat un nou de més. Al denominador van tants NOUS com xifres té el període, i tants ZEROS com xifres té l'anteperíode. Aquí ho tens intercanviat.</span></li>
-<li>$\dfrac{4}{45}$<br><span class="err">POTENCIA_10</span><span class="fb">Hi ha un zero de més al denominador. El denominador ha de tenir tants zeros com xifres decimals té el nombre. Compta-les una altra vegada.</span></li>
+<li>$\dfrac{8}{99}$<br><span class="err">NOUS_I_ZEROS</span><span class="fb">Has posat un nou de més. Al denominador van tants NOUS com xifres té el període, i tants ZEROS com xifres té l'anteperíode.</span></li>
+<li>$\dfrac{4}{45}$<br><span class="err">POTENCIA_10</span><span class="fb">Hi ha un zero de més al denominador: no hi ha cap xifra entre la coma i el període.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Numerador: tot el nombre sense la coma MENYS la part que no es repeteix. Denominador: un $9$ per cada xifra del període i un $0$ per cada xifra de l'anteperíode.</li><li>Aquí el període és «8» i no hi ha anteperíode: el denominador porta un $9$ i cap $0$.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>Nombre sencer sense coma: $8$. Part anterior al període: $0$.</li><li>Denominador: $1$ nou i $0$ zeros $\rightarrow 9$</li><li>$0{,}\overline{8} = \dfrac{8 - 0}{9} = \dfrac{8}{9}$</li><li>Simplificant: $\dfrac{8}{9}$</li></ol>
@@ -1309,7 +1309,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <ol class="op"><li><span class="ok">$\dfrac{97}{99000}$</span> — resposta correcta</li>
 <li>$\dfrac{97}{99900}$<br><span class="err">NOUS_I_ZEROS</span><span class="fb">Al denominador van tants NOUS com xifres té el període, i tants ZEROS com xifres té l'anteperíode. Aquí ho tens intercanviat.</span></li>
 <li>$\dfrac{97}{100000}$<br><span class="err">TRACTAT_COM_EXACTE</span><span class="fb">Has posat només potències de $10$ al denominador. Això val per als decimals exactes; si hi ha període, el denominador ha de dur nous.</span></li>
-<li>$\dfrac{97}{999000}$<br><span class="err">NOUS_I_ZEROS</span><span class="fb">Has posat un nou de més. Al denominador van tants NOUS com xifres té el període, i tants ZEROS com xifres té l'anteperíode. Aquí ho tens intercanviat.</span></li>
+<li>$\dfrac{97}{999000}$<br><span class="err">NOUS_I_ZEROS</span><span class="fb">Has posat un nou de més. Al denominador van tants NOUS com xifres té el període, i tants ZEROS com xifres té l'anteperíode.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Numerador: tot el nombre sense la coma MENYS la part que no es repeteix. Denominador: un $9$ per cada xifra del període i un $0$ per cada xifra de l'anteperíode.</li><li>Aquí el període és «97» i l'anteperíode, «000»: el denominador porta dos $9$ i tres $0$.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>Nombre sencer sense coma: $97$. Part anterior al període: $0$.</li><li>Denominador: $2$ nous i $3$ zeros $\rightarrow 99000$</li><li>$0{,}000\overline{97} = \dfrac{97 - 0}{99000} = \dfrac{97}{99000}$</li><li>Simplificant: $\dfrac{97}{99000}$</li></ol>
@@ -1379,8 +1379,8 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="it"><div class="cap"><span class="cod">29f</span><span class="tip">tipus B · dificultat 3 (encadenada)</span></div>
 <div class="enun">$15$</div>
 <ol class="op"><li><span class="ok">Enter (decimal exacte); $15$</span> — resposta correcta</li>
-<li>Periòdic pur; $0$<br><span class="err">TRACTAT_COM_PERIODIC</span><span class="fb">Has posat nous al denominador, però aquest decimal és exacte: s'acaba. El denominador ha de ser una potència de $10$.</span></li>
-<li>Periòdic mixt; $0$<br><span class="err">TRACTAT_COM_PERIODIC</span><span class="fb">Has posat nous al denominador, però aquest decimal és exacte: s'acaba. El denominador ha de ser una potència de $10$.</span></li>
+<li>Periòdic pur; $\dfrac{5}{3}$<br><span class="err">TRACTAT_COM_PERIODIC</span><span class="fb">$15$ no té cap xifra decimal que es repeteixi: no és periòdic, i al denominador no hi van nous.</span></li>
+<li>Periòdic mixt; $\dfrac{1}{6}$<br><span class="err">TRACTAT_COM_PERIODIC</span><span class="fb">$15$ no té cap xifra decimal que es repeteixi: no és periòdic, i al denominador no hi van nous.</span></li>
 <li>Enter (decimal exacte); $\dfrac{3}{2}$<br><span class="err">POTENCIA_10</span><span class="fb">El denominador ha de tenir tants zeros com xifres decimals té el nombre. Compta-les una altra vegada.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Primer classifica'l: s'acaben les xifres? Si no, on comença la repetició?</li><li>No té cap xifra decimal: és un nombre enter, que també compta com a decimal exacte.</li></ol>
@@ -1422,7 +1422,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <ol class="op"><li><span class="ok">$\dfrac{203}{90}$</span> — resposta correcta</li>
 <li>$\dfrac{5}{2}$<br><span class="err">NO_RESTA_ANTEPERIODE</span><span class="fb">Al numerador cal RESTAR la part que no es repeteix: tot el nombre sense coma, menys la part anterior al període.</span></li>
 <li>$\dfrac{9}{4}$<br><span class="err">TRACTAT_COM_EXACTE</span><span class="fb">Has posat només potències de $10$ al denominador. Això val per als decimals exactes; si hi ha període, el denominador ha de dur nous.</span></li>
-<li>$\dfrac{203}{990}$<br><span class="err">NOUS_I_ZEROS</span><span class="fb">Has posat un nou de més. Al denominador van tants NOUS com xifres té el període, i tants ZEROS com xifres té l'anteperíode. Aquí ho tens intercanviat.</span></li>
+<li>$\dfrac{203}{990}$<br><span class="err">NOUS_I_ZEROS</span><span class="fb">Has posat un nou de més. Al denominador van tants NOUS com xifres té el període, i tants ZEROS com xifres té l'anteperíode.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Numerador: tot el nombre sense la coma MENYS la part que no es repeteix. Denominador: un $9$ per cada xifra del període i un $0$ per cada xifra de l'anteperíode.</li><li>Aquí el període és «5» i l'anteperíode, «2»: el denominador porta un $9$ i un $0$.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>Nombre sencer sense coma: $225$. Part anterior al període: $22$.</li><li>Denominador: $1$ nou i $1$ zero $\rightarrow 90$</li><li>$2{,}2\overline{5} = \dfrac{225 - 22}{90} = \dfrac{203}{90}$</li><li>Simplificant: $\dfrac{203}{90}$</li></ol>
@@ -1431,8 +1431,8 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="enun">$0{,}\overline{334}$</div>
 <ol class="op"><li><span class="ok">$\dfrac{334}{999}$</span> — resposta correcta</li>
 <li>$\dfrac{167}{500}$<br><span class="err">TRACTAT_COM_EXACTE</span><span class="fb">Has posat només potències de $10$ al denominador. Això val per als decimals exactes; si hi ha període, el denominador ha de dur nous.</span></li>
-<li>$\dfrac{334}{9999}$<br><span class="err">NOUS_I_ZEROS</span><span class="fb">Has posat un nou de més. Al denominador van tants NOUS com xifres té el període, i tants ZEROS com xifres té l'anteperíode. Aquí ho tens intercanviat.</span></li>
-<li>$\dfrac{167}{4995}$<br><span class="err">POTENCIA_10</span><span class="fb">Hi ha un zero de més al denominador. El denominador ha de tenir tants zeros com xifres decimals té el nombre. Compta-les una altra vegada.</span></li>
+<li>$\dfrac{334}{9999}$<br><span class="err">NOUS_I_ZEROS</span><span class="fb">Has posat un nou de més. Al denominador van tants NOUS com xifres té el període, i tants ZEROS com xifres té l'anteperíode.</span></li>
+<li>$\dfrac{167}{4995}$<br><span class="err">POTENCIA_10</span><span class="fb">Hi ha un zero de més al denominador: no hi ha cap xifra entre la coma i el període.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Numerador: tot el nombre sense la coma MENYS la part que no es repeteix. Denominador: un $9$ per cada xifra del període i un $0$ per cada xifra de l'anteperíode.</li><li>Aquí el període és «334» i no hi ha anteperíode: el denominador porta tres $9$ i cap $0$.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>Nombre sencer sense coma: $334$. Part anterior al període: $0$.</li><li>Denominador: $3$ nous i $0$ zeros $\rightarrow 999$</li><li>$0{,}\overline{334} = \dfrac{334 - 0}{999} = \dfrac{334}{999}$</li><li>Simplificant: $\dfrac{334}{999}$</li></ol>

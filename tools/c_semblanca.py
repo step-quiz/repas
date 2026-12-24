@@ -734,19 +734,15 @@ Q("161", 161, "", B4, tipus="A",
   "sabent que en aquest mateix moment un altre arbre de $8$ m "
   "d'altura projecta una ombra de $10$ m?",
   correcta="$18{,}75$ m",
-  distractors=[D("$12{,}5$ m", "CREUAMENT_INVERTIT",
-     "Aquest valor surt d'invertir la proporció: com que el segon "
-     "arbre és MÉS ALT, la seva ombra ha de ser MÉS LLARGA que la "
-     "del primer, no més curta. Planteja "
-     "$\\frac{8}{10}=\\frac{15}{x}$."),
+  distractors=[D("$12$ m", "CREUAMENT_INVERTIT",
+     "Has invertit la proporció: $15\\cdot\\dfrac{8}{10}=12$. L'arbre petit fa "
+     "una ombra més llarga que la seva altura, i el gran també."),
    D("$8$ m", "PROGRESSIO_INVENTADA",
-     "$8$ m és l'altura del primer arbre, no l'ombra que es "
-     "demana per al segon: torna a plantejar la proporció des de "
-     "zero."),
-   D("$16$ m", "PRODUCTE_MAL",
-     "Aquest valor surt de $8\\cdot2$: comprova el càlcul complet "
-     "$x=\\frac{15\\cdot10}{8}$ pas a pas en lloc d'una "
-     "aproximació.")],
+     "$8$ m és l'altura de l'arbre petit. Es demana l'ombra de l'arbre gran."),
+   D("$17$ m", "RAONAMENT_ADDITIU",
+     "Has sumat $2$ a l'altura, com si l'ombra fes sempre $2$ m més que "
+     "l'arbre. L'altura i l'ombra són proporcionals: es multipliquen pel "
+     "mateix nombre.")],
   pistes=["Al mateix moment, l'altura i l'ombra són proporcionals: cada arbre "
    "amb la seva ombra. Arbre petit: $8$ m d'altura i $10$ m d'ombra. "
    "Arbre gran: $15$ m d'altura i ombra $x$.",
@@ -834,10 +830,9 @@ Q("164", 164, "", B4, tipus="A",
      "Aquest valor surt de sumar la diferència d'ombres "
      "($6-1{,}5=4{,}5$) a l'altura del pal: l'altura i l'ombra "
      "són PROPORCIONALS, no varien per una diferència sumada."),
-   D("$6{,}67$ m", "DIVISIO_QUOCIENT_RESIDU_CANVIATS",
-     "Aquest valor surt de $6:1{,}5\\cdot1{,}67$, amb els termes "
-     "mal aparellats: revisa la proporció "
-     "$\\frac{1}{1{,}5}=\\frac{x}{6}$ pas a pas.")],
+   D("$4{,}5$ m", "RAONAMENT_ADDITIU",
+     "$4{,}5$ m és la diferència entre les dues ombres, no l'altura de "
+     "l'edifici. Planteja $\\dfrac{1}{1{,}5}=\\dfrac{x}{6}$.")],
   pistes=["A la mateixa hora, l'altura i l'ombra són proporcionals: cada objecte "
    "amb la seva ombra. Pal: $1$ m d'altura i $1{,}5$ m d'ombra. Edifici: "
    "altura $x$ i $6$ m d'ombra.",

@@ -40,6 +40,15 @@ def fr(a, b):
     return r"\dfrac{%d}{%d}" % (a, b)
 
 
+# Un text que comença amb PROPI és el missatge sencer de l'opció. Sense, és una
+# frase que va davant del text general de l'etiqueta (DT).
+PROPI = "\0"
+
+
+def _variant(e, t, x):
+    return D(ev(e), t, x[len(PROPI):]) if x.startswith(PROPI) else DT(ev(e), t, x)
+
+
 def FQ(qid, ex, ap, enunciat, expr, parts, variants, pistes, ex_text, final=None):
     """Ítem de càlcul amb fraccions: la resposta i tots els distractors
     surten d'avaluar expressions, mai de teclejar el resultat."""
@@ -52,11 +61,23 @@ def FQ(qid, ex, ap, enunciat, expr, parts, variants, pistes, ex_text, final=None
         res.append(final)
     res.append("Resultat: $%s$" % tex(c))
     Q(qid, ex, ap, B, tipus="A", enunciat=enunciat, correcta=c,
-      distractors=[DT(ev(e), t, x) for e, t, x in variants], pistes=pistes, resolucio=res, ex_text=ex_text)
+      distractors=[_variant(e, t, x) for e, t, x in variants], pistes=pistes, resolucio=res, ex_text=ex_text)
 
 
 # =============================================================== Exercici 18
 E18 = "Digues si són equivalents els parells de fraccions següents."
+
+
+def _criteri_fals(a, b, c, d):
+    """«Totes dues es poden simplificar» pot ser fals: llavors es diu."""
+    if F(a, b).denominator != b and F(c, d).denominator != d:
+        return TAX["CRITERI_FALS"]
+    if F(a, b).denominator == b and F(c, d).denominator == d:
+        return ("Cap de les dues no es pot simplificar. I com que són fraccions "
+                "irreductibles diferents, no són equivalents.")
+    assert F(a, b).denominator == b, "només s'ha previst que la irreductible sigui la primera"
+    return (r"$%s$ no es pot simplificar, i $%s$ se simplifica a $%s$. No és la mateixa fracció."
+            % (fr(a, b), fr(c, d), tex(F(c, d))))
 
 
 def item_equiv(qid, ap, a, b, c, d):
@@ -82,7 +103,7 @@ def item_equiv(qid, ap, a, b, c, d):
             D(r"Sí, perquè d'una a l'altra s'hi suma el mateix.",
               "RAONAMENT_ADDITIU", TAX["RAONAMENT_ADDITIU"]),
             D(r"Sí, perquè totes dues es poden simplificar.",
-              "CRITERI_FALS", TAX["CRITERI_FALS"]),
+              "CRITERI_FALS", _criteri_fals(a, b, c, d)),
         ]
     Q(qid, 18, ap, B, tipus="B", enunciat=latex, correcta=correcta, distractors=ds,
       pistes=["Dues fraccions són equivalents si els productes creuats coincideixen: "
@@ -193,7 +214,7 @@ Q("20c", 20, "c", B, tipus="A", enunciat=r"$\dfrac{121}{11}$", correcta=11,
      TAX["NO_SIMPLIFICABLE"] + r" Aquí $121 = 11^{2}$."),
    DT(F(1, 11), "INVERTIDA", ""),
    DT(110, "SIMPLIFICAR_RESTANT",
-      r"Has restat $121-11$. Simplificar és DIVIDIR els dos termes pel mateix nombre.")],
+      r"Has restat $121-11$.")],
   pistes=[r"$121$ és el quadrat d'un nombre: de quin?",
    r"Escriu $121$ com a producte i simplifica el factor que comparteix amb "
    r"el denominador. Si a baix queda un $1$, la fracció és un nombre enter."],
@@ -213,7 +234,7 @@ FQ("21a", 21, "a",
    [(r"\dfrac{1}{2}+\dfrac{3}{6}", "1/2+3/6"), (r"\dfrac{4}{5}+\dfrac{7}{3}", "4/5+7/3")],
    [("(1/2+3/6) - 4/5 + 7/3", "MENYS_PARENTESI", ""),
     ("(1+3)/(2+6) - (4+7)/(5+3)", "SUMA_NUMERADORS", ""),
-    ("(4/5+7/3) - (1/2+3/6)", "SIGNE_FINAL", "Has restat a l'inrevés.")],
+    ("(4/5+7/3) - (1/2+3/6)", "SIGNE_FINAL", PROPI + "Has restat a l'inrevés.")],
    P21, E21, final=r"Queda $1 - \dfrac{47}{15}$.")
 
 FQ("21b", 21, "b",
@@ -223,7 +244,7 @@ FQ("21b", 21, "b",
    [("(7-4)/(3-5) + (6+2)/(5+7)", "SUMA_NUMERADORS", ""),
     ("(23+52)/105", "NUMERADORS_SENSE_AJUSTAR",
      r"Amb denominador $105$: $\dfrac{23}{15} = \dfrac{161}{105}$, no $\dfrac{23}{105}$."),
-    ("(7/3-4/5) - (6/5+2/7)", "SIGNE_FINAL", "El segon parèntesi se suma, no es resta.")],
+    ("(7/3-4/5) - (6/5+2/7)", "SIGNE_FINAL", PROPI + "El segon parèntesi se suma, no es resta.")],
    P21, E21)
 
 FQ("21c", 21, "c",
@@ -234,7 +255,7 @@ FQ("21c", 21, "c",
    [("2 - (4/3 - 1/2 + 2/5 - 1/3)", "MENYS_PARENTESI", ""),
     ("2 - (4/3 - (1+2)/(2+5) - 1/3)", "SUMA_NUMERADORS", ""),
     ("2 + (4/3 - (1/2+2/5) - 1/3)", "SIGNE_FINAL",
-     "El claudàtor se suma quan hauria de restar-se.")],
+     PROPI + "El claudàtor se suma quan hauria de restar-se.")],
    ["Comença pel parèntesi de més endins.",
     r"$\dfrac{4}{3}$ i $-\dfrac{1}{3}$ es poden ajuntar de seguida."],
    E21, final=r"Queda $2 - \dfrac{1}{10}$.")
@@ -259,8 +280,8 @@ FQ("21e", 21, "e",
    [("(6-1)/15 + 2 - (1/2-1/3+5/6)", "NUMERADORS_SENSE_AJUSTAR",
      r"Amb denominador $15$: $\dfrac{6}{5} = \dfrac{18}{15}$."),
     ("(6/5-1/15) + 2 + (1/2-1/3+5/6)", "SIGNE_FINAL",
-     "L'últim parèntesi es resta."),
-    ("(6/5-1/15) + 2 - (1+1+5)/(2+3+6)", "SUMA_NUMERADORS", "")],
+     PROPI + "L'últim parèntesi es resta."),
+    ("(6/5-1/15) + 2 - (1-1+5)/(2+3+6)", "SUMA_NUMERADORS", "")],
    P21, E21)
 
 FQ("21f", 21, "f",
@@ -270,7 +291,7 @@ FQ("21f", 21, "f",
    [("(1/3+2/5) - 1/4 - 5/6 - 7/6", "MENYS_PARENTESI", ""),
     ("(1+2)/(3+5) - 1/4 - (5/6-7/6)", "SUMA_NUMERADORS", ""),
     ("(1/3+2/5) - 1/4 + (5/6-7/6)", "SIGNE_FINAL",
-     r"L'últim parèntesi val $-\dfrac{1}{3}$ i es resta: $-\left(-\dfrac{1}{3}\right) = +\dfrac{1}{3}$.")],
+     PROPI + r"L'últim parèntesi val $-\dfrac{1}{3}$ i es resta: $-\left(-\dfrac{1}{3}\right) = +\dfrac{1}{3}$.")],
    ["L'últim parèntesi dona un nombre negatiu: vigila el doble signe.",
     r"$\dfrac{5}{6}-\dfrac{7}{6} = -\dfrac{1}{3}$, i restar-lo és sumar $\dfrac{1}{3}$."],
    E21)
@@ -281,35 +302,40 @@ E22 = "Fes aquestes operacions."
 FQ("22a", 22, "a", r"$-3 + \dfrac{4}{9}$", "-3 + 4/9", [],
    [("(-3+4)/9", "ENTER_AL_NUMERADOR", ""),
     ("3 - 4/9", "SIGNE_FINAL", ""),
-    ("-3 - 4/9", "SIGNE_SUMA", "")],
+    ("-3 - 4/9", "SIGNE_SUMA",
+     PROPI + r"El $\dfrac{4}{9}$ se suma, no es resta: $-\dfrac{27}{9}+\dfrac{4}{9}$.")],
    [r"Escriu l'enter com una fracció amb el mateix denominador que l'altra: aquí, $9$.",
     r"$-3=-\dfrac{27}{9}$: el signe es manté. Ara suma els numeradors."], E22, final=r"$-3 = -\dfrac{27}{9}$, o sigui $-\dfrac{27}{9} + \dfrac{4}{9}$.")
 
 FQ("22b", 22, "b", r"$8 - \left(-\dfrac{2}{5}\right)$", "8 - (-2/5)", [],
    [("8 - 2/5", "RESTA_NEGATIU", ""),
-    ("(8-2)/5", "ENTER_AL_NUMERADOR", ""),
-    ("-(8 + 2/5)", "SIGNE_FINAL", "")],
+    ("(8+2)/5", "ENTER_AL_NUMERADOR", ""),
+    ("-(8 + 2/5)", "SIGNE_FINAL",
+     PROPI + r"En treure el parèntesi queda $8+\dfrac{2}{5}$: els dos termes són positius, i el resultat també.")],
    [r"Primer el doble signe: restar $-\dfrac{2}{5}$ és sumar $\dfrac{2}{5}$.",
     r"Escriu el $8$ amb denominador $5$ i suma els numeradors."], E22, final=r"Restar $-\dfrac{2}{5}$ és sumar $\dfrac{2}{5}$: $\dfrac{40}{5}+\dfrac{2}{5}$.")
 
 FQ("22c", 22, "c", r"$\dfrac{-3}{7} + (-8)$", "-3/7 + (-8)", [],
    [("-3/7 + 8", "SIGNE_SUMA", ""),
     ("(-3-8)/7", "ENTER_AL_NUMERADOR", ""),
-    ("3/7 + 8", "SIGNE_FINAL", "")],
+    ("3/7 + 8", "SIGNE_FINAL",
+     PROPI + r"Els dos termes són negatius: el resultat també.")],
    [r"Sumar $(-8)$ és el mateix que restar $8$.",
     r"Escriu el $8$ amb denominador $7$ i opera els numeradors, cadascun amb el seu signe."], E22, final=r"$-8 = -\dfrac{56}{7}$.")
 
 FQ("22d", 22, "d", r"$\dfrac{5}{4} - (-7)$", "5/4 - (-7)", [],
    [("5/4 - 7", "RESTA_NEGATIU", ""),
     ("(5+7)/4", "ENTER_AL_NUMERADOR", ""),
-    ("-(5/4 + 7)", "SIGNE_FINAL", "")],
+    ("-(5/4 + 7)", "SIGNE_FINAL",
+     PROPI + r"En treure el parèntesi queda $\dfrac{5}{4}+7$: els dos termes són positius, i el resultat també.")],
    [r"Primer el doble signe: restar $-7$ és sumar $7$.",
     r"Escriu el $7$ amb denominador $4$ i suma els numeradors."], E22, final=r"$7 = \dfrac{28}{4}$.")
 
 FQ("22e", 22, "e", r"$\dfrac{-4}{3} + (-6)$", "-4/3 + (-6)", [],
    [("-4/3 + 6", "SIGNE_SUMA", ""),
     ("(-4-6)/3", "ENTER_AL_NUMERADOR", ""),
-    ("4/3 + 6", "SIGNE_FINAL", "")],
+    ("4/3 + 6", "SIGNE_FINAL",
+     PROPI + r"Els dos termes són negatius: el resultat també.")],
    [r"Sumar $(-6)$ és el mateix que restar $6$.",
     r"Escriu el $6$ amb denominador $3$ i opera els numeradors: tots dos termes són negatius."], E22, final=r"$-6 = -\dfrac{18}{3}$.")
 
@@ -327,7 +353,7 @@ E23 = "Opera."
 FQ("23a", 23, "a", r"$\dfrac{1}{3} - 2 - \left(-\dfrac{4}{9}\right)$",
    "1/3 - 2 - (-4/9)", [],
    [("1/3 - 2 - 4/9", "RESTA_NEGATIU", ""),
-    ("(1-2+4)/9", "ENTER_AL_NUMERADOR", ""),
+    ("(1-2)/3 + 4/9", "ENTER_AL_NUMERADOR", ""),
     ("-(1/3 - 2 - (-4/9))", "SIGNE_FINAL", "")],
    ["Restar una fracció negativa és sumar-la.",
     r"Denominador comú $9$: $\dfrac{3}{9} - \dfrac{18}{9} + \dfrac{4}{9}$."],
@@ -337,7 +363,8 @@ FQ("23b", 23, "b", r"$\dfrac{5}{2} - \left(-2 + \dfrac{3}{5}\right)$",
    "5/2 - (-2 + 3/5)", [(r"-2+\dfrac{3}{5}", "-2+3/5")],
    [("5/2 + 2 + 3/5", "MENYS_PARENTESI", ""),
     ("5/2 - 2 + 3/5", "PARENTESI_NO_DISTRIBUIT", ""),
-    ("-(5/2 - (-2 + 3/5))", "SIGNE_FINAL", "")],
+    ("-(5/2 - (-2 + 3/5))", "SIGNE_FINAL",
+     PROPI + r"El parèntesi val $-\dfrac{7}{5}$, i restar un negatiu és sumar: el resultat és positiu.")],
    ["Resol primer el parèntesi, o distribueix-hi el signe menys.",
     r"$-2+\dfrac{3}{5} = -\dfrac{7}{5}$, i restar-ho és sumar $\dfrac{7}{5}$."],
    E23)
@@ -355,8 +382,9 @@ FQ("23d", 23, "d", r"$-7 + \left(-\dfrac{3}{2} + \dfrac{1}{7}\right)$",
    "-7 + (-3/2 + 1/7)", [(r"-\dfrac{3}{2}+\dfrac{1}{7}", "-3/2+1/7")],
    [("-7 + 3/2 + 1/7", "SIGNE_SUMA", ""),
     ("-7 - 3/2 - 1/7", "SIGNE_SUMA",
-     r"L'últim terme del parèntesi és $+\dfrac{1}{7}$."),
-    ("-(-7 + (-3/2 + 1/7))", "SIGNE_FINAL", "")],
+     PROPI + r"L'últim terme del parèntesi és $+\dfrac{1}{7}$: se suma, no es resta."),
+    ("-(-7 + (-3/2 + 1/7))", "SIGNE_FINAL",
+     PROPI + r"El $-7$ i el parèntesi són negatius: el resultat també.")],
    ["El parèntesi va precedit d'un $+$: els signes de dins no canvien.",
     r"Denominador comú $14$."],
    E23)
@@ -400,7 +428,8 @@ FQ("24e", 24, "e",
    r"$\dfrac{4}{5} \cdot \dfrac{10}{8} + \left(\dfrac{-3}{2}\right)$",
    "4/5*10/8 + (-3/2)", [(r"\dfrac{4}{5}\cdot\dfrac{10}{8}", "4/5*10/8")],
    [("(4*8)/(5*10) + (-3/2)", "PRODUCTE_CREUAT", ""),
-    ("4/5*10/8 + 3/2", "SUMA_EN_LLOC_RESTA", ""),
+    ("4/5*10/8 + 3/2", "SUMA_EN_LLOC_RESTA",
+     PROPI + r"Sumar $-\dfrac{3}{2}$ és restar $\dfrac{3}{2}$."),
     ("-(4/5*10/8 + (-3/2))", "SIGNE_FINAL", "")],
    [r"Primer la multiplicació, després la suma o la resta.",
     r"$\dfrac{4}{5}\cdot\dfrac{10}{8}$: simplifica abans de multiplicar (el $4$ amb el $8$ i el $10$ amb el $5$). Després suma-hi $-\dfrac{3}{2}$."], E24)
@@ -410,7 +439,8 @@ FQ("24f", 24, "f",
    "7/9*(-12/5) + (-3/4)", [(r"\dfrac{7}{9}\cdot\dfrac{-12}{5}", "7/9*(-12/5)")],
    [("7/9*(12/5) + (-3/4)", "SIGNE_PRODUCTE", ""),
     ("(7*5)/(9*(-12)) + (-3/4)", "PRODUCTE_CREUAT", ""),
-    ("7/9*(-12/5) + 3/4", "SUMA_EN_LLOC_RESTA", "")],
+    ("7/9*(-12/5) + 3/4", "SUMA_EN_LLOC_RESTA",
+     PROPI + r"Sumar $-\dfrac{3}{4}$ és restar $\dfrac{3}{4}$.")],
    [r"Primer la multiplicació, després la suma o la resta.",
     r"$\dfrac{7}{9}\cdot\left(-\dfrac{12}{5}\right)$ és negatiu, i pots simplificar el $12$ amb el $9$. Després suma-hi $-\dfrac{3}{4}$ amb denominador comú."], E24)
 
@@ -458,7 +488,8 @@ FQ("25d", 25, "d",
    [(r"\dfrac{-7}{3}\cdot\dfrac{4}{5}", "(-7/3)*4/5"), (r"2\cdot\dfrac{5}{3}", "2*5/3")],
    [("(7/3)*4/5 - 2*5/3", "SIGNE_PRODUCTE", ""),
     ("(-7/3)*4/5 - 10/6", "ENTER_MULTIPLICA_DENOMINADOR", ""),
-    ("-((-7/3)*4/5 - 2*5/3)", "SIGNE_FINAL", "")],
+    ("-((-7/3)*4/5 - 2*5/3)", "SIGNE_FINAL",
+     PROPI + r"El primer producte és negatiu, i el segon es resta: el resultat és negatiu.")],
    [r"Primer les dues multiplicacions, després la resta.",
     r"$2\cdot\dfrac{5}{3}$: l'enter multiplica només el numerador. Els dos productes tenen denominadors $15$ i $3$: el comú és $15$."], E25)
 

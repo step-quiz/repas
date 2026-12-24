@@ -200,11 +200,16 @@ def item_periodic(qid, ap, ent, ante, per, ex=28, ex_text=None, nota="",
            if ante else F(tot - cap, 10 ** len(per)),
            "NOUS_I_ZEROS" if ante else "TRACTAT_COM_EXACTE", ""),
         DT(F(tot, 10 ** (len(ante) + len(per))), "TRACTAT_COM_EXACTE", ""),
-        DT(F(tot - cap, int("9" * (len(per) + 1) + "0" * len(ante))), "NOUS_I_ZEROS",
-           "Has posat un nou de més."),
+        D(F(tot - cap, int("9" * (len(per) + 1) + "0" * len(ante))), "NOUS_I_ZEROS",
+          "Has posat un nou de més. Al denominador van tants NOUS com xifres té el "
+          "període, i tants ZEROS com xifres té l'anteperíode."),
         DT(F(int(ante + per) - int(ante or 0), den), "PART_ENTERA_OBLIDADA", ""),
-        DT(F(tot - cap, den * 10), "POTENCIA_10",
-           "Hi ha un zero de més al denominador."),
+        # La regla de POTENCIA_10 és la dels decimals exactes: aquí no serveix.
+        D(F(tot - cap, den * 10), "POTENCIA_10",
+          "Hi ha un zero de més al denominador: van tants zeros com xifres té "
+          "l'anteperíode." if ante else
+          "Hi ha un zero de més al denominador: no hi ha cap xifra entre la "
+          "coma i el període."),
         DT(F(den, tot - cap), "INVERTIDA",
            "Has posat el denominador a dalt i el numerador a baix."),
     ]
@@ -265,12 +270,16 @@ def item_tipus(qid, ap, mostra, tipus, ent, ante, per, exacte=False, nota=""):
         nd = len(ante)
         tot = int(str(ent) + ante)
         correcta = r"%s; $%s$" % (tipus, tex(c))
+        # Un enter no té res per restar: qui hi posa nous fa 15/9 o 15/90.
+        fb = TAX["TRACTAT_COM_PERIODIC"] if nd else (
+            "$%d$ no té cap xifra decimal que es repeteixi: no és periòdic, i "
+            "al denominador no hi van nous." % tot)
         ds = [
-            D(r"Periòdic pur; $%s$" % tex(F(tot - int(ent), int("9" * nd or "1"))),
-              "TRACTAT_COM_PERIODIC", TAX["TRACTAT_COM_PERIODIC"]),
-            D(r"Periòdic mixt; $%s$" % tex(F(tot - int(str(ent) + ante[:-1] or ent),
-                                             int("9" + "0" * (nd - 1)) if nd else 9)),
-              "TRACTAT_COM_PERIODIC", TAX["TRACTAT_COM_PERIODIC"]),
+            D(r"Periòdic pur; $%s$" % tex(F(tot - int(ent), int("9" * nd)) if nd else F(tot, 9)),
+              "TRACTAT_COM_PERIODIC", fb),
+            D(r"Periòdic mixt; $%s$" % tex(F(tot - int(str(ent) + ante[:-1]),
+                                             int("9" + "0" * (nd - 1))) if nd else F(tot, 90)),
+              "TRACTAT_COM_PERIODIC", fb),
             D(r"%s; $%s$" % (tipus, tex(F(tot, 10 ** (nd + 1)))), "POTENCIA_10",
               TAX["POTENCIA_10"]),
         ]

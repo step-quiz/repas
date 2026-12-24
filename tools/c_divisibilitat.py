@@ -111,8 +111,11 @@ def item_mcm(qid, ex, ap, ns, ex_text, enunciat, pistes=None):
           "Això és el m.c.d., el divisor comú més gran. El m.c.m. és un múltiple: "
           "ha de ser més gran o igual que tots els nombres."),
         D(prod, "PRODUCTE",
+          # «Coincideix si el m.c.d. és 1» només és cert amb dos nombres.
           "Multiplicar-los sempre dona un múltiple comú, però no el més petit "
-          "(només coincideix si el m.c.d. és $1$)."),
+          "(només coincideix si el m.c.d. és $1$)." if len(ns) == 2 else
+          "Has multiplicat els tres nombres. Això dona un múltiple comú, però "
+          "no el més petit."),
         D(max(abs(n) for n in ns), "EL_MES_GRAN",
           "El més gran només és el m.c.m. si és múltiple de tots els altres."),
         D(sum(abs(n) for n in ns), "SUMA",
@@ -246,8 +249,7 @@ Q("11", 11, "", B, tipus="B",
    D(r"$18$ i $36$", "MCD_INCORRECTE",
      r"El m.c.m. sí que és $36$, però el m.c.d. és $18$, no $6$."),
    D(r"$6$ i $30$", "CAP_DELS_DOS",
-     r"El m.c.d. és $6$, però el m.c.m. és $30$: el $30$ no és múltiple de… "
-     r"revisa que el m.c.m. ha de contenir $2^{2}\cdot 3^{2}$.")],
+     "El m.c.d. sí que és $6$, però el m.c.m. és $30$, no $36$.")],
   pistes=[r"Es compleix sempre que $\operatorname{m.c.d.}\cdot\operatorname{m.c.m.} = a\cdot b$.",
    r"Aquí $6\cdot 36 = 216$, o sigui que el producte dels dos nombres ha de ser $216$."],
   resolucio=[r"$\operatorname{m.c.d.}(a,b)\cdot \operatorname{m.c.m.}(a,b) = a\cdot b = 6\cdot 36 = 216$",

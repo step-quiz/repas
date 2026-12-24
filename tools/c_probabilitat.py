@@ -737,17 +737,12 @@ Q("244", 244, "", B2, tipus="A",
      "resultats possibles, el total es multiplica $10$ vegades "
      "seguides ($2^{10}$), no es multiplica només un cop pel nombre "
      "de tirades."),
-   D("$2\\cdot10=20$ resultats possibles", "PRINCIPI_MULTIPLICATIU_MAL_APLICAT",
-     "Cada tirada dobla el nombre de resultats possibles respecte a "
-     "l'anterior: amb $10$ tirades independents, cal multiplicar "
-     "$2$ per si mateix $10$ vegades, $2^{10}$, no fer un simple "
-     "producte $2\\cdot10$."),
-   D("$100$ resultats possibles, per coincidència amb el nombre de "
-     "vegades que apareix a altres exercicis del full",
-     "PRINCIPI_MULTIPLICATIU_MAL_APLICAT",
-     "El nombre de resultats depèn del nombre de tirades i "
-     "d'opcions per tirada d'AQUEST experiment concret ($2^{10}$), "
-     "no de xifres que apareguin en altres exercicis diferents.")],
+   D("$10^2=100$ resultats possibles", "PRINCIPI_MULTIPLICATIU_MAL_APLICAT",
+     "Has posat el nombre de tirades a la base. Són $10$ tirades amb $2$ "
+     "resultats cada una: el $2$ es multiplica $10$ vegades."),
+   D("$2$ resultats possibles", "PRINCIPI_MULTIPLICATIU_MAL_APLICAT",
+     "Has comptat els resultats d'una sola tirada. Cada tirada més dobla el "
+     "nombre de resultats.")],
   pistes=["Cada tirada té $2$ resultats (cara o creu). Amb $10$ tirades "
    "independents, el nombre de resultats es multiplica $10$ "
    "vegades.",
