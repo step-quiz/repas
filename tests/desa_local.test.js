@@ -2,8 +2,10 @@
 
    Els Chromebook "congelats" esborren cada nit les dades locals. Aquestes
    proves fixen el que l'alumne en pot esperar: el fitxer que baixa és un codi
-   que es pot tornar a carregar; carregar mai no trepitja res; copiar posa la
-   icona en verd amb «Codi copiat»; i tancar sense haver desat avisa.
+   que es pot tornar a carregar; carregar mai no trepitja res, i si aquí hi ha
+   feina que el fitxer no porta, pregunta de qui és (en un ordinador compartit
+   s'ajuntava la de dos alumnes sense dir-ho); copiar posa la icona en verd amb
+   «Codi copiat»; i tancar sense haver desat avisa.
 
    Es carrega l'index.html de debò (el marcatge dels tres botons inclòs).
 
@@ -146,6 +148,69 @@ const sortida = (w) => { const e = new w.Event("beforeunload", { cancelable: tru
       assert.ok(m[0] === true);
     });
     prova("el fitxer acaba en salt de línia i es carrega igual", () => assert.ok(/\n$/.test(text) && r.ok));
+  }
+
+  seccio("Carregar un fitxer en un ordinador on ja hi ha feina feta");
+  {
+    const fets = (w, n) => Object.values(w.RE.llegeix(n).items).filter(i => i.estat && i.estat !== "vist").length;
+    const { w: wB } = await obreLloc();
+    fes(wB, 3);                                                   // la feina de B: 3 exercicis del full 4
+    const codiB = wB.RE_CODI_UI.codiActual() + "\n";
+    /* Tria el fitxer com ho fa l'alumne i espera que s'hagi llegit. jsdom no sap recarregar la pàgina: la
+       recàrrega del final hi queda en un avís de la seva consola. */
+    const tria = async (w, d, text) => {
+      const f = d.getElementById("desa-fitxer");
+      Object.defineProperty(f, "files", { value: [new w.File([text], "repas.txt", { type: "text/plain" })], configurable: true });
+      f.onchange();
+      await espera(60);
+    };
+    const senseSoroll = async fn => { const e = console.error; console.error = () => {}; try { await fn(); } finally { console.error = e; } };
+
+    const { w, d } = await obreLloc();
+    fes(w, 7, 5);                                                 // aquí hi ha la feina d'A, que B no porta
+    await tria(w, d, codiB);
+    prova("pregunta de qui és, amb dues respostes", () => {
+      const t = d.getElementById("desa-msg").textContent;
+      assert.ok(/En aquest ordinador ja hi ha feina feta\. És teva\?/.test(t), t);
+      assert.strictEqual(d.getElementById("desa-ajunta").textContent, "Sí, ajunta-ho tot");
+      assert.strictEqual(d.getElementById("desa-substitueix").textContent, "No, esborra-la i posa-hi la meva");
+      assert.strictEqual(d.activeElement.id, "desa-ajunta");
+    });
+    prova("i mentre no respon, no toca res", () => assert.deepStrictEqual([fets(w, 5), fets(w, 4)], [7, 0]));
+    await senseSoroll(async () => { d.getElementById("desa-substitueix").click(); });
+    prova("«No…»: buida els 12 fulls i hi posa la del fitxer", () => assert.deepStrictEqual([fets(w, 5), fets(w, 4)], [0, 3]));
+    prova("el codi nou només porta la feina de B, i compta un esborrat", () => {
+      const x = w.RE_CODI.llegeix(w.RE_CODI_UI.codiActual());
+      const amb = x.fulls.filter(f => f.items.some(i => i.estat)).map(f => f.n);
+      assert.strictEqual(JSON.stringify(amb), "[4]");
+      assert.strictEqual(w.RE.meta().esb, 1);
+    });
+
+    const { w: w2, d: d2 } = await obreLloc();
+    fes(w2, 7, 5);
+    await tria(w2, d2, codiB);
+    await senseSoroll(async () => { d2.getElementById("desa-ajunta").click(); });
+    prova("«Sí…»: s'hi ajunta, i no diu que ja és desat (el fitxer no ho porta tot)", () => {
+      assert.deepStrictEqual([fets(w2, 5), fets(w2, 4)], [7, 3]);
+      assert.strictEqual(w2.RE_DESA.senseDesar(), true);
+    });
+
+    const { w: w3, d: d3 } = await obreLloc();
+    fes(w3, 2);                                                   // 2 dels 3 que porta el fitxer
+    await senseSoroll(() => tria(w3, d3, codiB));
+    prova("si el fitxer ja ho porta tot, no pregunta res", () => {
+      assert.strictEqual(d3.getElementById("desa-ajunta"), null);
+      assert.strictEqual(fets(w3, 4), 3);
+      assert.strictEqual(w3.RE_DESA.senseDesar(), false);
+    });
+    const { w: w4, d: d4 } = await obreLloc();
+    fes(w4, 7, 5);
+    await tria(w4, d4, "això no és un codi");
+    prova("un fitxer que no és un codi: l'error, i cap pregunta", () => {
+      assert.strictEqual(d4.getElementById("desa-ajunta"), null);
+      assert.ok(d4.getElementById("desa-msg").classList.contains("mal"));
+      assert.strictEqual(fets(w4, 5), 7);
+    });
   }
 
   seccio("Copia: la icona es posa verda i diu «Codi copiat»");

@@ -24,7 +24,10 @@
        també, si n'hi ha: `pistes` (quantes ha obert), `opcions` (ha demanat
        «Mostra'm les opcions») i `resolucio` (ha obert la resolució durant
        aquesta obertura; es desa a l'obertura, no al registre).
-   Després, l'obertura s'esborra.
+   Quan la Maryam respon que ja té el resultat, l'obertura s'esborra. Si s'hi torna per l'adreça, ningú no pot dir si
+   ha arribat (la xarxa pot fallar just llavors): l'obertura només queda marcada (`ob.tornada`), el botó ja no surt, i
+   si la Maryam torna a obrir l'activitat amb el mateix testimoni, o l'alumne prem «Enrere», continua amb tot el que
+   s'hi havia fet (24/12/2026).
 
    El rellotge (temps visible i pauses de 60 s o més sense tocar res, com a
    molt 1.000) és la mateixa regla que guia/js/io/rellotge.js: ho comprova
@@ -232,6 +235,10 @@ window.RE_GUIA = (function () {
   function esborra() {
     try { localStorage.removeItem(CLAU); } catch (e) { /* no fem res */ }
   }
+  /* Si la pàgina s'ha obert amb «Enrere» (o «Endavant») del navegador */
+  function ambEnrere() {
+    try { return performance.getEntriesByType("navigation")[0].type === "back_forward"; } catch (e) { return false; }
+  }
 
   var ara = Date.now();
   var nova = obertura(location.search);
@@ -245,13 +252,14 @@ window.RE_GUIA = (function () {
     ob.renovada = ara;
     desa(ob);
   }
+  if (ob && ob.tornada && (nova || ambEnrere())) { delete ob.tornada; desa(ob); }
   var quan = ob ? ob.renovada || ob.t0 : 0;
   if (!ob || !testimoniValid(ob.tk) || ara - quan > MAX_HORES * 3600 * 1000) {
     if (ob && !(ara - quan < MAX_DIES * 24 * 3600 * 1000)) esborra();
     return pur;
   }
   var fullAqui = new URLSearchParams(location.search).get("full") || "1";
-  if (+fullAqui !== +ob.full) return pur;      // un altre full: aquí no hi ha botó
+  if (+fullAqui !== +ob.full || ob.tornada) return pur;      // un altre full, o ja s'ha tornat: aquí no hi ha botó
 
   /* Els exercicis que la Maryam ha triat d'aquest full (&ids=), amb el bloc: { bloc, ids } o null */
   pur.tria = function () {
@@ -316,7 +324,7 @@ window.RE_GUIA = (function () {
 
   function apunta() {
     var actual = llegeix();
-    if (!actual || actual.tk !== ob.tk) return false;     // ja s'ha tornat, o una altra obertura
+    if (!actual || actual.tk !== ob.tk || actual.tornada) return false;     // ja s'ha tornat, o una altra obertura
     ob = actual;
     if (!ob.ids) ob.ids = idsDelBloc();
     ob.pag = ob.pag || {};
@@ -350,13 +358,19 @@ window.RE_GUIA = (function () {
   /* «Torna a la Maryam». Si la pestanya de la Maryam que ha obert aquesta encara hi és (window.opener), li envia
      el resultat per missatge; quan ella respon que l'ha rebut, aquesta pestanya es tanca (o, si el navegador no ho
      deixa perquè s'hi ha navegat, diu que ja es pot tancar). Sense resposta en 1,5 s, o sense la Maryam, torna per
-     l'adreça #r1 com abans: el pla B. L'obertura s'esborra en tots dos casos. */
+     l'adreça #r1 com abans: el pla B, que només marca l'obertura (a dalt, «ob.tornada»). */
+  function perAdreca(adreca) {
+    ob.tornada = Date.now();
+    desa(ob);
+    location.href = adreca;
+  }
+
   function torna() {
     if (!apunta()) { if (boto) boto.remove(); return; }
     var dades = dadesRetorn(ob, items(), Date.now());
     var adreca = adrecaRetorn(dades);
     var op = window.opener;
-    if (!op || op.closed) { esborra(); location.href = adreca; return; }
+    if (!op || op.closed) { perAdreca(adreca); return; }
     boto.disabled = true;
     var fet = false;
     function escolta(e) {
@@ -375,15 +389,27 @@ window.RE_GUIA = (function () {
     try {
       op.postMessage({ tipus: "guia-retorn", r1: textRetorn(dades) }, ORIGEN_GUIA);
     } catch (e) {
-      esborra(); location.href = adreca; return;
+      window.removeEventListener("message", escolta);
+      perAdreca(adreca); return;
     }
     setTimeout(function () {
       if (fet) return;
       window.removeEventListener("message", escolta);
-      esborra();
-      location.href = adreca;
+      perAdreca(adreca);
     }, ESPERA_ACK);
   }
+
+  /* «Enrere» sense que el navegador torni a carregar la pàgina: el botó torna a servir. */
+  window.addEventListener("pageshow", function (e) {
+    var actual = e.persisted && llegeix();
+    if (!actual || actual.tk !== ob.tk || !actual.tornada || !boto) return;
+    delete actual.tornada;
+    ob = actual;
+    desa(ob);
+    if (!boto.isConnected) document.body.appendChild(boto);
+    boto.disabled = false;
+    pinta();
+  });
 
   ["pointerdown", "keydown", "touchstart", "wheel"].forEach(function (ev) {
     document.addEventListener(ev, function () {

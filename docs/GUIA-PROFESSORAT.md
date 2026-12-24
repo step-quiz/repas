@@ -28,7 +28,7 @@ avall.
 
 ## El cicle, en cinc passos
 
-1. **L'alumne practica** a repàs-ESO. El progrés es desa al seu navegador.
+1. **L'alumne practica** al Repàs de Matemàtiques. El progrés es desa al seu navegador.
 2. **L'alumne prem el botó «Codi»** (a dalt a la dreta, a qualsevol pàgina on
    treballi), copia la cadena que li surt i l'enganxa al formulari.
 3. **Tu reps la resposta** al full de càlcul del formulari.
@@ -286,6 +286,13 @@ Demana-li de nou a l'alumne; no cal cap altra investigació.
 progrés (li demana confirmació, perquè no es pot desfer) i el codi torna a
 zero. És el que els demanes l'endemà de cada examen. El que ja t'havia enviat
 no es perd, perquè és als codis anteriors; el que no hagués enviat encara, sí.
+La confirmació ho diu amb totes les lletres: «Vols esborrar tota la feina feta en
+aquest ordinador, la dels 12 fulls? No es pot desfer.»
+
+**«En aquest ordinador ja hi ha feina feta. És teva?»** Surt en carregar un
+fitxer amb el codi si aquí hi ha exercicis que el fitxer no porta: en un ordinador
+compartit poden ser d'un altre alumne. Si no són seus, ha de triar «No, esborra-la
+i posa-hi la meva»; si no, el seu codi portaria també la feina de l'altre.
 
 **«Ha esborrat el progrés 2 vegades… se n'espera una».** (Full de respostes)
 El codi porta un comptador de reinicis, que puja cada vegada que s'esborra tot

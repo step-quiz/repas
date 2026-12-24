@@ -478,6 +478,24 @@ seccio("practica.html — el grup d'opcions segueix accessible amb teclat despr�
     assert.equal(mentida.length, 0,
       "una opció desactivada encara es declara seleccionada mentre «Comprova» està bloquejat");
   });
+  prova("després de comprovar amb el teclat, el focus és en una opció viva", () => {
+    /* Era a «Comprova», que es desactiva: es perdia, i la fletxa següent canviava d'exercici. */
+    assert.ok(opcions.indexOf(d.activeElement) >= 0 && !d.activeElement.disabled);
+  });
+  prova("les fletxes salten l'opció desactivada, endavant i enrere", () => {
+    /* S'hi encallaven: un botó desactivat no pot rebre el focus. */
+    const vives = opcions.filter(c => !c.disabled);
+    ["ArrowDown", "ArrowUp"].forEach(tecla => {
+      const vistes = new Set();
+      for (let i = 0; i < 6; i++) {
+        d.activeElement.dispatchEvent(new w.KeyboardEvent("keydown", { key: tecla, bubbles: true, cancelable: true }));
+        assert.ok(vives.indexOf(d.activeElement) >= 0, tecla + ": el focus ha sortit de les opcions vives");
+        vistes.add(d.activeElement);
+      }
+      assert.equal(vistes.size, 3, tecla);
+      assert.equal(opcions.filter(c => c.tabIndex === 0).length, 1);
+    });
+  });
   tanca();
 }
 // ─────────────────────────────────────────────────────────────────────────

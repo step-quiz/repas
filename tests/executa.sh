@@ -77,6 +77,10 @@ node tests/preguntes.test.js || fallades=1
 node tests/guia_navegador.test.js || fallades=1
 
 echo
+echo "── Totes les pàgines: nom, icona, 404 i pantalles estretes ───"
+node tests/pagines.test.js || fallades=1
+
+echo
 echo "── JavaScript: mini-examen de 3 setmanes ─────────────────────"
 # El repartiment per trams i el sorteig són funcions pures i corren sempre.
 for t in tests/mini_examen.test.js tests/mini_examen_historial.test.js; do

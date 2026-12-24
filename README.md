@@ -1,4 +1,4 @@
-# Repàs d'ESO
+# Repàs de Matemàtiques
 
 Lloc estàtic d'autoavaluació de matemàtiques per a alumnes que comencen 1r de
 batxillerat. HTML, CSS i JavaScript vainilla: no hi ha build, ni servidor, ni
@@ -31,9 +31,9 @@ personalitzat d'exercicis.
 **Recorregut normal**, tres nivells:
 
 1. **`index.html`** — tria un full. Una targeta per full amb el seu progrés.
-2. **`full.html?full=N`** — la pàgina d'un full: botó "Continua on ho vas
-   deixar" a dalt, els errors que es repeteixen, les targetes de bloc, i el
-   mapa complet de caselles plegat dins d'un `<details>`. Amb `?bloc=<id>`
+2. **`full.html?full=N`** — la pàgina d'un full: a dalt, el botó «Continua on
+   ho vas deixar» («Comença el full», si encara no se n'ha obert cap
+   exercici), les targetes de bloc, i el mapa complet de caselles plegat dins d'un `<details>`. Amb `?bloc=<id>`
    aquell bloc surt destacat.
 3. **`practica.html?full=N&q=<id>`** — el cicle d'un exercici: enunciat →
    pistes → opcions → veredicte amb diagnòstic de l'error triat → resolució
@@ -45,7 +45,8 @@ personalitzat d'exercicis.
    pantalla, en ordre de currículum. A cada una l'alumne diu si la sap fer,
    si la té oblidada, si no la va entendre o si no l'havia vist mai, i tot
    seguit la contesta. L'única resposta que se salta la pregunta és "no ho he
-   fet mai", perquè allà no hi ha res a mesurar.
+   fet mai", perquè allà no hi ha res a mesurar. Cada resposta es desa: si la
+   pàgina es recarrega, continua on era (durant 12 hores).
 2. **`resultat.html`** — en quina situació està cada destresa, què donava
    per sabut i no ho estava, i l'entrada a l'itinerari.
 3. **`itinerari.html`** — un recorregut d'uns 24 exercicis dels blocs més
@@ -153,6 +154,11 @@ A l'arrel només hi ha el lloc que es publica i el que cal per treballar-hi.
                           de repas no canvien); una obertura caducada que la Maryam torna a
                           obrir continua amb el que ja s'hi havia fet; els botons del codi de
                           repas i l'avís en tancar no hi són (classe amb-maryam).
+                          Des del 24/12/2026 (revisió a cegues, U4): tornar per l'adreça no
+                          esborra l'obertura, la marca (ob.tornada): si la xarxa falla just
+                          llavors, amb «Enrere» o quan la Maryam torna a obrir l'activitat hi
+                          ha tot el que s'havia fet. Només s'esborra quan la Maryam respon que
+                          ja té el resultat.
                           Proves: tests/guia.test.js i tests/guia_navegador.test.js.
     js/preguntes.js       preguntes.html?f=N&ids=…&n=K&guia=<testimoni> (desembre de 2026,
                           revisió «Encaix de repas» del David): K de les preguntes de la
@@ -162,6 +168,8 @@ A l'arrel només hi ha el lloc que es publica i el que cal per treballar-hi.
                           diagnòstic de l'opció; al final «Torna a la Maryam» (#r1.repas, act
                           «preguntes», cada pregunta amb el seu id i l'etiqueta de l'error).
                           No toca el registre ni el progrés de repas. Sense &guia=, no fa res.
+                          Les respostes es desen amb el testimoni (repas-eso:preguntes): en
+                          recarregar, o si la tornada no ha arribat, continua on era.
                           Proves: tests/preguntes.test.js.
     js/codi-taules.js     GENERAT — taules del codi (ordre d'ítems i etiquetes)
     css/estil.css         tot l'estil del lloc
@@ -325,10 +333,14 @@ s'encalla la classe i si el codi és autèntic.
     `practica.html`, etc., en versió compacta a la barra de dalt (`js/desa-local.js`
     els munta si la pàgina no els porta escrits).
   - **Carrega el codi** (carpeta oberta): tria un fitxer i en posa la feina al
-    navegador. És **sempre el mode «afegeix»** (només omple els exercicis que
-    aquí no tenen estat; mai no n'esborra ni en trepitja cap), per això no
-    demana confirmació ni avisa de res. La portada es recarrega i diu quants
-    exercicis s'han recuperat.
+    navegador, en mode «afegeix» (només omple els exercicis que aquí no tenen
+    estat; no n'esborra ni en trepitja cap). La portada es recarrega i diu
+    quants exercicis s'han recuperat. Si aquí hi ha feina que el fitxer no
+    porta, abans pregunta **«En aquest ordinador ja hi ha feina feta. És
+    teva?»** (24/12/2026): en un ordinador compartit s'ajuntava la de dos
+    alumnes sense dir-ho, i el codi nou la portava com si fos tota del segon.
+    «Sí, ajunta-ho tot» fa el de sempre; «No, esborra-la i posa-hi la meva»
+    buida els 12 fulls (compta com un esborrat) i hi posa la del fitxer.
   - **Copia el codi** (portapapers): copia el codi; la icona es posa verda i
     diu **«Codi copiat»** uns segons.
   - **Avís en tancar.** Si hi ha feina que no s'ha desat, baixat o copiat des
@@ -346,7 +358,8 @@ s'encalla la classe i si el codi és autèntic.
   del codi porta un desplegable *«Canvies d'ordinador? Recupera la teva feina»*
   on l'alumne enganxa un codi seu anterior. Dues accions separades a propòsit:
   **afegir només el que falti** (segura, no toca res del que ja hi ha) o
-  **substituir-ho tot** (amb confirmació). Un codi amb el control trencat es
+  **substituir-ho tot** (amb confirmació; buida els 12 fulls, també els que el
+  codi no porta, i compta com un sol esborrat). Un codi amb el control trencat es
   rebutja: no es recupera un estat que no es pot donar per bo.
   Els exercicis que el codi porta com a *oberts sense respondre* (`vist`) no
   són feina feta: no compten al botó **Codi** ni a l'analitzador. Es
@@ -544,10 +557,9 @@ per les dues bandes. Vegeu `tests/LLEGEIX-ME.md`.
   compleixin, no que les matemàtiques i la redacció siguin bones.
 - **Mira el catàleg d'errors** del peu del `revisio/REVISIO-fullN.html`. Una etiqueta
   amb molts usos escampats per blocs molt diferents sol voler dir que s'ha
-  fet servir de calaix de sastre. El panell «els errors que repeteixes» ja no
-  hi cau — si una etiqueta viu en més d'un bloc del full, mostra el diagnòstic
-  de l'exercici real en comptes del text genèric del catàleg — però l'etiqueta
-  segueix sent mentida per a l'anàlisi agregada del professorat, i val la pena
+  fet servir de calaix de sastre. L'alumne no la veu (el panell «els errors que
+  repeteixes» es va treure de la pàgina del full), però és mentida per a
+  l'anàlisi agregada del professorat i per a la Maryam, i val la pena
   partir-la. Ara mateix 47 etiquetes s'usen en 4 blocs o més i concentren el
   51 % dels usos; les pitjors són `TERME_OBLIDAT_OPERACIO` (parla de polinomis
   i etiqueta oblits de cares d'un prisma), `FACTOR_OBLIDAT` (parla d'exponents

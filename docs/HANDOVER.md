@@ -102,13 +102,13 @@ malentès. Les etiquetes es descriuen en `SCREAMING_SNAKE_CASE` i anomenen el
 la mateixa etiqueta es reutilitza a molts ítems i s'hi agrega per bloc.
 
 El text de `TAX` no és documentació morta: `build.py` l'emet a `data/fullN.js`
-(clau `errors`, només les etiquetes que el full fa servir) i `hub.js` l'usa
-per pintar el panell «els errors que repeteixes». Per això ha de ser
+(clau `errors`, només les etiquetes que el full fa servir). Ha de ser
 **genèric i sense números concrets** —descriu el malentès, no un exercici—
 mentre que el text del `D()` sí que ha de parlar dels números de l'ítem.
-Si una etiqueta no és al catàleg, el panell cau al diagnòstic del primer ítem
-del full que la faci servir; per a etiquetes d'un sol ús tant se val, però per
-a les que es repeteixen dona un text que no resumeix res.
+Avui l'alumne no el veu: el panell «els errors que repeteixes» es va treure de
+`full.html` a posta, i `hub.js` (`pintaErrors`) en guarda la lògica per si
+torna. L'**etiqueta** sí que treballa: el codi porta les tres més repetides
+(les llegeix l'analitzador) i cada resposta que torna a la Maryam porta la seva.
 
 Cada `Q()` passa per `_valida()`, que imposa aquestes regles sense excepció:
 exactament 3 distractors; 4 opcions diferents entre si un cop tret l'espai en
@@ -440,7 +440,7 @@ cada full escrits a mà.
 `hub.js` pinta la pàgina d'un full a partir de `window.FULL`. Amb `?bloc=<id>`
 destaca aquell bloc i hi fa scroll. «Continua on ho vas deixar» va a
 l'exercici a mitges més recent d'aquell full i, si no n'hi ha, al primer
-pendent.
+pendent; si encara no se n'ha obert cap, el botó diu «Comença el full».
 
 `practica.js` porta el cicle de quatre passos. Amb `?origen=itinerari` canvia
 **tota** la navegació de sortida —Següent, Anterior i l'enllaç de tornada— cap
@@ -550,6 +550,10 @@ Tampoc diu si la resposta era bona. El test no és un examen, i saber-ho
 pregunta a pregunta només hi afegiria pressió al moment en què l'alumne
 encara s'hi està posant; tot ve junt a `resultat.html`.
 
+Cada resposta es desa en donar-la (`RE_DIAG.desaMig`): si la pàgina es
+recarrega, el test continua per la pregunta on era. Al cap de 12 hores, o si
+les proves del test han canviat, es comença de nou.
+
 La targeta ensenya una cosa cada vegada. En marcar l'estat, el panell
 d'autoavaluació (`#autoavaluacio`) s'amaga sencer i deixa lloc a les quatre
 opcions de la resposta: amb tots dos alhora la targeta no cabia en pantalla i
@@ -638,7 +642,12 @@ l'alumne espera del botó.
 |---|---|---|
 | `repas-eso:full<N>` | `RE` (`nucli.js`) | `{v, items: {id: {estat, ...}}}`, una per full. Per ítem, a més de l'estat: `tact` (s actius), `tvis` (última visita), `opc` (opcions mostrades), `tri` (opció triada i no comprovada, índex original; l'esborra `RE.intent`), `sseg` (sortit amb «Següent» sense respondre), `amd`/`amt` (tret de «a mitges»), `imp` (recuperat d'un codi, amb resultat), `rec` (`vist` recuperat d'un codi: el que avisa la portada; «Ja ho sé, treu l'avís» l'esborra) |
 | `repas-eso:diagnostic` | `RE_DIAG` | `{ts, versio: 2, respostes: [{prova, estat, encert}]}` — `encert` és `null` si no es va comprovar |
+| `repas-eso:diagnostic-a-mitges` | `RE_DIAG` | `{ts, versio: 2, respostes}`: el test començat i no acabat (12 hores). L'esborra `diagnostic.js` en acabar |
 | `repas-eso:itinerari` | `RE_ITI` | `{ts, ruta: [{full, bloc, blocTitol, tema, id}]}` — sense estat |
+| `repas-eso:meta` | `RE` (`nucli.js`) | minuts, repeticions, importacions, esborrats i l'empremta de l'últim codi importat (viatgen al codi) |
+| `repas-eso:desat` | `RE_DESA` (`desa-local.js`) | la signatura de la feina l'últim cop que es va desar |
+| `repas-eso:guia` | `RE_GUIA` (`guia.js`) | l'obertura de la Maryam; `tornada`: ja s'ha tornat per l'adreça i el botó no surt, si la Maryam no la torna a obrir |
+| `repas-eso:preguntes` | `preguntes.js` | `{tk, t0, vis, pauses, fets}`: les respostes donades a `preguntes.html` amb aquell testimoni |
 
 Refer el test esborra les dues claus del tutor, mai el progrés dels fulls. Es
 pot fer des de la portada i des de la pàgina de resultats, i **totes dues han
@@ -686,7 +695,7 @@ puguin treballar-hi alhora sense trepitjar-se:
 
 La protecció que importa és la del catàleg: dos autors que defineixen la
 mateixa etiqueta volent dir coses diferents es fusionarien **sense soroll**, i
-el panell «els errors que repeteixes» passaria a dir una cosa que no toca. Amb
+l'analitzador en sumaria els errors com si fossin el mateix. Amb
 l'avortament, això és un build trencat amb un missatge que diu on són les dues.
 
 Les llistes centrals segueixen funcionant: el que ja hi era no s'ha mogut, i

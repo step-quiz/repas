@@ -246,7 +246,7 @@
     ? RE_MITGES.detall({ quan: reg.tvis || reg.ts, it: reg }) : "";
   var textQuan = quanHiVa ? "<br><span class=\"apagat\">L'última vegada: " + quanHiVa + ".</span>" : "";
   if (repas) {
-    avisEstat("Aquest exercici ja el vas <strong>" + (RE.ETIQ[reg.estat] || "fer") +
+    avisEstat("Aquest exercici ja el vas fer: <strong>" + (RE.ETIQ[reg.estat] || "fet") +
       "</strong>. Tornar-hi va molt bé, però el registre ja no canvia: "
       + "el que queda anotat és com et va anar la primera vegada.");
   } else if (intents || pistes) {
@@ -334,13 +334,14 @@
   /* Fletxes amunt/avall i esquerra/dreta mouen el focus (i la tria de
      tabindex) dins del grup, sense activar la selecció — el patró habitual
      de radiogroup és moure't lliurement i deixar que Space/Enter (natius a
-     <button>) confirmin. S'atura la propagació perquè aquestes mateixes
-     fletxes no arribin també al listener de navegació d'exercici de més
-     avall: dins del grup, primer són seves. */
+     <button>) confirmin. L'opció que ja s'ha fallat està desactivada i no pot
+     rebre el focus: les fletxes la salten. S'atura la propagació perquè
+     aquestes mateixes fletxes no arribin també al listener de navegació
+     d'exercici de més avall: dins del grup, primer són seves. */
   caixa.addEventListener("keydown", function (e) {
     if (tancat) return;
-    var n = caixa.children.length;
-    var actual = Array.prototype.indexOf.call(caixa.children, document.activeElement);
+    var vives = Array.prototype.filter.call(caixa.children, function (c) { return !c.disabled; });
+    var n = vives.length, actual = vives.indexOf(document.activeElement);
     if (actual < 0) return;
     var seguent = -1;
     if (e.key === "ArrowDown" || e.key === "ArrowRight") seguent = (actual + 1) % n;
@@ -350,8 +351,8 @@
     else return;
     e.preventDefault();
     e.stopPropagation();
-    caixa.children[actual].tabIndex = -1;
-    var el = caixa.children[seguent];
+    vives[actual].tabIndex = -1;
+    var el = vives[seguent];
     el.tabIndex = 0;
     el.focus();
   });
@@ -375,7 +376,7 @@
   }
 
   /* ---- comprovació ---- */
-  $("#comprova").onclick = function () {
+  $("#comprova").onclick = function (e) {
     if (triada < 0 || tancat) return;
     intentsPagina++;
     var orig = ordre[triada], encert = orig === k.ok;
@@ -422,6 +423,12 @@
         triada = -1;
         marca(-1);          /* torna el focus tabulable a una opció encara viva */
         $("#comprova").disabled = true;
+        /* Amb el teclat (un clic amb detail 0), el focus era a «Comprova», que ara es desactiva: es perdria, i la
+           fletxa següent canviaria d'exercici en lloc de triar l'altra opció. */
+        if (e && e.detail === 0) {
+          var viva = Array.prototype.filter.call(caixa.children, function (c) { return c.tabIndex === 0; })[0];
+          if (viva) viva.focus({ preventScroll: true });
+        }
       } else {
         /* L'estat "fallat" ja el va desar RE.intent() al PRIMER error: aquí
            no cal tornar-hi, i sobretot no cal que aquesta pantalla decideixi

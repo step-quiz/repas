@@ -58,6 +58,7 @@ DATA = (1980, 1, 1, 0, 0, 0)
 PAGINES = [
     "index.html", "full.html", "practica.html",
     "diagnostic.html", "resultat.html", "itinerari.html",
+    "preguntes.html", "404.html", "icona.svg",
 ]
 CARPETES = ["js", "css", "data", "vendor"]
 

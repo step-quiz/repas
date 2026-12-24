@@ -3,7 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Analitzador de codis · Repàs d'ESO</title>
+<title>Analitzador de codis · Repàs de Matemàtiques</title>
+<meta name="description" content="Per al professorat: llegeix els codis de la classe, diu què ha fet cada alumne i en prepara la prova escrita.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%227%22 fill=%22%233B4553%22/%3E%3Cpath d=%22M5 17.5l3.5-1.8 4.6 9.3L18 7.5h9.5%22 fill=%22none%22 stroke=%22%23fff%22 stroke-width=%223%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22/%3E%3Ccircle cx=%2223%22 cy=%2218.5%22 r=%224%22 fill=%22%237FB79B%22/%3E%3C/svg%3E">
 <style>
 :root{
   --fons:#FBFAF8; --card:#FFF; --tinta:#1F2933; --apagat:#6B7480; --vora:#E4E1DB;
@@ -170,7 +172,7 @@ tr.clic{cursor:pointer} tr.clic:hover{background:var(--blau-suau)}
 </head>
 <body>
 <main class="embolcall">
-  <p class="cimera">Repàs per començar 1r de batxillerat</p>
+  <p class="cimera">Repàs de Matemàtiques</p>
   <h1>Analitzador de codis</h1>
   <p class="apagat petit" style="margin:.3rem 0 0">
     Enganxa aquí el full de respostes del formulari (o un sol codi) i et diu qui ha
@@ -520,7 +522,7 @@ tr.clic{cursor:pointer} tr.clic:hover{background:var(--blau-suau)}
     <div class="targeta">
       <h3>Com funciona</h3>
       <ol class="ajuda petit">
-        <li><b>L'alumne fa exercicis</b> a repàs-ESO. El progrés es desa al seu navegador.</li>
+        <li><b>L'alumne fa exercicis</b> al Repàs de Matemàtiques. El progrés es desa al seu navegador.</li>
         <li><b>Demana el codi</b> amb el botó <b>Codi</b>, a dalt a la dreta de qualsevol
             pàgina. Sempre és el mateix codi, amb tota la feina de tots els fulls: quins
             exercicis ha fet i com li han anat, un per un.</li>
@@ -1005,7 +1007,7 @@ window.RE_CODI = (function () {
     if (!s) return { ok: false, error: "Codi buit" };
     var versio = s.slice(0, 3);
     if (!CAR_DIA[versio]) {
-      return { ok: false, error: "No sembla un codi de repàs-ESO (ha de començar per RC4, o per RC3, RC2 o RC1 si és antic)" };
+      return { ok: false, error: "No sembla un codi del Repàs de Matemàtiques (ha de començar per RC4, o per RC3, RC2 o RC1 si és antic)" };
     }
     if (s.length < 15) return { ok: false, error: "Codi massa curt" };
 
@@ -3905,7 +3907,7 @@ window.RE_CODI = (function () {
     if (!prCodi) return prError || "Tria un alumne o enganxa un codi vàlid.";
     if (!prCodi.integre) {
       return "Aquest codi es llegeix, però el control d'integritat no quadra: "
-        + "s'ha copiat a mitges o s'ha modificat. No compongo una prova a partir "
+        + "s'ha copiat a mitges o s'ha modificat. No componc una prova a partir "
         + "d'un estat que no es pot donar per bo — demana'l de nou a l'alumne.";
     }
     return null;

@@ -246,26 +246,27 @@ l'ÍNDEX (vegeu `tools/codi-etiquetes.txt`).
 
 Si el nom que voleu ja existeix en un altre mòdul amb un text diferent, **la
 compilació s'atura** i us diu on són les dues. És a posta: dues etiquetes amb
-el mateix nom i sentits diferents es fusionarien en silenci i el panell d'errors
-repetits diria una cosa que no toca.
+el mateix nom i sentits diferents es fusionarien en silenci i l'analitzador en
+sumaria els errors com si fossin el mateix.
 
 ### 4.4 L'etiqueta ha de dir QUIN error és, no només que n'hi ha un
 
-L'etiqueta no és decoració: `hub.js` agrega les respostes fallades del full
-per etiqueta i pinta el panell **«els errors que repeteixes»** amb el text que
-`TAX` en dona. Dues conseqüències:
+L'etiqueta no és decoració, encara que l'alumne no la vegi: el codi porta les
+tres que més repeteix (les llegeix l'analitzador), i cada resposta que torna a
+la Maryam porta la de l'opció triada. (Fins al 2026, `hub.js` també pintava a la
+pàgina del full el panell «els errors que repeteixes», amb el text del `TAX`; es
+va treure a posta, i la lògica es guarda per si torna.) Dues conseqüències:
 
 1. **Res de calaixos de sastre.** Si poseu la mateixa etiqueta a un distractor
    de simplificar fraccions i a un de «no es pot saber sense mesurar els
-   angles», el panell li dirà a l'alumne que busqui el m.c.d. del numerador i
-   el denominador en un problema de triangles. Va passar: `SIMPLIFICACIO_INCOMPLETA`
+   angles», el professorat llegirà que l'alumne no sap simplificar fraccions
+   per un problema de triangles. Va passar: `SIMPLIFICACIO_INCOMPLETA`
    va arribar a tenir 119 usos, i només 7 tenien res a veure amb simplificar.
    Ara està repartida, i el text del catàleg avisa de no tornar-hi.
 2. **Poseu-la al `TAX` si l'etiqueta es repetirà.** Sense entrada al catàleg,
-   el panell cau al diagnòstic del primer ítem del full que la faci servir —
-   un text ple de números d'un exercici concret, que com a resum de cinc
-   errors diferents no diu res. Per a etiquetes que només fareu servir un cop
-   això no importa (mai no sortiran com a error repetit) i no cal.
+   qui la llegeix a l'analitzador només en veu el nom. Per a etiquetes que
+   només fareu servir un cop això no importa (mai no sortiran com a error
+   repetit) i no cal.
 
 Escriviu el text de `TAX` **genèric i sense números**: descriu el malentès i
 què s'ha de mirar per no repetir-lo. El diagnòstic concret, amb els números de

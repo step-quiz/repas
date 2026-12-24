@@ -178,6 +178,34 @@ seccio("Recuperar un codi: els «vist» no són feina, però es poden localitzar
     const m = recupera(o.w, o.d, false);
     assert.ok(/^9 exercicis recuperats\./.test(m) && /5 exercicis estaven oberts/.test(m), m);
   });
+  prova("«Substitueix-ho tot» buida els 12 fulls, també els que el codi no porta", () => {
+    /* En un ordinador compartit, la feina de l'alumne anterior s'hi quedava i sortia, sense cap marca, al codi nou. */
+    const o = obreLloc();
+    for (let n = 1; n <= 12; n++) o.w.RE.apunta(n, o.w.RE_TAULES.fulls[n].items[1], { estat: "net", tancat: 1, tf: 1 });
+    o.w.confirm = () => true;
+    recupera(o.w, o.d, false);
+    const x = o.w.RE_CODI.llegeix(o.w.RE_CODI_UI.codiActual());
+    let fets = 0;
+    x.fulls.forEach(f => f.items.forEach(i => { if (i.estat && i.estat !== "vist") fets++; }));
+    assert.strictEqual(fets, 9);
+    assert.strictEqual(x.meta.itemsImportats, 9);
+    assert.strictEqual(o.w.RE.meta().esb, 1, "un sol esborrat, no un per full");
+  });
+  prova("…i si a la pregunta es diu que no, no toca res", () => {
+    const o = obreLloc();
+    o.w.RE.apunta(7, "119a", { estat: "net", tancat: 1 });
+    o.w.confirm = () => false;
+    recupera(o.w, o.d, false);
+    assert.strictEqual(o.w.RE.llegeix(7).items["119a"].estat, "net");
+    assert.strictEqual(o.w.RE.meta().esb, undefined);
+  });
+  prova("«Eliminar tots els codis» diu què s'esborra: la feina dels 12 fulls", () => {
+    const o = obreLloc();
+    o.w.RE.apunta(1, "1a", { estat: "net", tancat: 1 });
+    o.w.RE_CODI_UI.obre();
+    assert.strictEqual(o.d.getElementById("re-codi-confirma-txt").textContent,
+      "Vols esborrar tota la feina feta en aquest ordinador, la dels 12 fulls? No es pot desfer.");
+  });
 }
 
 // ─────────────────────────────────────────────────────────────────────────

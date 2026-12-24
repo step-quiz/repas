@@ -8,9 +8,12 @@
    camí curt:
 
      · Desa    -- baixa el codi en un fitxer .txt al disc de l'ordinador.
-     · Carrega -- llegeix aquest fitxer i el posa al navegador. SEMPRE en mode
-                  "afegeix" (només omple els exercicis que aquí no tenen estat):
-                  mai no sobreescriu res, i per això no avisa de res.
+     · Carrega -- llegeix aquest fitxer i el posa al navegador en mode
+                  "afegeix" (només omple els exercicis que aquí no tenen estat).
+                  Si aquí ja hi ha feina que el fitxer no porta, abans pregunta
+                  de qui és: en un ordinador compartit pot ser d'un altre
+                  alumne, i ajuntar-ho posaria la seva feina al codi d'aquest.
+                  Amb «No…» es buiden els 12 fulls i s'hi posa la del fitxer.
      · Copia   -- el codi al porta-retalls; la icona es posa verda i diu
                   «Codi copiat».
 
@@ -105,10 +108,33 @@ window.RE_DESA = (function () {
     return true;
   }
 
-  /* Posa al navegador el codi d'un fitxer. Sempre "afegeix". */
-  function carrega(text, diu) {
-    var r = ui().recupera(text, true, diu);
-    if (r.ok) marcaDesat();
+  /* Si en aquest navegador hi ha algun exercici fet que el codi de `text` no
+     porta (o que hi consta d'una altra manera). Si el codi ja ho porta tot,
+     ajuntar-ho i substituir-ho donen el mateix: no cal preguntar res. */
+  function feinaDeMes(text) {
+    var T = window.RE_TAULES, alCodi = {};
+    if (!feines()) return false;
+    var p = window.RE_CODI.llegeix(String(text || "").trim());
+    if (!p.ok || !p.integre) return false;      /* l'error, el diu carrega() */
+    p.fulls.forEach(function (f) {
+      f.items.forEach(function (it) { alCodi[f.n + ":" + it.id] = it.estat === "pistes" ? "pista" : it.estat; });
+    });
+    return Object.keys(T.fulls).some(function (k) {
+      var items = window.RE.llegeix(+k).items || {};
+      return T.fulls[k].items.some(function (id) {
+        var e = (items[id] || {}).estat;
+        return e && e !== "vist" && alCodi[k + ":" + id] !== e;
+      });
+    });
+  }
+
+  /* Posa al navegador el codi d'un fitxer: "afegeix" o, amb `substitueix`,
+     buidant abans els 12 fulls (js/codi-ui.js, recupera). Si s'hi ha ajuntat
+     feina que el fitxer no porta, el que hi ha ara no és desat enlloc. */
+  function carrega(text, diu, substitueix) {
+    var deMes = !substitueix && feinaDeMes(text);
+    var r = ui().recupera(text, !substitueix, diu, true);
+    if (r.ok && !deMes) marcaDesat();
     return r;
   }
 
@@ -192,24 +218,39 @@ window.RE_DESA = (function () {
       else diu("Encara no has fet cap exercici: no hi ha res a desar.", true);
     };
 
+    function posa(text, substitueix) {
+      var html = "";
+      var r = carrega(text, function (t, mal, h) {
+        html = t;
+        if (mal) diu(t, true, h);
+      }, substitueix);
+      if (!r.ok) return;
+      /* La portada pinta les targetes dels fulls en carregar-se: es
+         recarrega perquè mostrin el progrés recuperat. El missatge
+         sobreviu a la recàrrega. */
+      try { sessionStorage.setItem(CLAU_MSG, html); } catch (e) { diu(html, false, true); return; }
+      marcaNavegacio();
+      location.reload();
+    }
+
+    function pregunta(text) {
+      diu('<b class="desa-que">En aquest ordinador ja hi ha feina feta. És teva?</b>' +
+        '<span class="desa-pregunta"><button type="button" class="btn" id="desa-ajunta">Sí, ajunta-ho tot</button>' +
+        '<button type="button" class="btn buit" id="desa-substitueix">No, esborra-la i posa-hi la meva</button></span>',
+        false, true);
+      $("desa-ajunta").onclick = function () { posa(text, false); };
+      $("desa-substitueix").onclick = function () { posa(text, true); };
+      $("desa-ajunta").focus();
+    }
+
     $("desa-obre").onclick = function () { fitxer.value = ""; fitxer.click(); };
     fitxer.onchange = function () {
       var f = fitxer.files && fitxer.files[0];
       if (!f) return;
       var lector = new FileReader();
       lector.onload = function () {
-        var html = "";
-        var r = carrega(String(lector.result || ""), function (t, mal, h) {
-          html = t;
-          if (mal) diu(t, true, h);
-        });
-        if (!r.ok) return;
-        /* La portada pinta les targetes dels fulls en carregar-se: es
-           recarrega perquè mostrin el progrés recuperat. El missatge
-           sobreviu a la recàrrega. */
-        try { sessionStorage.setItem(CLAU_MSG, html); } catch (e) { diu(html, false, true); return; }
-        marcaNavegacio();
-        location.reload();
+        var text = String(lector.result || "");
+        if (feinaDeMes(text)) pregunta(text); else posa(text, false);
       };
       lector.onerror = function () { diu("No he pogut llegir el fitxer.", true); };
       lector.readAsText(f);
@@ -281,6 +322,6 @@ window.RE_DESA = (function () {
     document.addEventListener("DOMContentLoaded", inici);
   } else { inici(); }
 
-  return { desa: desa, copia: copia, carrega: carrega, marcaDesat: marcaDesat,
+  return { desa: desa, copia: copia, carrega: carrega, feinaDeMes: feinaDeMes, marcaDesat: marcaDesat,
            senseDesar: senseDesar, signatura: signatura, nomFitxer: nomFitxer };
 })();

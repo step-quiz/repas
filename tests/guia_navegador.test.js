@@ -2,6 +2,7 @@
    · va directament al primer exercici pendent dels que ha demanat;
    · el segon dia, els mateixos exercicis es tornen a fer i li compten; el registre de repas no canvia;
    · una obertura caducada que la Maryam torna a obrir continua amb el que ja s'hi havia fet;
+   · si la xarxa falla just en tornar, no es perd res: ni els exercicis d'un full ni les respostes de preguntes.html;
    · els botons del codi de repas no hi són, i sense la Maryam sí;
    · cap petició fora del mateix web (les lletres són a vendor/lletres/).
    Sense Playwright, se salta amb un avís. */
@@ -146,6 +147,43 @@ const HORA = 3600 * 1000;
   const despres = await (async () => { const p2 = await obre("index.html"); const r = await registre(p2); await p2.close(); return r; })();
   prova("el registre de repas diu el mateix que abans", () => assert.strictEqual(despres, abans));
   await pg.close();
+
+  seccio("Si la xarxa falla just en tornar");
+  {
+    /* Aquí la Maryam no respon mai (cap petició no surt de localhost): és el que passa sense xarxa. */
+    const amb = await obre(full("XARX2345"));
+    await respon(amb, true); await amb.click("#seguent"); await amb.waitForTimeout(500); await respon(amb, true);
+    const url = amb.url(), n = fora.length;
+    await amb.click("#re-maryam"); await amb.waitForTimeout(600);
+    prova("el resultat no arriba", () => assert.ok(fora.length > n && !/localhost/.test(amb.url()), amb.url()));
+    await amb.goBack(); await amb.waitForTimeout(700);
+    const b1 = await amb.locator("#re-maryam").count() ? await boto(amb) : "";
+    prova("«Enrere»: el botó hi torna a ser, amb els 2 fets", () => assert.ok(amb.url() === url && /2 fets$/.test(b1), b1));
+    await amb.click("#re-maryam"); await amb.waitForTimeout(600); await amb.close();
+    const sol = await obre("practica.html?full=5&q=75a");
+    const cap = await sol.locator("#re-maryam").count(); await sol.close();
+    prova("qui entra a repas pel seu compte no veu el botó", () => assert.strictEqual(cap, 0));
+    const altre = await obre(full("XARX2345"));
+    const b2 = await boto(altre), seg = q(altre); await altre.close();
+    prova("i si la Maryam la torna a obrir, continua amb els 2 fets", () => assert.ok(/2 fets$/.test(b2) && seg === "93", b2 + " · " + seg));
+
+    const P = "preguntes.html?f=5&ids=76a,77b,75c&guia=PREG2345";
+    const pr = await obre(P);
+    const tria = async () => { await pr.locator("#opcions .opcio").first().click(); await pr.waitForSelector("#seguent:not([hidden])"); };
+    await tria(); await pr.click("#seguent"); await tria();
+    await pr.reload(); await pr.waitForSelector("#opcions .opcio");
+    const compte = await pr.innerText("#compte");
+    prova("preguntes.html: en recarregar, continua per la tercera", () => assert.strictEqual(compte, "3 de 3"));
+    await tria(); await pr.click("#seguent"); await pr.waitForTimeout(600);
+    await pr.goto(BASE + P); await pr.waitForSelector("#seguent:not([hidden])");
+    const final = [await pr.innerText("#enunciat"), await pr.innerText("#seguent"), await pr.locator("#opcions .opcio").count()];
+    prova("i si no havia arribat, en reobrir-la només queda tornar", () =>
+      assert.deepStrictEqual(final, ["Ja està, gràcies!", "Torna a la Maryam", 0]));
+    const desades = await pr.evaluate(() => JSON.parse(localStorage["repas-eso:preguntes"]).fets.map(x => x.id));
+    prova("amb les tres respostes", () => assert.deepStrictEqual(desades, ["76a", "77b", "75c"]));
+    await pr.evaluate(() => { localStorage.removeItem("repas-eso:guia"); localStorage.removeItem("repas-eso:preguntes"); });
+    await pr.close();
+  }
 
   seccio("Sense la Maryam, com sempre");
   pg = await obre("practica.html?full=5&q=91");

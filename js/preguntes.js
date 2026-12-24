@@ -8,7 +8,11 @@
    En acabar, la mateixa pestanya va a la Maryam: https://guia.step-quiz.net/#r1.repas.<base64url del JSON>
    (a la còpia de GitHub, step-quiz.github.io/guia/) amb { tk, act: "preguntes", durada, visible, pauses,
    preguntes: [{ encert, intents: 1, ajuda: false, segons, errors?: [codi], id }] }.
-   Sense un testimoni vàlid, la pàgina no fa res (no és part del recorregut normal de repas). */
+   Sense un testimoni vàlid, la pàgina no fa res (no és part del recorregut normal de repas).
+
+   Cada resposta es desa en donar-la, amb el testimoni («repas-eso:preguntes»; 24/12/2026): si la pàgina es recarrega,
+   o si la xarxa falla en tornar i la Maryam la torna a obrir, continua on era. El que ja s'ha respost no es torna a
+   preguntar (un sol intent), i si ja hi és tot, només queda «Torna a la Maryam». */
 (function () {
   "use strict";
   /* ── Pure part (tests/preguntes.test.js): no DOM ── */
@@ -48,7 +52,7 @@
   var $ = function (id) { return document.getElementById(id); };
   var P = llegeixParams(location.search);
   if (!P) {
-    $("main").innerHTML = '<p class="cimera">Aquesta pàgina només s\'obre des de la Maryam.</p><a class="btn" href="index.html">Repàs d\'ESO</a>';
+    $("main").innerHTML = '<p class="cimera">Aquesta pàgina només s\'obre des de la Maryam.</p><a class="btn" href="index.html">Repàs de Matemàtiques</a>';
     return;
   }
   var TK = P.tk, FULL = P.full, IDS = P.ids;
@@ -72,6 +76,20 @@
     if (des !== null) { v += (t - des) / 1000; var p = Math.round((t - toc) / 1000); if (p >= 60) ps.push(p); }
     return { visible: Math.round(v), pauses: ps };
   }
+
+  var CLAU = "repas-eso:preguntes";
+  function desa() {
+    var r = rellotge();
+    try {
+      localStorage.setItem(CLAU, JSON.stringify({ tk: TK, t0: t0, vis: r.visible, pauses: r.pauses, fets: fets }));
+    } catch (e) { /* ple o bloquejat */ }
+  }
+  (function () {
+    var d;
+    try { d = JSON.parse(localStorage.getItem(CLAU)); } catch (e) { d = null; }
+    if (!d || d.tk !== TK || !Array.isArray(d.fets)) return;
+    t0 = d.t0 || t0; vis = d.vis || 0; pauses = d.pauses || []; fets = d.fets;
+  })();
 
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
 
@@ -100,6 +118,7 @@
     $("opcions").dataset.fet = "1";
     var id = IDS[i], it = items[id], c = RE.clau(it), k = +b.dataset.k, be = k === c.ok;
     fets.push(resposta(id, c, k, (Date.now() - tPregunta) / 1000));
+    desa();
     Array.prototype.forEach.call($("opcions").children, function (o) {
       o.disabled = true;
       if (+o.dataset.k === c.ok) o.classList.add("bona");
@@ -128,6 +147,16 @@
   }
   $("seguent").addEventListener("click", seguent);
 
+  /* Per la primera sense respondre (de les desades, les que són el principi d'aquestes preguntes) */
+  function comenca() {
+    while (i < IDS.length && fets[i] && fets[i].id === IDS[i]) i++;
+    fets = fets.slice(0, i);
+    if (i < IDS.length) { pinta(); return; }
+    $("enunciat").textContent = "Ja està, gràcies!";
+    $("seguent").textContent = "Torna a la Maryam";
+    $("seguent").hidden = false;
+  }
+
   /* Les dades: l'índex del full i els blocs que tenen alguna de les preguntes (com practica.html). */
   function carrega(src, fet) {
     var s = document.createElement("script");
@@ -143,7 +172,7 @@
     blocs.forEach(function (b) {
       carrega("data/full" + FULL + "-" + b.id + ".js", function () {
         ((window.FULL && window.FULL.items) || []).forEach(function (it) { if (IDS.indexOf(it.id) >= 0) items[it.id] = it; });
-        if (--falten === 0) { IDS = IDS.filter(function (id) { return items[id]; }); pinta(); }
+        if (--falten === 0) { IDS = IDS.filter(function (id) { return items[id]; }); comenca(); }
       });
     });
   });

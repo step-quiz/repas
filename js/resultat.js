@@ -15,7 +15,7 @@
   var dades = RE_DIAG.llegeix();
   if (!dades) {
     $("#main").innerHTML =
-      '<p class="cimera">Repàs per començar 1r de batxillerat</p>' +
+      '<p class="cimera">Repàs de Matemàtiques</p>' +
       "<h1>Encara no has fet el test</h1>" +
       '<p class="apagat" style="margin:.6rem 0 1.4rem">Fes el test inicial per veure aquí per on et convé començar.</p>' +
       '<a class="btn" href="diagnostic.html">Fer el test inicial</a>';

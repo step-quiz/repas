@@ -30,7 +30,8 @@ repositori, si n'hi ha més avall, manen sobre aquestes quan diuen una altra cos
 
 ## Aquest repositori
 
-**Repàs d'ESO.** Llegeix primer:
+**Repàs de Matemàtiques** (`repas.step-quiz.net`; un sol nom a totes les pàgines des del 24/12/2026: abans també «Repàs
+d'ESO» i «Repàs per començar 1r de batxillerat»). Llegeix primer:
 
 - [`README.md`](README.md)
 - [`docs/HANDOVER.md`](docs/HANDOVER.md)

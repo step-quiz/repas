@@ -174,8 +174,8 @@ window.RE_CODI_UI = (function () {
         '<button class="re-btn buit perill" id="re-codi-elimina-btn">Eliminar tots els codis</button>' +
         '<div id="re-codi-confirma" style="display:none" role="alertdialog" ' +
         'aria-labelledby="re-codi-confirma-txt">' +
-        '<p id="re-codi-confirma-txt"><b>Vols eliminar tots els codis?</b> ' +
-        "Aquesta opci\u00f3 no es pot desfer.</p>" +
+        '<p id="re-codi-confirma-txt"><b>Vols esborrar tota la feina feta en aquest ordinador, la dels 12 fulls?</b> ' +
+        "No es pot desfer.</p>" +
         '<div class="re-acc"><button class="re-btn perill" id="re-codi-accepta">ACCEPTAR</button>' +
         '<button class="re-btn buit" id="re-codi-cancela">CANCEL\u00b7LAR</button></div>' +
         "</div></div>" + "</div>";
@@ -284,17 +284,22 @@ window.RE_CODI_UI = (function () {
      hauria de decidir en silenci quin estat guanya:
        · "Afegeix el que em falti" -- només omple exercicis sense estat aquí.
          És l'opció segura i la que gairebé sempre es vol.
-       · "Substitueix-ho tot" -- esborra i escriu el que digui el codi.
-         Demana confirmació perquè és destructiva. */
+       · "Substitueix-ho tot" -- buida els 12 fulls (també els que el codi no
+         porta: en un ordinador compartit hi podria quedar la feina d'un
+         altre alumne, i el codi següent la portaria com si fos seva) i
+         escriu el que digui el codi. Demana confirmació perquè és
+         destructiva. */
   /* Fa la recuperació en si: llegeix el codi, el valida i el posa al navegador.
-     `diu(text, mal, html)` pinta el missatge; qui crida decideix on. Retorna
-     {ok, posats, saltats, oberts}. Compartida pel desplegable de la finestra del
-     codi i pels botons de la portada (js/desa-local.js). */
+     `diu(text, mal, html)` pinta el missatge; qui crida decideix on. Amb
+     `jaConfirmat`, substituir no torna a preguntar (js/desa-local.js ja ho ha
+     fet amb les seves paraules). Retorna {ok, posats, saltats, oberts}.
+     Compartida pel desplegable de la finestra del codi i pels botons de la
+     portada (js/desa-local.js). */
   function esc(t) {
     return String(t).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
   }
 
-  function recupera(brut, nomesBuits, diu) {
+  function recupera(brut, nomesBuits, diu, jaConfirmat) {
     brut = String(brut || "").trim();
     if (!brut) { diu("Enganxa primer un codi.", true); return { ok: false }; }
     var p = window.RE_CODI.llegeix(brut);
@@ -304,13 +309,13 @@ window.RE_CODI_UI = (function () {
         + "a mitges o li falta algun car\u00e0cter. Torna a copiar-lo sencer.", true);
       return { ok: false };
     }
-    if (!nomesBuits && !window.confirm(
+    if (!nomesBuits && !jaConfirmat && !window.confirm(
       "Aix\u00f2 esborrar\u00e0 el progr\u00e9s que hi ha en aquest navegador i hi "
       + "posar\u00e0 el del codi. Vols continuar?")) return { ok: false };
 
+    if (!nomesBuits) eliminaTot();
     var posats = 0, saltats = 0, oberts = 0, llistaOberts = [];
     p.fulls.forEach(function (f) {
-      if (!nomesBuits) window.RE.esborra(f.n);
       var actual = window.RE.llegeix(f.n).items || {};
       f.items.forEach(function (it) {
         if (!it.estat) return;

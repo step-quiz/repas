@@ -11,7 +11,10 @@
    pregunta a pregunta només afegiria pressió; tot ve junt a resultat.html.
 
    No es carrega cap data/fullN.js: les proves són a js/proves-inicials.js i
-   la pàgina s'obre a l'instant. */
+   la pàgina s'obre a l'instant.
+
+   Cada resposta es desa en donar-la (RE_DIAG.desaMig): qui recarrega la pàgina
+   o tanca sense voler continua per la pregunta on era, el mateix dia. */
 (function () {
   "use strict";
   var $ = function (s) { return document.querySelector(s); };
@@ -23,7 +26,8 @@
   var PAUSA = 1500;
 
   var PROVES = RE_PROVES.PROVES, ESTATS = RE_PROVES.ESTATS;
-  var idx = 0, respostes = [];
+  var respostes = RE_DIAG.llegeixMig(PROVES.map(function (p) { return p.id; }));
+  var idx = respostes.length;
 
   /* Com es demana la resposta segons el que l'alumne acaba de dir. La
      pregunta és la mateixa; el que canvia és que a qui ha dit que no se'n
@@ -79,6 +83,7 @@
   function respon(prova, estat, encert) {
     respostes.push({ prova: prova.id, estat: estat, encert: encert });
     idx++;
+    RE_DIAG.desaMig(respostes);
 
     $("#targeta-test").classList.add("inert");
     var avis = $("#transicio");
@@ -190,11 +195,12 @@
     $("#fase-preguntes").hidden = true;
     $("#fase-final").hidden = false;
     RE_DIAG.desa(respostes);
+    RE_DIAG.esborraMig();
     RE_ITI.esborra();   /* qualsevol itinerari anterior ja no correspon */
     location.href = "resultat.html";
   }
 
   $("#fase-carrega").hidden = true;
   $("#fase-preguntes").hidden = false;
-  pinta();
+  if (idx < PROVES.length) pinta(); else acaba();
 })();

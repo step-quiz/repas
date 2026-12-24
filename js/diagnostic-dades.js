@@ -46,6 +46,8 @@ window.RE_DIAG = (function () {
   "use strict";
 
   var CLAU_LS = "repas-eso:diagnostic";
+  var CLAU_MIG = "repas-eso:diagnostic-a-mitges";
+  var HORES_MIG = 12;          /* un test a mitges s'oblida al cap d'aquestes hores: l'endemà es comença de nou */
   var VERSIO = 2;
 
   /* Fulls amb banc de preguntes. No té res a veure amb el test (que no en
@@ -232,10 +234,35 @@ window.RE_DIAG = (function () {
     try { localStorage.removeItem(CLAU_LS); } catch (e) { /* no fem res */ }
   }
 
+  /* El test a mitges: les respostes donades fins ara, desades a cada pregunta
+     (js/diagnostic.js), perquè una pàgina recarregada continuï on era. `ids`:
+     les proves del test, en ordre; si les desades no en són el principi (el
+     test ha canviat), no serveixen. */
+  function desaMig(respostes) {
+    try {
+      localStorage.setItem(CLAU_MIG, JSON.stringify({ ts: Date.now(), versio: VERSIO, respostes: respostes }));
+    } catch (e) { /* ple o bloquejat */ }
+  }
+
+  function llegeixMig(ids) {
+    var d;
+    try { d = JSON.parse(localStorage.getItem(CLAU_MIG)); } catch (e) { d = null; }
+    if (!d || d.versio !== VERSIO || !Array.isArray(d.respostes)) return [];
+    if (!(Date.now() - d.ts < HORES_MIG * 3600 * 1000)) return [];
+    var be = d.respostes.length <= ids.length
+      && d.respostes.every(function (r, i) { return r && r.prova === ids[i]; });
+    return be ? d.respostes : [];
+  }
+
+  function esborraMig() {
+    try { localStorage.removeItem(CLAU_MIG); } catch (e) { /* no fem res */ }
+  }
+
   return {
     SITUACIONS: SITUACIONS, MAX_TEMES: MAX_TEMES,
     analitza: analitza, recomanacio: recomanacio, resum: resum,
     blocsDisponibles: blocsDisponibles,
-    desa: desa, llegeix: llegeix, esborra: esborra
+    desa: desa, llegeix: llegeix, esborra: esborra,
+    desaMig: desaMig, llegeixMig: llegeixMig, esborraMig: esborraMig
   };
 })();

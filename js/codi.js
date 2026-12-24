@@ -389,7 +389,7 @@ window.RE_CODI = (function () {
     if (!s) return { ok: false, error: "Codi buit" };
     var versio = s.slice(0, 3);
     if (!CAR_DIA[versio]) {
-      return { ok: false, error: "No sembla un codi de repàs-ESO (ha de començar per RC4, o per RC3, RC2 o RC1 si és antic)" };
+      return { ok: false, error: "No sembla un codi del Repàs de Matemàtiques (ha de començar per RC4, o per RC3, RC2 o RC1 si és antic)" };
     }
     if (s.length < 15) return { ok: false, error: "Codi massa curt" };
 

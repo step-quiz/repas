@@ -51,7 +51,7 @@
                               que és una bona notícia, no un error. */
   function capItinerari() {
     var diag = RE_DIAG.llegeix();
-    var html = '<p class="cimera">Repàs per començar 1r de batxillerat</p>';
+    var html = '<p class="cimera">Repàs de Matemàtiques</p>';
     if (!diag) {
       html += "<h1>Encara no tens cap itinerari</h1>" +
         '<p class="apagat" style="margin:.6rem 0 1.4rem">Primer cal fer el test inicial: ' +

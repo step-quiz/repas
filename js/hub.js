@@ -32,7 +32,7 @@
     return;
   }
 
-  document.title = D.titol + " — Repàs d'ESO";
+  document.title = D.titol + " — Repàs de Matemàtiques";
   $("#titol-full").textContent = D.titol;
   $("#subtitol-full").textContent = D.subtitol;
   if ($("#etiqueta-full")) $("#etiqueta-full").textContent = "Full " + D.full;
@@ -229,6 +229,10 @@
 
   function pintaContinua() {
     var on = onContinuar(), nota = $("#continua-nota");
+    /* El primer cop, quan d'aquest full encara no s'ha obert res, no hi ha on continuar */
+    var p = RE.llegeix(D.full).items;
+    var verge = !D.items.some(function (it) { return (p[it.id] || {}).estat; });
+    $("#continua").textContent = verge ? "Comença el full" : "Continua on ho vas deixar";
     if (nota) {
       if (on.aMitges) {
         nota.innerHTML = "Et porta al <strong>" + on.id + "</strong>, que vas deixar a mitges " +
