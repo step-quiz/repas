@@ -395,7 +395,12 @@ does not produce: hand-typed lists of terms in `c_successions.py` (exercises 47�
 `c_polinomis.py`: `RUFFINI_QUOCIENT_GRAU` («un grau de més») added 1 to the leading coefficient instead of raising the degree;
 the «arrel oposada» options of `67d`–`67f` only flipped signs; `68c`/`68d` told the student to change the dividend's sign and
 never said that the remainder changes sign too. Check every value by computing the wrong calculation, never by eye.
-**Next:** sheets 5 and 6, then in order (7–12; sheet 12's options are already clean, its messages are not read in full).
+**Round 3 (2026-12-24): sheets 5 and 6 read in full**: 91 items changed. Worst finds: a right answer marked wrong (`80b`, `80f`:
+«Sense solució» next to «Sense solucions reals»), the same wrong option twice in another order (`80g`, `84a`) or in other words
+(`81c`, `81e`), and swapped messages (`86e`). Also: the filler «right answer + 1» of the `76` generator; «divided by $a$ instead of
+$2a$» explained as an unsimplified fraction or a badly divided common factor (`80d`, `84f`, all of `82`); systems where the wrong
+sign is in $y$ but the message explained $x$ (`85`, `88`). When reading, compare the options with each other as answers, not as text.
+**Next:** sheets 7 and 8, then in order (9–12; sheet 12's options are already clean, its messages are not read in full).
 
 ## Invariants — do not break these
 

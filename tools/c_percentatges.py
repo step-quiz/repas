@@ -62,14 +62,14 @@ for _ap, _txt, _f, _puja, _p in _275:
                     else "1-%s=%s" % (texd(_cont, 2), texd(_f, 2)))),
        D("$%s$" % texd(F(100 - _p, 100) if _puja else F(100 + _p, 100), 2),
          "VEREDICTE_INVERTIT",
-         "Aquest és el factor de %s. Si la quantitat %s, el factor ha de ser "
-         "%s que $1$." % ("rebaixar" if _puja else "augmentar",
+         "Aquest és el factor %s. Si la quantitat %s, el factor ha de ser "
+         "%s que $1$." % ("de rebaixar" if _puja else "d'augmentar",
                           "puja" if _puja else "baixa",
                           "més gran" if _puja else "més petit")),
        D("$%d$" % _p, "PERCENTATGE_DECIMAL_MAL",
          "El $%d$ és el tant per cent, no el factor. Per passar-lo a factor "
-         "cal dividir-lo entre $100$ i %s a $1$."
-         % (_p, "sumar-lo" if _puja else "restar-lo"))],
+         "cal dividir-lo entre $100$ i %s."
+         % (_p, "sumar-lo a $1$" if _puja else "restar-lo d'$1$"))],
       pistes=["Un percentatge es passa a decimal dividint-lo entre $100$: "
        "$%d\\,\\%%\\to%s$." % (_p, texd(_cont, 2)),
        "Si la quantitat puja, el factor és $1+$ aquest decimal; si baixa, "
@@ -111,9 +111,9 @@ for _ap, _q, _f, _txt, _p, _puja in _276:
          "%s que $%d$." % ("puja" if _puja else "baixa",
                            "més gran" if _puja else "més petit", _q)),
        D("$%s$ €" % texd(_q + _p if _puja else _q - _p, 2), "PRODUCTE_PER_SUMA",
-         "Has sumat o restat el $%d$ directament. El $%d$ és un tant per "
-         "cent, no euros: cal calcular-ne el $%d\\,\\%%$ de $%d$."
-         % (_p, _p, _p, _q))],
+         "Has %s el $%d$ directament. El $%d$ és un tant per "
+         "cent, no euros: cal calcular el $%d\\,\\%%$ de $%d$."
+         % ("sumat" if _puja else "restat", _p, _p, _p, _q))],
       pistes=["Fes servir el factor multiplicador: $%s$." % texd(_f, 2),
        "Multiplica $%d$ per aquest factor, tot d'un cop." % _q],
       resolucio=["$%d\\cdot%s=%s$ €" % (_q, texd(_f, 2), texd(_res, 2))],

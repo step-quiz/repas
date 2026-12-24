@@ -158,7 +158,6 @@ window.FULL = {
   "DISTRIBUCIO_INCOMPLETA": "En multiplicar un polinomi per un altre, cada terme del primer s'ha de multiplicar per TOTS els termes del segon, no només per un.",
   "DIVISIO_QUOCIENT_RESIDU_CANVIATS": "Has intercanviat el quocient i el residu: el quocient és el polinomi que queda a la fila de baix (llevat de l'últim terme), i el residu és l'últim número, una constant.",
   "ENTER_MULTIPLICA_DENOMINADOR": "En multiplicar un enter per una fracció, l'enter multiplica NOMÉS el numerador; el denominador no canvia.",
-  "EQUACIO_NO_SIMPLIFICADA": "Simplifica cada equació per separat (parèntesis, termes semblants, denominadors) ABANS de combinar-les: si no, el sistema que resols no és el de l'enunciat.",
   "EXPONENT_MULTIPLICAT": "L'exponent que dona l'enunciat s'ha de fer servir tal qual, no multiplicat per un altre nombre.",
   "EXPONENT_SENSE_DESPLACAR": "T'has deixat pel camí una part de l'exponent: si l'enunciat diu $n+2$ (o similar), cal fer servir aquest exponent complet, no només la $n$.",
   "FACTOR_COMU_INCOMPLET": "No has tret tot el factor comú possible: revisa si encara hi ha algun nombre o alguna $x$ que es repeteixi a tots els termes.",
@@ -179,7 +178,6 @@ window.FULL = {
   "PARENTESI_NO_DISTRIBUIT": "No has canviat cap signe en treure el parèntesi. Restar un parèntesi vol dir restar-ne tots els termes.",
   "PARITAT_EXPONENT": "Revisa la paritat de l'exponent: amb exponent parell, una base negativa dona resultat positiu; amb exponent senar, el resultat es queda negatiu.",
   "POTENCIA_COM_PRODUCTE": "$x^2$ no és $2x$: és $x\\cdot x$. Prova-ho amb $x=3$, que dona $9$ i no $6$.",
-  "POTENCIA_DE_SUMA": "Aquí els dos nombres es MULTIPLIQUEN dins del parèntesi, no se sumen: la potència és d'un producte, $(a\\cdot b)^n$, no d'una suma, $(a+b)^n$.",
   "PRODUCTE_CREUAT": "Per multiplicar fraccions es fa numerador per numerador i denominador per denominador. Creuar-los és el que es fa per COMPARAR-les, no per multiplicar-les.",
   "PROGRESSIO_INVENTADA": "El terme s'ha de calcular seguint estrictament la regla que defineix la successió (el terme general o la relació de recurrència), no un patró aproximat o inventat.",
   "QUADRAT_INCOMPLET": "Per reconèixer un quadrat perfecte calen els TRES termes: el quadrat del primer, el doble producte, i el quadrat del segon. Revisa que hi són tots.",
@@ -215,7 +213,7 @@ window.FULL = {
     "Resta $7$ als dos costats."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDAsICJkaWFnIjogWyIiLCAiSGFzIGZldCBsYSByZXN0YSBhbCByZXbDqXMuIERlIHF1aW4gbm9tYnJlIGNhbCByZXN0YXI/IiwgIkVsICQ3JCBzdW1hOiBwZXIgZGVzZmVyLWhvLCBlcyByZXN0YS4iLCAiRWwgJDckIG5vIG11bHRpcGxpY2EgbGEgJHgkOiBzJ2hpIHN1bWEuIEVzIGRlc2bDoCByZXN0YW50LiBIYXMgZmV0IGwnb3BlcmFjacOzIGNvbnRyw6ByaWEgYSBsYSBxdWUgdG9jYXZhIHBlciBkZXNmZXIgZWwgcGFzIGFudGVyaW9yLiJdLCAiZXJyIjogWyIiLCAiU0lHTkVfRklOQUwiLCAiT1BFUkFDSU9fSU5WRVJTQSIsICJPUEVSQUNJT19JTlZFUlNBIl0sICJyZXMiOiBbIiR4PTEyLTc9NSQiLCAiQ29tcHJvdmFjacOzOiAkNSs3PTEyJCJdfQ=="
+   "clau": "eyJvayI6IDAsICJkaWFnIjogWyIiLCAiSGFzIGZldCBsYSByZXN0YSBhbCByZXbDqXMuIERlIHF1aW4gbm9tYnJlIGNhbCByZXN0YXI/IiwgIkVsICQ3JCBzdW1hOiBwZXIgZGVzZmVyLWhvLCBlcyByZXN0YS4iLCAiRWwgJDckIG5vIG11bHRpcGxpY2EgbGEgJHgkOiBzJ2hpIHN1bWEuIEVzIGRlc2bDoCByZXN0YW50LiJdLCAiZXJyIjogWyIiLCAiU0lHTkVfRklOQUwiLCAiT1BFUkFDSU9fSU5WRVJTQSIsICJPUEVSQUNJT19JTlZFUlNBIl0sICJyZXMiOiBbIiR4PTEyLTc9NSQiLCAiQ29tcHJvdmFjacOzOiAkNSs3PTEyJCJdfQ=="
   },
   {
    "id": "350b",
@@ -237,7 +235,7 @@ window.FULL = {
     "Divideix per $3$ els dos costats."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJFbCAkMyQgbm8gc2Ugc3VtYSBhIGxhICR4JDogbGEgbXVsdGlwbGljYS4gRXMgZGVzZsOgIGRpdmlkaW50LiBIYXMgZmV0IGwnb3BlcmFjacOzIGNvbnRyw6ByaWEgYSBsYSBxdWUgdG9jYXZhIHBlciBkZXNmZXIgZWwgcGFzIGFudGVyaW9yLiIsICJFbCAkMyQgbXVsdGlwbGljYTogcGVyIGRlc2Zlci1obywgZXMgZGl2aWRlaXguIiwgIiIsICJIYXMgZmV0IGxhIGRpdmlzacOzIGFsIHJldsOpcy4gUXVpbiBub21icmUgY2FsIGRpdmlkaXI/Il0sICJlcnIiOiBbIk9QRVJBQ0lPX0lOVkVSU0EiLCAiT1BFUkFDSU9fSU5WRVJTQSIsICIiLCAiSU5WRVJUSURBIl0sICJyZXMiOiBbIiR4PVxcZGZyYWN7MjF9ezN9PTckIiwgIkNvbXByb3ZhY2nDszogJDNcXGNkb3Q3PTIxJCJdfQ=="
+   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJFbCAkMyQgbm8gc2Ugc3VtYSBhIGxhICR4JDogbGEgbXVsdGlwbGljYS4gRXMgZGVzZsOgIGRpdmlkaW50LiIsICJFbCAkMyQgbXVsdGlwbGljYTogcGVyIGRlc2Zlci1obywgZXMgZGl2aWRlaXguIiwgIiIsICJIYXMgZmV0IGxhIGRpdmlzacOzIGFsIHJldsOpcy4gUXVpbiBub21icmUgY2FsIGRpdmlkaXI/Il0sICJlcnIiOiBbIk9QRVJBQ0lPX0lOVkVSU0EiLCAiT1BFUkFDSU9fSU5WRVJTQSIsICIiLCAiSU5WRVJUSURBIl0sICJyZXMiOiBbIiR4PVxcZGZyYWN7MjF9ezN9PTckIiwgIkNvbXByb3ZhY2nDszogJDNcXGNkb3Q3PTIxJCJdfQ=="
   },
   {
    "id": "76a",
@@ -252,14 +250,14 @@ window.FULL = {
     "$x=3$",
     "$x=15$",
     "$x=-15$",
-    "$x=16$"
+    "$x=\\dfrac{3}{5}$"
    ],
    "pistes": [
     "Multiplica els dos costats per $5$ per fer desaparèixer el denominador.",
     "$\\dfrac{x}{5}=3$ vol dir que $x$ és $5$ vegades $3$."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJFbCBxdWUgdmFsICQzJCBubyDDqXMgbGEgJHgkLCBzaW7DsyAkXFxmcmFje3h9ezV9JC4iLCAiIiwgIiRcXGZyYWN7eH17NX0kIMOpcyBwb3NpdGl1LiBRdWluIHNpZ25lIGhhIGRlIHRlbmlyIGxhICR4JD8iLCAiUmV2aXNhIGVsIGPDoGxjdWw6IHF1YW50IMOpcyAkNSQgdmVnYWRlcyAkMyQ/Il0sICJlcnIiOiBbIkRFTk9NSU5BRE9SX05PX0VMSU1JTkFUIiwgIiIsICJFTlRFUl9NVUxUSVBMSUNBX0RFTk9NSU5BRE9SIiwgIlNJR05FX0ZJTkFMIl0sICJyZXMiOiBbIiRcXGRmcmFje3h9ezV9PTMgXFw7XFxMb25ncmlnaHRhcnJvd1xcOyB4PTE1JCJdfQ=="
+   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJFbCBxdWUgdmFsICQzJCBubyDDqXMgbGEgJHgkLCBzaW7DsyAkXFxmcmFje3h9ezV9JC4iLCAiIiwgIiRcXGZyYWN7eH17NX0kIMOpcyBwb3NpdGl1LiBRdWluIHNpZ25lIGhhIGRlIHRlbmlyIGxhICR4JD8iLCAiSGFzIGRpdmlkaXQgZW50cmUgJDUkLiBFbCAkNSQgamEgZGl2aWRlaXggbGEgJHgkOiBwZXIgdHJldXJlJ2wsIGVzIG11bHRpcGxpY2EuIl0sICJlcnIiOiBbIkRFTk9NSU5BRE9SX05PX0VMSU1JTkFUIiwgIiIsICJFTlRFUl9NVUxUSVBMSUNBX0RFTk9NSU5BRE9SIiwgIk9QRVJBQ0lPX0lOVkVSU0EiXSwgInJlcyI6IFsiJFxcZGZyYWN7eH17NX09MyBcXDtcXExvbmdyaWdodGFycm93XFw7IHg9MTUkIl19"
   },
   {
    "id": "76b",
@@ -272,7 +270,7 @@ window.FULL = {
    "enunciat": "$\\dfrac{x}{2} = -21$",
    "opcions": [
     "$x=-42$",
-    "$x=-41$",
+    "$x=-\\dfrac{21}{2}$",
     "$x=-21$",
     "$x=42$"
    ],
@@ -281,7 +279,7 @@ window.FULL = {
     "$\\dfrac{x}{2}=-21$ vol dir que $x$ és $2$ vegades $-21$."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDAsICJkaWFnIjogWyIiLCAiUmV2aXNhIGVsIGPDoGxjdWw6IHF1YW50IMOpcyAkMiQgdmVnYWRlcyAkLTIxJD8iLCAiRWwgcXVlIHZhbCAkLTIxJCBubyDDqXMgbGEgJHgkLCBzaW7DsyAkXFxmcmFje3h9ezJ9JC4iLCAiTGEgbWVpdGF0IGRlIGxhICR4JCDDqXMgbmVnYXRpdmEuIFF1aW4gc2lnbmUgaGEgZGUgdGVuaXIgbGEgJHgkPyJdLCAiZXJyIjogWyIiLCAiU0lHTkVfRklOQUwiLCAiREVOT01JTkFET1JfTk9fRUxJTUlOQVQiLCAiRU5URVJfTVVMVElQTElDQV9ERU5PTUlOQURPUiJdLCAicmVzIjogWyIkXFxkZnJhY3t4fXsyfT0tMjEgXFw7XFxMb25ncmlnaHRhcnJvd1xcOyB4PS00MiQiXX0="
+   "clau": "eyJvayI6IDAsICJkaWFnIjogWyIiLCAiSGFzIGRpdmlkaXQgZW50cmUgJDIkLiBFbCAkMiQgamEgZGl2aWRlaXggbGEgJHgkOiBwZXIgdHJldXJlJ2wsIGVzIG11bHRpcGxpY2EuIiwgIkVsIHF1ZSB2YWwgJC0yMSQgbm8gw6lzIGxhICR4JCwgc2luw7MgJFxcZnJhY3t4fXsyfSQuIiwgIkxhIG1laXRhdCBkZSBsYSAkeCQgw6lzIG5lZ2F0aXZhLiBRdWluIHNpZ25lIGhhIGRlIHRlbmlyIGxhICR4JD8iXSwgImVyciI6IFsiIiwgIk9QRVJBQ0lPX0lOVkVSU0EiLCAiREVOT01JTkFET1JfTk9fRUxJTUlOQVQiLCAiRU5URVJfTVVMVElQTElDQV9ERU5PTUlOQURPUiJdLCAicmVzIjogWyIkXFxkZnJhY3t4fXsyfT0tMjEgXFw7XFxMb25ncmlnaHRhcnJvd1xcOyB4PS00MiQiXX0="
   },
   {
    "id": "76c",
@@ -339,7 +337,7 @@ window.FULL = {
    "opcions": [
     "$x=-5$",
     "$x=-\\dfrac{5}{3}$",
-    "$x=-\\dfrac{2}{3}$",
+    "$x=-8$",
     "$x=\\dfrac{5}{3}$"
    ],
    "pistes": [
@@ -347,7 +345,7 @@ window.FULL = {
     "Divideix els dos costats per $3$. Si la divisió no és exacta, deixa el resultat en forma de fracció, amb el seu signe."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJFbCBxdWUgdmFsICQtNSQgbm8gw6lzIGxhICR4JCwgc2luw7MgJDN4JC4gRXQgZmFsdGEgdW4gcGFzLiIsICIiLCAiUmV2aXNhIGVsIGPDoGxjdWw6IGEgbGEgZHJldGEgaGkgaGEgJC01JCwgbm8gJC0yJC4iLCAiJDN4JCDDqXMgbmVnYXRpdS4gUXVpbiBzaWduZSBoYSBkZSB0ZW5pciBsYSAkeCQ/Il0sICJlcnIiOiBbIkRFTk9NSU5BRE9SX05PX0VMSU1JTkFUIiwgIiIsICJTSUdORV9GSU5BTCIsICJFTlRFUl9NVUxUSVBMSUNBX0RFTk9NSU5BRE9SIl0sICJyZXMiOiBbIiQzeD0tNSBcXDtcXExvbmdyaWdodGFycm93XFw7IHg9LVxcZGZyYWN7NX17M30kIl19"
+   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJFbCBxdWUgdmFsICQtNSQgbm8gw6lzIGxhICR4JCwgc2luw7MgJDN4JC4gRXQgZmFsdGEgdW4gcGFzLiIsICIiLCAiSGFzIHJlc3RhdCAkMyQuIEVsICQzJCBtdWx0aXBsaWNhIGxhICR4JDogcGVyIHRyZXVyZSdsLCBlcyBkaXZpZGVpeC4iLCAiJDN4JCDDqXMgbmVnYXRpdS4gUXVpbiBzaWduZSBoYSBkZSB0ZW5pciBsYSAkeCQ/Il0sICJlcnIiOiBbIkRFTk9NSU5BRE9SX05PX0VMSU1JTkFUIiwgIiIsICJPUEVSQUNJT19JTlZFUlNBIiwgIkVOVEVSX01VTFRJUExJQ0FfREVOT01JTkFET1IiXSwgInJlcyI6IFsiJDN4PS01IFxcO1xcTG9uZ3JpZ2h0YXJyb3dcXDsgeD0tXFxkZnJhY3s1fXszfSQiXX0="
   },
   {
    "id": "76f",
@@ -382,16 +380,16 @@ window.FULL = {
    "enunciat": "$\\dfrac{x-2}{5} = 1$",
    "opcions": [
     "$x=3$",
-    "$x=\\dfrac{1}{5}$",
+    "$x=\\dfrac{11}{5}$",
     "$x=7$",
-    "$x=-3$"
+    "$x=-2$"
    ],
    "pistes": [
     "Multiplica els dos costats per $5$ per eliminar el denominador.",
     "A l'esquerra et queda tot el numerador, $x-2$. Aïlla la $x$ i comprova el resultat substituint-lo a l'equació."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJUJ2hhcyBkZWl4YXQgZWwgZGVub21pbmFkb3I6IG11bHRpcGxpY2EgcHJpbWVyIGVscyBkb3MgY29zdGF0cyBwZXIgJDUkLiIsICJFbCAkNSQgZGl2aWRlaXg6IHBlciB0cmV1cmUnbCwgZXMgbXVsdGlwbGljYS4iLCAiIiwgIkEgbCdlc3F1ZXJyYSwgbGEgJHgkIHTDqSB1biAkLTIkIGFsIGNvc3RhdC4gQ29tIHBhc3NhIGEgbGEgZHJldGE/Il0sICJlcnIiOiBbIlBST0RVQ1RFX0NSRVVBVCIsICJJTlZFUlRJREEiLCAiIiwgIlNJR05FX0ZJTkFMIl0sICJyZXMiOiBbIiRcXGRmcmFje3gtMn17NX09MSBcXDtcXExvbmdyaWdodGFycm93XFw7IHgtMj01JCIsICIkeD03JCJdfQ=="
+   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJUJ2hhcyBkZWl4YXQgZWwgZGVub21pbmFkb3I6IG11bHRpcGxpY2EgcHJpbWVyIGVscyBkb3MgY29zdGF0cyBwZXIgJDUkLiIsICJFbCAkNSQgZGl2aWRlaXg6IHBlciB0cmV1cmUnbCwgZXMgbXVsdGlwbGljYS4iLCAiIiwgIkhhcyByZXN0YXQgZWwgJDUkLiBFbCAkNSQgZGl2aWRlaXg6IHBlciB0cmV1cmUnbCwgZXMgbXVsdGlwbGljYS4iXSwgImVyciI6IFsiUFJPRFVDVEVfQ1JFVUFUIiwgIklOVkVSVElEQSIsICIiLCAiT1BFUkFDSU9fSU5WRVJTQSJdLCAicmVzIjogWyIkXFxkZnJhY3t4LTJ9ezV9PTEgXFw7XFxMb25ncmlnaHRhcnJvd1xcOyB4LTI9NSQiLCAiJHg9NyQiXX0="
   },
   {
    "id": "77b",
@@ -406,14 +404,14 @@ window.FULL = {
     "$x=-9$",
     "$x=19$",
     "$x=-19$",
-    "$x=-3$"
+    "$x=-\\dfrac{22}{3}$"
    ],
    "pistes": [
     "Multiplica els dos costats per $6$ per eliminar el denominador.",
     "Aïlla $x$: primer passa el $15$ a l'altre costat, després divideix."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJFbiBwYXNzYXIgZWwgJDE1JCBhIGwnYWx0cmUgY29zdGF0LCByZXZpc2EgZWwgc2lnbmU6ICQzeD0tNDItMTUkLiIsICJSZXZpc2EgZWxzIHNpZ25lczogZWxzIGRlbHMgdGVybWVzIHF1ZSBjYW52aWVuIGRlIGNvc3RhdCBpIGVsIGRlIGwnw7psdGltYSBkaXZpc2nDsy4iLCAiIiwgIlF1YW4gbXVsdGlwbGlxdWVzIGVscyBkb3MgY29zdGF0cyBwZXIgJDYkLCBlbCAkLTckIGRlIGxhIGRyZXRhIHRhbWLDqSBlcyBtdWx0aXBsaWNhIHNlbmNlcjogJDZcXGNkb3QoLTcpPS00MiQuIl0sICJlcnIiOiBbIlRFUk1FX09CTElEQVRfT1BFUkFDSU8iLCAiU0lHTkVfRklOQUwiLCAiIiwgIkVOVEVSX01VTFRJUExJQ0FfREVOT01JTkFET1IiXSwgInJlcyI6IFsiJFxcZGZyYWN7M3grMTV9ezZ9PS03IFxcO1xcTG9uZ3JpZ2h0YXJyb3dcXDsgM3grMTU9LTQyJCIsICIkM3g9LTU3JCIsICIkeD0tMTkkIl19"
+   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJFbiBwYXNzYXIgZWwgJDE1JCBhIGwnYWx0cmUgY29zdGF0LCByZXZpc2EgZWwgc2lnbmU6ICQzeD0tNDItMTUkLiIsICJSZXZpc2EgZWxzIHNpZ25lczogZWxzIGRlbHMgdGVybWVzIHF1ZSBjYW52aWVuIGRlIGNvc3RhdCBpIGVsIGRlIGwnw7psdGltYSBkaXZpc2nDsy4iLCAiIiwgIlQnaGFzIGRlaXhhdCBlbCBkZW5vbWluYWRvcjogbXVsdGlwbGljYSBwcmltZXIgZWxzIGRvcyBjb3N0YXRzIHBlciAkNiQuIl0sICJlcnIiOiBbIlRFUk1FX09CTElEQVRfT1BFUkFDSU8iLCAiU0lHTkVfRklOQUwiLCAiIiwgIkRFTk9NSU5BRE9SX05PX0VMSU1JTkFUIl0sICJyZXMiOiBbIiRcXGRmcmFjezN4KzE1fXs2fT0tNyBcXDtcXExvbmdyaWdodGFycm93XFw7IDN4KzE1PS00MiQiLCAiJDN4PS01NyQiLCAiJHg9LTE5JCJdfQ=="
   },
   {
    "id": "77c",
@@ -470,16 +468,16 @@ window.FULL = {
    "enunciat": "$6(x+11) = 40 + 6(x+2)$",
    "opcions": [
     "$x=0$",
-    "$x=\\dfrac{26}{33}$",
+    "$x=-\\dfrac{13}{20}$",
     "Sense solució",
-    "$x=-\\dfrac{26}{3}$"
+    "$x=-\\dfrac{7}{6}$"
    ],
    "pistes": [
     "Distribueix el $6$ a dins de cada parèntesi abans de res.",
     "Un cop distribuïts els parèntesis, agrupa els termes amb $x$ a un costat i els números a l'altre."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJQb3NhICQwJCBlbiBsbG9jIGRlIGxhICR4JDogZWxzIGRvcyBjb3N0YXRzIGRvbmVuIGVsIG1hdGVpeD8iLCAiVHJldSBwcmltZXIgZWxzIGRvcyBwYXLDqG50ZXNpcyBpIG1pcmEgcXXDqCBwYXNzYSBhbWIgZWxzIHRlcm1lcyBhbWIgJHgkLiIsICIiLCAiVHJldSBlbHMgZG9zIHBhcsOobnRlc2lzIGkgcGFzc2EgZWxzIHRlcm1lcyBhbWIgJHgkIGEgbCdlc3F1ZXJyYS4gUXVhbnRzIGVuIHF1ZWRlbj8iXSwgImVyciI6IFsiVEVSTUVfT0JMSURBVF9PUEVSQUNJTyIsICJKRVJBUlFVSUEiLCAiIiwgIlBBUkVOVEVTSV9OT19ESVNUUklCVUlUIl0sICJyZXMiOiBbIiQ2KHgrMTEpPTQwKzYoeCsyKSBcXDtcXExvbmdyaWdodGFycm93XFw7IDZ4KzY2PTQwKzZ4KzEyJCIsICIkNngrNjY9NngrNTIkOiBlbHMgdGVybWVzIGFtYiAkeCQgZXMgY2FuY2VswrdsZW4gaSBxdWVkYSAkNjY9NTIkLCB1bmEgaWd1YWx0YXQgbnVtw6hyaWNhIGZhbHNhLiIsICJDb20gcXVlIG5vIGhpIGhhIGNhcCB2YWxvciBkZSAkeCQgcXVlIGZhY2kgY2VydGEgYXF1ZXN0YSBpZ3VhbHRhdCwgbCdlcXVhY2nDsyBubyB0w6kgc29sdWNpw7MuIl19"
+   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJQb3NhICQwJCBlbiBsbG9jIGRlIGxhICR4JDogZWxzIGRvcyBjb3N0YXRzIGRvbmVuIGVsIG1hdGVpeD8iLCAiSGFzIHN1bWF0IHByaW1lciAkNDArNiQuIEVsICQ2JCBtdWx0aXBsaWNhIGVsIHBhcsOobnRlc2ksIGkgYWl4w7IgZXMgZmEgYWJhbnMuIiwgIiIsICJFbCAkNngkIGRlIGxhIGRyZXRhIGNhbnZpYSBkZSBzaWduZSBxdWFuIHBhc3NhIGEgbCdlc3F1ZXJyYS4gUXXDqCBxdWVkYSBhbWIgJHgkPyJdLCAiZXJyIjogWyJURVJNRV9PQkxJREFUX09QRVJBQ0lPIiwgIkpFUkFSUVVJQSIsICIiLCAiQUdSVVBBQ0lPX1RFUk1FU19NQUwiXSwgInJlcyI6IFsiJDYoeCsxMSk9NDArNih4KzIpIFxcO1xcTG9uZ3JpZ2h0YXJyb3dcXDsgNngrNjY9NDArNngrMTIkIiwgIiQ2eCs2Nj02eCs1MiQ6IGVscyB0ZXJtZXMgYW1iICR4JCBlcyBjYW5jZWzCt2xlbiBpIHF1ZWRhICQ2Nj01MiQsIHVuYSBpZ3VhbHRhdCBudW3DqHJpY2EgZmFsc2EuIiwgIkNvbSBxdWUgbm8gaGkgaGEgY2FwIHZhbG9yIGRlICR4JCBxdWUgZmFjaSBjZXJ0YSBhcXVlc3RhIGlndWFsdGF0LCBsJ2VxdWFjacOzIG5vIHTDqSBzb2x1Y2nDsy4iXX0="
   },
   {
    "id": "75b",
@@ -494,14 +492,14 @@ window.FULL = {
     "$x=-\\dfrac{2}{5}$",
     "$x=\\dfrac{2}{5}$",
     "$x=14$",
-    "$x=\\dfrac{2}{11}$"
+    "$x=-\\dfrac{2}{7}$"
    ],
    "pistes": [
     "Distribueix els dos parèntesis: el de l'esquerra ($2$) i el de la dreta, on el $-3$ afecta els dos termes de dins.",
     "Un cop sense parèntesis, agrupa els termes amb $x$ a un costat i els números a l'altre."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJSZXZpc2EgZWxzIHNpZ25lczogZWxzIGRlbHMgdGVybWVzIHF1ZSBjYW52aWVuIGRlIGNvc3RhdCBpIGVsIGRlIGwnw7psdGltYSBkaXZpc2nDsy4iLCAiIiwgIlMnaGEgcGVyZHV0IGFsZ3VuIHRlcm1lIGVuIGFncnVwYXI7IHJldmlzYSBxdWUgaGFzIHBhc3NhdCBUT1RTIGVscyB0ZXJtZXMgYW1iICR4JCBhIHVuIGNvc3RhdCBpIHRvdHMgZWxzIG7Dum1lcm9zIGEgbCdhbHRyZS4iLCAiRW4gZGlzdHJpYnVpciAkLTMoMTItMngpJCBlbCBzaWduZSAkLSQgaGEgZCdhZmVjdGFyIGVscyBET1MgdGVybWVzIGRlIGRpbnM6ICQtM1xcY2RvdDEyPS0zNiQgaSAkLTNcXGNkb3QoLTJ4KT0rNngkLiJdLCAiZXJyIjogWyJTSUdORV9GSU5BTCIsICIiLCAiVEVSTUVfT0JMSURBVF9PUEVSQUNJTyIsICJNRU5ZU19QQVJFTlRFU0kiXSwgInJlcyI6IFsiJDIoeC0xNyk9eC0zKDEyLTJ4KSBcXDtcXExvbmdyaWdodGFycm93XFw7IDJ4LTM0PXgtMzYrNngkIiwgIiQyeC0zND03eC0zNiBcXDtcXExvbmdyaWdodGFycm93XFw7IDJ4LTd4PS0zNiszNCBcXDtcXExvbmdyaWdodGFycm93XFw7IC01eD0tMiQiLCAiJHg9XFxkZnJhY3syfXs1fSQiXX0="
+   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJSZXZpc2EgZWxzIHNpZ25lczogZWxzIGRlbHMgdGVybWVzIHF1ZSBjYW52aWVuIGRlIGNvc3RhdCBpIGVsIGRlIGwnw7psdGltYSBkaXZpc2nDsy4iLCAiIiwgIkVsICQtMzQkIGRlIGwnZXNxdWVycmEgY2FudmlhIGRlIHNpZ25lIHF1YW4gcGFzc2EgYSBsYSBkcmV0YS4iLCAiRW4gZGlzdHJpYnVpciAkLTMoMTItMngpJCBlbCBzaWduZSAkLSQgaGEgZCdhZmVjdGFyIGVscyBET1MgdGVybWVzIGRlIGRpbnM6ICQtM1xcY2RvdDEyPS0zNiQgaSAkLTNcXGNkb3QoLTJ4KT0rNngkLiJdLCAiZXJyIjogWyJTSUdORV9GSU5BTCIsICIiLCAiU0lHTkVfVEVSTUVfSU5ERVBFTkRFTlQiLCAiTUVOWVNfUEFSRU5URVNJIl0sICJyZXMiOiBbIiQyKHgtMTcpPXgtMygxMi0yeCkgXFw7XFxMb25ncmlnaHRhcnJvd1xcOyAyeC0zND14LTM2KzZ4JCIsICIkMngtMzQ9N3gtMzYgXFw7XFxMb25ncmlnaHRhcnJvd1xcOyAyeC03eD0tMzYrMzQgXFw7XFxMb25ncmlnaHRhcnJvd1xcOyAtNXg9LTIkIiwgIiR4PVxcZGZyYWN7Mn17NX0kIl19"
   },
   {
    "id": "75c",
@@ -514,16 +512,16 @@ window.FULL = {
    "enunciat": "$x - 5(x-2) = 6$",
    "opcions": [
     "$x=1$",
-    "$x=-\\dfrac{1}{4}$",
+    "$x=-1$",
     "$x=-4$",
-    "$x=2$"
+    "$x=-2$"
    ],
    "pistes": [
     "Distribueix $-5(x-2)$: el signe $-$ afecta els dos termes de dins.",
     "Agrupa els termes amb $x$ a un costat i els números a l'altre."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDAsICJkaWFnIjogWyIiLCAiQXF1ZXN0YSBlcXVhY2nDsyBubyB0w6kgZGVub21pbmFkb3JzOiBubyBjYWwgY3JldWFyIHJlcywgbm9tw6lzIGRpc3RyaWJ1aXIgZWwgcGFyw6hudGVzaSBpIGHDr2xsYXIgJHgkLiIsICJFbCAkLTUkIGhhIGQnYWZlY3RhciBlbHMgRE9TIHRlcm1lcyBkZSBkaW5zIGRlbCBwYXLDqG50ZXNpOiAkLTVcXGNkb3QgeD0tNXgkIGkgJC01XFxjZG90KC0yKT0rMTAkLCBubyBub23DqXMgZWwgcHJpbWVyLiIsICJSZXZpc2EgZWwgc2lnbmUgZGVsICQxMCQgcXVlIHN1cnQgZGUgZGlzdHJpYnVpciAkLTUoeC0yKSQ6IGNvbSBxdWUgJC01XFxjZG90KC0yKT0rMTAkLCBlbCB0ZXJtZSBpbmRlcGVuZGVudCDDqXMgcG9zaXRpdS4iXSwgImVyciI6IFsiIiwgIlBST0RVQ1RFX0NSRVVBVCIsICJNRU5ZU19QQVJFTlRFU0kiLCAiU0lHTkVfVEVSTUVfSU5ERVBFTkRFTlQiXSwgInJlcyI6IFsiJHgtNSh4LTIpPTYgXFw7XFxMb25ncmlnaHRhcnJvd1xcOyB4LTV4KzEwPTYkIiwgIiQtNHg9Ni0xMCBcXDtcXExvbmdyaWdodGFycm93XFw7IC00eD0tNCQiLCAiJHg9MSQiXX0="
+   "clau": "eyJvayI6IDAsICJkaWFnIjogWyIiLCAiUmV2aXNhIGwnw7psdGltYSBkaXZpc2nDszogbWVueXMgZW50cmUgbWVueXMsIHF1w6ggZG9uYT8iLCAiRWwgJC01JCBoYSBkJ2FmZWN0YXIgZWxzIERPUyB0ZXJtZXMgZGUgZGlucyBkZWwgcGFyw6hudGVzaTogJC01XFxjZG90IHg9LTV4JCBpICQtNVxcY2RvdCgtMik9KzEwJCwgbm8gbm9tw6lzIGVsIHByaW1lci4iLCAiRWwgJC01JCBtdWx0aXBsaWNhIGVscyBkb3MgdGVybWVzIGRlbCBwYXLDqG50ZXNpOiAkLTVcXGNkb3QoLTIpPSsxMCQuIEVsICQtMiQgbm8gZXMgcG90IHF1ZWRhciBpZ3VhbC4iXSwgImVyciI6IFsiIiwgIlNJR05FX1FVT0NJRU5UIiwgIk1FTllTX1BBUkVOVEVTSSIsICJQQVJFTlRFU0lfTk9fRElTVFJJQlVJVCJdLCAicmVzIjogWyIkeC01KHgtMik9NiBcXDtcXExvbmdyaWdodGFycm93XFw7IHgtNXgrMTA9NiQiLCAiJC00eD02LTEwIFxcO1xcTG9uZ3JpZ2h0YXJyb3dcXDsgLTR4PS00JCIsICIkeD0xJCJdfQ=="
   },
   {
    "id": "75d",
@@ -567,7 +565,7 @@ window.FULL = {
     "Agrupa els termes amb $x$ a un costat i els números a l'altre."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJIYXMgYWdydXBhdCBtYWxhbWVudCBlbHMgdGVybWVzIGFtYiAkeCQgYW1iIGVscyB0ZXJtZXMgaW5kZXBlbmRlbnRzOyByZXZpc2EgcXVpbnMgdmFuIGp1bnRzIGEgY2FkYSBjb3N0YXQuIiwgIiIsICJSZXZpc2EgZWxzIHNpZ25lczogZWxzIGRlbHMgdGVybWVzIHF1ZSBjYW52aWVuIGRlIGNvc3RhdCBpIGVsIGRlIGwnw7psdGltYSBkaXZpc2nDsy4iLCAiUmV2aXNhIHF1ZSBoYXMgZGlzdHJpYnXDr3QgYsOpIGVscyBET1MgcGFyw6hudGVzaXMgYWJhbnMgZCdhZ3J1cGFyOiAkNSh4KzQpPTV4KzIwJCBpICQ3KHgtMik9N3gtMTQkLiJdLCAiZXJyIjogWyJHUkFVU19NQUxfQUdSVVBBVFMiLCAiIiwgIlNJR05FX0ZJTkFMIiwgIlRFUk1FX09CTElEQVRfT1BFUkFDSU8iXSwgInJlcyI6IFsiJDUoeCs0KT03KHgtMikgXFw7XFxMb25ncmlnaHRhcnJvd1xcOyA1eCsyMD03eC0xNCQiLCAiJDV4LTd4PS0xNC0yMCBcXDtcXExvbmdyaWdodGFycm93XFw7IC0yeD0tMzQkIiwgIiR4PTE3JCJdfQ=="
+   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJFbCAkNXgkIGRlIGwnZXNxdWVycmEgY2FudmlhIGRlIHNpZ25lIHF1YW4gcGFzc2EgYSBsYSBkcmV0YS4iLCAiIiwgIlJldmlzYSBlbHMgc2lnbmVzOiBlbHMgZGVscyB0ZXJtZXMgcXVlIGNhbnZpZW4gZGUgY29zdGF0IGkgZWwgZGUgbCfDumx0aW1hIGRpdmlzacOzLiIsICJSZXZpc2EgcXVlIGhhcyBkaXN0cmlidcOvdCBiw6kgZWxzIERPUyBwYXLDqG50ZXNpcyBhYmFucyBkJ2FncnVwYXI6ICQ1KHgrNCk9NXgrMjAkIGkgJDcoeC0yKT03eC0xNCQuIl0sICJlcnIiOiBbIkFHUlVQQUNJT19URVJNRVNfTUFMIiwgIiIsICJTSUdORV9GSU5BTCIsICJURVJNRV9PQkxJREFUX09QRVJBQ0lPIl0sICJyZXMiOiBbIiQ1KHgrNCk9Nyh4LTIpIFxcO1xcTG9uZ3JpZ2h0YXJyb3dcXDsgNXgrMjA9N3gtMTQkIiwgIiQ1eC03eD0tMTQtMjAgXFw7XFxMb25ncmlnaHRhcnJvd1xcOyAtMng9LTM0JCIsICIkeD0xNyQiXX0="
   },
   {
    "id": "75f",
@@ -579,7 +577,7 @@ window.FULL = {
    "encapcalament": "Resol.",
    "enunciat": "$3(x+7) - 6 = 2(x+8)$",
    "opcions": [
-    "$x=\\dfrac{37}{5}$",
+    "$x=\\dfrac{1}{5}$",
     "$x=-1$",
     "$x=1$",
     "$x=31$"
@@ -589,7 +587,7 @@ window.FULL = {
     "El $-6$ no forma part de cap parèntesi: es queda tal qual en agrupar."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJSZXZpc2EgZWxzIHNpZ25lczogZWxzIGRlbHMgdGVybWVzIHF1ZSBjYW52aWVuIGRlIGNvc3RhdCBpIGVsIGRlIGwnw7psdGltYSBkaXZpc2nDsy4iLCAiUmV2aXNhIGVscyBzaWduZXM6IGVscyBkZWxzIHRlcm1lcyBxdWUgY2FudmllbiBkZSBjb3N0YXQgaSBlbCBkZSBsJ8O6bHRpbWEgZGl2aXNpw7MuIiwgIiIsICJFbCAkMTUkIGRlIGwnZXNxdWVycmEgY2FudmlhIGRlIHNpZ25lIHF1YW4gcGFzc2EgYSBsYSBkcmV0YS4iXSwgImVyciI6IFsiVEVSTUVfT0JMSURBVF9PUEVSQUNJTyIsICJTSUdORV9GSU5BTCIsICIiLCAiU0lHTkVfVEVSTUVfSU5ERVBFTkRFTlQiXSwgInJlcyI6IFsiJDMoeCs3KS02PTIoeCs4KSBcXDtcXExvbmdyaWdodGFycm93XFw7IDN4KzIxLTY9MngrMTYkIiwgIiQzeCsxNT0yeCsxNiBcXDtcXExvbmdyaWdodGFycm93XFw7IDN4LTJ4PTE2LTE1JCIsICIkeD0xJCJdfQ=="
+   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJFbCAkMngkIGRlIGxhIGRyZXRhIGNhbnZpYSBkZSBzaWduZSBxdWFuIHBhc3NhIGEgbCdlc3F1ZXJyYS4iLCAiUmV2aXNhIGVscyBzaWduZXM6IGVscyBkZWxzIHRlcm1lcyBxdWUgY2FudmllbiBkZSBjb3N0YXQgaSBlbCBkZSBsJ8O6bHRpbWEgZGl2aXNpw7MuIiwgIiIsICJFbCAkMTUkIGRlIGwnZXNxdWVycmEgY2FudmlhIGRlIHNpZ25lIHF1YW4gcGFzc2EgYSBsYSBkcmV0YS4iXSwgImVyciI6IFsiQUdSVVBBQ0lPX1RFUk1FU19NQUwiLCAiU0lHTkVfRklOQUwiLCAiIiwgIlNJR05FX1RFUk1FX0lOREVQRU5ERU5UIl0sICJyZXMiOiBbIiQzKHgrNyktNj0yKHgrOCkgXFw7XFxMb25ncmlnaHRhcnJvd1xcOyAzeCsyMS02PTJ4KzE2JCIsICIkM3grMTU9MngrMTYgXFw7XFxMb25ncmlnaHRhcnJvd1xcOyAzeC0yeD0xNi0xNSQiLCAiJHg9MSQiXX0="
   },
   {
    "id": "78a",
@@ -604,14 +602,14 @@ window.FULL = {
     "$x=\\dfrac{15}{7}$",
     "$x=\\dfrac{15}{2}$",
     "$x=-\\dfrac{15}{2}$",
-    "$x=\\dfrac{1}{2}$"
+    "$x=\\dfrac{1}{4}$"
    ],
    "pistes": [
     "El m.c.m.$(5,6)=30$: multiplica tota l'equació per $30$.",
     "Un cop sense denominadors, agrupa termes amb $x$ i números."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJFbCAkMTB4JCBkZSBsYSBkcmV0YSBjYW52aWEgZGUgc2lnbmUgcXVhbiBwYXNzYSBhIGwnZXNxdWVycmEuIiwgIiIsICJSZXZpc2EgZWxzIHNpZ25lczogZWxzIGRlbHMgdGVybWVzIHF1ZSBjYW52aWVuIGRlIGNvc3RhdCBpIGVsIGRlIGwnw7psdGltYSBkaXZpc2nDsy4iLCAiUmV2aXNhIGVsIHByaW1lciBwYXM6IGVuIG11bHRpcGxpY2FyIHBlciAkMzAkLCBxdWFudCB2YWwgY2FkYSB0ZXJtZT8iXSwgImVyciI6IFsiU0lNUExJRklDQUNJT19JTkNPTVBMRVRBIiwgIiIsICJTSUdORV9GSU5BTCIsICJOVU1FUkFET1JTX1NFTlNFX0FKVVNUQVIiXSwgInJlcyI6IFsiTS5jLm0uJCg1LDYpPTMwJDogJFxcZGZyYWN7M3h9ezV9Kzc9XFxkZnJhY3syeH17Nn0rOSBcXDtcXExvbmdyaWdodGFycm93XFw7IDE4eCsyMTA9MTB4KzI3MCQiLCAiJDE4eC0xMHg9MjcwLTIxMCBcXDtcXExvbmdyaWdodGFycm93XFw7IDh4PTYwJCIsICIkeD1cXGRmcmFjezYwfXs4fT1cXGRmcmFjezE1fXsyfSQiXX0="
+   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJFbCAkMTB4JCBkZSBsYSBkcmV0YSBjYW52aWEgZGUgc2lnbmUgcXVhbiBwYXNzYSBhIGwnZXNxdWVycmEuIiwgIiIsICJSZXZpc2EgZWxzIHNpZ25lczogZWxzIGRlbHMgdGVybWVzIHF1ZSBjYW52aWVuIGRlIGNvc3RhdCBpIGVsIGRlIGwnw7psdGltYSBkaXZpc2nDsy4iLCAiRWwgJDckIGkgZWwgJDkkIHRhbWLDqSBlcyBtdWx0aXBsaXF1ZW4gcGVyICQzMCQuIl0sICJlcnIiOiBbIlNJTVBMSUZJQ0FDSU9fSU5DT01QTEVUQSIsICIiLCAiU0lHTkVfRklOQUwiLCAiTlVNRVJBRE9SU19TRU5TRV9BSlVTVEFSIl0sICJyZXMiOiBbIk0uYy5tLiQoNSw2KT0zMCQ6ICRcXGRmcmFjezN4fXs1fSs3PVxcZGZyYWN7Mnh9ezZ9KzkgXFw7XFxMb25ncmlnaHRhcnJvd1xcOyAxOHgrMjEwPTEweCsyNzAkIiwgIiQxOHgtMTB4PTI3MC0yMTAgXFw7XFxMb25ncmlnaHRhcnJvd1xcOyA4eD02MCQiLCAiJHg9XFxkZnJhY3s2MH17OH09XFxkZnJhY3sxNX17Mn0kIl19"
   },
   {
    "id": "78b",
@@ -645,7 +643,7 @@ window.FULL = {
    "encapcalament": "Calcula el valor de $x$.",
    "enunciat": "$x - \\dfrac{x+4}{5} = 1 + \\dfrac{x}{2}$",
    "opcions": [
-    "$x=2$",
+    "$x=3$",
     "$x=6$",
     "$x=-6$",
     "$x=\\dfrac{18}{13}$"
@@ -655,7 +653,7 @@ window.FULL = {
     "Compte amb el signe: $-\\frac{x+4}{5}$ multiplicat per $10$ dona $-2(x+4)$, i el parèntesi s'ha de distribuir sencer."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJFbiBtdWx0aXBsaWNhciBwZWwgbS5jLm0uJCg1LDIpPTEwJCwgY2FkYSB0ZXJtZSBzJ2hhIGRlIG11bHRpcGxpY2FyIHBlbCBmYWN0b3IgcXVlIGxpIGNvcnJlc3BvbiBzZWdvbnMgZWwgc2V1IHByb3BpIGRlbm9taW5hZG9yLCBubyB0b3RzIHBlbCBtYXRlaXggbm9tYnJlLiIsICIiLCAiUmV2aXNhIGVscyBzaWduZXM6IGVscyBkZWxzIHRlcm1lcyBxdWUgY2FudmllbiBkZSBjb3N0YXQgaSBlbCBkZSBsJ8O6bHRpbWEgZGl2aXNpw7MuIiwgIlJldmlzYSBxdWUgaGFzIGFncnVwYXQgYsOpIGVscyB0ZXJtZXMgYW1iICR4JDogJDEweC0yeC01eD0zeCQsIG5vIHVuIGFsdHJlIGNvZWZpY2llbnQuIl0sICJlcnIiOiBbIk5VTUVSQURPUlNfU0VOU0VfQUpVU1RBUiIsICIiLCAiU0lHTkVfRklOQUwiLCAiQUdSVVBBQ0lPX1RFUk1FU19NQUwiXSwgInJlcyI6IFsiTS5jLm0uJCg1LDIpPTEwJDogJHgtXFxkZnJhY3t4KzR9ezV9PTErXFxkZnJhY3t4fXsyfSBcXDtcXExvbmdyaWdodGFycm93XFw7IDEweC0yKHgrNCk9MTArNXgkIiwgIiQxMHgtMngtOD0xMCs1eCBcXDtcXExvbmdyaWdodGFycm93XFw7IDh4LTV4PTEwKzgkIiwgIiQzeD0xOCBcXDtcXExvbmdyaWdodGFycm93XFw7IHg9NiQiXX0="
+   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJMJyQxJCBkZSBsYSBkcmV0YSB0YW1iw6kgZXMgbXVsdGlwbGljYSBwZXIgJDEwJC4iLCAiIiwgIlJldmlzYSBlbHMgc2lnbmVzOiBlbHMgZGVscyB0ZXJtZXMgcXVlIGNhbnZpZW4gZGUgY29zdGF0IGkgZWwgZGUgbCfDumx0aW1hIGRpdmlzacOzLiIsICJSZXZpc2EgcXVlIGhhcyBhZ3J1cGF0IGLDqSBlbHMgdGVybWVzIGFtYiAkeCQ6ICQxMHgtMngtNXg9M3gkLCBubyB1biBhbHRyZSBjb2VmaWNpZW50LiJdLCAiZXJyIjogWyJOVU1FUkFET1JTX1NFTlNFX0FKVVNUQVIiLCAiIiwgIlNJR05FX0ZJTkFMIiwgIkFHUlVQQUNJT19URVJNRVNfTUFMIl0sICJyZXMiOiBbIk0uYy5tLiQoNSwyKT0xMCQ6ICR4LVxcZGZyYWN7eCs0fXs1fT0xK1xcZGZyYWN7eH17Mn0gXFw7XFxMb25ncmlnaHRhcnJvd1xcOyAxMHgtMih4KzQpPTEwKzV4JCIsICIkMTB4LTJ4LTg9MTArNXggXFw7XFxMb25ncmlnaHRhcnJvd1xcOyA4eC01eD0xMCs4JCIsICIkM3g9MTggXFw7XFxMb25ncmlnaHRhcnJvd1xcOyB4PTYkIl19"
   },
   {
    "id": "78d",
@@ -668,7 +666,7 @@ window.FULL = {
    "enunciat": "$\\dfrac{x+8}{2} - \\dfrac{x-4}{6} = 2$",
    "opcions": [
     "$x=8$",
-    "$x=2$",
+    "$x=20$",
     "$x=-4$",
     "$x=-8$"
    ],
@@ -677,7 +675,7 @@ window.FULL = {
     "El $-\\frac{x-4}{6}$ es converteix en $-(x-4)$: distribueix el signe menys als dos termes."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDMsICJkaWFnIjogWyJSZXZpc2EgZWxzIHNpZ25lczogZWxzIGRlbHMgdGVybWVzIHF1ZSBjYW52aWVuIGRlIGNvc3RhdCBpIGVsIGRlIGwnw7psdGltYSBkaXZpc2nDsy4iLCAiUmV2aXNhIHF1ZSBoYXMgcGFzc2F0IFRPVFMgZWxzIG7Dum1lcm9zIGEgbCdlc3F1ZXJyYTogJDEyLTI4PS0xNiQsIG5vIHVuIGFsdHJlIHZhbG9yLiIsICJFbiBkaXN0cmlidWlyICQtKHgtNCkkIChxdWUgdmUgZGUgJC1cXGZyYWN7eC00fXs2fVxcY2RvdDYkKSwgZWwgc2lnbmUgJC0kIGFmZWN0YSBlbHMgZG9zIHRlcm1lczogJC14KzQkLCBubyBub23DqXMgZWwgcHJpbWVyLiIsICIiXSwgImVyciI6IFsiU0lHTkVfRklOQUwiLCAiVEVSTUVfT0JMSURBVF9PUEVSQUNJTyIsICJNRU5ZU19QQVJFTlRFU0kiLCAiIl0sICJyZXMiOiBbIk0uYy5tLiQoMiw2KT02JDogJFxcZGZyYWN7eCs4fXsyfS1cXGRmcmFje3gtNH17Nn09MiBcXDtcXExvbmdyaWdodGFycm93XFw7IDMoeCs4KS0oeC00KT0xMiQiLCAiJDN4KzI0LXgrND0xMiBcXDtcXExvbmdyaWdodGFycm93XFw7IDJ4PTEyLTI4JCIsICIkMng9LTE2IFxcO1xcTG9uZ3JpZ2h0YXJyb3dcXDsgeD0tOCQiXX0="
+   "clau": "eyJvayI6IDMsICJkaWFnIjogWyJSZXZpc2EgZWxzIHNpZ25lczogZWxzIGRlbHMgdGVybWVzIHF1ZSBjYW52aWVuIGRlIGNvc3RhdCBpIGVsIGRlIGwnw7psdGltYSBkaXZpc2nDsy4iLCAiRWwgJDI4JCBkZSBsJ2VzcXVlcnJhIGNhbnZpYSBkZSBzaWduZSBxdWFuIHBhc3NhIGEgbGEgZHJldGEuIiwgIkVuIGRpc3RyaWJ1aXIgJC0oeC00KSQgKHF1ZSB2ZSBkZSAkLVxcZnJhY3t4LTR9ezZ9XFxjZG90NiQpLCBlbCBzaWduZSAkLSQgYWZlY3RhIGVscyBkb3MgdGVybWVzOiAkLXgrNCQsIG5vIG5vbcOpcyBlbCBwcmltZXIuIiwgIiJdLCAiZXJyIjogWyJTSUdORV9GSU5BTCIsICJTSUdORV9URVJNRV9JTkRFUEVOREVOVCIsICJNRU5ZU19QQVJFTlRFU0kiLCAiIl0sICJyZXMiOiBbIk0uYy5tLiQoMiw2KT02JDogJFxcZGZyYWN7eCs4fXsyfS1cXGRmcmFje3gtNH17Nn09MiBcXDtcXExvbmdyaWdodGFycm93XFw7IDMoeCs4KS0oeC00KT0xMiQiLCAiJDN4KzI0LXgrND0xMiBcXDtcXExvbmdyaWdodGFycm93XFw7IDJ4PTEyLTI4JCIsICIkMng9LTE2IFxcO1xcTG9uZ3JpZ2h0YXJyb3dcXDsgeD0tOCQiXX0="
   },
   {
    "id": "78e",
@@ -711,8 +709,8 @@ window.FULL = {
    "encapcalament": "Calcula el valor de $x$.",
    "enunciat": "$\\dfrac{x-10}{2} - \\dfrac{x-20}{4} - \\dfrac{x-30}{3} = 5$",
    "opcions": [
-    "$x=180$",
-    "$x=20$",
+    "$x=-180$",
+    "$x=-300$",
     "$x=-60$",
     "$x=60$"
    ],
@@ -721,7 +719,7 @@ window.FULL = {
     "Compte amb els signes en distribuir cada parèntesi que resulta de multiplicar pel m.c.m."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDMsICJkaWFnIjogWyJSZXZpc2EgZWwgcGFzICQteCsxMjA9NjAkOiBlbCAkMTIwJCBoYSBkZSByZXN0YXIgYSBiYW5kYSBpIGJhbmRhLCBubyBzdW1hci1zZSBkdWVzIHZlZ2FkZXMuIiwgIlF1YW4gZGlzdHJpYnVlaXhlcyAkLTMoeC0yMCkkIGkgJC00KHgtMzApJCwgZWwgc2lnbmUgJC0kIGhhIGQnYWZlY3RhciBlbHMgZG9zIHRlcm1lcyBkZSBjYWRhIHBhcsOobnRlc2kuIiwgIlJldmlzYSBlbHMgc2lnbmVzOiBlbHMgZGVscyB0ZXJtZXMgcXVlIGNhbnZpZW4gZGUgY29zdGF0IGkgZWwgZGUgbCfDumx0aW1hIGRpdmlzacOzLiIsICIiXSwgImVyciI6IFsiU0lHTkVfVEVSTUVfSU5ERVBFTkRFTlQiLCAiTUVOWVNfUEFSRU5URVNJIiwgIlNJR05FX0ZJTkFMIiwgIiJdLCAicmVzIjogWyJNLmMubS4kKDIsNCwzKT0xMiQ6ICQ2KHgtMTApLTMoeC0yMCktNCh4LTMwKT02MCQiLCAiJDZ4LTYwLTN4KzYwLTR4KzEyMD02MCBcXDtcXExvbmdyaWdodGFycm93XFw7IC14KzEyMD02MCQiLCAiJC14PS02MCBcXDtcXExvbmdyaWdodGFycm93XFw7IHg9NjAkIl19"
+   "clau": "eyJvayI6IDMsICJkaWFnIjogWyJFbCAkMTIwJCBkZSBsJ2VzcXVlcnJhIGNhbnZpYSBkZSBzaWduZSBxdWFuIHBhc3NhIGEgbGEgZHJldGEuIiwgIlF1YW4gZGlzdHJpYnVlaXhlcyAkLTMoeC0yMCkkIGkgJC00KHgtMzApJCwgZWwgc2lnbmUgJC0kIGhhIGQnYWZlY3RhciBlbHMgZG9zIHRlcm1lcyBkZSBjYWRhIHBhcsOobnRlc2kuIiwgIlJldmlzYSBlbHMgc2lnbmVzOiBlbHMgZGVscyB0ZXJtZXMgcXVlIGNhbnZpZW4gZGUgY29zdGF0IGkgZWwgZGUgbCfDumx0aW1hIGRpdmlzacOzLiIsICIiXSwgImVyciI6IFsiU0lHTkVfVEVSTUVfSU5ERVBFTkRFTlQiLCAiTUVOWVNfUEFSRU5URVNJIiwgIlNJR05FX0ZJTkFMIiwgIiJdLCAicmVzIjogWyJNLmMubS4kKDIsNCwzKT0xMiQ6ICQ2KHgtMTApLTMoeC0yMCktNCh4LTMwKT02MCQiLCAiJDZ4LTYwLTN4KzYwLTR4KzEyMD02MCBcXDtcXExvbmdyaWdodGFycm93XFw7IC14KzEyMD02MCQiLCAiJC14PS02MCBcXDtcXExvbmdyaWdodGFycm93XFw7IHg9NjAkIl19"
   },
   {
    "id": "79a",
@@ -734,16 +732,16 @@ window.FULL = {
    "enunciat": "$\\dfrac{2x-10}{3} - \\dfrac{3(x-12)}{4} = -1$",
    "opcions": [
     "$x=-80$",
-    "$x=48$",
+    "$x=-56$",
     "$x=80$",
-    "$x=37$"
+    "$x=-16$"
    ],
    "pistes": [
     "El m.c.m.$(3,4)=12$: multiplica tota l'equació per $12$.",
     "Distribueix amb cura: el $-3(x-12)$ multiplicat per $3$ dona $-9(x-12)=-9x+108$."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJSZXZpc2EgZWxzIHNpZ25lczogZWxzIGRlbHMgdGVybWVzIHF1ZSBjYW52aWVuIGRlIGNvc3RhdCBpIGVsIGRlIGwnw7psdGltYSBkaXZpc2nDsy4iLCAiUmV2aXNhIGVsIHBhcyAkLXgrNjg9LTEyJDogY2FsIGHDr2xsYXIgY29ycmVjdGFtZW50IHBhc3NhbnQgZWwgJDY4JCBhIGwnYWx0cmUgY29zdGF0LiIsICIiLCAiRW4gZGlzdHJpYnVpciAkLTNcXGNkb3QzKHgtMTIpJCwgZWwgZmFjdG9yICQ5JCBoYSBkZSBtdWx0aXBsaWNhciBlbHMgRE9TIHRlcm1lcyBkZWwgcGFyw6hudGVzaTogJDl4LTEwOCQuIl0sICJlcnIiOiBbIlNJR05FX0ZJTkFMIiwgIlRFUk1FX09CTElEQVRfT1BFUkFDSU8iLCAiIiwgIkRJU1RSSUJVQ0lPX0lOQ09NUExFVEEiXSwgInJlcyI6IFsiTS5jLm0uJCgzLDQpPTEyJDogJDQoMngtMTApLTNcXGNkb3QzKHgtMTIpPS0xMiQiLCAiJDh4LTQwLTl4KzEwOD0tMTIgXFw7XFxMb25ncmlnaHRhcnJvd1xcOyAteCs2OD0tMTIkIiwgIiQteD0tODAgXFw7XFxMb25ncmlnaHRhcnJvd1xcOyB4PTgwJCJdfQ=="
+   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJSZXZpc2EgZWxzIHNpZ25lczogZWxzIGRlbHMgdGVybWVzIHF1ZSBjYW52aWVuIGRlIGNvc3RhdCBpIGVsIGRlIGwnw7psdGltYSBkaXZpc2nDsy4iLCAiRWwgJDY4JCBkZSBsJ2VzcXVlcnJhIGNhbnZpYSBkZSBzaWduZSBxdWFuIHBhc3NhIGEgbGEgZHJldGEuIiwgIiIsICJFbCAkOSQgbXVsdGlwbGljYSBlbHMgZG9zIHRlcm1lcyBkZWwgcGFyw6hudGVzaTogJC05KHgtMTIpPS05eCsxMDgkLiJdLCAiZXJyIjogWyJTSUdORV9GSU5BTCIsICJTSUdORV9URVJNRV9JTkRFUEVOREVOVCIsICIiLCAiRElTVFJJQlVDSU9fSU5DT01QTEVUQSJdLCAicmVzIjogWyJNLmMubS4kKDMsNCk9MTIkOiAkNCgyeC0xMCktM1xcY2RvdDMoeC0xMik9LTEyJCIsICIkOHgtNDAtOXgrMTA4PS0xMiBcXDtcXExvbmdyaWdodGFycm93XFw7IC14KzY4PS0xMiQiLCAiJC14PS04MCBcXDtcXExvbmdyaWdodGFycm93XFw7IHg9ODAkIl19"
   },
   {
    "id": "79b",
@@ -757,8 +755,8 @@ window.FULL = {
    "opcions": [
     "$x=\\dfrac{22}{17}$",
     "$x=-\\dfrac{22}{17}$",
-    "$x=-\\dfrac{28}{17}$",
-    "$x=-\\dfrac{22}{23}$"
+    "$x=\\dfrac{58}{17}$",
+    "$x=\\dfrac{22}{23}$"
    ],
    "pistes": [
     "Multiplica els dos costats per $5$ per eliminar el denominador.",
@@ -787,7 +785,7 @@ window.FULL = {
     "Un cop sense denominadors, passa tots els termes amb $x$ a un costat i els números a l'altre."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJSZXZpc2EgbGEgc3VtYSBkZWxzIGNvZWZpY2llbnRzIGRlICR4JCBhbCBwYXMgZmluYWw6ICQxM3grMjB4PTMzeCQsIG5vIHVuIGFsdHJlIGNvZWZpY2llbnQuIiwgIiIsICJSZXZpc2EgbGEgc3VtYSBkZWxzIG5vbWJyZXMgZGUgbCdlc3F1ZXJyYTogJC0yMCs1JC4iLCAiUmV2aXNhIGVscyBzaWduZXM6IGVscyBkZWxzIHRlcm1lcyBxdWUgY2FudmllbiBkZSBjb3N0YXQgaSBlbCBkZSBsJ8O6bHRpbWEgZGl2aXNpw7MuIl0sICJlcnIiOiBbIkdSQVVTX01BTF9BR1JVUEFUUyIsICIiLCAiVEVSTUVfT0JMSURBVF9PUEVSQUNJTyIsICJTSUdORV9GSU5BTCJdLCAicmVzIjogWyJNLmMubS4kKDUsNCk9MjAkOiAkNCgyeC01KSs1KHgrMSk9MjAoMjAteCkkIiwgIiQ4eC0yMCs1eCs1PTQwMC0yMHggXFw7XFxMb25ncmlnaHRhcnJvd1xcOyAxM3gtMTU9NDAwLTIweCQiLCAiJDEzeCsyMHg9NDAwKzE1IFxcO1xcTG9uZ3JpZ2h0YXJyb3dcXDsgMzN4PTQxNSBcXDtcXExvbmdyaWdodGFycm93XFw7IHg9XFxkZnJhY3s0MTV9ezMzfSQiXX0="
+   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJIYXMgcGVyZHV0IHVuIHRlcm1lIGFtYiAkeCQ6IGEgbGEgZHJldGEgdGFtYsOpIG4naGkgaGEgdW4uIiwgIiIsICJSZXZpc2EgbGEgc3VtYSBkZWxzIG5vbWJyZXMgZGUgbCdlc3F1ZXJyYTogJC0yMCs1JC4iLCAiUmV2aXNhIGVscyBzaWduZXM6IGVscyBkZWxzIHRlcm1lcyBxdWUgY2FudmllbiBkZSBjb3N0YXQgaSBlbCBkZSBsJ8O6bHRpbWEgZGl2aXNpw7MuIl0sICJlcnIiOiBbIkdSQVVTX01BTF9BR1JVUEFUUyIsICIiLCAiVEVSTUVfT0JMSURBVF9PUEVSQUNJTyIsICJTSUdORV9GSU5BTCJdLCAicmVzIjogWyJNLmMubS4kKDUsNCk9MjAkOiAkNCgyeC01KSs1KHgrMSk9MjAoMjAteCkkIiwgIiQ4eC0yMCs1eCs1PTQwMC0yMHggXFw7XFxMb25ncmlnaHRhcnJvd1xcOyAxM3gtMTU9NDAwLTIweCQiLCAiJDEzeCsyMHg9NDAwKzE1IFxcO1xcTG9uZ3JpZ2h0YXJyb3dcXDsgMzN4PTQxNSBcXDtcXExvbmdyaWdodGFycm93XFw7IHg9XFxkZnJhY3s0MTV9ezMzfSQiXX0="
   },
   {
    "id": "79d",
@@ -800,7 +798,7 @@ window.FULL = {
    "enunciat": "$\\dfrac{3-x}{7} - x = \\dfrac{3+2(x-1)}{14}$",
    "opcions": [
     "$x=\\dfrac{5}{18}$",
-    "$x=\\dfrac{1}{18}$",
+    "$x=-\\dfrac{7}{18}$",
     "$x=\\dfrac{5}{14}$",
     "$x=-\\dfrac{5}{18}$"
    ],
@@ -809,7 +807,7 @@ window.FULL = {
     "El numerador de la dreta ja porta un parèntesi a dins, $3+2(x-1)$: distribueix-lo abans de simplificar."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDAsICJkaWFnIjogWyIiLCAiUmV2aXNhIGxhIHN1bWEgZmluYWw6ICQxLTY9LTUkLCBubyB1biBhbHRyZSB2YWxvci4iLCAiUmV2aXNhIGVsIHRlcm1lICQyKHgtMSkkIGRpbnMgZGVsIG51bWVyYWRvciBkZSBsYSBkcmV0YTogJDJ4LTIkLCBpIGRlc3Byw6lzICQzKzJ4LTI9MngrMSQuIiwgIlJldmlzYSBlbHMgc2lnbmVzOiBlbHMgZGVscyB0ZXJtZXMgcXVlIGNhbnZpZW4gZGUgY29zdGF0IGkgZWwgZGUgbCfDumx0aW1hIGRpdmlzacOzLiJdLCAiZXJyIjogWyIiLCAiVEVSTUVfT0JMSURBVF9PUEVSQUNJTyIsICJESVNUUklCVUNJT19JTkNPTVBMRVRBIiwgIlNJR05FX0ZJTkFMIl0sICJyZXMiOiBbIk0uYy5tLiQoNywxNCk9MTQkOiAkMigzLXgpLTE0eD0zKzIoeC0xKSQiLCAiJDYtMngtMTR4PTMrMngtMiBcXDtcXExvbmdyaWdodGFycm93XFw7IDYtMTZ4PTErMngkIiwgIiQtMTZ4LTJ4PTEtNiBcXDtcXExvbmdyaWdodGFycm93XFw7IC0xOHg9LTUgXFw7XFxMb25ncmlnaHRhcnJvd1xcOyB4PVxcZGZyYWN7NX17MTh9JCJdfQ=="
+   "clau": "eyJvayI6IDAsICJkaWFnIjogWyIiLCAiRWwgJDYkIGRlIGwnZXNxdWVycmEgY2FudmlhIGRlIHNpZ25lIHF1YW4gcGFzc2EgYSBsYSBkcmV0YS4iLCAiRWwgJDJ4JCBkZSBsYSBkcmV0YSBjYW52aWEgZGUgc2lnbmUgcXVhbiBwYXNzYSBhIGwnZXNxdWVycmEuIiwgIlJldmlzYSBlbHMgc2lnbmVzOiBlbHMgZGVscyB0ZXJtZXMgcXVlIGNhbnZpZW4gZGUgY29zdGF0IGkgZWwgZGUgbCfDumx0aW1hIGRpdmlzacOzLiJdLCAiZXJyIjogWyIiLCAiU0lHTkVfVEVSTUVfSU5ERVBFTkRFTlQiLCAiQUdSVVBBQ0lPX1RFUk1FU19NQUwiLCAiU0lHTkVfRklOQUwiXSwgInJlcyI6IFsiTS5jLm0uJCg3LDE0KT0xNCQ6ICQyKDMteCktMTR4PTMrMih4LTEpJCIsICIkNi0yeC0xNHg9MysyeC0yIFxcO1xcTG9uZ3JpZ2h0YXJyb3dcXDsgNi0xNng9MSsyeCQiLCAiJC0xNngtMng9MS02IFxcO1xcTG9uZ3JpZ2h0YXJyb3dcXDsgLTE4eD0tNSBcXDtcXExvbmdyaWdodGFycm93XFw7IHg9XFxkZnJhY3s1fXsxOH0kIl19"
   },
   {
    "id": "79e",
@@ -821,7 +819,7 @@ window.FULL = {
    "encapcalament": "Busca la solució d'aquestes equacions.",
    "enunciat": "$\\dfrac{4x-6}{10} + 2x = 21 - \\dfrac{3(x+1)}{12}$",
    "opcions": [
-    "$x=\\dfrac{405}{53}$",
+    "$x=\\dfrac{403}{53}$",
     "$x=-\\dfrac{427}{53}$",
     "$x=\\dfrac{427}{53}$",
     "$x=\\dfrac{427}{159}$"
@@ -853,7 +851,7 @@ window.FULL = {
     "$\\Delta=5^2-4\\cdot1\\cdot4$."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDAsICJkaWFnIjogWyIiLCAiJGJeMj01XjI9MjUkLCBubyAkMlxcY2RvdDU9MTAkLiAkeF4yJCBubyDDqXMgJDJ4JDogw6lzICR4XFxjZG90IHgkLiBQcm92YS1obyBhbWIgJHg9MyQsIHF1ZSBkb25hICQ5JCBpIG5vICQ2JC4iLCAiSGFzIHN1bWF0ICQ0YWMkLiBMYSBmw7NybXVsYSBlbCBSRVNUQTogJDI1LTE2JC4iLCAiSGFzIHJlc3RhdCBub23DqXMgZWwgJDQkLiBTw7NuICQ0XFxjZG90IGFcXGNkb3QgYz00XFxjZG90MVxcY2RvdDQ9MTYkLiJdLCAiZXJyIjogWyIiLCAiUE9URU5DSUFfQ09NX1BST0RVQ1RFIiwgIlNVTUFfRU5fTExPQ19SRVNUQSIsICJGQUNUT1JfT0JMSURBVCJdLCAicmVzIjogWyIkYT0xLFxcIGI9NSxcXCBjPTQkIiwgIiRcXERlbHRhPTVeMi00XFxjZG90MVxcY2RvdDQ9MjUtMTY9OSQiXX0="
+   "clau": "eyJvayI6IDAsICJkaWFnIjogWyIiLCAiJGJeMj01XjI9MjUkLCBubyAkMlxcY2RvdDU9MTAkLiIsICJIYXMgc3VtYXQgJDRhYyQuIExhIGbDs3JtdWxhIGVsIFJFU1RBOiAkMjUtMTYkLiIsICJIYXMgcmVzdGF0IG5vbcOpcyBlbCAkNCQuIFPDs24gJDRcXGNkb3QgYVxcY2RvdCBjPTRcXGNkb3QxXFxjZG90ND0xNiQuIl0sICJlcnIiOiBbIiIsICJQT1RFTkNJQV9DT01fUFJPRFVDVEUiLCAiU1VNQV9FTl9MTE9DX1JFU1RBIiwgIkZBQ1RPUl9PQkxJREFUIl0sICJyZXMiOiBbIiRhPTEsXFwgYj01LFxcIGM9NCQiLCAiJFxcRGVsdGE9NV4yLTRcXGNkb3QxXFxjZG90ND0yNS0xNj05JCJdfQ=="
   },
   {
    "id": "351b",
@@ -875,7 +873,7 @@ window.FULL = {
     "$\\Delta=(-6)^2-4\\cdot1\\cdot5$."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDAsICJkaWFnIjogWyIiLCAiJCgtNileMj0rMzYkLCBubyAkLTM2JC4gUmV2aXNhIGxhIHBhcml0YXQgZGUgbCdleHBvbmVudDogYW1iIGV4cG9uZW50IHBhcmVsbCwgdW5hIGJhc2UgbmVnYXRpdmEgZG9uYSByZXN1bHRhdCBwb3NpdGl1OyBhbWIgZXhwb25lbnQgc2VuYXIsIGVsIHJlc3VsdGF0IGVzIHF1ZWRhIG5lZ2F0aXUuIiwgIkhhcyBzdW1hdCAkNGFjJC4gTGEgZsOzcm11bGEgZWwgUkVTVEE6ICQzNi0yMCQuIiwgIiRiXjI9KC02KV4yPTM2JCwgbm8gJDJcXGNkb3QoLTYpPS0xMiQuICR4XjIkIG5vIMOpcyAkMngkOiDDqXMgJHhcXGNkb3QgeCQuIFByb3ZhLWhvIGFtYiAkeD0zJCwgcXVlIGRvbmEgJDkkIGkgbm8gJDYkLiJdLCAiZXJyIjogWyIiLCAiUEFSSVRBVF9FWFBPTkVOVCIsICJTVU1BX0VOX0xMT0NfUkVTVEEiLCAiUE9URU5DSUFfQ09NX1BST0RVQ1RFIl0sICJyZXMiOiBbIiRhPTEsXFwgYj0tNixcXCBjPTUkIiwgIiRcXERlbHRhPSgtNileMi00XFxjZG90MVxcY2RvdDU9MzYtMjA9MTYkIl19"
+   "clau": "eyJvayI6IDAsICJkaWFnIjogWyIiLCAiJCgtNileMj0rMzYkLCBubyAkLTM2JC4iLCAiSGFzIHN1bWF0ICQ0YWMkLiBMYSBmw7NybXVsYSBlbCBSRVNUQTogJDM2LTIwJC4iLCAiJGJeMj0oLTYpXjI9MzYkLCBubyAkMlxcY2RvdCgtNik9LTEyJC4iXSwgImVyciI6IFsiIiwgIlBBUklUQVRfRVhQT05FTlQiLCAiU1VNQV9FTl9MTE9DX1JFU1RBIiwgIlBPVEVOQ0lBX0NPTV9QUk9EVUNURSJdLCAicmVzIjogWyIkYT0xLFxcIGI9LTYsXFwgYz01JCIsICIkXFxEZWx0YT0oLTYpXjItNFxcY2RvdDFcXGNkb3Q1PTM2LTIwPTE2JCJdfQ=="
   },
   {
    "id": "80a",
@@ -909,7 +907,7 @@ window.FULL = {
    "encapcalament": "Resol les equacions de segon grau aplicant-hi la fórmula general.",
    "enunciat": "$2x^2-4x+13=0$",
    "opcions": [
-    "Sense solució",
+    "$x=1\\pm\\dfrac{\\sqrt{30}}{2}$",
     "$x=1$ (doble)",
     "Sense solucions reals",
     "$x=-1,\\ 1$"
@@ -919,7 +917,7 @@ window.FULL = {
     "Calcula primer $\\Delta=(-4)^2-4\\cdot 2\\cdot 13$. Si surt negatiu, no hi ha solucions reals; si no, aplica $x=\\dfrac{-b\\pm\\sqrt{\\Delta}}{2a}$."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJcIlNlbnNlIHNvbHVjaW9ucyByZWFsc1wiIG5vIMOpcyBlbCBtYXRlaXggcXVlIFwic2Vuc2Ugc29sdWNpw7NcIjogYXF1w60gZW5zIHJlZmVyaW0gYSBub21icmVzIHJlYWxzLCBpIGVsIGRpc2NyaW1pbmFudCBuZWdhdGl1IGhvIGNvbmZpcm1hLiIsICJVbiBkaXNjcmltaW5hbnQgbmVnYXRpdSB2b2wgZGlyIHF1ZSBOTyBoaSBoYSBjYXAgc29sdWNpw7MgcmVhbCwgbmkgdGFuIHNvbHMgdW5hIGRlIGRvYmxlOiB0b3JuYSBhIGNhbGN1bGFyICRcXERlbHRhPWJeMi00YWMkLiIsICIiLCAiUmV2aXNhIGVsIGPDoGxjdWwgZGVsIGRpc2NyaW1pbmFudCBhbWIgY3VyYTogJFxcRGVsdGE9KC00KV4yLTRcXGNkb3QyXFxjZG90MTM9MTYtMTA0PS04OCQsIG5lZ2F0aXUuIl0sICJlcnIiOiBbIlZFUkVESUNURV9JTlZFUlRJVCIsICJQQVJJVEFUX0VYUE9ORU5UIiwgIiIsICJTSUdORV9QUk9EVUNURSJdLCAicmVzIjogWyIkYT0yLFxcIGI9LTQsXFwgYz0xMyQ6ICRcXERlbHRhPSgtNCleMi00XFxjZG90MlxcY2RvdDEzPTE2LTEwND0tODgkIiwgIkNvbSBxdWUgJFxcRGVsdGE8MCQsIGwnZXF1YWNpw7Mgbm8gdMOpIHNvbHVjaW9ucyByZWFscy4iXX0="
+   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJIYXMgc3VtYXQgJDRhYyQgZW4gY29tcHRlcyBkZSByZXN0YXItbG86ICRcXERlbHRhPTE2LTEwND0tODgkLCBuZWdhdGl1LiIsICJVbiBkaXNjcmltaW5hbnQgbmVnYXRpdSB2b2wgZGlyIHF1ZSBOTyBoaSBoYSBjYXAgc29sdWNpw7MgcmVhbCwgbmkgdGFuIHNvbHMgdW5hIGRlIGRvYmxlOiB0b3JuYSBhIGNhbGN1bGFyICRcXERlbHRhPWJeMi00YWMkLiIsICIiLCAiUmV2aXNhIGVsIGPDoGxjdWwgZGVsIGRpc2NyaW1pbmFudCBhbWIgY3VyYTogJFxcRGVsdGE9KC00KV4yLTRcXGNkb3QyXFxjZG90MTM9MTYtMTA0PS04OCQsIG5lZ2F0aXUuIl0sICJlcnIiOiBbIlNVTUFfRU5fTExPQ19SRVNUQSIsICJQQVJJVEFUX0VYUE9ORU5UIiwgIiIsICJTSUdORV9QUk9EVUNURSJdLCAicmVzIjogWyIkYT0yLFxcIGI9LTQsXFwgYz0xMyQ6ICRcXERlbHRhPSgtNCleMi00XFxjZG90MlxcY2RvdDEzPTE2LTEwND0tODgkIiwgIkNvbSBxdWUgJFxcRGVsdGE8MCQsIGwnZXF1YWNpw7Mgbm8gdMOpIHNvbHVjaW9ucyByZWFscy4iXX0="
   },
   {
    "id": "80c",
@@ -955,7 +953,7 @@ window.FULL = {
    "opcions": [
     "$x=-\\dfrac{8}{3},\\ -2$",
     "$x=-\\dfrac{8}{3},\\ 2$",
-    "$x=-\\dfrac{4}{3},\\ \\dfrac{1}{3}$",
+    "$x=-\\dfrac{4}{3},\\ 1$",
     "$x=\\dfrac{8}{3},\\ -2$"
    ],
    "pistes": [
@@ -963,7 +961,7 @@ window.FULL = {
     "Calcula primer $\\Delta=2^2-4\\cdot 3\\cdot (-16)$. Si surt negatiu, no hi ha solucions reals; si no, aplica $x=\\dfrac{-b\\pm\\sqrt{\\Delta}}{2a}$."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJSZXZpc2EgZWwgc2lnbmUgZGUgbGEgc2Vnb25hIHNvbHVjacOzOiAkXFxmcmFjey0yKzE0fXs2fT1cXGZyYWN7MTJ9ezZ9PTIkLCBwb3NpdGl1LiIsICIiLCAiTGVzIGZyYWNjaW9ucyBmaW5hbHMgZW5jYXJhIGVzIHBvZGVuIHNpbXBsaWZpY2FyIGRpdmlkaW50IG51bWVyYWRvciBpIGRlbm9taW5hZG9yIGVudHJlICQyJC4iLCAiUmV2aXNhIGVsIHNpZ25lIGRlICQtYiQgYWwgbnVtZXJhZG9yOiBhbWIgJGI9MiQsIGVsIG51bWVyYWRvciBwb3J0YSAkLTIkLiJdLCAiZXJyIjogWyJTSUdORV9GSU5BTCIsICIiLCAiU0lNUExJRklDQUNJT19JTkNPTVBMRVRBIiwgIlNJR05FX1FVT0NJRU5UIl0sICJyZXMiOiBbIiRhPTMsXFwgYj0yLFxcIGM9LTE2JDogJFxcRGVsdGE9KDIpXjItNFxcY2RvdDNcXGNkb3QoLTE2KT00KzE5Mj0xOTYkIiwgIiR4PVxcZGZyYWN7LTJcXHBtXFxzcXJ0ezE5Nn19ezZ9JCIsICIkeD0tXFxkZnJhY3s4fXszfSxcXCAyJCJdfQ=="
+   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJSZXZpc2EgZWwgc2lnbmUgZGUgbGEgc2Vnb25hIHNvbHVjacOzOiAkXFxmcmFjey0yKzE0fXs2fT1cXGZyYWN7MTJ9ezZ9PTIkLCBwb3NpdGl1LiIsICIiLCAiSGFzIGRpdmlkaXQgZW50cmUgJDEyJC4gRWwgZGVub21pbmFkb3IgZGUgbGEgZsOzcm11bGEgw6lzICQyYT02JC4iLCAiUmV2aXNhIGVsIHNpZ25lIGRlICQtYiQgYWwgbnVtZXJhZG9yOiBhbWIgJGI9MiQsIGVsIG51bWVyYWRvciBwb3J0YSAkLTIkLiJdLCAiZXJyIjogWyJTSUdORV9GSU5BTCIsICIiLCAiT1JEUkVfTVVMVElQTElDQUNJT19ESVZJU0lPIiwgIlNJR05FX1FVT0NJRU5UIl0sICJyZXMiOiBbIiRhPTMsXFwgYj0yLFxcIGM9LTE2JDogJFxcRGVsdGE9KDIpXjItNFxcY2RvdDNcXGNkb3QoLTE2KT00KzE5Mj0xOTYkIiwgIiR4PVxcZGZyYWN7LTJcXHBtXFxzcXJ0ezE5Nn19ezZ9JCIsICIkeD0tXFxkZnJhY3s4fXszfSxcXCAyJCJdfQ=="
   },
   {
    "id": "80e",
@@ -1000,14 +998,14 @@ window.FULL = {
     "Sense solucions reals",
     "$x=-\\dfrac{3}{14},\\ \\dfrac{3}{14}$",
     "$x=\\dfrac{3}{14}$ (doble)",
-    "Sense solució"
+    "$x=\\dfrac{3\\pm\\sqrt{37}}{14}$"
    ],
    "pistes": [
     "Identifica $a$, $b$ i $c$ amb el seu signe: aquí $a=7$, $b=-3$ i $c=1$.",
     "Calcula primer $\\Delta=(-3)^2-4\\cdot 7\\cdot 1$. Si surt negatiu, no hi ha solucions reals; si no, aplica $x=\\dfrac{-b\\pm\\sqrt{\\Delta}}{2a}$."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDAsICJkaWFnIjogWyIiLCAiUmV2aXNhIGVsIGPDoGxjdWwgZGVsIGRpc2NyaW1pbmFudDogJFxcRGVsdGE9KC0zKV4yLTRcXGNkb3Q3XFxjZG90MT05LTI4PS0xOSQsIG5lZ2F0aXUuIiwgIlVuIGRpc2NyaW1pbmFudCBuZWdhdGl1IHZvbCBkaXIgcXVlIE5PIGhpIGhhIGNhcCBzb2x1Y2nDsyByZWFsLCBuaSB0YW4gc29scyB1bmEgZGUgZG9ibGU6IHRvcm5hIGEgY2FsY3VsYXIgJFxcRGVsdGE9Yl4yLTRhYyQuIiwgIlwiU2Vuc2Ugc29sdWNpb25zIHJlYWxzXCIgbm8gw6lzIGVsIG1hdGVpeCBxdWUgXCJzZW5zZSBzb2x1Y2nDs1wiOiBlbCBkaXNjcmltaW5hbnQgbmVnYXRpdSBjb25maXJtYSBxdWUgbm8gbidoaSBoYSBjYXAgZGUgcmVhbC4iXSwgImVyciI6IFsiIiwgIlNJR05FX1BST0RVQ1RFIiwgIlBBUklUQVRfRVhQT05FTlQiLCAiVkVSRURJQ1RFX0lOVkVSVElUIl0sICJyZXMiOiBbIiRhPTcsXFwgYj0tMyxcXCBjPTEkOiAkXFxEZWx0YT0oLTMpXjItNFxcY2RvdDdcXGNkb3QxPTktMjg9LTE5JCIsICJDb20gcXVlICRcXERlbHRhPDAkLCBsJ2VxdWFjacOzIG5vIHTDqSBzb2x1Y2lvbnMgcmVhbHMuIl19"
+   "clau": "eyJvayI6IDAsICJkaWFnIjogWyIiLCAiUmV2aXNhIGVsIGPDoGxjdWwgZGVsIGRpc2NyaW1pbmFudDogJFxcRGVsdGE9KC0zKV4yLTRcXGNkb3Q3XFxjZG90MT05LTI4PS0xOSQsIG5lZ2F0aXUuIiwgIlVuIGRpc2NyaW1pbmFudCBuZWdhdGl1IHZvbCBkaXIgcXVlIE5PIGhpIGhhIGNhcCBzb2x1Y2nDsyByZWFsLCBuaSB0YW4gc29scyB1bmEgZGUgZG9ibGU6IHRvcm5hIGEgY2FsY3VsYXIgJFxcRGVsdGE9Yl4yLTRhYyQuIiwgIkhhcyBzdW1hdCAkNGFjJCBlbiBjb21wdGVzIGRlIHJlc3Rhci1sbzogJFxcRGVsdGE9OS0yOD0tMTkkLCBuZWdhdGl1LiJdLCAiZXJyIjogWyIiLCAiU0lHTkVfUFJPRFVDVEUiLCAiUEFSSVRBVF9FWFBPTkVOVCIsICJTVU1BX0VOX0xMT0NfUkVTVEEiXSwgInJlcyI6IFsiJGE9NyxcXCBiPS0zLFxcIGM9MSQ6ICRcXERlbHRhPSgtMyleMi00XFxjZG90N1xcY2RvdDE9OS0yOD0tMTkkIiwgIkNvbSBxdWUgJFxcRGVsdGE8MCQsIGwnZXF1YWNpw7Mgbm8gdMOpIHNvbHVjaW9ucyByZWFscy4iXX0="
   },
   {
    "id": "80g",
@@ -1019,17 +1017,17 @@ window.FULL = {
    "encapcalament": "Resol les equacions de segon grau aplicant-hi la fórmula general.",
    "enunciat": "$-x^2-4x+5=0$",
    "opcions": [
-    "$x=-9,\\ 5$",
+    "$x=-10,\\ 2$",
     "$x=5,\\ -1$",
     "$x=-5,\\ 1$",
-    "$x=-1,\\ 5$"
+    "Sense solucions reals"
    ],
    "pistes": [
     "Identifica $a$, $b$ i $c$ amb el seu signe: aquí $a=-1$, $b=-4$ i $c=5$.",
     "Calcula primer $\\Delta=(-4)^2-4\\cdot (-1)\\cdot 5$. Si surt negatiu, no hi ha solucions reals; si no, aplica $x=\\dfrac{-b\\pm\\sqrt{\\Delta}}{2a}$. Compte: com que $a$ és negatiu, el denominador $2a$ també ho és."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJSZXZpc2EgbCdhcml0bcOodGljYSBkZWwgbnVtZXJhZG9yIGFiYW5zIGRlIGRpdmlkaXI6ICQ0K1xcc3FydHszNn09NCs2PTEwJCwgbm8gdW4gYWx0cmUgdmFsb3IuIiwgIlJldmlzYSBlbCBzaWduZSBkZSAkLWIkIGFsIG51bWVyYWRvcjogYW1iICRiPS00JCwgZWwgbnVtZXJhZG9yIHBvcnRhICQrNCQ7IGkgZWwgZGVub21pbmFkb3IgJDJhPS0yJCDDqXMgbmVnYXRpdSwgY29zYSBxdWUgdGFtYsOpIGFmZWN0YSBlbCBzaWduZSBmaW5hbC4iLCAiIiwgIlJldmlzYSBxdWluIGRlbHMgZG9zIGNhc29zIGRlbCAkXFxwbSQgZG9uYSBjYWRhIHNvbHVjacOzOiAkXFxmcmFjezQrNn17LTJ9PS01JCBpICRcXGZyYWN7NC02fXstMn09MSQuIl0sICJlcnIiOiBbIk9SRFJFX01VTFRJUExJQ0FDSU9fRElWSVNJTyIsICJTSUdORV9RVU9DSUVOVCIsICIiLCAiU0lHTkVfRklOQUwiXSwgInJlcyI6IFsiJGE9LTEsXFwgYj0tNCxcXCBjPTUkOiAkXFxEZWx0YT0oLTQpXjItNFxcY2RvdCgtMSlcXGNkb3Q1PTE2KzIwPTM2JCIsICIkeD1cXGRmcmFjezRcXHBtXFxzcXJ0ezM2fX17LTJ9JCIsICIkeD0tNSxcXCAxJCJdfQ=="
+   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJIYXMgZGl2aWRpdCBlbnRyZSAkLTEkLiBFbCBkZW5vbWluYWRvciBkZSBsYSBmw7NybXVsYSDDqXMgJDJhPS0yJC4iLCAiUmV2aXNhIGVsIHNpZ25lIGRlICQtYiQgYWwgbnVtZXJhZG9yOiBhbWIgJGI9LTQkLCBlbCBudW1lcmFkb3IgcG9ydGEgJCs0JDsgaSBlbCBkZW5vbWluYWRvciAkMmE9LTIkIMOpcyBuZWdhdGl1LCBjb3NhIHF1ZSB0YW1iw6kgYWZlY3RhIGVsIHNpZ25lIGZpbmFsLiIsICIiLCAiSGFzIHJlc3RhdCAkMjAkLiBDb20gcXVlICRhPS0xJCwgJC00YWMkIMOpcyAkKzIwJDogJFxcRGVsdGE9MTYrMjA9MzYkLiJdLCAiZXJyIjogWyJPUkRSRV9NVUxUSVBMSUNBQ0lPX0RJVklTSU8iLCAiU0lHTkVfUVVPQ0lFTlQiLCAiIiwgIlNJR05FX1BST0RVQ1RFIl0sICJyZXMiOiBbIiRhPS0xLFxcIGI9LTQsXFwgYz01JDogJFxcRGVsdGE9KC00KV4yLTRcXGNkb3QoLTEpXFxjZG90NT0xNisyMD0zNiQiLCAiJHg9XFxkZnJhY3s0XFxwbVxcc3FydHszNn19ey0yfSQiLCAiJHg9LTUsXFwgMSQiXX0="
   },
   {
    "id": "81a",
@@ -1051,7 +1049,7 @@ window.FULL = {
     "Aquí $\\Delta=5^2-4\\cdot 1\\cdot 6$: compte amb els signes. Després: $\\Delta>0$, dues solucions; $\\Delta=0$, una (doble); $\\Delta<0$, cap de real."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJSZXZpc2EgZWwgY8OgbGN1bCBkZSAkXFxEZWx0YT1iXjItNGFjJCBhbWIgZWxzIHNpZ25lcyBjb3JyZWN0ZXMgZGUgJGEkLCAkYiQgaSAkYyQ6IHVuIGVycm9yIGRlIHNpZ25lIGFxdcOtIGNhbnZpYSBjb21wbGV0YW1lbnQgZWwgdmVyZWRpY3RlLiIsICIiLCAiVW5hIGVxdWFjacOzIGRlIHNlZ29uIGdyYXUgKGdyYXUgMikgdMOpIGNvbSBhIG1vbHQgMiBzb2x1Y2lvbnMgcmVhbHMsIG1haSAzOiByZXZpc2EgcXVlIGhhcyBpZGVudGlmaWNhdCBiw6kgZWwgZ3JhdS4iLCAiRWwgdmVyZWRpY3RlIG5vIGNvaW5jaWRlaXggYW1iIGVsIHNpZ25lIHJlYWwgZGVsIGRpc2NyaW1pbmFudCBxdWUgaGFzIChvIGhhdXJpZXMgZCdoYXZlcikgY2FsY3VsYXQ6IHRvcm5hLWhpIGEgbWlyYXIuIl0sICJlcnIiOiBbIlNJR05FX1BST0RVQ1RFIiwgIiIsICJQQVJJVEFUX0VYUE9ORU5UIiwgIlZFUkVESUNURV9JTlZFUlRJVCJdLCAicmVzIjogWyIkYT0xLFxcIGI9NSxcXCBjPTYkOiAkXFxEZWx0YT0oNSleMi00XFxjZG90MVxcY2RvdDY9MjUtMjQ9MSQiLCAiJFxcRGVsdGE+MCQgJFxcUmlnaHRhcnJvdyQgMiBzb2x1Y2lvbnMiXX0="
+   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJSZXZpc2EgZWwgY8OgbGN1bCBkZSAkXFxEZWx0YT1iXjItNGFjJCBhbWIgZWxzIHNpZ25lcyBjb3JyZWN0ZXMgZGUgJGEkLCAkYiQgaSAkYyQ6IHVuIGVycm9yIGRlIHNpZ25lIGFxdcOtIGNhbnZpYSBjb21wbGV0YW1lbnQgZWwgdmVyZWRpY3RlLiIsICIiLCAiVW5hIGVxdWFjacOzIGRlIHNlZ29uIGdyYXUgdMOpIGNvbSBhIG1vbHQgJDIkIHNvbHVjaW9ucy4iLCAiTWlyYSBlbCBzaWduZSBkZWwgZGlzY3JpbWluYW50LiBQb3NpdGl1OiBkdWVzIHNvbHVjaW9ucy4gWmVybzogdW5hIGRlIGRvYmxlLiBOZWdhdGl1OiBjYXAgZGUgcmVhbC4iXSwgImVyciI6IFsiU0lHTkVfUFJPRFVDVEUiLCAiIiwgIlBBUklUQVRfRVhQT05FTlQiLCAiVkVSRURJQ1RFX0lOVkVSVElUIl0sICJyZXMiOiBbIiRhPTEsXFwgYj01LFxcIGM9NiQ6ICRcXERlbHRhPSg1KV4yLTRcXGNkb3QxXFxjZG90Nj0yNS0yND0xJCIsICIkXFxEZWx0YT4wJCAkXFxSaWdodGFycm93JCAyIHNvbHVjaW9ucyJdfQ=="
   },
   {
    "id": "81b",
@@ -1073,7 +1071,7 @@ window.FULL = {
     "Aquí $\\Delta=(-6)^2-4\\cdot (-2)\\cdot 8$: compte amb els signes. Després: $\\Delta>0$, dues solucions; $\\Delta=0$, una (doble); $\\Delta<0$, cap de real."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJVbmEgZXF1YWNpw7MgZGUgc2Vnb24gZ3JhdSAoZ3JhdSAyKSB0w6kgY29tIGEgbW9sdCAyIHNvbHVjaW9ucyByZWFscywgbWFpIDM6IHJldmlzYSBxdWUgaGFzIGlkZW50aWZpY2F0IGLDqSBlbCBncmF1LiIsICJSZXZpc2EgZWwgY8OgbGN1bCBkZSAkXFxEZWx0YT1iXjItNGFjJCBhbWIgZWxzIHNpZ25lcyBjb3JyZWN0ZXMgZGUgJGEkLCAkYiQgaSAkYyQ6IHVuIGVycm9yIGRlIHNpZ25lIGFxdcOtIGNhbnZpYSBjb21wbGV0YW1lbnQgZWwgdmVyZWRpY3RlLiIsICIiLCAiRWwgdmVyZWRpY3RlIG5vIGNvaW5jaWRlaXggYW1iIGVsIHNpZ25lIHJlYWwgZGVsIGRpc2NyaW1pbmFudCBxdWUgaGFzIChvIGhhdXJpZXMgZCdoYXZlcikgY2FsY3VsYXQ6IHRvcm5hLWhpIGEgbWlyYXIuIl0sICJlcnIiOiBbIlBBUklUQVRfRVhQT05FTlQiLCAiU0lHTkVfUFJPRFVDVEUiLCAiIiwgIlZFUkVESUNURV9JTlZFUlRJVCJdLCAicmVzIjogWyIkYT0tMixcXCBiPS02LFxcIGM9OCQ6ICRcXERlbHRhPSgtNileMi00XFxjZG90KC0yKVxcY2RvdDg9MzYrNjQ9MTAwJCIsICIkXFxEZWx0YT4wJCAkXFxSaWdodGFycm93JCAyIHNvbHVjaW9ucyJdfQ=="
+   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJVbmEgZXF1YWNpw7MgZGUgc2Vnb24gZ3JhdSB0w6kgY29tIGEgbW9sdCAkMiQgc29sdWNpb25zLiIsICJSZXZpc2EgZWwgY8OgbGN1bCBkZSAkXFxEZWx0YT1iXjItNGFjJCBhbWIgZWxzIHNpZ25lcyBjb3JyZWN0ZXMgZGUgJGEkLCAkYiQgaSAkYyQ6IHVuIGVycm9yIGRlIHNpZ25lIGFxdcOtIGNhbnZpYSBjb21wbGV0YW1lbnQgZWwgdmVyZWRpY3RlLiIsICIiLCAiTWlyYSBlbCBzaWduZSBkZWwgZGlzY3JpbWluYW50LiBQb3NpdGl1OiBkdWVzIHNvbHVjaW9ucy4gWmVybzogdW5hIGRlIGRvYmxlLiBOZWdhdGl1OiBjYXAgZGUgcmVhbC4iXSwgImVyciI6IFsiUEFSSVRBVF9FWFBPTkVOVCIsICJTSUdORV9QUk9EVUNURSIsICIiLCAiVkVSRURJQ1RFX0lOVkVSVElUIl0sICJyZXMiOiBbIiRhPS0yLFxcIGI9LTYsXFwgYz04JDogJFxcRGVsdGE9KC02KV4yLTRcXGNkb3QoLTIpXFxjZG90OD0zNis2ND0xMDAkIiwgIiRcXERlbHRhPjAkICRcXFJpZ2h0YXJyb3ckIDIgc29sdWNpb25zIl19"
   },
   {
    "id": "81c",
@@ -1086,7 +1084,7 @@ window.FULL = {
    "enunciat": "$x^2-8x+16=0$",
    "opcions": [
     "Cap solució real",
-    "0 solucions",
+    "3 solucions",
     "1 solució (doble)",
     "2 solucions"
    ],
@@ -1095,7 +1093,7 @@ window.FULL = {
     "Aquí $\\Delta=(-8)^2-4\\cdot 1\\cdot 16$: compte amb els signes. Després: $\\Delta>0$, dues solucions; $\\Delta=0$, una (doble); $\\Delta<0$, cap de real."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJSZXZpc2EgZWwgY8OgbGN1bCBkZSAkXFxEZWx0YT1iXjItNGFjJCBhbWIgZWxzIHNpZ25lcyBjb3JyZWN0ZXMgZGUgJGEkLCAkYiQgaSAkYyQ6IHVuIGVycm9yIGRlIHNpZ25lIGFxdcOtIGNhbnZpYSBjb21wbGV0YW1lbnQgZWwgdmVyZWRpY3RlLiIsICJFbCB2ZXJlZGljdGUgbm8gY29pbmNpZGVpeCBhbWIgZWwgc2lnbmUgcmVhbCBkZWwgZGlzY3JpbWluYW50IHF1ZSBoYXMgKG8gaGF1cmllcyBkJ2hhdmVyKSBjYWxjdWxhdDogdG9ybmEtaGkgYSBtaXJhci4iLCAiIiwgIkVsIHZlcmVkaWN0ZSBubyBjb2luY2lkZWl4IGFtYiBlbCBzaWduZSByZWFsIGRlbCBkaXNjcmltaW5hbnQgcXVlIGhhcyAobyBoYXVyaWVzIGQnaGF2ZXIpIGNhbGN1bGF0OiB0b3JuYS1oaSBhIG1pcmFyLiJdLCAiZXJyIjogWyJTSUdORV9QUk9EVUNURSIsICJWRVJFRElDVEVfSU5WRVJUSVQiLCAiIiwgIlZFUkVESUNURV9JTlZFUlRJVCJdLCAicmVzIjogWyIkYT0xLFxcIGI9LTgsXFwgYz0xNiQ6ICRcXERlbHRhPSgtOCleMi00XFxjZG90MVxcY2RvdDE2PTY0LTY0PTAkIiwgIiRcXERlbHRhPTAkICRcXFJpZ2h0YXJyb3ckIDEgc29sdWNpw7MgKGRvYmxlKSJdfQ=="
+   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJSZXZpc2EgZWwgY8OgbGN1bCBkZSAkXFxEZWx0YT1iXjItNGFjJCBhbWIgZWxzIHNpZ25lcyBjb3JyZWN0ZXMgZGUgJGEkLCAkYiQgaSAkYyQ6IHVuIGVycm9yIGRlIHNpZ25lIGFxdcOtIGNhbnZpYSBjb21wbGV0YW1lbnQgZWwgdmVyZWRpY3RlLiIsICJVbmEgZXF1YWNpw7MgZGUgc2Vnb24gZ3JhdSB0w6kgY29tIGEgbW9sdCAkMiQgc29sdWNpb25zLiIsICIiLCAiTWlyYSBlbCBzaWduZSBkZWwgZGlzY3JpbWluYW50LiBQb3NpdGl1OiBkdWVzIHNvbHVjaW9ucy4gWmVybzogdW5hIGRlIGRvYmxlLiBOZWdhdGl1OiBjYXAgZGUgcmVhbC4iXSwgImVyciI6IFsiU0lHTkVfUFJPRFVDVEUiLCAiUEFSSVRBVF9FWFBPTkVOVCIsICIiLCAiVkVSRURJQ1RFX0lOVkVSVElUIl0sICJyZXMiOiBbIiRhPTEsXFwgYj0tOCxcXCBjPTE2JDogJFxcRGVsdGE9KC04KV4yLTRcXGNkb3QxXFxjZG90MTY9NjQtNjQ9MCQiLCAiJFxcRGVsdGE9MCQgJFxcUmlnaHRhcnJvdyQgMSBzb2x1Y2nDsyAoZG9ibGUpIl19"
   },
   {
    "id": "81d",
@@ -1117,7 +1115,7 @@ window.FULL = {
     "Aquí $\\Delta=1^2-4\\cdot (-1)\\cdot 1$: compte amb els signes. Després: $\\Delta>0$, dues solucions; $\\Delta=0$, una (doble); $\\Delta<0$, cap de real."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJFbCB2ZXJlZGljdGUgbm8gY29pbmNpZGVpeCBhbWIgZWwgc2lnbmUgcmVhbCBkZWwgZGlzY3JpbWluYW50IHF1ZSBoYXMgKG8gaGF1cmllcyBkJ2hhdmVyKSBjYWxjdWxhdDogdG9ybmEtaGkgYSBtaXJhci4iLCAiIiwgIlJldmlzYSBlbCBjw6BsY3VsIGRlICRcXERlbHRhPWJeMi00YWMkIGFtYiBlbHMgc2lnbmVzIGNvcnJlY3RlcyBkZSAkYSQsICRiJCBpICRjJDogdW4gZXJyb3IgZGUgc2lnbmUgYXF1w60gY2FudmlhIGNvbXBsZXRhbWVudCBlbCB2ZXJlZGljdGUuIiwgIlVuYSBlcXVhY2nDsyBkZSBzZWdvbiBncmF1IChncmF1IDIpIHTDqSBjb20gYSBtb2x0IDIgc29sdWNpb25zIHJlYWxzLCBtYWkgMzogcmV2aXNhIHF1ZSBoYXMgaWRlbnRpZmljYXQgYsOpIGVsIGdyYXUuIl0sICJlcnIiOiBbIlZFUkVESUNURV9JTlZFUlRJVCIsICIiLCAiU0lHTkVfUFJPRFVDVEUiLCAiUEFSSVRBVF9FWFBPTkVOVCJdLCAicmVzIjogWyIkYT0tMSxcXCBiPTEsXFwgYz0xJDogJFxcRGVsdGE9KDEpXjItNFxcY2RvdCgtMSlcXGNkb3QxPTErND01JCIsICIkXFxEZWx0YT4wJCAkXFxSaWdodGFycm93JCAyIHNvbHVjaW9ucyJdfQ=="
+   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJNaXJhIGVsIHNpZ25lIGRlbCBkaXNjcmltaW5hbnQuIFBvc2l0aXU6IGR1ZXMgc29sdWNpb25zLiBaZXJvOiB1bmEgZGUgZG9ibGUuIE5lZ2F0aXU6IGNhcCBkZSByZWFsLiIsICIiLCAiUmV2aXNhIGVsIGPDoGxjdWwgZGUgJFxcRGVsdGE9Yl4yLTRhYyQgYW1iIGVscyBzaWduZXMgY29ycmVjdGVzIGRlICRhJCwgJGIkIGkgJGMkOiB1biBlcnJvciBkZSBzaWduZSBhcXXDrSBjYW52aWEgY29tcGxldGFtZW50IGVsIHZlcmVkaWN0ZS4iLCAiVW5hIGVxdWFjacOzIGRlIHNlZ29uIGdyYXUgdMOpIGNvbSBhIG1vbHQgJDIkIHNvbHVjaW9ucy4iXSwgImVyciI6IFsiVkVSRURJQ1RFX0lOVkVSVElUIiwgIiIsICJTSUdORV9QUk9EVUNURSIsICJQQVJJVEFUX0VYUE9ORU5UIl0sICJyZXMiOiBbIiRhPS0xLFxcIGI9MSxcXCBjPTEkOiAkXFxEZWx0YT0oMSleMi00XFxjZG90KC0xKVxcY2RvdDE9MSs0PTUkIiwgIiRcXERlbHRhPjAkICRcXFJpZ2h0YXJyb3ckIDIgc29sdWNpb25zIl19"
   },
   {
    "id": "81e",
@@ -1132,14 +1130,14 @@ window.FULL = {
     "Cap solució real",
     "2 solucions",
     "1 solució (doble)",
-    "0 solucions"
+    "3 solucions"
    ],
    "pistes": [
     "No cal resoldre l'equació: només calcula el discriminant $\\Delta=b^2-4ac$ i mira'n el signe.",
     "Aquí $\\Delta=8^2-4\\cdot 1\\cdot 16$: compte amb els signes. Després: $\\Delta>0$, dues solucions; $\\Delta=0$, una (doble); $\\Delta<0$, cap de real."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJSZXZpc2EgZWwgY8OgbGN1bCBkZSAkXFxEZWx0YT1iXjItNGFjJCBhbWIgZWxzIHNpZ25lcyBjb3JyZWN0ZXMgZGUgJGEkLCAkYiQgaSAkYyQ6IHVuIGVycm9yIGRlIHNpZ25lIGFxdcOtIGNhbnZpYSBjb21wbGV0YW1lbnQgZWwgdmVyZWRpY3RlLiIsICJFbCB2ZXJlZGljdGUgbm8gY29pbmNpZGVpeCBhbWIgZWwgc2lnbmUgcmVhbCBkZWwgZGlzY3JpbWluYW50IHF1ZSBoYXMgKG8gaGF1cmllcyBkJ2hhdmVyKSBjYWxjdWxhdDogdG9ybmEtaGkgYSBtaXJhci4iLCAiIiwgIkVsIHZlcmVkaWN0ZSBubyBjb2luY2lkZWl4IGFtYiBlbCBzaWduZSByZWFsIGRlbCBkaXNjcmltaW5hbnQgcXVlIGhhcyAobyBoYXVyaWVzIGQnaGF2ZXIpIGNhbGN1bGF0OiB0b3JuYS1oaSBhIG1pcmFyLiJdLCAiZXJyIjogWyJTSUdORV9QUk9EVUNURSIsICJWRVJFRElDVEVfSU5WRVJUSVQiLCAiIiwgIlZFUkVESUNURV9JTlZFUlRJVCJdLCAicmVzIjogWyIkYT0xLFxcIGI9OCxcXCBjPTE2JDogJFxcRGVsdGE9KDgpXjItNFxcY2RvdDFcXGNkb3QxNj02NC02ND0wJCIsICIkXFxEZWx0YT0wJCAkXFxSaWdodGFycm93JCAxIHNvbHVjacOzIChkb2JsZSkiXX0="
+   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJSZXZpc2EgZWwgY8OgbGN1bCBkZSAkXFxEZWx0YT1iXjItNGFjJCBhbWIgZWxzIHNpZ25lcyBjb3JyZWN0ZXMgZGUgJGEkLCAkYiQgaSAkYyQ6IHVuIGVycm9yIGRlIHNpZ25lIGFxdcOtIGNhbnZpYSBjb21wbGV0YW1lbnQgZWwgdmVyZWRpY3RlLiIsICJNaXJhIGVsIHNpZ25lIGRlbCBkaXNjcmltaW5hbnQuIFBvc2l0aXU6IGR1ZXMgc29sdWNpb25zLiBaZXJvOiB1bmEgZGUgZG9ibGUuIE5lZ2F0aXU6IGNhcCBkZSByZWFsLiIsICIiLCAiVW5hIGVxdWFjacOzIGRlIHNlZ29uIGdyYXUgdMOpIGNvbSBhIG1vbHQgJDIkIHNvbHVjaW9ucy4iXSwgImVyciI6IFsiU0lHTkVfUFJPRFVDVEUiLCAiVkVSRURJQ1RFX0lOVkVSVElUIiwgIiIsICJQQVJJVEFUX0VYUE9ORU5UIl0sICJyZXMiOiBbIiRhPTEsXFwgYj04LFxcIGM9MTYkOiAkXFxEZWx0YT0oOCleMi00XFxjZG90MVxcY2RvdDE2PTY0LTY0PTAkIiwgIiRcXERlbHRhPTAkICRcXFJpZ2h0YXJyb3ckIDEgc29sdWNpw7MgKGRvYmxlKSJdfQ=="
   },
   {
    "id": "81f",
@@ -1161,7 +1159,7 @@ window.FULL = {
     "Aquí $\\Delta=(-4)^2-4\\cdot 2\\cdot 13$: compte amb els signes. Després: $\\Delta>0$, dues solucions; $\\Delta=0$, una (doble); $\\Delta<0$, cap de real."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDAsICJkaWFnIjogWyIiLCAiRWwgdmVyZWRpY3RlIG5vIGNvaW5jaWRlaXggYW1iIGVsIHNpZ25lIHJlYWwgZGVsIGRpc2NyaW1pbmFudCBxdWUgaGFzIChvIGhhdXJpZXMgZCdoYXZlcikgY2FsY3VsYXQ6IHRvcm5hLWhpIGEgbWlyYXIuIiwgIlJldmlzYSBlbCBjw6BsY3VsIGRlICRcXERlbHRhPWJeMi00YWMkIGFtYiBlbHMgc2lnbmVzIGNvcnJlY3RlcyBkZSAkYSQsICRiJCBpICRjJDogdW4gZXJyb3IgZGUgc2lnbmUgYXF1w60gY2FudmlhIGNvbXBsZXRhbWVudCBlbCB2ZXJlZGljdGUuIiwgIlJldmlzYSBlbCBjw6BsY3VsIGRlICRcXERlbHRhPWJeMi00YWMkIGFtYiBlbHMgc2lnbmVzIGNvcnJlY3RlcyBkZSAkYSQsICRiJCBpICRjJDogdW4gZXJyb3IgZGUgc2lnbmUgYXF1w60gY2FudmlhIGNvbXBsZXRhbWVudCBlbCB2ZXJlZGljdGUuIl0sICJlcnIiOiBbIiIsICJWRVJFRElDVEVfSU5WRVJUSVQiLCAiU0lHTkVfUFJPRFVDVEUiLCAiU0lHTkVfUFJPRFVDVEUiXSwgInJlcyI6IFsiJGE9MixcXCBiPS00LFxcIGM9MTMkOiAkXFxEZWx0YT0oLTQpXjItNFxcY2RvdDJcXGNkb3QxMz0xNi0xMDQ9LTg4JCIsICIkXFxEZWx0YTwwJCAkXFxSaWdodGFycm93JCBDYXAgc29sdWNpw7MgcmVhbCJdfQ=="
+   "clau": "eyJvayI6IDAsICJkaWFnIjogWyIiLCAiTWlyYSBlbCBzaWduZSBkZWwgZGlzY3JpbWluYW50LiBQb3NpdGl1OiBkdWVzIHNvbHVjaW9ucy4gWmVybzogdW5hIGRlIGRvYmxlLiBOZWdhdGl1OiBjYXAgZGUgcmVhbC4iLCAiVW5hIGVxdWFjacOzIGRlIHNlZ29uIGdyYXUgdMOpIGNvbSBhIG1vbHQgJDIkIHNvbHVjaW9ucy4iLCAiUmV2aXNhIGVsIGPDoGxjdWwgZGUgJFxcRGVsdGE9Yl4yLTRhYyQgYW1iIGVscyBzaWduZXMgY29ycmVjdGVzIGRlICRhJCwgJGIkIGkgJGMkOiB1biBlcnJvciBkZSBzaWduZSBhcXXDrSBjYW52aWEgY29tcGxldGFtZW50IGVsIHZlcmVkaWN0ZS4iXSwgImVyciI6IFsiIiwgIlZFUkVESUNURV9JTlZFUlRJVCIsICJQQVJJVEFUX0VYUE9ORU5UIiwgIlNJR05FX1BST0RVQ1RFIl0sICJyZXMiOiBbIiRhPTIsXFwgYj0tNCxcXCBjPTEzJDogJFxcRGVsdGE9KC00KV4yLTRcXGNkb3QyXFxjZG90MTM9MTYtMTA0PS04OCQiLCAiJFxcRGVsdGE8MCQgJFxcUmlnaHRhcnJvdyQgQ2FwIHNvbHVjacOzIHJlYWwiXX0="
   },
   {
    "id": "81g",
@@ -1183,7 +1181,7 @@ window.FULL = {
     "Aquí $\\Delta=(-3)^2-4\\cdot 7\\cdot 1$: compte amb els signes. Després: $\\Delta>0$, dues solucions; $\\Delta=0$, una (doble); $\\Delta<0$, cap de real."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDMsICJkaWFnIjogWyJSZXZpc2EgZWwgY8OgbGN1bCBkZSAkXFxEZWx0YT1iXjItNGFjJCBhbWIgZWxzIHNpZ25lcyBjb3JyZWN0ZXMgZGUgJGEkLCAkYiQgaSAkYyQ6IHVuIGVycm9yIGRlIHNpZ25lIGFxdcOtIGNhbnZpYSBjb21wbGV0YW1lbnQgZWwgdmVyZWRpY3RlLiIsICJSZXZpc2EgZWwgY8OgbGN1bCBkZSAkXFxEZWx0YT1iXjItNGFjJCBhbWIgZWxzIHNpZ25lcyBjb3JyZWN0ZXMgZGUgJGEkLCAkYiQgaSAkYyQ6IHVuIGVycm9yIGRlIHNpZ25lIGFxdcOtIGNhbnZpYSBjb21wbGV0YW1lbnQgZWwgdmVyZWRpY3RlLiIsICJFbCB2ZXJlZGljdGUgbm8gY29pbmNpZGVpeCBhbWIgZWwgc2lnbmUgcmVhbCBkZWwgZGlzY3JpbWluYW50IHF1ZSBoYXMgKG8gaGF1cmllcyBkJ2hhdmVyKSBjYWxjdWxhdDogdG9ybmEtaGkgYSBtaXJhci4iLCAiIl0sICJlcnIiOiBbIlNJR05FX1BST0RVQ1RFIiwgIlNJR05FX1BST0RVQ1RFIiwgIlZFUkVESUNURV9JTlZFUlRJVCIsICIiXSwgInJlcyI6IFsiJGE9NyxcXCBiPS0zLFxcIGM9MSQ6ICRcXERlbHRhPSgtMyleMi00XFxjZG90N1xcY2RvdDE9OS0yOD0tMTkkIiwgIiRcXERlbHRhPDAkICRcXFJpZ2h0YXJyb3ckIENhcCBzb2x1Y2nDsyByZWFsIl19"
+   "clau": "eyJvayI6IDMsICJkaWFnIjogWyJVbmEgZXF1YWNpw7MgZGUgc2Vnb24gZ3JhdSB0w6kgY29tIGEgbW9sdCAkMiQgc29sdWNpb25zLiIsICJSZXZpc2EgZWwgY8OgbGN1bCBkZSAkXFxEZWx0YT1iXjItNGFjJCBhbWIgZWxzIHNpZ25lcyBjb3JyZWN0ZXMgZGUgJGEkLCAkYiQgaSAkYyQ6IHVuIGVycm9yIGRlIHNpZ25lIGFxdcOtIGNhbnZpYSBjb21wbGV0YW1lbnQgZWwgdmVyZWRpY3RlLiIsICJNaXJhIGVsIHNpZ25lIGRlbCBkaXNjcmltaW5hbnQuIFBvc2l0aXU6IGR1ZXMgc29sdWNpb25zLiBaZXJvOiB1bmEgZGUgZG9ibGUuIE5lZ2F0aXU6IGNhcCBkZSByZWFsLiIsICIiXSwgImVyciI6IFsiUEFSSVRBVF9FWFBPTkVOVCIsICJTSUdORV9QUk9EVUNURSIsICJWRVJFRElDVEVfSU5WRVJUSVQiLCAiIl0sICJyZXMiOiBbIiRhPTcsXFwgYj0tMyxcXCBjPTEkOiAkXFxEZWx0YT0oLTMpXjItNFxcY2RvdDdcXGNkb3QxPTktMjg9LTE5JCIsICIkXFxEZWx0YTwwJCAkXFxSaWdodGFycm93JCBDYXAgc29sdWNpw7MgcmVhbCJdfQ=="
   },
   {
    "id": "352a",
@@ -1205,7 +1203,7 @@ window.FULL = {
     "Iguala cada factor a zero: $x=0$, i $x-4=0$."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJUJ2hhcyBkZWl4YXQgbGEgc29sdWNpw7MgJHg9MCQsIGkgZGUgJHgtND0wJCBzdXJ0ICR4PTQkLCBubyAkLTQkLiIsICJUJ2hhcyBkZWl4YXQgdW5hIHNvbHVjacOzOiBlbCBwcmltZXIgZmFjdG9yLCAkeCQsIHRhbWLDqSBwb3QgdmFsZXIgemVyby4gQ29tcHJvdmEtaG86ICQwXFxjZG90KDAtNCk9MCQuIiwgIiIsICJEZSAkeC00PTAkIHN1cnQgJHg9NCQsIG5vICQtNCQuIExlcyBhcnJlbHMgdGVuZW4gZWwgc2lnbmUgY2FudmlhdC4gQ29tcHJvdmEtbGVzIHN1YnN0aXR1aW50LWxlczogaGFuIGRlIGZlciBxdWUgbGEgZnVuY2nDsyB2YWxndWkgJDAkLiJdLCAiZXJyIjogWyJTSUdORV9BUlJFTFMiLCAiQUlMTEFNRU5UX0lOQ09NUExFVCIsICIiLCAiU0lHTkVfQVJSRUxTIl0sICJyZXMiOiBbIiR4PTAkIG8gYsOpICR4LTQ9MFxcUmlnaHRhcnJvdyB4PTQkIl19"
+   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJUJ2hhcyBkZWl4YXQgbGEgc29sdWNpw7MgJHg9MCQsIGkgZGUgJHgtND0wJCBzdXJ0ICR4PTQkLCBubyAkLTQkLiIsICJUJ2hhcyBkZWl4YXQgdW5hIHNvbHVjacOzOiBlbCBwcmltZXIgZmFjdG9yLCAkeCQsIHRhbWLDqSBwb3QgdmFsZXIgemVyby4gQ29tcHJvdmEtaG86ICQwXFxjZG90KDAtNCk9MCQuIiwgIiIsICJEZSAkeC00PTAkIHN1cnQgJHg9NCQsIG5vICQtNCQuIl0sICJlcnIiOiBbIlNJR05FX0FSUkVMUyIsICJBSUxMQU1FTlRfSU5DT01QTEVUIiwgIiIsICJTSUdORV9BUlJFTFMiXSwgInJlcyI6IFsiJHg9MCQgbyBiw6kgJHgtND0wXFxSaWdodGFycm93IHg9NCQiXX0="
   },
   {
    "id": "352b",
@@ -1227,7 +1225,7 @@ window.FULL = {
     "Iguala cada factor a zero."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJMZXMgYXJyZWxzIHRlbmVuIGVsIHNpZ25lIGNhbnZpYXQuIENvbXByb3ZhLWxlcyBzdWJzdGl0dWludC1sZXM6IGhhbiBkZSBmZXIgcXVlIGxhIGZ1bmNpw7MgdmFsZ3VpICQwJC4iLCAiIiwgIkRlICR4KzE9MCQgc3VydCAkeD0tMSQsIG5vICQxJC4gQ29tcHJvdmEtaG86ICQxKzE9MlxcbmUwJC4iLCAiVCdoYXMgZGVpeGF0IHVuYSBzb2x1Y2nDszogZWwgc2Vnb24gZmFjdG9yIHRhbWLDqSBwb3QgdmFsZXIgemVybywgYW1iICR4PS0xJC4iXSwgImVyciI6IFsiU0lHTkVfQVJSRUxTIiwgIiIsICJTSUdORV9BUlJFTFMiLCAiQUlMTEFNRU5UX0lOQ09NUExFVCJdLCAicmVzIjogWyIkeC0zPTBcXFJpZ2h0YXJyb3cgeD0zJCBvIGLDqSAkeCsxPTBcXFJpZ2h0YXJyb3cgeD0tMSQiXX0="
+   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJFbHMgc2lnbmVzIHPDs24gYWwgcmV2w6lzOiBkZSAkeC0zPTAkIHN1cnQgJHg9MyQsIGkgZGUgJHgrMT0wJCBzdXJ0ICR4PS0xJC4iLCAiIiwgIkRlICR4KzE9MCQgc3VydCAkeD0tMSQsIG5vICQxJC4gQ29tcHJvdmEtaG86ICQxKzE9MlxcbmUwJC4iLCAiVCdoYXMgZGVpeGF0IHVuYSBzb2x1Y2nDszogZWwgc2Vnb24gZmFjdG9yIHRhbWLDqSBwb3QgdmFsZXIgemVybywgYW1iICR4PS0xJC4iXSwgImVyciI6IFsiU0lHTkVfQVJSRUxTIiwgIiIsICJTSUdORV9BUlJFTFMiLCAiQUlMTEFNRU5UX0lOQ09NUExFVCJdLCAicmVzIjogWyIkeC0zPTBcXFJpZ2h0YXJyb3cgeD0zJCBvIGLDqSAkeCsxPTBcXFJpZ2h0YXJyb3cgeD0tMSQiXX0="
   },
   {
    "id": "82a",
@@ -1249,7 +1247,7 @@ window.FULL = {
     "Et queda un producte igualat a zero: iguala cada factor a zero per separat. No t'oblidis de la solució que dona el factor $x$."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDMsICJkaWFnIjogWyJFbiB0cmV1cmUgZmFjdG9yIGNvbcO6ICR4JCwgbCdlcXVhY2nDsyB0w6kgRFVFUyBzb2x1Y2lvbnMgKHVuYSDDqXMgc2VtcHJlICR4PTAkKTogbm8gbGEgZGVzY2FydGlzLiIsICJFbiBkaXZpZGlyIHBlbCBmYWN0b3IgY29tw7osIHJldmlzYSBxdWUgY2FkYSB0ZXJtZSBxdWVkaSBkaXZpZGl0IGNvcnJlY3RhbWVudCwgbm8gbm9tw6lzIHVuLiIsICJSZXZpc2EgZWwgc2lnbmUgZGUgbGEgc2Vnb25hIHNvbHVjacOzOiBpZ3VhbGEgY2FkYSBmYWN0b3IgYSB6ZXJvIHBlciBzZXBhcmF0IGkgYcOvbGxhICR4JCBhbWIgY3VyYS4iLCAiIl0sICJlcnIiOiBbIkZBQ1RPUl9DT01VX0lOQ09NUExFVCIsICJGQUNUT1JfQ09NVV9NQUxfRElWSURJVCIsICJTSUdORV9GSU5BTCIsICIiXSwgInJlcyI6IFsiJHheMi03eD14KHgtNyk9MCQiLCAiJHg9MCQgbyAkeC03PTAkIiwgIiR4PTAsXFwgNyQiXX0="
+   "clau": "eyJvayI6IDMsICJkaWFnIjogWyJFbiB0cmV1cmUgZmFjdG9yIGNvbcO6ICR4JCwgbCdlcXVhY2nDsyB0w6kgRFVFUyBzb2x1Y2lvbnMgKHVuYSDDqXMgc2VtcHJlICR4PTAkKTogbm8gbGEgZGVzY2FydGlzLiIsICLDiXMgZWwgZG9ibGUgZGUgbGEgc29sdWNpw7MgYm9uYS4gQSBsYSBmw7NybXVsYSBlcyBkaXZpZGVpeCBlbnRyZSAkMmEkLCBubyBlbnRyZSAkYSQuIiwgIlJldmlzYSBlbCBzaWduZSBkZSBsYSBzZWdvbmEgc29sdWNpw7M6IGlndWFsYSBjYWRhIGZhY3RvciBhIHplcm8gcGVyIHNlcGFyYXQgaSBhw69sbGEgJHgkIGFtYiBjdXJhLiIsICIiXSwgImVyciI6IFsiRkFDVE9SX0NPTVVfSU5DT01QTEVUIiwgIk9SRFJFX01VTFRJUExJQ0FDSU9fRElWSVNJTyIsICJTSUdORV9GSU5BTCIsICIiXSwgInJlcyI6IFsiJHheMi03eD14KHgtNyk9MCQiLCAiJHg9MCQgbyAkeC03PTAkIiwgIiR4PTAsXFwgNyQiXX0="
   },
   {
    "id": "82b",
@@ -1271,7 +1269,7 @@ window.FULL = {
     "Et queda un producte igualat a zero: iguala cada factor a zero per separat. No t'oblidis de la solució que dona el factor $x$."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJFbiBkaXZpZGlyIHBlbCBmYWN0b3IgY29tw7osIHJldmlzYSBxdWUgY2FkYSB0ZXJtZSBxdWVkaSBkaXZpZGl0IGNvcnJlY3RhbWVudCwgbm8gbm9tw6lzIHVuLiIsICJFbiB0cmV1cmUgZmFjdG9yIGNvbcO6ICR4JCwgbCdlcXVhY2nDsyB0w6kgRFVFUyBzb2x1Y2lvbnMgKHVuYSDDqXMgc2VtcHJlICR4PTAkKTogbm8gbGEgZGVzY2FydGlzLiIsICIiLCAiUmV2aXNhIGVsIHNpZ25lIGRlIGxhIHNlZ29uYSBzb2x1Y2nDszogaWd1YWxhIGNhZGEgZmFjdG9yIGEgemVybyBwZXIgc2VwYXJhdCBpIGHDr2xsYSAkeCQgYW1iIGN1cmEuIl0sICJlcnIiOiBbIkZBQ1RPUl9DT01VX01BTF9ESVZJRElUIiwgIkZBQ1RPUl9DT01VX0lOQ09NUExFVCIsICIiLCAiU0lHTkVfRklOQUwiXSwgInJlcyI6IFsiJHheMiszeD14KHgrMyk9MCQiLCAiJHg9MCQgbyAkeCszPTAkIiwgIiR4PTAsXFwgLTMkIl19"
+   "clau": "eyJvayI6IDIsICJkaWFnIjogWyLDiXMgZWwgZG9ibGUgZGUgbGEgc29sdWNpw7MgYm9uYS4gQSBsYSBmw7NybXVsYSBlcyBkaXZpZGVpeCBlbnRyZSAkMmEkLCBubyBlbnRyZSAkYSQuIiwgIkVuIHRyZXVyZSBmYWN0b3IgY29tw7ogJHgkLCBsJ2VxdWFjacOzIHTDqSBEVUVTIHNvbHVjaW9ucyAodW5hIMOpcyBzZW1wcmUgJHg9MCQpOiBubyBsYSBkZXNjYXJ0aXMuIiwgIiIsICJSZXZpc2EgZWwgc2lnbmUgZGUgbGEgc2Vnb25hIHNvbHVjacOzOiBpZ3VhbGEgY2FkYSBmYWN0b3IgYSB6ZXJvIHBlciBzZXBhcmF0IGkgYcOvbGxhICR4JCBhbWIgY3VyYS4iXSwgImVyciI6IFsiT1JEUkVfTVVMVElQTElDQUNJT19ESVZJU0lPIiwgIkZBQ1RPUl9DT01VX0lOQ09NUExFVCIsICIiLCAiU0lHTkVfRklOQUwiXSwgInJlcyI6IFsiJHheMiszeD14KHgrMyk9MCQiLCAiJHg9MCQgbyAkeCszPTAkIiwgIiR4PTAsXFwgLTMkIl19"
   },
   {
    "id": "82c",
@@ -1293,7 +1291,7 @@ window.FULL = {
     "Et queda un producte igualat a zero: iguala cada factor a zero per separat. No t'oblidis de la solució que dona el factor $x$."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDMsICJkaWFnIjogWyJFbiB0cmV1cmUgZmFjdG9yIGNvbcO6ICR4JCwgbCdlcXVhY2nDsyB0w6kgRFVFUyBzb2x1Y2lvbnMgKHVuYSDDqXMgc2VtcHJlICR4PTAkKTogbm8gbGEgZGVzY2FydGlzLiIsICJSZXZpc2EgZWwgc2lnbmUgZGUgbGEgc2Vnb25hIHNvbHVjacOzOiBpZ3VhbGEgY2FkYSBmYWN0b3IgYSB6ZXJvIHBlciBzZXBhcmF0IGkgYcOvbGxhICR4JCBhbWIgY3VyYS4iLCAiRW4gZGl2aWRpciBwZWwgZmFjdG9yIGNvbcO6LCByZXZpc2EgcXVlIGNhZGEgdGVybWUgcXVlZGkgZGl2aWRpdCBjb3JyZWN0YW1lbnQsIG5vIG5vbcOpcyB1bi4iLCAiIl0sICJlcnIiOiBbIkZBQ1RPUl9DT01VX0lOQ09NUExFVCIsICJTSUdORV9GSU5BTCIsICJGQUNUT1JfQ09NVV9NQUxfRElWSURJVCIsICIiXSwgInJlcyI6IFsiJHheMi0yNXg9eCh4LTI1KT0wJCIsICIkeD0wJCBvICR4LTI1PTAkIiwgIiR4PTAsXFwgMjUkIl19"
+   "clau": "eyJvayI6IDMsICJkaWFnIjogWyJFbiB0cmV1cmUgZmFjdG9yIGNvbcO6ICR4JCwgbCdlcXVhY2nDsyB0w6kgRFVFUyBzb2x1Y2lvbnMgKHVuYSDDqXMgc2VtcHJlICR4PTAkKTogbm8gbGEgZGVzY2FydGlzLiIsICJSZXZpc2EgZWwgc2lnbmUgZGUgbGEgc2Vnb25hIHNvbHVjacOzOiBpZ3VhbGEgY2FkYSBmYWN0b3IgYSB6ZXJvIHBlciBzZXBhcmF0IGkgYcOvbGxhICR4JCBhbWIgY3VyYS4iLCAiw4lzIGVsIGRvYmxlIGRlIGxhIHNvbHVjacOzIGJvbmEuIEEgbGEgZsOzcm11bGEgZXMgZGl2aWRlaXggZW50cmUgJDJhJCwgbm8gZW50cmUgJGEkLiIsICIiXSwgImVyciI6IFsiRkFDVE9SX0NPTVVfSU5DT01QTEVUIiwgIlNJR05FX0ZJTkFMIiwgIk9SRFJFX01VTFRJUExJQ0FDSU9fRElWSVNJTyIsICIiXSwgInJlcyI6IFsiJHheMi0yNXg9eCh4LTI1KT0wJCIsICIkeD0wJCBvICR4LTI1PTAkIiwgIiR4PTAsXFwgMjUkIl19"
   },
   {
    "id": "82d",
@@ -1315,7 +1313,7 @@ window.FULL = {
     "Et queda un producte igualat a zero: iguala cada factor a zero per separat. No t'oblidis de la solució que dona el factor $x$."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDMsICJkaWFnIjogWyJFbiB0cmV1cmUgZmFjdG9yIGNvbcO6ICR4JCwgbCdlcXVhY2nDsyB0w6kgRFVFUyBzb2x1Y2lvbnMgKHVuYSDDqXMgc2VtcHJlICR4PTAkKTogbm8gbGEgZGVzY2FydGlzLiIsICJFbiBkaXZpZGlyIHBlbCBmYWN0b3IgY29tw7osIHJldmlzYSBxdWUgY2FkYSB0ZXJtZSBxdWVkaSBkaXZpZGl0IGNvcnJlY3RhbWVudCwgbm8gbm9tw6lzIHVuLiIsICJSZXZpc2EgZWwgc2lnbmUgZGUgbGEgc2Vnb25hIHNvbHVjacOzOiBpZ3VhbGEgY2FkYSBmYWN0b3IgYSB6ZXJvIHBlciBzZXBhcmF0IGkgYcOvbGxhICR4JCBhbWIgY3VyYS4iLCAiIl0sICJlcnIiOiBbIkZBQ1RPUl9DT01VX0lOQ09NUExFVCIsICJGQUNUT1JfQ09NVV9NQUxfRElWSURJVCIsICJTSUdORV9GSU5BTCIsICIiXSwgInJlcyI6IFsiJHheMi0xMHg9eCh4LTEwKT0wJCIsICIkeD0wJCBvICR4LTEwPTAkIiwgIiR4PTAsXFwgMTAkIl19"
+   "clau": "eyJvayI6IDMsICJkaWFnIjogWyJFbiB0cmV1cmUgZmFjdG9yIGNvbcO6ICR4JCwgbCdlcXVhY2nDsyB0w6kgRFVFUyBzb2x1Y2lvbnMgKHVuYSDDqXMgc2VtcHJlICR4PTAkKTogbm8gbGEgZGVzY2FydGlzLiIsICLDiXMgZWwgZG9ibGUgZGUgbGEgc29sdWNpw7MgYm9uYS4gQSBsYSBmw7NybXVsYSBlcyBkaXZpZGVpeCBlbnRyZSAkMmEkLCBubyBlbnRyZSAkYSQuIiwgIlJldmlzYSBlbCBzaWduZSBkZSBsYSBzZWdvbmEgc29sdWNpw7M6IGlndWFsYSBjYWRhIGZhY3RvciBhIHplcm8gcGVyIHNlcGFyYXQgaSBhw69sbGEgJHgkIGFtYiBjdXJhLiIsICIiXSwgImVyciI6IFsiRkFDVE9SX0NPTVVfSU5DT01QTEVUIiwgIk9SRFJFX01VTFRJUExJQ0FDSU9fRElWSVNJTyIsICJTSUdORV9GSU5BTCIsICIiXSwgInJlcyI6IFsiJHheMi0xMHg9eCh4LTEwKT0wJCIsICIkeD0wJCBvICR4LTEwPTAkIiwgIiR4PTAsXFwgMTAkIl19"
   },
   {
    "id": "82e",
@@ -1337,7 +1335,7 @@ window.FULL = {
     "Iguala a zero cada factor que porta $x$. El $16$ no hi canvia res: si $16x=0$, quant val $x$?"
    ],
    "nota": "",
-   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJFbiB0cmV1cmUgZmFjdG9yIGNvbcO6ICR4JCwgbCdlcXVhY2nDsyB0w6kgRFVFUyBzb2x1Y2lvbnMgKHVuYSDDqXMgc2VtcHJlICR4PTAkKTogbm8gbGEgZGVzY2FydGlzLiIsICIiLCAiRW4gZGl2aWRpciBwZWwgZmFjdG9yIGNvbcO6LCByZXZpc2EgcXVlIGNhZGEgdGVybWUgcXVlZGkgZGl2aWRpdCBjb3JyZWN0YW1lbnQsIG5vIG5vbcOpcyB1bi4iLCAiUmV2aXNhIGVsIHNpZ25lIGRlIGxhIHNlZ29uYSBzb2x1Y2nDszogaWd1YWxhIGNhZGEgZmFjdG9yIGEgemVybyBwZXIgc2VwYXJhdCBpIGHDr2xsYSAkeCQgYW1iIGN1cmEuIl0sICJlcnIiOiBbIkZBQ1RPUl9DT01VX0lOQ09NUExFVCIsICIiLCAiRkFDVE9SX0NPTVVfTUFMX0RJVklESVQiLCAiU0lHTkVfRklOQUwiXSwgInJlcyI6IFsiJDE2eCh4LTUpPTAkIGphIMOpcyB1biBwcm9kdWN0ZSBpZ3VhbGF0IGEgemVybyIsICIkMTZ4PTAkIG8gJHgtNT0wJCIsICIkeD0wLFxcIDUkIl19"
+   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJFbiB0cmV1cmUgZmFjdG9yIGNvbcO6ICR4JCwgbCdlcXVhY2nDsyB0w6kgRFVFUyBzb2x1Y2lvbnMgKHVuYSDDqXMgc2VtcHJlICR4PTAkKTogbm8gbGEgZGVzY2FydGlzLiIsICIiLCAiw4lzIGVsIGRvYmxlIGRlIGxhIHNvbHVjacOzIGJvbmEuIEEgbGEgZsOzcm11bGEgZXMgZGl2aWRlaXggZW50cmUgJDJhJCwgbm8gZW50cmUgJGEkLiIsICJSZXZpc2EgZWwgc2lnbmUgZGUgbGEgc2Vnb25hIHNvbHVjacOzOiBpZ3VhbGEgY2FkYSBmYWN0b3IgYSB6ZXJvIHBlciBzZXBhcmF0IGkgYcOvbGxhICR4JCBhbWIgY3VyYS4iXSwgImVyciI6IFsiRkFDVE9SX0NPTVVfSU5DT01QTEVUIiwgIiIsICJPUkRSRV9NVUxUSVBMSUNBQ0lPX0RJVklTSU8iLCAiU0lHTkVfRklOQUwiXSwgInJlcyI6IFsiJDE2eCh4LTUpPTAkIGphIMOpcyB1biBwcm9kdWN0ZSBpZ3VhbGF0IGEgemVybyIsICIkMTZ4PTAkIG8gJHgtNT0wJCIsICIkeD0wLFxcIDUkIl19"
   },
   {
    "id": "82f",
@@ -1359,7 +1357,7 @@ window.FULL = {
     "Et queda un producte igualat a zero: iguala cada factor a zero per separat. No t'oblidis de la solució que dona el factor $3x$."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJSZXZpc2EgZWwgc2lnbmUgZGUgbGEgc2Vnb25hIHNvbHVjacOzOiBpZ3VhbGEgY2FkYSBmYWN0b3IgYSB6ZXJvIHBlciBzZXBhcmF0IGkgYcOvbGxhICR4JCBhbWIgY3VyYS4iLCAiRW4gdHJldXJlIGZhY3RvciBjb23DuiAkeCQsIGwnZXF1YWNpw7MgdMOpIERVRVMgc29sdWNpb25zICh1bmEgw6lzIHNlbXByZSAkeD0wJCk6IG5vIGxhIGRlc2NhcnRpcy4iLCAiIiwgIkVuIGRpdmlkaXIgcGVsIGZhY3RvciBjb23DuiwgcmV2aXNhIHF1ZSBjYWRhIHRlcm1lIHF1ZWRpIGRpdmlkaXQgY29ycmVjdGFtZW50LCBubyBub23DqXMgdW4uIl0sICJlcnIiOiBbIlNJR05FX0ZJTkFMIiwgIkZBQ1RPUl9DT01VX0lOQ09NUExFVCIsICIiLCAiRkFDVE9SX0NPTVVfTUFMX0RJVklESVQiXSwgInJlcyI6IFsiJDN4XjItMTJ4PTN4KHgtNCk9MCQiLCAiJDN4PTAkIG8gJHgtND0wJCIsICIkeD0wLFxcIDQkIl19"
+   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJSZXZpc2EgZWwgc2lnbmUgZGUgbGEgc2Vnb25hIHNvbHVjacOzOiBpZ3VhbGEgY2FkYSBmYWN0b3IgYSB6ZXJvIHBlciBzZXBhcmF0IGkgYcOvbGxhICR4JCBhbWIgY3VyYS4iLCAiRW4gdHJldXJlIGZhY3RvciBjb23DuiAkeCQsIGwnZXF1YWNpw7MgdMOpIERVRVMgc29sdWNpb25zICh1bmEgw6lzIHNlbXByZSAkeD0wJCk6IG5vIGxhIGRlc2NhcnRpcy4iLCAiIiwgIsOJcyBlbCBkb2JsZSBkZSBsYSBzb2x1Y2nDsyBib25hLiBBIGxhIGbDs3JtdWxhIGVzIGRpdmlkZWl4IGVudHJlICQyYSQsIG5vIGVudHJlICRhJC4iXSwgImVyciI6IFsiU0lHTkVfRklOQUwiLCAiRkFDVE9SX0NPTVVfSU5DT01QTEVUIiwgIiIsICJPUkRSRV9NVUxUSVBMSUNBQ0lPX0RJVklTSU8iXSwgInJlcyI6IFsiJDN4XjItMTJ4PTN4KHgtNCk9MCQiLCAiJDN4PTAkIG8gJHgtND0wJCIsICIkeD0wLFxcIDQkIl19"
   },
   {
    "id": "82g",
@@ -1381,7 +1379,7 @@ window.FULL = {
     "Queda $4x^2-5x=0$: treu factor comú $x$ i iguala cada factor a zero."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJFbiB0cmV1cmUgZmFjdG9yIGNvbcO6ICR4JCwgbCdlcXVhY2nDsyB0w6kgRFVFUyBzb2x1Y2lvbnMgKHVuYSDDqXMgc2VtcHJlICR4PTAkKTogbm8gbGEgZGVzY2FydGlzLiIsICJSZXZpc2EgZWwgc2lnbmUgZGUgbGEgc2Vnb25hIHNvbHVjacOzOiBpZ3VhbGEgY2FkYSBmYWN0b3IgYSB6ZXJvIHBlciBzZXBhcmF0IGkgYcOvbGxhICR4JCBhbWIgY3VyYS4iLCAiIiwgIkVuIGRpdmlkaXIgcGVsIGZhY3RvciBjb23DuiwgcmV2aXNhIHF1ZSBjYWRhIHRlcm1lIHF1ZWRpIGRpdmlkaXQgY29ycmVjdGFtZW50LCBubyBub23DqXMgdW4uIl0sICJlcnIiOiBbIkZBQ1RPUl9DT01VX0lOQ09NUExFVCIsICJTSUdORV9GSU5BTCIsICIiLCAiRkFDVE9SX0NPTVVfTUFMX0RJVklESVQiXSwgInJlcyI6IFsiJDN4PTR4XjItMnggXFw7XFxMb25ncmlnaHRhcnJvd1xcOyAwPTR4XjItNXg9eCg0eC01KSQiLCAiJHg9MCQgbyAkNHgtNT0wJCIsICIkeD0wLFxcIFxcZGZyYWN7NX17NH0kIl19"
+   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJFbiB0cmV1cmUgZmFjdG9yIGNvbcO6ICR4JCwgbCdlcXVhY2nDsyB0w6kgRFVFUyBzb2x1Y2lvbnMgKHVuYSDDqXMgc2VtcHJlICR4PTAkKTogbm8gbGEgZGVzY2FydGlzLiIsICJSZXZpc2EgZWwgc2lnbmUgZGUgbGEgc2Vnb25hIHNvbHVjacOzOiBpZ3VhbGEgY2FkYSBmYWN0b3IgYSB6ZXJvIHBlciBzZXBhcmF0IGkgYcOvbGxhICR4JCBhbWIgY3VyYS4iLCAiIiwgIsOJcyBlbCBkb2JsZSBkZSBsYSBzb2x1Y2nDsyBib25hLiBBIGxhIGbDs3JtdWxhIGVzIGRpdmlkZWl4IGVudHJlICQyYSQsIG5vIGVudHJlICRhJC4iXSwgImVyciI6IFsiRkFDVE9SX0NPTVVfSU5DT01QTEVUIiwgIlNJR05FX0ZJTkFMIiwgIiIsICJPUkRSRV9NVUxUSVBMSUNBQ0lPX0RJVklTSU8iXSwgInJlcyI6IFsiJDN4PTR4XjItMnggXFw7XFxMb25ncmlnaHRhcnJvd1xcOyAwPTR4XjItNXg9eCg0eC01KSQiLCAiJHg9MCQgbyAkNHgtNT0wJCIsICIkeD0wLFxcIFxcZGZyYWN7NX17NH0kIl19"
   },
   {
    "id": "82h",
@@ -1403,7 +1401,7 @@ window.FULL = {
     "Treu factor comú $x$ i iguala cada factor a zero. No divideixis els dos costats per $x$: perdries la solució $x=0$."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJSZXZpc2EgZWwgc2lnbmUgZGUgbGEgc2Vnb25hIHNvbHVjacOzOiBpZ3VhbGEgY2FkYSBmYWN0b3IgYSB6ZXJvIHBlciBzZXBhcmF0IGkgYcOvbGxhICR4JCBhbWIgY3VyYS4iLCAiIiwgIkVuIHRyZXVyZSBmYWN0b3IgY29tw7ogJHgkLCBsJ2VxdWFjacOzIHTDqSBEVUVTIHNvbHVjaW9ucyAodW5hIMOpcyBzZW1wcmUgJHg9MCQpOiBubyBsYSBkZXNjYXJ0aXMuIiwgIkVuIGRpdmlkaXIgcGVsIGZhY3RvciBjb23DuiwgcmV2aXNhIHF1ZSBjYWRhIHRlcm1lIHF1ZWRpIGRpdmlkaXQgY29ycmVjdGFtZW50LCBubyBub23DqXMgdW4uIl0sICJlcnIiOiBbIlNJR05FX0ZJTkFMIiwgIiIsICJGQUNUT1JfQ09NVV9JTkNPTVBMRVQiLCAiRkFDVE9SX0NPTVVfTUFMX0RJVklESVQiXSwgInJlcyI6IFsiJDR4XjI9NXggXFw7XFxMb25ncmlnaHRhcnJvd1xcOyA0eF4yLTV4PTAgXFw7XFxMb25ncmlnaHRhcnJvd1xcOyB4KDR4LTUpPTAkIiwgIiR4PTAkIG8gJDR4LTU9MCQiLCAiJHg9MCxcXCBcXGRmcmFjezV9ezR9JCJdfQ=="
+   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJSZXZpc2EgZWwgc2lnbmUgZGUgbGEgc2Vnb25hIHNvbHVjacOzOiBpZ3VhbGEgY2FkYSBmYWN0b3IgYSB6ZXJvIHBlciBzZXBhcmF0IGkgYcOvbGxhICR4JCBhbWIgY3VyYS4iLCAiIiwgIkVuIHRyZXVyZSBmYWN0b3IgY29tw7ogJHgkLCBsJ2VxdWFjacOzIHTDqSBEVUVTIHNvbHVjaW9ucyAodW5hIMOpcyBzZW1wcmUgJHg9MCQpOiBubyBsYSBkZXNjYXJ0aXMuIiwgIsOJcyBlbCBkb2JsZSBkZSBsYSBzb2x1Y2nDsyBib25hLiBBIGxhIGbDs3JtdWxhIGVzIGRpdmlkZWl4IGVudHJlICQyYSQsIG5vIGVudHJlICRhJC4iXSwgImVyciI6IFsiU0lHTkVfRklOQUwiLCAiIiwgIkZBQ1RPUl9DT01VX0lOQ09NUExFVCIsICJPUkRSRV9NVUxUSVBMSUNBQ0lPX0RJVklTSU8iXSwgInJlcyI6IFsiJDR4XjI9NXggXFw7XFxMb25ncmlnaHRhcnJvd1xcOyA0eF4yLTV4PTAgXFw7XFxMb25ncmlnaHRhcnJvd1xcOyB4KDR4LTUpPTAkIiwgIiR4PTAkIG8gJDR4LTU9MCQiLCAiJHg9MCxcXCBcXGRmcmFjezV9ezR9JCJdfQ=="
   },
   {
    "id": "82i",
@@ -1425,7 +1423,7 @@ window.FULL = {
     "Et queda un producte igualat a zero: iguala cada factor a zero per separat. No t'oblidis de la solució que dona el factor $25x$."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDMsICJkaWFnIjogWyJFbiBkaXZpZGlyIHBlbCBmYWN0b3IgY29tw7osIHJldmlzYSBxdWUgY2FkYSB0ZXJtZSBxdWVkaSBkaXZpZGl0IGNvcnJlY3RhbWVudCwgbm8gbm9tw6lzIHVuLiIsICJFbiB0cmV1cmUgZmFjdG9yIGNvbcO6ICR4JCwgbCdlcXVhY2nDsyB0w6kgRFVFUyBzb2x1Y2lvbnMgKHVuYSDDqXMgc2VtcHJlICR4PTAkKTogbm8gbGEgZGVzY2FydGlzLiIsICJSZXZpc2EgZWwgc2lnbmUgZGUgbGEgc2Vnb25hIHNvbHVjacOzOiBpZ3VhbGEgY2FkYSBmYWN0b3IgYSB6ZXJvIHBlciBzZXBhcmF0IGkgYcOvbGxhICR4JCBhbWIgY3VyYS4iLCAiIl0sICJlcnIiOiBbIkZBQ1RPUl9DT01VX01BTF9ESVZJRElUIiwgIkZBQ1RPUl9DT01VX0lOQ09NUExFVCIsICJTSUdORV9GSU5BTCIsICIiXSwgInJlcyI6IFsiJDI1eF4yLTEwMHg9MjV4KHgtNCk9MCQiLCAiJDI1eD0wJCBvICR4LTQ9MCQiLCAiJHg9MCxcXCA0JCJdfQ=="
+   "clau": "eyJvayI6IDMsICJkaWFnIjogWyLDiXMgZWwgZG9ibGUgZGUgbGEgc29sdWNpw7MgYm9uYS4gQSBsYSBmw7NybXVsYSBlcyBkaXZpZGVpeCBlbnRyZSAkMmEkLCBubyBlbnRyZSAkYSQuIiwgIkVuIHRyZXVyZSBmYWN0b3IgY29tw7ogJHgkLCBsJ2VxdWFjacOzIHTDqSBEVUVTIHNvbHVjaW9ucyAodW5hIMOpcyBzZW1wcmUgJHg9MCQpOiBubyBsYSBkZXNjYXJ0aXMuIiwgIlJldmlzYSBlbCBzaWduZSBkZSBsYSBzZWdvbmEgc29sdWNpw7M6IGlndWFsYSBjYWRhIGZhY3RvciBhIHplcm8gcGVyIHNlcGFyYXQgaSBhw69sbGEgJHgkIGFtYiBjdXJhLiIsICIiXSwgImVyciI6IFsiT1JEUkVfTVVMVElQTElDQUNJT19ESVZJU0lPIiwgIkZBQ1RPUl9DT01VX0lOQ09NUExFVCIsICJTSUdORV9GSU5BTCIsICIiXSwgInJlcyI6IFsiJDI1eF4yLTEwMHg9MjV4KHgtNCk9MCQiLCAiJDI1eD0wJCBvICR4LTQ9MCQiLCAiJHg9MCxcXCA0JCJdfQ=="
   },
   {
    "id": "83a",
@@ -1447,7 +1445,7 @@ window.FULL = {
     "Iguala cada factor a zero per separat i aïlla $x$."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJVbiBwcm9kdWN0ZSBkZSBkb3MgZmFjdG9ycyBpZ3VhbGF0IGEgemVybyB0w6kgRFVFUyBzb2x1Y2lvbnMsIHVuYSBwZXIgY2FkYSBmYWN0b3I6IG5vIGVuIGRlc2NhcnRpcyBjYXAuIiwgIiIsICJObyBjYWwgZGVzZW52b2x1cGFyIGVsIHByb2R1Y3RlIGNvbSAkeF4yLTQ9MCQgaSBkZXNwcsOpcyBcInN1bWFyXCIgcmVzOiBhbWIgZWxzIGZhY3RvcnMgamEgZG9uYXRzLCBpZ3VhbGEgY2FkYXNjdW4gYSB6ZXJvIGRpcmVjdGFtZW50LiIsICJVbiBwcm9kdWN0ZSBkZSBkb3MgZmFjdG9ycyBpZ3VhbGF0IGEgemVybyB0w6kgRFVFUyBzb2x1Y2lvbnMsIHVuYSBwZXIgY2FkYSBmYWN0b3I6IG5vIGVuIGRlc2NhcnRpcyBjYXAuIl0sICJlcnIiOiBbIkZBQ1RPUl9DT01VX0lOQ09NUExFVCIsICIiLCAiUE9URU5DSUFfREVfU1VNQSIsICJGQUNUT1JfQ09NVV9JTkNPTVBMRVQiXSwgInJlcyI6IFsiJCh4KzIpKHgtMik9MCBcXDtcXExvbmdyaWdodGFycm93XFw7IHgrMj0wJCBvICR4LTI9MCQiLCAiJHg9LTIkIG8gJHg9MiQiXX0="
+   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJVbiBwcm9kdWN0ZSBkZSBkb3MgZmFjdG9ycyBpZ3VhbGF0IGEgemVybyB0w6kgRFVFUyBzb2x1Y2lvbnMsIHVuYSBwZXIgY2FkYSBmYWN0b3I6IG5vIGVuIGRlc2NhcnRpcyBjYXAuIiwgIiIsICJEZSAkeF4yPTQkIGVuY2FyYSBmYWx0YSBmZXIgbCdhcnJlbC4gw4lzIG3DqXMgY3VydCBpZ3VhbGFyIGNhZGEgZmFjdG9yIGEgemVyby4iLCAiVW4gcHJvZHVjdGUgZGUgZG9zIGZhY3RvcnMgaWd1YWxhdCBhIHplcm8gdMOpIERVRVMgc29sdWNpb25zLCB1bmEgcGVyIGNhZGEgZmFjdG9yOiBubyBlbiBkZXNjYXJ0aXMgY2FwLiJdLCAiZXJyIjogWyJGQUNUT1JfQ09NVV9JTkNPTVBMRVQiLCAiIiwgIkFSUkVMX09CTElEQURBIiwgIkZBQ1RPUl9DT01VX0lOQ09NUExFVCJdLCAicmVzIjogWyIkKHgrMikoeC0yKT0wIFxcO1xcTG9uZ3JpZ2h0YXJyb3dcXDsgeCsyPTAkIG8gJHgtMj0wJCIsICIkeD0tMiQgbyAkeD0yJCJdfQ=="
   },
   {
    "id": "83b",
@@ -1469,7 +1467,7 @@ window.FULL = {
     "Iguala cada factor a zero per separat."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJBcXVlc3QgcHJvZHVjdGUgdMOpIERVRVMgc29sdWNpb25zLCB1bmEgcGVyIGNhZGEgZmFjdG9yOiBubyBlbiBkZXNjYXJ0aXMgY2FwLiIsICJBcXVlc3QgcHJvZHVjdGUgdMOpIERVRVMgc29sdWNpb25zLCB1bmEgcGVyIGNhZGEgZmFjdG9yOiBubyBlbiBkZXNjYXJ0aXMgY2FwLiIsICIiLCAiTm8gY2FsIGNhbGN1bGFyIGNhcCBxdWFkcmF0OiBhbWIgZWxzIGZhY3RvcnMgamEgZG9uYXRzLCBpZ3VhbGEgY2FkYXNjdW4gYSB6ZXJvIGRpcmVjdGFtZW50LiJdLCAiZXJyIjogWyJGQUNUT1JfQ09NVV9JTkNPTVBMRVQiLCAiRkFDVE9SX0NPTVVfSU5DT01QTEVUIiwgIiIsICJQT1RFTkNJQV9ERV9TVU1BIl0sICJyZXMiOiBbIiQoeC0zKSh4KzMpPTAgXFw7XFxMb25ncmlnaHRhcnJvd1xcOyB4LTM9MCQgbyAkeCszPTAkIiwgIiR4PTMkIG8gJHg9LTMkIl19"
+   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJBcXVlc3QgcHJvZHVjdGUgdMOpIERVRVMgc29sdWNpb25zLCB1bmEgcGVyIGNhZGEgZmFjdG9yOiBubyBlbiBkZXNjYXJ0aXMgY2FwLiIsICJBcXVlc3QgcHJvZHVjdGUgdMOpIERVRVMgc29sdWNpb25zLCB1bmEgcGVyIGNhZGEgZmFjdG9yOiBubyBlbiBkZXNjYXJ0aXMgY2FwLiIsICIiLCAiRGUgJHheMj05JCBlbmNhcmEgZmFsdGEgZmVyIGwnYXJyZWwuIMOJcyBtw6lzIGN1cnQgaWd1YWxhciBjYWRhIGZhY3RvciBhIHplcm8uIl0sICJlcnIiOiBbIkZBQ1RPUl9DT01VX0lOQ09NUExFVCIsICJGQUNUT1JfQ09NVV9JTkNPTVBMRVQiLCAiIiwgIkFSUkVMX09CTElEQURBIl0sICJyZXMiOiBbIiQoeC0zKSh4KzMpPTAgXFw7XFxMb25ncmlnaHRhcnJvd1xcOyB4LTM9MCQgbyAkeCszPTAkIiwgIiR4PTMkIG8gJHg9LTMkIl19"
   },
   {
    "id": "83c",
@@ -1570,7 +1568,7 @@ window.FULL = {
    "enunciat": "$(x+1)(x-3) + 3 = 0$",
    "opcions": [
     "$x=-2,\\ 0$",
-    "$x=0,\\ -2$",
+    "$x=0,\\ 4$",
     "$x=-1,\\ 3$",
     "$x=0,\\ 2$"
    ],
@@ -1579,7 +1577,7 @@ window.FULL = {
     "Un cop simplificat, hauria de quedar una equació incompleta (sense terme independent)."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDMsICJkaWFnIjogWyJSZXZpc2EgZWwgc2lnbmUgZGUgbGEgc2Vnb25hIHNvbHVjacOzOiBkZSAkeCh4LTIpPTAkIHN1cnQgJHg9MCQgbyAkeD0yJCwgbm8gJHg9LTIkLiIsICJSZXZpc2EgZWwgZGVzZW52b2x1cGFtZW50IGRlICQoeCsxKSh4LTMpJDogZWwgdGVybWUgZW4gJHgkIHN1cnQgZGUgJC0zeCt4PS0yeCQsIGkgc3VtYW50IGVsICQrMyQgZmluYWwgZWwgdGVybWUgaW5kZXBlbmRlbnQgcydhbnVswrdsYS4iLCAiQXF1ZXN0cyBzZXJpZW4gZWxzIHZhbG9ycyBxdWUgYW51bMK3bGVuICQoeCsxKSQgaSAkKHgtMykkIHBlciBzZXBhcmF0LCBwZXLDsiBsJ2VxdWFjacOzIHTDqSB1biAkKzMkIGFkZGljaW9uYWwgcXVlIGNhbnZpYSBlbCByZXN1bHRhdDogcHJpbWVyIGNhbCBkZXNlbnZvbHVwYXIgaSBzaW1wbGlmaWNhci4iLCAiIl0sICJlcnIiOiBbIlNJR05FX0ZJTkFMIiwgIkRJU1RSSUJVQ0lPX0lOQ09NUExFVEEiLCAiRkFDVE9SX0NPTVVfSU5DT01QTEVUIiwgIiJdLCAicmVzIjogWyIkKHgrMSkoeC0zKSszPTAgXFw7XFxMb25ncmlnaHRhcnJvd1xcOyB4XjItM3greC0zKzM9MCQiLCAiJHheMi0yeD0wIFxcO1xcTG9uZ3JpZ2h0YXJyb3dcXDsgeCh4LTIpPTAkIiwgIiR4PTAkIG8gJHg9MiQiXX0="
+   "clau": "eyJvayI6IDMsICJkaWFnIjogWyJSZXZpc2EgZWwgc2lnbmUgZGUgbGEgc2Vnb25hIHNvbHVjacOzOiBkZSAkeCh4LTIpPTAkIHN1cnQgJHg9MCQgbyAkeD0yJCwgbm8gJHg9LTIkLiIsICJFbCB0ZXJtZSBlbiAkeCQgc3VydCBkZSAkLTN4K3g9LTJ4JCwgbm8gZGUgJC0zeC14JC4iLCAiQXF1ZXN0cyBzZXJpZW4gZWxzIHZhbG9ycyBxdWUgYW51bMK3bGVuICQoeCsxKSQgaSAkKHgtMykkIHBlciBzZXBhcmF0LCBwZXLDsiBsJ2VxdWFjacOzIHTDqSB1biAkKzMkIGFkZGljaW9uYWwgcXVlIGNhbnZpYSBlbCByZXN1bHRhdDogcHJpbWVyIGNhbCBkZXNlbnZvbHVwYXIgaSBzaW1wbGlmaWNhci4iLCAiIl0sICJlcnIiOiBbIlNJR05FX0ZJTkFMIiwgIkFHUlVQQUNJT19URVJNRVNfTUFMIiwgIkZBQ1RPUl9DT01VX0lOQ09NUExFVCIsICIiXSwgInJlcyI6IFsiJCh4KzEpKHgtMykrMz0wIFxcO1xcTG9uZ3JpZ2h0YXJyb3dcXDsgeF4yLTN4K3gtMyszPTAkIiwgIiR4XjItMng9MCBcXDtcXExvbmdyaWdodGFycm93XFw7IHgoeC0yKT0wJCIsICIkeD0wJCBvICR4PTIkIl19"
   },
   {
    "id": "84b",
@@ -1592,7 +1590,7 @@ window.FULL = {
    "enunciat": "$(x+9)(x-9) = 3(x-27)$",
    "opcions": [
     "$x=-9,\\ 9$",
-    "$x=0,\\ 9$",
+    "$x=-6,\\ 9$",
     "$x=0,\\ 3$",
     "$x=0,\\ -3$"
    ],
@@ -1601,7 +1599,7 @@ window.FULL = {
     "Passa tot a un costat: hauria de quedar una equació incompleta."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJBcXVlc3RzIHNlcmllbiBlbHMgdmFsb3JzIHF1ZSBhbnVswrdsZW4gZWwgY29zdGF0IGVzcXVlcnJlIHRvdCBzb2wsIHBlcsOyIGwnZXF1YWNpw7MgdMOpIHVuIGNvc3RhdCBkcmV0IHF1ZSBjYWwgZGVzZW52b2x1cGFyIGkgcGFzc2FyIGEgbCdlc3F1ZXJyYSBhYmFucyBkZSByZXNvbGRyZS4iLCAiUmV2aXNhIGVsIHBhcyAkeF4yLTgxPTN4LTgxJDogZWwgJC04MSQgZXMgY2FuY2VswrdsYSBhbHMgZG9zIGNvc3RhdHMsIGkgcXVlZGEgJHheMj0zeCQsIG5vICR4XjI9OXgkLiIsICIiLCAiUmV2aXNhIGVsIHNpZ25lOiBkZSAkeCh4LTMpPTAkIHN1cnQgJHg9MCQgbyAkeD0zJCwgbm8gJHg9LTMkLiJdLCAiZXJyIjogWyJURVJNRV9PQkxJREFUX09QRVJBQ0lPIiwgIkRJU1RSSUJVQ0lPX0lOQ09NUExFVEEiLCAiIiwgIlNJR05FX0ZJTkFMIl0sICJyZXMiOiBbIiQoeCs5KSh4LTkpPTMoeC0yNykgXFw7XFxMb25ncmlnaHRhcnJvd1xcOyB4XjItODE9M3gtODEkIiwgIiR4XjItM3g9MCBcXDtcXExvbmdyaWdodGFycm93XFw7IHgoeC0zKT0wJCIsICIkeD0wJCBvICR4PTMkIl19"
+   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJBcXVlc3RzIHNlcmllbiBlbHMgdmFsb3JzIHF1ZSBhbnVswrdsZW4gZWwgY29zdGF0IGVzcXVlcnJlIHRvdCBzb2wsIHBlcsOyIGwnZXF1YWNpw7MgdMOpIHVuIGNvc3RhdCBkcmV0IHF1ZSBjYWwgZGVzZW52b2x1cGFyIGkgcGFzc2FyIGEgbCdlc3F1ZXJyYSBhYmFucyBkZSByZXNvbGRyZS4iLCAiRWwgJDMkIG11bHRpcGxpY2EgZWxzIGRvcyB0ZXJtZXMgZGVsIHBhcsOobnRlc2k6ICQzKHgtMjcpPTN4LTgxJC4iLCAiIiwgIlJldmlzYSBlbCBzaWduZTogZGUgJHgoeC0zKT0wJCBzdXJ0ICR4PTAkIG8gJHg9MyQsIG5vICR4PS0zJC4iXSwgImVyciI6IFsiVEVSTUVfT0JMSURBVF9PUEVSQUNJTyIsICJESVNUUklCVUNJT19JTkNPTVBMRVRBIiwgIiIsICJTSUdORV9GSU5BTCJdLCAicmVzIjogWyIkKHgrOSkoeC05KT0zKHgtMjcpIFxcO1xcTG9uZ3JpZ2h0YXJyb3dcXDsgeF4yLTgxPTN4LTgxJCIsICIkeF4yLTN4PTAgXFw7XFxMb25ncmlnaHRhcnJvd1xcOyB4KHgtMyk9MCQiLCAiJHg9MCQgbyAkeD0zJCJdfQ=="
   },
   {
    "id": "84c",
@@ -1636,7 +1634,7 @@ window.FULL = {
    "enunciat": "$4x - (x^2-4) = 2x - 4$",
    "opcions": [
     "$x=2,\\ 4$",
-    "$x=-8,\\ 1$",
+    "$x=0,\\ 2$",
     "$x=-2,\\ 4$",
     "$x=2,\\ -4$"
    ],
@@ -1645,7 +1643,7 @@ window.FULL = {
     "Aplica la fórmula general amb $a=-1,\\ b=2,\\ c=8$."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJSZXZpc2EgcXVlIGhhcyBwYXNzYXQgVE9UUyBlbHMgdGVybWVzIGEgdW4gY29zdGF0OiAkNHgteF4yKzQtMngrND0wJCBkb25hICQteF4yKzJ4Kzg9MCQuIiwgIlJldmlzYSBlbCBzaWduZSBlbiBkaXN0cmlidWlyICQtKHheMi00KSQ6IGVsICQtJCBhZmVjdGEgZWxzIGRvcyB0ZXJtZXMsIGRvbmFudCAkLXheMis0JCwgbm8gbm9tw6lzIGVsIHByaW1lci4iLCAiIiwgIlJldmlzYSBlbCBzaWduZSBkZSAkLWIkIGFsIG51bWVyYWRvcjogbCdlcXVhY2nDsyByZW9yZGVuYWRhIMOpcyAkLXheMisyeCs4PTAkLCBhbWIgJGI9MiQsIGFpeMOtIHF1ZSBlbCBudW1lcmFkb3IgcG9ydGEgJC0yJC4iXSwgImVyciI6IFsiVEVSTUVfT0JMSURBVF9PUEVSQUNJTyIsICJNRU5ZU19QQVJFTlRFU0kiLCAiIiwgIlNJR05FX1FVT0NJRU5UIl0sICJyZXMiOiBbIiQ0eC0oeF4yLTQpPTJ4LTQgXFw7XFxMb25ncmlnaHRhcnJvd1xcOyA0eC14XjIrND0yeC00JCIsICIkLXheMis0eC0yeCs0KzQ9MCBcXDtcXExvbmdyaWdodGFycm93XFw7IC14XjIrMngrOD0wJCIsICIkXFxEZWx0YT0yXjItNFxcY2RvdCgtMSlcXGNkb3Q4PTQrMzI9MzYkLCAkXFxzcXJ0ezM2fT02JDogJHg9XFxkZnJhY3stMlxccG02fXstMn0gXFw7XFxMb25ncmlnaHRhcnJvd1xcOyB4PS0yJCBvICR4PTQkIl19"
+   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJSZXZpc2EgZWwgc2lnbmUgZGUgbGEgcHJpbWVyYSBzb2x1Y2nDszogJFxcZGZyYWN7LTIrNn17LTJ9PS0yJC4iLCAiUmV2aXNhIGVsIHNpZ25lIGVuIGRpc3RyaWJ1aXIgJC0oeF4yLTQpJDogZWwgJC0kIGFmZWN0YSBlbHMgZG9zIHRlcm1lcywgZG9uYW50ICQteF4yKzQkLCBubyBub23DqXMgZWwgcHJpbWVyLiIsICIiLCAiUmV2aXNhIGVsIHNpZ25lIGRlICQtYiQgYWwgbnVtZXJhZG9yOiBsJ2VxdWFjacOzIHJlb3JkZW5hZGEgw6lzICQteF4yKzJ4Kzg9MCQsIGFtYiAkYj0yJCwgYWl4w60gcXVlIGVsIG51bWVyYWRvciBwb3J0YSAkLTIkLiJdLCAiZXJyIjogWyJTSUdORV9GSU5BTCIsICJNRU5ZU19QQVJFTlRFU0kiLCAiIiwgIlNJR05FX1FVT0NJRU5UIl0sICJyZXMiOiBbIiQ0eC0oeF4yLTQpPTJ4LTQgXFw7XFxMb25ncmlnaHRhcnJvd1xcOyA0eC14XjIrND0yeC00JCIsICIkLXheMis0eC0yeCs0KzQ9MCBcXDtcXExvbmdyaWdodGFycm93XFw7IC14XjIrMngrOD0wJCIsICIkXFxEZWx0YT0yXjItNFxcY2RvdCgtMSlcXGNkb3Q4PTQrMzI9MzYkLCAkXFxzcXJ0ezM2fT02JDogJHg9XFxkZnJhY3stMlxccG02fXstMn0gXFw7XFxMb25ncmlnaHRhcnJvd1xcOyB4PS0yJCBvICR4PTQkIl19"
   },
   {
    "id": "84e",
@@ -1658,7 +1656,7 @@ window.FULL = {
    "enunciat": "$(2x+3)(2x-3) = 135$",
    "opcions": [
     "$x=6$",
-    "$x=-72,\\ 72$",
+    "$x=-12,\\ 12$",
     "$x=-6,\\ 6$",
     "$x=-3,\\ 3$"
    ],
@@ -1667,7 +1665,7 @@ window.FULL = {
     "Aïlla $x^2$ i fes l'arrel quadrada als dos costats (recorda el $\\pm$)."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJVbiBxdWFkcmF0ICR4XjI9MzYkIHTDqSBEVUVTIHNvbHVjaW9ucywgJHg9NiQgaSAkeD0tNiQ6IG5vIGVuIGRlc2NhcnRpcyBjYXAgYXJyYW4gZGUgbCdhcnJlbCBxdWFkcmFkYS4iLCAiUmV2aXNhIGVsIHBhcyAkNHheMj0xNDQgXFxSaWdodGFycm93IHheMj0zNiQ6IGNhbCBkaXZpZGlyIGVudHJlICQ0JCBhYmFucyBkZSBmZXIgbCdhcnJlbCBxdWFkcmFkYSwgbm8gZmVyLWxhIGRpcmVjdGFtZW50IHNvYnJlICQxNDQkLiIsICIiLCAiUmV2aXNhIGVsIGRlc2Vudm9sdXBhbWVudCAkKDJ4KzMpKDJ4LTMpPTR4XjItOSQ6IGVsIHRlcm1lIGVuICR4JCB2YSBtdWx0aXBsaWNhdCBwZXIgJDQkLCBubyBwZXIgJDEkLiJdLCAiZXJyIjogWyJGQUNUT1JfQ09NVV9JTkNPTVBMRVQiLCAiT1JEUkVfQVJSRUxfRElWSVNJTyIsICIiLCAiUVVBRFJBVF9JTkNPTVBMRVQiXSwgInJlcyI6IFsiJCgyeCszKSgyeC0zKT0xMzUgXFw7XFxMb25ncmlnaHRhcnJvd1xcOyA0eF4yLTk9MTM1JCIsICIkNHheMj0xNDQgXFw7XFxMb25ncmlnaHRhcnJvd1xcOyB4XjI9MzYkIiwgIiR4PVxccG02JCJdfQ=="
+   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJVbiBxdWFkcmF0ICR4XjI9MzYkIHTDqSBEVUVTIHNvbHVjaW9ucywgJHg9NiQgaSAkeD0tNiQ6IG5vIGVuIGRlc2NhcnRpcyBjYXAgYXJyYW4gZGUgbCdhcnJlbCBxdWFkcmFkYS4iLCAiVCdoYXMgZGVpeGF0IGVsICQ0JDogJCgyeCleMj00eF4yJCwgbm8gJHheMiQuIiwgIiIsICJIYXMgZmV0IGwnYXJyZWwgZGUgJDE0NCQgaSBoYXMgZGl2aWRpdCBlbCAkMTIkIGVudHJlICQ0JC4gUHJpbWVyIGVzIGRpdmlkZWl4OiAkeF4yPTE0NDo0PTM2JC4iXSwgImVyciI6IFsiRkFDVE9SX0NPTVVfSU5DT01QTEVUIiwgIlFVQURSQVRfSU5DT01QTEVUIiwgIiIsICJPUkRSRV9BUlJFTF9ESVZJU0lPIl0sICJyZXMiOiBbIiQoMngrMykoMngtMyk9MTM1IFxcO1xcTG9uZ3JpZ2h0YXJyb3dcXDsgNHheMi05PTEzNSQiLCAiJDR4XjI9MTQ0IFxcO1xcTG9uZ3JpZ2h0YXJyb3dcXDsgeF4yPTM2JCIsICIkeD1cXHBtNiQiXX0="
   },
   {
    "id": "84f",
@@ -1679,7 +1677,7 @@ window.FULL = {
    "encapcalament": "Resol les equacions següents.",
    "enunciat": "$x^2 - \\dfrac{23}{4}x = 18$",
    "opcions": [
-    "$x=-18,\\ 16$",
+    "$x=-\\dfrac{9}{2},\\ 16$",
     "$x=-\\dfrac{9}{4},\\ 8$",
     "$x=\\dfrac{9}{4},\\ -8$",
     "$x=-\\dfrac{9}{8},\\ 4$"
@@ -1689,7 +1687,7 @@ window.FULL = {
     "Aplica la fórmula general amb $a=4,\\ b=-23,\\ c=-72$."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJMZXMgZnJhY2Npb25zIGZpbmFscyBlbmNhcmEgZXMgcG9kZW4gc2ltcGxpZmljYXI6IHJldmlzYSBlbCBtLmMuZC4gZGUgbnVtZXJhZG9yIGkgZGVub21pbmFkb3IgYSBjYWRhIHNvbHVjacOzLiIsICIiLCAiUmV2aXNhIGVsIHNpZ25lIGRlICQtYiQgYWwgbnVtZXJhZG9yOiBhbWIgJGI9LTIzJCwgZWwgbnVtZXJhZG9yIHBvcnRhICQrMjMkLiIsICJBbCBmaW5hbCBjYWwgZGl2aWRpciBlbnRyZSAkMmE9OCQsIG5vIGVudHJlIHVuIGFsdHJlIHZhbG9yOiByZXZpc2EgZWwgZGVub21pbmFkb3IgZGUgbGVzIGR1ZXMgc29sdWNpb25zLiJdLCAiZXJyIjogWyJTSU1QTElGSUNBQ0lPX0lOQ09NUExFVEEiLCAiIiwgIlNJR05FX1FVT0NJRU5UIiwgIk9SRFJFX0RJVklTSU9OUyJdLCAicmVzIjogWyJNdWx0aXBsaXF1ZW0gcGVyICQ0JDogJDR4XjItMjN4PTcyIFxcO1xcTG9uZ3JpZ2h0YXJyb3dcXDsgNHheMi0yM3gtNzI9MCQiLCAiJFxcRGVsdGE9KC0yMyleMi00XFxjZG90NFxcY2RvdCgtNzIpPTUyOSsxMTUyPTE2ODEkLCAkXFxzcXJ0ezE2ODF9PTQxJCIsICIkeD1cXGRmcmFjezIzXFxwbTQxfXs4fSBcXDtcXExvbmdyaWdodGFycm93XFw7IHg9OCQgbyAkeD1cXGRmcmFjey0xOH17OH09LVxcZGZyYWN7OX17NH0kIl19"
+   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJIYXMgZGl2aWRpdCBlbnRyZSAkYT00JC4gRWwgZGVub21pbmFkb3IgZGUgbGEgZsOzcm11bGEgw6lzICQyYT04JC4iLCAiIiwgIlJldmlzYSBlbCBzaWduZSBkZSAkLWIkIGFsIG51bWVyYWRvcjogYW1iICRiPS0yMyQsIGVsIG51bWVyYWRvciBwb3J0YSAkKzIzJC4iLCAiQWwgZmluYWwgY2FsIGRpdmlkaXIgZW50cmUgJDJhPTgkLCBubyBlbnRyZSB1biBhbHRyZSB2YWxvcjogcmV2aXNhIGVsIGRlbm9taW5hZG9yIGRlIGxlcyBkdWVzIHNvbHVjaW9ucy4iXSwgImVyciI6IFsiT1JEUkVfTVVMVElQTElDQUNJT19ESVZJU0lPIiwgIiIsICJTSUdORV9RVU9DSUVOVCIsICJPUkRSRV9ESVZJU0lPTlMiXSwgInJlcyI6IFsiTXVsdGlwbGlxdWVtIHBlciAkNCQ6ICQ0eF4yLTIzeD03MiBcXDtcXExvbmdyaWdodGFycm93XFw7IDR4XjItMjN4LTcyPTAkIiwgIiRcXERlbHRhPSgtMjMpXjItNFxcY2RvdDRcXGNkb3QoLTcyKT01MjkrMTE1Mj0xNjgxJCwgJFxcc3FydHsxNjgxfT00MSQiLCAiJHg9XFxkZnJhY3syM1xccG00MX17OH0gXFw7XFxMb25ncmlnaHRhcnJvd1xcOyB4PTgkIG8gJHg9XFxkZnJhY3stMTh9ezh9PS1cXGRmcmFjezl9ezR9JCJdfQ=="
   },
   {
    "id": "84g",
@@ -1813,7 +1811,7 @@ window.FULL = {
    "opcions": [
     "$x=3,\\ y=1$",
     "$x=1,\\ y=3$",
-    "$x=-5,\\ y=1$",
+    "$x=-27,\\ y=16$",
     "$x=3,\\ y=-1$"
    ],
    "pistes": [
@@ -1821,7 +1819,7 @@ window.FULL = {
     "Un cop trobada $y$, substitueix a qualsevol equació original per trobar $x$."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDAsICJkaWFnIjogWyIiLCAiSGFzIGludGVyY2FudmlhdCAkeCQgaSAkeSQ6IHN1YnN0aXR1ZWl4IGEgbCdlcXVhY2nDsyBvcmlnaW5hbCBwZXIgY29tcHJvdmFyIHF1aW4gdmFsb3IgY29ycmVzcG9uIGEgcXVpbmEgaW5jw7Jnbml0YS4iLCAiRW4gbXVsdGlwbGljYXIgbGEgcHJpbWVyYSBlcXVhY2nDsyBwZXIgJC0yJCwgVE9UUyBlbHMgc2V1cyB0ZXJtZXMgZXMgbXVsdGlwbGlxdWVuLCBpbmNsb2VudC1oaSBlbCAkNSQgZGUgbGEgZHJldGEuIiwgIlVuIGNvcCAkeT0xJCwgc3Vic3RpdHVlaXggYSAkeCsyeT01JCBhbWIgY3VyYTogJHgrMlxcY2RvdDE9NSBcXFJpZ2h0YXJyb3cgeD0zJC4iXSwgImVyciI6IFsiIiwgIkRJVklTSU9fUVVPQ0lFTlRfUkVTSURVX0NBTlZJQVRTIiwgIkVOVEVSX01VTFRJUExJQ0FfREVOT01JTkFET1IiLCAiU0lHTkVfRklOQUwiXSwgInJlcyI6IFsiTXVsdGlwbGlxdWVtIGxhIHByaW1lcmEgcGVyICQtMiQ6ICRcXGJlZ2lue2FycmF5fXtyfS0yeC00eT0tMTBcXFxcMngrNXk9MTFcXFxcXFxobGluZSB5PTFcXGVuZHthcnJheX0kIiwgIkFtYiAkeT0xJDogJHgrMlxcY2RvdDE9NSBcXFJpZ2h0YXJyb3cgeD0zJCJdfQ=="
+   "clau": "eyJvayI6IDAsICJkaWFnIjogWyIiLCAiSGFzIGludGVyY2FudmlhdCAkeCQgaSAkeSQ6IHN1YnN0aXR1ZWl4IGEgbCdlcXVhY2nDsyBvcmlnaW5hbCBwZXIgY29tcHJvdmFyIHF1aW4gdmFsb3IgY29ycmVzcG9uIGEgcXVpbmEgaW5jw7Jnbml0YS4iLCAiRW4gbXVsdGlwbGljYXIgbGEgcHJpbWVyYSBlcXVhY2nDsyBwZXIgJC0yJCwgVE9UUyBlbHMgc2V1cyB0ZXJtZXMgZXMgbXVsdGlwbGlxdWVuLCBpbmNsb2VudC1oaSBlbCAkNSQgZGUgbGEgZHJldGEuIiwgIlN1YnN0aXR1ZWl4ICR4PTMkIGEgJHgrMnk9NSQ6IHN1cnQgJHk9MSQsIHBvc2l0aXUuIl0sICJlcnIiOiBbIiIsICJESVZJU0lPX1FVT0NJRU5UX1JFU0lEVV9DQU5WSUFUUyIsICJFTlRFUl9NVUxUSVBMSUNBX0RFTk9NSU5BRE9SIiwgIlNJR05FX0ZJTkFMIl0sICJyZXMiOiBbIk11bHRpcGxpcXVlbSBsYSBwcmltZXJhIHBlciAkLTIkOiAkXFxiZWdpbnthcnJheX17cn0tMngtNHk9LTEwXFxcXDJ4KzV5PTExXFxcXFxcaGxpbmUgeT0xXFxlbmR7YXJyYXl9JCIsICJBbWIgJHk9MSQ6ICR4KzJcXGNkb3QxPTUgXFxSaWdodGFycm93IHg9MyQiXX0="
   },
   {
    "id": "85d",
@@ -1835,7 +1833,7 @@ window.FULL = {
    "opcions": [
     "$x=7,\\ y=2$",
     "$x=7,\\ y=-2$",
-    "$x=1,\\ y=2$",
+    "$x=25,\\ y=-11$",
     "$x=-2,\\ y=7$"
    ],
    "pistes": [
@@ -1857,7 +1855,7 @@ window.FULL = {
    "opcions": [
     "$x=1,\\ y=-8$",
     "$x=8,\\ y=1$",
-    "$x=-1,\\ y=10$",
+    "$x=17,\\ y=-8$",
     "$x=1,\\ y=8$"
    ],
    "pistes": [
@@ -1865,7 +1863,7 @@ window.FULL = {
     "Substitueix aquesta expressió a la segona equació i resol per $y$."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDMsICJkaWFnIjogWyJVbiBjb3AgJHk9OCQsIHN1YnN0aXR1ZWl4IGEgJHgreT05JDogJHg9OS04PTEkLCBhbWIgc2lnbmUgcG9zaXRpdS4iLCAiSGFzIGludGVyY2FudmlhdCAkeCQgaSAkeSQ6IHN1YnN0aXR1ZWl4IGEgbCdlcXVhY2nDsyBvcmlnaW5hbCBwZXIgY29tcHJvdmFyLWhvLiIsICJSZXZpc2EgZWwgc2lnbmUgZW4gYcOvbGxhciAkeSQgZGUgbGEgc2Vnb25hIGVxdWFjacOzOiAkLTIzeT0tMTg0IFxcUmlnaHRhcnJvdyB5PTgkLCBubyB1biBhbHRyZSB2YWxvci4iLCAiIl0sICJlcnIiOiBbIlRFUk1FX09CTElEQVRfT1BFUkFDSU8iLCAiRElWSVNJT19RVU9DSUVOVF9SRVNJRFVfQ0FOVklBVFMiLCAiU0lHTkVfRklOQUwiLCAiIl0sICJyZXMiOiBbIkHDr2xsZW0gJHg9OS15JCBpIGhvIHBvc2VtIGEgbGEgc2Vnb25hOiAkMjAoOS15KS0zeT0tNCBcXDtcXExvbmdyaWdodGFycm93XFw7IDE4MC0yMHktM3k9LTQkIiwgIiQtMjN5PS0xODQgXFxSaWdodGFycm93IHk9OCQiLCAiJHg9OS04PTEkIl19"
+   "clau": "eyJvayI6IDMsICJkaWFnIjogWyJTdWJzdGl0dWVpeCAkeD0xJCBhICR4K3k9OSQ6IHN1cnQgJHk9OCQsIHBvc2l0aXUuIiwgIkhhcyBpbnRlcmNhbnZpYXQgJHgkIGkgJHkkOiBzdWJzdGl0dWVpeCBhIGwnZXF1YWNpw7Mgb3JpZ2luYWwgcGVyIGNvbXByb3Zhci1oby4iLCAiUmV2aXNhIGVsIHNpZ25lIGRlIGwnw7psdGltYSBkaXZpc2nDszogJC0yM3k9LTE4NCQgZG9uYSAkeT04JCwgcG9zaXRpdS4iLCAiIl0sICJlcnIiOiBbIlRFUk1FX09CTElEQVRfT1BFUkFDSU8iLCAiRElWSVNJT19RVU9DSUVOVF9SRVNJRFVfQ0FOVklBVFMiLCAiU0lHTkVfRklOQUwiLCAiIl0sICJyZXMiOiBbIkHDr2xsZW0gJHg9OS15JCBpIGhvIHBvc2VtIGEgbGEgc2Vnb25hOiAkMjAoOS15KS0zeT0tNCBcXDtcXExvbmdyaWdodGFycm93XFw7IDE4MC0yMHktM3k9LTQkIiwgIiQtMjN5PS0xODQgXFxSaWdodGFycm93IHk9OCQiLCAiJHg9OS04PTEkIl19"
   },
   {
    "id": "85f",
@@ -1902,7 +1900,7 @@ window.FULL = {
     "$x=1,\\ y=3$",
     "$x=3,\\ y=1$",
     "$x=3,\\ y=-1$",
-    "$x=9,\\ y=-2$"
+    "$x=-4,\\ y=\\dfrac{9}{2}$"
    ],
    "pistes": [
     "Multiplica la segona equació per $-2$ perquè els coeficients de $x$ es cancel·lin en sumar.",
@@ -1944,7 +1942,7 @@ window.FULL = {
    "enunciat": "$\\left.\\begin{array}{r}x-3y=4\\\\ 2x-5y=8\\end{array}\\right\\}$",
    "opcions": [
     "$x=0,\\ y=4$",
-    "$x=4,\\ y=-8$",
+    "$x=40,\\ y=12$",
     "$x=-4,\\ y=0$",
     "$x=4,\\ y=0$"
    ],
@@ -1953,7 +1951,7 @@ window.FULL = {
     "Un cop trobada $y$, substitueix a qualsevol equació original."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDMsICJkaWFnIjogWyJIYXMgaW50ZXJjYW52aWF0ICR4JCBpICR5JDogY29tcHJvdmEtaG8gc3Vic3RpdHVpbnQgYSBsJ2VxdWFjacOzIG9yaWdpbmFsLiIsICJSZXZpc2EgZWwgcmVzdWx0YXQgZGUgc3VtYXIgbGVzIGR1ZXMgZXF1YWNpb25zIHRyYW5zZm9ybWFkZXM6IGhhdXJpYSBkZSBxdWVkYXIgJHk9MCQsIG5vIHVuIGFsdHJlIHZhbG9yLiIsICJVbiBjb3AgJHk9MCQsIHN1YnN0aXR1ZWl4IGEgJHgtM3k9NCQ6ICR4LTA9NCBcXFJpZ2h0YXJyb3cgeD00JCwgcG9zaXRpdS4iLCAiIl0sICJlcnIiOiBbIkRJVklTSU9fUVVPQ0lFTlRfUkVTSURVX0NBTlZJQVRTIiwgIlRFUk1FX09CTElEQVRfT1BFUkFDSU8iLCAiU0lHTkVfRklOQUwiLCAiIl0sICJyZXMiOiBbIk11bHRpcGxpcXVlbSBsYSBwcmltZXJhIHBlciAkLTIkOiAkXFxiZWdpbnthcnJheX17cn0tMngrNnk9LThcXFxcMngtNXk9OFxcXFxcXGhsaW5lIHk9MFxcZW5ke2FycmF5fSQiLCAiQW1iICR5PTAkOiAkeC0zXFxjZG90MD00IFxcUmlnaHRhcnJvdyB4PTQkIl19"
+   "clau": "eyJvayI6IDMsICJkaWFnIjogWyJIYXMgaW50ZXJjYW52aWF0ICR4JCBpICR5JDogY29tcHJvdmEtaG8gc3Vic3RpdHVpbnQgYSBsJ2VxdWFjacOzIG9yaWdpbmFsLiIsICJFbiBtdWx0aXBsaWNhciBsYSBwcmltZXJhIGVxdWFjacOzIHBlciAkLTIkLCB0YW1iw6kgZXMgbXVsdGlwbGljYSBlbCAkNCQgZGUgbGEgZHJldGEuIiwgIlVuIGNvcCAkeT0wJCwgc3Vic3RpdHVlaXggYSAkeC0zeT00JDogJHgtMD00IFxcUmlnaHRhcnJvdyB4PTQkLCBwb3NpdGl1LiIsICIiXSwgImVyciI6IFsiRElWSVNJT19RVU9DSUVOVF9SRVNJRFVfQ0FOVklBVFMiLCAiRU5URVJfTVVMVElQTElDQV9ERU5PTUlOQURPUiIsICJTSUdORV9GSU5BTCIsICIiXSwgInJlcyI6IFsiTXVsdGlwbGlxdWVtIGxhIHByaW1lcmEgcGVyICQtMiQ6ICRcXGJlZ2lue2FycmF5fXtyfS0yeCs2eT0tOFxcXFwyeC01eT04XFxcXFxcaGxpbmUgeT0wXFxlbmR7YXJyYXl9JCIsICJBbWIgJHk9MCQ6ICR4LTNcXGNkb3QwPTQgXFxSaWdodGFycm93IHg9NCQiXX0="
   },
   {
    "id": "86b",
@@ -2041,7 +2039,7 @@ window.FULL = {
     "Substitueix aquesta expressió a la primera equació."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJSZXZpc2EgZWwgc2lnbmUgZGUgJHkkOiAkNnk9LTYgXFxSaWdodGFycm93IHk9LTEkLiIsICJVbiBjb3AgJHk9LTEkLCBzdWJzdGl0dWVpeCBhICR4PS15JDogJHg9LSgtMSk9MSQsIGFtYiBzaWduZSBwb3NpdGl1LiIsICIiLCAiSGFzIGludGVyY2FudmlhdCAkeCQgaSAkeSQ6IGNvbXByb3ZhLWhvIHN1YnN0aXR1aW50IGEgbCdlcXVhY2nDsyBvcmlnaW5hbC4iXSwgImVyciI6IFsiU0lHTkVfRklOQUwiLCAiVEVSTUVfT0JMSURBVF9PUEVSQUNJTyIsICIiLCAiRElWSVNJT19RVU9DSUVOVF9SRVNJRFVfQ0FOVklBVFMiXSwgInJlcyI6IFsiQcOvbGxlbSAkeD0teSQgaSBobyBwb3NlbSBhIGxhIHByaW1lcmE6ICQ4KC15KSsxNHk9LTYgXFw7XFxMb25ncmlnaHRhcnJvd1xcOyA2eT0tNiQiLCAiJHk9LTEkIiwgIiR4PS0oLTEpPTEkIl19"
+   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJVbiBjb3AgJHk9LTEkLCBzdWJzdGl0dWVpeCBhICR4PS15JDogJHg9LSgtMSk9MSQsIHBvc2l0aXUuIiwgIlJldmlzYSBlbCBzaWduZSBkZSAkeSQ6IGRlICQ2eT0tNiQgc3VydCAkeT0tMSQsIG5lZ2F0aXUuIiwgIiIsICJIYXMgaW50ZXJjYW52aWF0ICR4JCBpICR5JDogY29tcHJvdmEtaG8gc3Vic3RpdHVpbnQgYSBsJ2VxdWFjacOzIG9yaWdpbmFsLiJdLCAiZXJyIjogWyJTSUdORV9GSU5BTCIsICJURVJNRV9PQkxJREFUX09QRVJBQ0lPIiwgIiIsICJESVZJU0lPX1FVT0NJRU5UX1JFU0lEVV9DQU5WSUFUUyJdLCAicmVzIjogWyJBw69sbGVtICR4PS15JCBpIGhvIHBvc2VtIGEgbGEgcHJpbWVyYTogJDgoLXkpKzE0eT0tNiBcXDtcXExvbmdyaWdodGFycm93XFw7IDZ5PS02JCIsICIkeT0tMSQiLCAiJHg9LSgtMSk9MSQiXX0="
   },
   {
    "id": "86f",
@@ -2054,7 +2052,7 @@ window.FULL = {
    "enunciat": "$\\left.\\begin{array}{r}3x-\\dfrac{4}{5}y=13\\\\[4pt] \\dfrac{8}{3}x-y=-4\\end{array}\\right\\}$",
    "opcions": [
     "$x=-\\dfrac{243}{13},\\ y=\\dfrac{700}{13}$",
-    "$x=\\dfrac{81}{4},\\ y=\\dfrac{700}{13}$",
+    "$x=\\dfrac{243}{13},\\ y=\\dfrac{648}{13}$",
     "$x=\\dfrac{700}{13},\\ y=\\dfrac{243}{13}$",
     "$x=\\dfrac{243}{13},\\ y=\\dfrac{700}{13}$"
    ],
@@ -2063,7 +2061,7 @@ window.FULL = {
     "Un cop sense fraccions, multiplica per igualar un dels coeficients i aplica reducció."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDMsICJkaWFnIjogWyJSZXZpc2EgZWwgc2lnbmUgZGUgJHgkOiAkNjV4PTEyMTUkIGRvbmEgdW4gdmFsb3IgcG9zaXRpdS4iLCAiJFxcZnJhY3sxMjE1fXs2NX0kIGVuY2FyYSBlcyBwb3Qgc2ltcGxpZmljYXIgZGl2aWRpbnQgbnVtZXJhZG9yIGkgZGVub21pbmFkb3IgcGVsIHNldSBtLmMuZC4iLCAiSGFzIGludGVyY2FudmlhdCAkeCQgaSAkeSQ6IGNvbXByb3ZhLWhvIHN1YnN0aXR1aW50IGEgbCdlcXVhY2nDsyBvcmlnaW5hbC4iLCAiIl0sICJlcnIiOiBbIlNJR05FX0ZJTkFMIiwgIlNJTVBMSUZJQ0FDSU9fSU5DT01QTEVUQSIsICJESVZJU0lPX1FVT0NJRU5UX1JFU0lEVV9DQU5WSUFUUyIsICIiXSwgInJlcyI6IFsiTXVsdGlwbGljYW50IHBlciB0cmV1cmUgZGVub21pbmFkb3JzOiAkNDV4LTEyeT0xOTUkIGkgJDQweC0xNXk9LTYwJCIsICJNdWx0aXBsaXF1ZW0gbGEgcHJpbWVyYSBwZXIgJDUkIGkgbGEgc2Vnb25hIHBlciAkNCQ6ICRcXGJlZ2lue2FycmF5fXtyfTIyNXgtNjB5PTk3NVxcXFwxNjB4LTYweT0tMjQwXFxcXFxcaGxpbmUgNjV4PTEyMTVcXGVuZHthcnJheX0kIiwgIiR4PVxcZGZyYWN7MTIxNX17NjV9PVxcZGZyYWN7MjQzfXsxM30kOyBzdWJzdGl0dWludDogJDEyeT00NVxcY2RvdFxcZGZyYWN7MjQzfXsxM30tMTk1PVxcZGZyYWN7ODQwMH17MTN9IFxcUmlnaHRhcnJvdyB5PVxcZGZyYWN7NzAwfXsxM30kIl19"
+   "clau": "eyJvayI6IDMsICJkaWFnIjogWyJSZXZpc2EgZWwgc2lnbmUgZGUgJHgkOiAkNjV4PTEyMTUkIGRvbmEgdW4gdmFsb3IgcG9zaXRpdS4iLCAiVCdoYXMgZGVpeGF0IGVsICQrNCQ6IGRlIGxhIHNlZ29uYSBlcXVhY2nDsyBzdXJ0ICR5PVxcZGZyYWN7OH17M314KzQkLiIsICJIYXMgaW50ZXJjYW52aWF0ICR4JCBpICR5JDogY29tcHJvdmEtaG8gc3Vic3RpdHVpbnQgYSBsJ2VxdWFjacOzIG9yaWdpbmFsLiIsICIiXSwgImVyciI6IFsiU0lHTkVfRklOQUwiLCAiVEVSTUVfT0JMSURBVF9PUEVSQUNJTyIsICJESVZJU0lPX1FVT0NJRU5UX1JFU0lEVV9DQU5WSUFUUyIsICIiXSwgInJlcyI6IFsiTXVsdGlwbGljYW50IHBlciB0cmV1cmUgZGVub21pbmFkb3JzOiAkNDV4LTEyeT0xOTUkIGkgJDQweC0xNXk9LTYwJCIsICJNdWx0aXBsaXF1ZW0gbGEgcHJpbWVyYSBwZXIgJDUkIGkgbGEgc2Vnb25hIHBlciAkNCQ6ICRcXGJlZ2lue2FycmF5fXtyfTIyNXgtNjB5PTk3NVxcXFwxNjB4LTYweT0tMjQwXFxcXFxcaGxpbmUgNjV4PTEyMTVcXGVuZHthcnJheX0kIiwgIiR4PVxcZGZyYWN7MTIxNX17NjV9PVxcZGZyYWN7MjQzfXsxM30kOyBzdWJzdGl0dWludDogJDEyeT00NVxcY2RvdFxcZGZyYWN7MjQzfXsxM30tMTk1PVxcZGZyYWN7ODQwMH17MTN9IFxcUmlnaHRhcnJvdyB5PVxcZGZyYWN7NzAwfXsxM30kIl19"
   },
   {
    "id": "88a",
@@ -2085,7 +2083,7 @@ window.FULL = {
     "Un cop simplificades, resta-les per eliminar la $x$ (reducció)."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDAsICJkaWFnIjogWyIiLCAiUmV2aXNhIHF1ZSBoYXMgYWdydXBhdCBiw6kgZWxzIHRlcm1lcyBlbiBzaW1wbGlmaWNhciBjYWRhIGVxdWFjacOzIGFiYW5zIGRlIHJlc29sZHJlIGVsIHNpc3RlbWEuIiwgIkhhcyBpbnRlcmNhbnZpYXQgJHgkIGkgJHkkOiBjb21wcm92YS1obyBzdWJzdGl0dWludCBhIHVuYSBlcXVhY2nDsyBvcmlnaW5hbC4iLCAiVW4gY29wICR5PTEkLCBzdWJzdGl0dWVpeCBhICR4K3k9NSQ6ICR4KzE9NSBcXFJpZ2h0YXJyb3cgeD00JCwgcG9zaXRpdS4iXSwgImVyciI6IFsiIiwgIlRFUk1FX09CTElEQVRfT1BFUkFDSU8iLCAiRElWSVNJT19RVU9DSUVOVF9SRVNJRFVfQ0FOVklBVFMiLCAiU0lHTkVfRklOQUwiXSwgInJlcyI6IFsiU2ltcGxpZmljYW50OiAkeCt5PTUkIGkgJHgrMnk9NiQiLCAiUmVzdGFudCBsYSBwcmltZXJhIGRlIGxhIHNlZ29uYTogJHk9MSQiLCAiU3Vic3RpdHVpbnQ6ICR4KzE9NSBcXFJpZ2h0YXJyb3cgeD00JCJdfQ=="
+   "clau": "eyJvayI6IDAsICJkaWFnIjogWyIiLCAiQ29tcGxlaXggbGEgcHJpbWVyYSBlcXVhY2nDsywgcGVyw7Igbm8gbGEgc2Vnb25hOiAkNS0wLTM9MiQsIGkgJDMtNFxcY2RvdDA9MyQuIiwgIkhhcyBpbnRlcmNhbnZpYXQgJHgkIGkgJHkkOiBjb21wcm92YS1obyBzdWJzdGl0dWludCBhIHVuYSBlcXVhY2nDsyBvcmlnaW5hbC4iLCAiU3Vic3RpdHVlaXggJHg9NCQgYSAkeCt5PTUkOiBzdXJ0ICR5PTEkLCBwb3NpdGl1LiJdLCAiZXJyIjogWyIiLCAiVEVSTUVfT0JMSURBVF9PUEVSQUNJTyIsICJESVZJU0lPX1FVT0NJRU5UX1JFU0lEVV9DQU5WSUFUUyIsICJTSUdORV9GSU5BTCJdLCAicmVzIjogWyJTaW1wbGlmaWNhbnQ6ICR4K3k9NSQgaSAkeCsyeT02JCIsICJSZXN0YW50IGxhIHByaW1lcmEgZGUgbGEgc2Vnb25hOiAkeT0xJCIsICJTdWJzdGl0dWludDogJHgrMT01IFxcUmlnaHRhcnJvdyB4PTQkIl19"
   },
   {
    "id": "88b",
@@ -2097,7 +2095,7 @@ window.FULL = {
    "encapcalament": "Resol aquests sistemes.",
    "enunciat": "$\\left.\\begin{array}{r}2y-x-1=4-y-2x\\\\ 2x-y=1+x\\end{array}\\right\\}$",
    "opcions": [
-    "$x=0,\\ y=\\dfrac{1}{3}$",
+    "$x=\\dfrac{3}{2},\\ y=\\dfrac{1}{2}$",
     "$x=2,\\ y=-1$",
     "$x=2,\\ y=1$",
     "$x=1,\\ y=2$"
@@ -2107,7 +2105,7 @@ window.FULL = {
     "Un cop simplificades ($x+3y=5$ i $x-y=1$), resta-les per eliminar la $x$."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJSZXZpc2EgbGEgc2ltcGxpZmljYWNpw7MgZGUgY2FkYSBlcXVhY2nDsyBwZXIgc2VwYXJhdCBhYmFucyBkZSBjb21iaW5hci1sZXMuIiwgIlVuIGNvcCAkeT0xJCwgc3Vic3RpdHVlaXggYSAkeC15PTEkOiAkeC0xPTEgXFxSaWdodGFycm93IHg9MiQsIHBvc2l0aXUuIiwgIiIsICJIYXMgaW50ZXJjYW52aWF0ICR4JCBpICR5JDogY29tcHJvdmEtaG8gc3Vic3RpdHVpbnQgYSB1bmEgZXF1YWNpw7Mgb3JpZ2luYWwuIl0sICJlcnIiOiBbIkVRVUFDSU9fTk9fU0lNUExJRklDQURBIiwgIlNJR05FX0ZJTkFMIiwgIiIsICJESVZJU0lPX1FVT0NJRU5UX1JFU0lEVV9DQU5WSUFUUyJdLCAicmVzIjogWyJTaW1wbGlmaWNhbnQ6ICR4KzN5PTUkIGkgJHgteT0xJCIsICJSZXN0YW50OiAkKHgrM3kpLSh4LXkpPTUtMSBcXFJpZ2h0YXJyb3cgNHk9NCBcXFJpZ2h0YXJyb3cgeT0xJCIsICJTdWJzdGl0dWludDogJHgtMT0xIFxcUmlnaHRhcnJvdyB4PTIkIl19"
+   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJFbCAkLTEkIGRlIGxhIHByaW1lcmEgZXF1YWNpw7MgY2FudmlhIGRlIHNpZ25lIHF1YW4gcGFzc2EgYSBsYSBkcmV0YS4gUXVlZGEgJHgrM3k9NSQuIiwgIlN1YnN0aXR1ZWl4ICR4PTIkIGEgJHgteT0xJDogc3VydCAkeT0xJCwgcG9zaXRpdS4iLCAiIiwgIkhhcyBpbnRlcmNhbnZpYXQgJHgkIGkgJHkkOiBjb21wcm92YS1obyBzdWJzdGl0dWludCBhIHVuYSBlcXVhY2nDsyBvcmlnaW5hbC4iXSwgImVyciI6IFsiU0lHTkVfVEVSTUVfSU5ERVBFTkRFTlQiLCAiU0lHTkVfRklOQUwiLCAiIiwgIkRJVklTSU9fUVVPQ0lFTlRfUkVTSURVX0NBTlZJQVRTIl0sICJyZXMiOiBbIlNpbXBsaWZpY2FudDogJHgrM3k9NSQgaSAkeC15PTEkIiwgIlJlc3RhbnQ6ICQoeCszeSktKHgteSk9NS0xIFxcUmlnaHRhcnJvdyA0eT00IFxcUmlnaHRhcnJvdyB5PTEkIiwgIlN1YnN0aXR1aW50OiAkeC0xPTEgXFxSaWdodGFycm93IHg9MiQiXX0="
   },
   {
    "id": "88c",
@@ -2144,14 +2142,14 @@ window.FULL = {
     "$x=5,\\ y=7$",
     "$x=7,\\ y=5$",
     "$x=5,\\ y=-7$",
-    "$x=-1,\\ y=-2$"
+    "$x=\\dfrac{33}{5},\\ y=\\dfrac{39}{5}$"
    ],
    "pistes": [
     "Simplifica cada equació distribuint el parèntesi i agrupant termes.",
     "Un cop simplificades ($4x-3y=-1$ i $x-2y=-9$), aplica reducció."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDAsICJkaWFnIjogWyIiLCAiSGFzIGludGVyY2FudmlhdCAkeCQgaSAkeSQ6IGNvbXByb3ZhLWhvIHN1YnN0aXR1aW50IGEgdW5hIGVxdWFjacOzIG9yaWdpbmFsLiIsICJVbiBjb3AgJHk9NyQsIHN1YnN0aXR1ZWl4IGEgJHgtMnk9LTkkOiAkeC0xND0tOSBcXFJpZ2h0YXJyb3cgeD01JCwgcG9zaXRpdS4iLCAiUmV2aXNhIGxhIHNpbXBsaWZpY2FjacOzIGRlIGNhZGEgZXF1YWNpw7MgcGVyIHNlcGFyYXQgYWJhbnMgZGUgY29tYmluYXItbGVzLiJdLCAiZXJyIjogWyIiLCAiRElWSVNJT19RVU9DSUVOVF9SRVNJRFVfQ0FOVklBVFMiLCAiU0lHTkVfRklOQUwiLCAiRVFVQUNJT19OT19TSU1QTElGSUNBREEiXSwgInJlcyI6IFsiU2ltcGxpZmljYW50OiAkNHgtM3k9LTEkIGkgJHgtMnk9LTkkIiwgIk11bHRpcGxpcXVlbSBsYSBzZWdvbmEgcGVyICQtNCQ6ICRcXGJlZ2lue2FycmF5fXtyfTR4LTN5PS0xXFxcXC00eCs4eT0zNlxcXFxcXGhsaW5lIDV5PTM1XFxlbmR7YXJyYXl9JCIsICIkeT03JDsgc3Vic3RpdHVpbnQgYSAkeC0yeT0tOSQ6ICR4LTE0PS05IFxcUmlnaHRhcnJvdyB4PTUkIl19"
+   "clau": "eyJvayI6IDAsICJkaWFnIjogWyIiLCAiSGFzIGludGVyY2FudmlhdCAkeCQgaSAkeSQ6IGNvbXByb3ZhLWhvIHN1YnN0aXR1aW50IGEgdW5hIGVxdWFjacOzIG9yaWdpbmFsLiIsICJTdWJzdGl0dWVpeCAkeD01JCBhICR4LTJ5PS05JDogc3VydCAkeT03JCwgcG9zaXRpdS4iLCAiUmV2aXNhIGVsIHNpZ25lIGRlbCBwYXLDqG50ZXNpOiAkLTIoeS0xKT0tMnkrMiQuIl0sICJlcnIiOiBbIiIsICJESVZJU0lPX1FVT0NJRU5UX1JFU0lEVV9DQU5WSUFUUyIsICJTSUdORV9GSU5BTCIsICJNRU5ZU19QQVJFTlRFU0kiXSwgInJlcyI6IFsiU2ltcGxpZmljYW50OiAkNHgtM3k9LTEkIGkgJHgtMnk9LTkkIiwgIk11bHRpcGxpcXVlbSBsYSBzZWdvbmEgcGVyICQtNCQ6ICRcXGJlZ2lue2FycmF5fXtyfTR4LTN5PS0xXFxcXC00eCs4eT0zNlxcXFxcXGhsaW5lIDV5PTM1XFxlbmR7YXJyYXl9JCIsICIkeT03JDsgc3Vic3RpdHVpbnQgYSAkeC0yeT0tOSQ6ICR4LTE0PS05IFxcUmlnaHRhcnJvdyB4PTUkIl19"
   },
   {
    "id": "88e",
@@ -2229,7 +2227,7 @@ window.FULL = {
    "encapcalament": "Resol amb el mètode que consideris més adequat.",
    "enunciat": "$\\left.\\begin{array}{r}-5(y-2)=x-2\\\\ x-3y=-4\\end{array}\\right\\}$",
    "opcions": [
-    "$x=12,\\ y=2$",
+    "$x=-\\dfrac{11}{2},\\ y=-\\dfrac{1}{2}$",
     "$x=2,\\ y=2$",
     "$x=-2,\\ y=2$",
     "$x=2,\\ y=-2$"
@@ -2239,7 +2237,7 @@ window.FULL = {
     "Un cop en forma $x+5y=12$ i $x-3y=-4$, resta-les (reducció)."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJSZXZpc2EgbGEgc2ltcGxpZmljYWNpw7MgZGUgbGEgcHJpbWVyYSBlcXVhY2nDsyBhYmFucyBkZSBjb21iaW5hci1sYSBhbWIgbGEgc2Vnb25hLiIsICIiLCAiUmV2aXNhIGVsIHNpZ25lIGRlICR4JDogJHgtM1xcY2RvdDI9LTQgXFxSaWdodGFycm93IHg9MiQsIHBvc2l0aXUuIiwgIlJldmlzYSBlbCBzaWduZSBkZSAkeSQ6ICQ4eT0xNiBcXFJpZ2h0YXJyb3cgeT0yJCwgcG9zaXRpdS4iXSwgImVyciI6IFsiRVFVQUNJT19OT19TSU1QTElGSUNBREEiLCAiIiwgIlNJR05FX0ZJTkFMIiwgIlNJR05FX0ZJTkFMIl0sICJyZXMiOiBbIlNpbXBsaWZpY2FudCBsYSBwcmltZXJhOiAkLTUoeS0yKT14LTIgXFw7XFxMb25ncmlnaHRhcnJvd1xcOyB4KzV5PTEyJCIsICJSZXN0YW50IGFtYiAkeC0zeT0tNCQ6ICRcXGJlZ2lue2FycmF5fXtyfXgrNXk9MTJcXFxceC0zeT0tNFxcXFxcXGhsaW5lIDh5PTE2XFxlbmR7YXJyYXl9JCIsICIkeT0yJDsgc3Vic3RpdHVpbnQ6ICR4LTNcXGNkb3QyPS00IFxcUmlnaHRhcnJvdyB4PTIkIl19"
+   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJSZXZpc2EgZWwgc2lnbmUgZGVsIHBhcsOobnRlc2k6ICQtNSh5LTIpPS01eSsxMCQuIiwgIiIsICJSZXZpc2EgZWwgc2lnbmUgZGUgJHgkOiAkeC0zXFxjZG90Mj0tNCBcXFJpZ2h0YXJyb3cgeD0yJCwgcG9zaXRpdS4iLCAiUmV2aXNhIGVsIHNpZ25lIGRlICR5JDogJDh5PTE2IFxcUmlnaHRhcnJvdyB5PTIkLCBwb3NpdGl1LiJdLCAiZXJyIjogWyJNRU5ZU19QQVJFTlRFU0kiLCAiIiwgIlNJR05FX0ZJTkFMIiwgIlNJR05FX0ZJTkFMIl0sICJyZXMiOiBbIlNpbXBsaWZpY2FudCBsYSBwcmltZXJhOiAkLTUoeS0yKT14LTIgXFw7XFxMb25ncmlnaHRhcnJvd1xcOyB4KzV5PTEyJCIsICJSZXN0YW50IGFtYiAkeC0zeT0tNCQ6ICRcXGJlZ2lue2FycmF5fXtyfXgrNXk9MTJcXFxceC0zeT0tNFxcXFxcXGhsaW5lIDh5PTE2XFxlbmR7YXJyYXl9JCIsICIkeT0yJDsgc3Vic3RpdHVpbnQ6ICR4LTNcXGNkb3QyPS00IFxcUmlnaHRhcnJvdyB4PTIkIl19"
   },
   {
    "id": "89c",
@@ -2327,7 +2325,7 @@ window.FULL = {
     "Planteja l'equació $(x+1)^2-x^2=567$ i observa que el terme $x^2$ es cancel·la en desenvolupar-la."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJDb21wcm92YS1obzogJDI4M14yLTI4Ml4yPTgwXFwsMDg5LTc5XFwsNTI0PTU2NSQsIGkgaGEgZGUgZG9uYXIgJDU2NyQuIFRvcm5hIGEgcmVzb2xkcmUgJCh4KzEpXjIteF4yPTU2NyQuIiwgIiIsICJcIkNvbnNlY3V0aXVzXCIgdm9sIGRpciBxdWUgZGlmZXJlaXhlbiBlbiAkMSQsIG5vIGVuICQyJDogc2kgdW4gw6lzICR4JCwgbCdhbHRyZSDDqXMgJHgrMSQuIiwgIkVsICQ1NjckIMOpcyBsYSBkaWZlcsOobmNpYSBkZSBxdWFkcmF0cyBxdWUgZG9uYSBsJ2VudW5jaWF0LCBubyB1biBkZWxzIGRvcyBub21icmVzIHF1ZSBidXNxdWVzLiJdLCAiZXJyIjogWyJURVJNRV9PQkxJREFUX09QRVJBQ0lPIiwgIiIsICJERVNQTEFDQU1FTlRfSU5ERVgiLCAiUFJPR1JFU1NJT19JTlZFTlRBREEiXSwgInJlcyI6IFsiJCh4KzEpXjIteF4yPTU2NyBcXDtcXExvbmdyaWdodGFycm93XFw7IHheMisyeCsxLXheMj01NjckIiwgIiQyeCsxPTU2NyBcXDtcXExvbmdyaWdodGFycm93XFw7IDJ4PTU2NiBcXDtcXExvbmdyaWdodGFycm93XFw7IHg9MjgzJCIsICJFbHMgZG9zIG5vbWJyZXMgY29uc2VjdXRpdXMgc8OzbiAkMjgzJCBpICQyODQkLiJdfQ=="
+   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJDb21wcm92YS1obzogJDI4M14yLTI4Ml4yPTgwXFwsMDg5LTc5XFwsNTI0PTU2NSQsIGkgaGEgZGUgZG9uYXIgJDU2NyQuIFRvcm5hIGEgcmVzb2xkcmUgJCh4KzEpXjIteF4yPTU2NyQuIiwgIiIsICLCq0NvbnNlY3V0aXVzwrsgdm9sIGRpciBxdWUgZGlmZXJlaXhlbiBlbiAkMSQsIG5vIGVuICQyJDogc2kgdW4gw6lzICR4JCwgbCdhbHRyZSDDqXMgJHgrMSQuIiwgIkVsICQ1NjckIMOpcyBsYSBkaWZlcsOobmNpYSBkZSBxdWFkcmF0cyBxdWUgZG9uYSBsJ2VudW5jaWF0LCBubyB1biBkZWxzIGRvcyBub21icmVzIHF1ZSBidXNxdWVzLiJdLCAiZXJyIjogWyJURVJNRV9PQkxJREFUX09QRVJBQ0lPIiwgIiIsICJERVNQTEFDQU1FTlRfSU5ERVgiLCAiUFJPR1JFU1NJT19JTlZFTlRBREEiXSwgInJlcyI6IFsiJCh4KzEpXjIteF4yPTU2NyBcXDtcXExvbmdyaWdodGFycm93XFw7IHheMisyeCsxLXheMj01NjckIiwgIiQyeCsxPTU2NyBcXDtcXExvbmdyaWdodGFycm93XFw7IDJ4PTU2NiBcXDtcXExvbmdyaWdodGFycm93XFw7IHg9MjgzJCIsICJFbHMgZG9zIG5vbWJyZXMgY29uc2VjdXRpdXMgc8OzbiAkMjgzJCBpICQyODQkLiJdfQ=="
   },
   {
    "id": "91",
@@ -2363,7 +2361,7 @@ window.FULL = {
    "opcions": [
     "$60\\,000$ barrils",
     "$120\\,000$ barrils",
-    "$180\\,000$ barrils",
+    "$240\\,000$ barrils",
     "$40\\,000$ barrils"
    ],
    "pistes": [
@@ -2371,7 +2369,7 @@ window.FULL = {
     "Al cap de dos mesos n'exporta un terç DELS QUE LI QUEDAVEN: li'n queden els altres dos terços d'aquesta meitat."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJBcXVlc3Qgc2VyaWEgZWwgcmVzdWx0YXQgZGUgY29uc2lkZXJhciBub23DqXMgVU5BIGRlIGxlcyBkdWVzIGV4cG9ydGFjaW9uczsgbCdlbnVuY2lhdCBlbiBkZXNjcml1IGR1ZXMgc2VndWlkZXMuIiwgIiIsICJSZXZpc2EgcXVpbmEgZnJhY2Npw7MgbGkgcXVlZGEgZGVzcHLDqXMgZGUgbGVzIERVRVMgZXhwb3J0YWNpb25zIHNlZ3VpZGVzOiBsYSBtZWl0YXQsIGkgZGVzcHLDqXMgZG9zIHRlcsOnb3MgZCdhcXVlc3RhIG1laXRhdC4iLCAiJDQwXFwsMDAwJCDDqXMgZWwgbm9tYnJlIGRlIGJhcnJpbHMgQVJBLCBkZXNwcsOpcyBkZSBsZXMgZHVlcyBleHBvcnRhY2lvbnMsIG5vIGVsIG5vbWJyZSBpbmljaWFsIHF1ZSBlcyBkZW1hbmEuIl0sICJlcnIiOiBbIkVYUE9ORU5UX1NFTlNFX0RFU1BMQUNBUiIsICIiLCAiT1JEUkVfTVVMVElQTElDQUNJT19ESVZJU0lPIiwgIlBST0dSRVNTSU9fSU5WRU5UQURBIl0sICJyZXMiOiBbIkxpIHF1ZWRlbiAkXFxkZnJhY3tCfXsyfVxcY2RvdFxcZGZyYWN7Mn17M309XFxkZnJhY3tCfXszfSQiLCAiQ29tIHF1ZSBhcmEgaGkgaGEgJDQwXFwsMDAwJDogJFxcZGZyYWN7Qn17M309NDBcXCwwMDAkIiwgIiRCPTEyMFxcLDAwMCQgYmFycmlscyJdfQ=="
+   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJBcXVlc3Qgc2VyaWEgZWwgcmVzdWx0YXQgZGUgY29uc2lkZXJhciBub23DqXMgVU5BIGRlIGxlcyBkdWVzIGV4cG9ydGFjaW9uczsgbCdlbnVuY2lhdCBlbiBkZXNjcml1IGR1ZXMgc2VndWlkZXMuIiwgIiIsICJIYXMgY29tcHRhdCBxdWUgZW4gcXVlZGEgdW4gdGVyw6cgZGUgbGEgbWVpdGF0LiBTaSBuJ2V4cG9ydGEgdW4gdGVyw6csIGVuIHF1ZWRlbiBkb3MgdGVyw6dvcy4iLCAiJDQwXFwsMDAwJCDDqXMgZWwgbm9tYnJlIGRlIGJhcnJpbHMgQVJBLCBkZXNwcsOpcyBkZSBsZXMgZHVlcyBleHBvcnRhY2lvbnMsIG5vIGVsIG5vbWJyZSBpbmljaWFsIHF1ZSBlcyBkZW1hbmEuIl0sICJlcnIiOiBbIkVYUE9ORU5UX1NFTlNFX0RFU1BMQUNBUiIsICIiLCAiT1JEUkVfTVVMVElQTElDQUNJT19ESVZJU0lPIiwgIlBST0dSRVNTSU9fSU5WRU5UQURBIl0sICJyZXMiOiBbIkxpIHF1ZWRlbiAkXFxkZnJhY3tCfXsyfVxcY2RvdFxcZGZyYWN7Mn17M309XFxkZnJhY3tCfXszfSQiLCAiQ29tIHF1ZSBhcmEgaGkgaGEgJDQwXFwsMDAwJDogJFxcZGZyYWN7Qn17M309NDBcXCwwMDAkIiwgIiRCPTEyMFxcLDAwMCQgYmFycmlscyJdfQ=="
   },
   {
    "id": "93",
@@ -2393,7 +2391,7 @@ window.FULL = {
     "D'aquí a $3$ anys, l'Ignasi tindrà $x+3$ anys i en Miquel, $x+7$. Entre tots dos han de sumar $20$: $(x+3)+(x+7)=20$."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDMsICJkaWFnIjogWyJDb21wcm92YS1obzogZCdhcXXDrSBhIDMgYW55cyBzdW1hcmllbiAkMTMrOT0yMiQsIG5vICQyMCQ7IHJldmlzYSBsJ2VxdWFjacOzIHF1ZSBleHByZXNzYSBcImQnYXF1w60gYSAzIGFueXNcIi4iLCAiQ29tcHJvdmEgbGEgcHJpbWVyYSBjb25kaWNpw7M6ICQxMi04PTQkIChoaSBxdWFkcmEpLCBwZXLDsiByZXZpc2EgbGEgc2Vnb25hOiBkJ2FxdcOtIGEgMyBhbnlzIHN1bWFyaWVuICQxNSsxMT0yNiQsIG5vICQyMCQuIiwgIkNvbXByb3ZhLWhvOiBkJ2FxdcOtIGEgMyBhbnlzIHN1bWFyaWVuICQxMSs3PTE4JCwgbm8gJDIwJC4iLCAiIl0sICJlcnIiOiBbIkRFU1BMQUNBTUVOVF9JTkRFWCIsICJURVJNRV9PQkxJREFUX09QRVJBQ0lPIiwgIlNJR05FX0ZJTkFMIiwgIiJdLCAicmVzIjogWyIkKHgrMykrKHgrNyk9MjAgXFw7XFxMb25ncmlnaHRhcnJvd1xcOyAyeCsxMD0yMCQiLCAiJDJ4PTEwIFxcO1xcTG9uZ3JpZ2h0YXJyb3dcXDsgeD01JCIsICJMJ0lnbmFzaSB0w6kgJDUkIGFueXMgaSBlbiBNaXF1ZWwsICQ1KzQ9OSQgYW55cy4iXX0="
+   "clau": "eyJvayI6IDMsICJkaWFnIjogWyJDb21wcm92YS1obzogZCdhcXXDrSBhIDMgYW55cyBzdW1hcmllbiAkMTMrOT0yMiQsIG5vICQyMCQ7IHJldmlzYSBsJ2VxdWFjacOzIHF1ZSBleHByZXNzYSDCq2QnYXF1w60gYSAzIGFueXPCuy4iLCAiQ29tcHJvdmEgbGEgcHJpbWVyYSBjb25kaWNpw7M6ICQxMi04PTQkIChoaSBxdWFkcmEpLCBwZXLDsiByZXZpc2EgbGEgc2Vnb25hOiBkJ2FxdcOtIGEgMyBhbnlzIHN1bWFyaWVuICQxNSsxMT0yNiQsIG5vICQyMCQuIiwgIkNvbXByb3ZhLWhvOiBkJ2FxdcOtIGEgMyBhbnlzIHN1bWFyaWVuICQxMSs3PTE4JCwgbm8gJDIwJC4iLCAiIl0sICJlcnIiOiBbIkRFU1BMQUNBTUVOVF9JTkRFWCIsICJURVJNRV9PQkxJREFUX09QRVJBQ0lPIiwgIlNJR05FX0ZJTkFMIiwgIiJdLCAicmVzIjogWyIkKHgrMykrKHgrNyk9MjAgXFw7XFxMb25ncmlnaHRhcnJvd1xcOyAyeCsxMD0yMCQiLCAiJDJ4PTEwIFxcO1xcTG9uZ3JpZ2h0YXJyb3dcXDsgeD01JCIsICJMJ0lnbmFzaSB0w6kgJDUkIGFueXMgaSBlbiBNaXF1ZWwsICQ1KzQ9OSQgYW55cy4iXX0="
   },
   {
    "id": "94",
@@ -2437,7 +2435,7 @@ window.FULL = {
     "Com que el perímetre és $24$, planteja $a+\\frac34a+\\sqrt{a^2+\\frac{9}{16}a^2}=24$ i simplifica l'arrel abans de resoldre."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDAsICJkaWFnIjogWyIiLCAiRWwgcGVyw61tZXRyZSBkJ2FxdWVzdGEgb3BjacOzIG5vIGRvbmEgJDI0JCBtICgkMTArN3ssfTUrNnssfTU9MjQkLCBzw60gcXVlIGhpIHF1YWRyYSBsYSBzdW1hLCBwZXLDsiBjb21wcm92YSBQaXTDoGdvcmVzOiAkMTBeMis3eyx9NV4yXFxuZTZ7LH01XjIkLCBhaXjDrSBxdWUgbm8gcG90IHNlciB1biB0cmlhbmdsZSByZWN0YW5nbGUgYW1iIGFxdWVzdHMgY29zdGF0cykuIiwgIkxhIGhpcG90ZW51c2EgaGEgZGUgc2VyIGVsIGNvc3RhdCBNw4lTIExMQVJHIGRlbCB0cmlhbmdsZSByZWN0YW5nbGUsIG1haSBlbCBtw6lzIGN1cnQ6IHJldmlzYSBxdWluIGRlbHMgdHJlcyB2YWxvcnMgc3VydCBkZSBsJ2FycmVsIHF1YWRyYWRhLiIsICJDb21wcm92YSBwZXIgUGl0w6Bnb3JlczogJDheMis2XjI9NjQrMzY9MTAwPTEwXjIkLCBubyAkMTZeMiQ7IHJldmlzYSBlbCBjw6BsY3VsIGRlIGwnYXJyZWwgcXVhZHJhZGEgZmluYWwuIl0sICJlcnIiOiBbIiIsICJURVJNRV9PQkxJREFUX09QRVJBQ0lPIiwgIlZFUkVESUNURV9JTlZFUlRJVCIsICJURVJNRV9PQkxJREFUX09QRVJBQ0lPIl0sICJyZXMiOiBbIkRpbnMgbCdhcnJlbDogJGFeMitcXGRmcmFjezl9ezE2fWFeMj1cXGRmcmFjezI1fXsxNn1hXjIkLCBpIGNvbSBxdWUgJGE+MCQ6ICRcXHNxcnR7XFxkZnJhY3syNX17MTZ9YV4yfT1cXGRmcmFjezV9ezR9YSQiLCAiTCdlcXVhY2nDsyBxdWVkYSAkYStcXGRmcmFjMzRhK1xcZGZyYWM1NGE9MjQgXFw7XFxMb25ncmlnaHRhcnJvd1xcOyAzYT0yNCBcXDtcXExvbmdyaWdodGFycm93XFw7IGE9OCQiLCAiQ2F0ZXQgY3VydDogJFxcZGZyYWMzNFxcY2RvdDg9NiQgbTsgaGlwb3RlbnVzYTogJFxcZGZyYWM1NFxcY2RvdDg9MTAkIG0iXX0="
+   "clau": "eyJvayI6IDAsICJkaWFnIjogWyIiLCAiTGEgc3VtYSBkb25hICQyNCQgbSwgcGVyw7IgZWxzIGNvc3RhdHMgbm8gY29tcGxlaXhlbiBQaXTDoGdvcmVzOiAkMTBeMis3eyx9NV4yXFxuZTZ7LH01XjIkLiIsICJMYSBoaXBvdGVudXNhIGhhIGRlIHNlciBlbCBjb3N0YXQgTcOJUyBMTEFSRyBkZWwgdHJpYW5nbGUgcmVjdGFuZ2xlLCBtYWkgZWwgbcOpcyBjdXJ0OiByZXZpc2EgcXVpbiBkZWxzIHRyZXMgdmFsb3JzIHN1cnQgZGUgbCdhcnJlbCBxdWFkcmFkYS4iLCAiQ29tcHJvdmEgcGVyIFBpdMOgZ29yZXM6ICQ4XjIrNl4yPTY0KzM2PTEwMD0xMF4yJCwgbm8gJDE2XjIkOyByZXZpc2EgZWwgY8OgbGN1bCBkZSBsJ2FycmVsIHF1YWRyYWRhIGZpbmFsLiJdLCAiZXJyIjogWyIiLCAiVEVSTUVfT0JMSURBVF9PUEVSQUNJTyIsICJWRVJFRElDVEVfSU5WRVJUSVQiLCAiVEVSTUVfT0JMSURBVF9PUEVSQUNJTyJdLCAicmVzIjogWyJEaW5zIGwnYXJyZWw6ICRhXjIrXFxkZnJhY3s5fXsxNn1hXjI9XFxkZnJhY3syNX17MTZ9YV4yJCwgaSBjb20gcXVlICRhPjAkOiAkXFxzcXJ0e1xcZGZyYWN7MjV9ezE2fWFeMn09XFxkZnJhY3s1fXs0fWEkIiwgIkwnZXF1YWNpw7MgcXVlZGEgJGErXFxkZnJhYzM0YStcXGRmcmFjNTRhPTI0IFxcO1xcTG9uZ3JpZ2h0YXJyb3dcXDsgM2E9MjQgXFw7XFxMb25ncmlnaHRhcnJvd1xcOyBhPTgkIiwgIkNhdGV0IGN1cnQ6ICRcXGRmcmFjMzRcXGNkb3Q4PTYkIG07IGhpcG90ZW51c2E6ICRcXGRmcmFjNTRcXGNkb3Q4PTEwJCBtIl19"
   },
   {
    "id": "96",
@@ -2451,7 +2449,7 @@ window.FULL = {
    "opcions": [
     "$4$ m de costat",
     "$0{,}16$ m de costat",
-    "$1{,}25$ m de costat",
+    "$2{,}5$ m de costat",
     "$0{,}4$ m (és a dir, $40$ cm) de costat"
    ],
    "pistes": [
@@ -2459,7 +2457,7 @@ window.FULL = {
     "Com que se n'han fet servir $300$ per cobrir tota la sala: $300\\cdot L^2=48$."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDMsICJkaWFnIjogWyJDb21wcm92YS1obzogdW5hIHJham9sYSBkZSAkNCQgbSBkZSBjb3N0YXQgdGluZHJpYSAkMTYkIG0kXjIkLCBtb2x0IG3DqXMgZ3JhbiBxdWUgdG90YSBsYSBzYWxhOyByZXZpc2EgbCdlcXVhY2nDsyAkMzAwXFxjZG90IExeMj00OCQuIiwgIkFxdWVzdCBzZXJpYSBlbCB2YWxvciBkZSAkTF4yJCAobCfDoHJlYSBkJ3VuYSByYWpvbGEpLCBubyBkZSAkTCQgKGVsIGNvc3RhdCk6IGVuY2FyYSBmYWx0YSBmZXIgbCdhcnJlbCBxdWFkcmFkYS4iLCAiQXF1ZXN0IHZhbG9yIHN1cnQgZGUgZGl2aWRpciAkMzAwJCBlbnRyZSAkNDgkIGVuIGxsb2MgZGUgJDQ4JCBlbnRyZSAkMzAwJCBkaW5zIGRlIGwnZXF1YWNpw7MgJDMwMFxcY2RvdCBMXjI9NDgkLiIsICIiXSwgImVyciI6IFsiT1JEUkVfTVVMVElQTElDQUNJT19ESVZJU0lPIiwgIkFSUkVMX09CTElEQURBIiwgIkRJVklTSU9fUVVPQ0lFTlRfUkVTSURVX0NBTlZJQVRTIiwgIiJdLCAicmVzIjogWyIkMzAwXFxjZG90IExeMj00OCBcXDtcXExvbmdyaWdodGFycm93XFw7IExeMj1cXGRmcmFjezQ4fXszMDB9PVxcZGZyYWN7NH17MjV9JCIsICIkTD1cXHNxcnR7XFxkZnJhY3s0fXsyNX19PVxcZGZyYWN7Mn17NX09MHssfTQkIG0iXX0="
+   "clau": "eyJvayI6IDMsICJkaWFnIjogWyJBbWIgJDQkIG0gZGUgY29zdGF0LCB1bmEgcmFqb2xhIGZhcmlhICQxNiQgbSReMiQsIGkgYW1iIHRyZXMgamEgcydvbXBsaXJpYSBsYSBzYWxhLiBTZSBuJ2hhbiBmZXQgc2VydmlyICQzMDAkLiIsICJBcXVlc3Qgc2VyaWEgZWwgdmFsb3IgZGUgJExeMiQgKGwnw6ByZWEgZCd1bmEgcmFqb2xhKSwgbm8gZGUgJEwkIChlbCBjb3N0YXQpOiBlbmNhcmEgZmFsdGEgZmVyIGwnYXJyZWwgcXVhZHJhZGEuIiwgIkFxdWVzdCB2YWxvciBzdXJ0IGRlIGRpdmlkaXIgJDMwMCQgZW50cmUgJDQ4JCBlbiBsbG9jIGRlICQ0OCQgZW50cmUgJDMwMCQgZGlucyBkZSBsJ2VxdWFjacOzICQzMDBcXGNkb3QgTF4yPTQ4JC4iLCAiIl0sICJlcnIiOiBbIk9SRFJFX01VTFRJUExJQ0FDSU9fRElWSVNJTyIsICJBUlJFTF9PQkxJREFEQSIsICJESVZJU0lPX1FVT0NJRU5UX1JFU0lEVV9DQU5WSUFUUyIsICIiXSwgInJlcyI6IFsiJDMwMFxcY2RvdCBMXjI9NDggXFw7XFxMb25ncmlnaHRhcnJvd1xcOyBMXjI9XFxkZnJhY3s0OH17MzAwfT1cXGRmcmFjezR9ezI1fSQiLCAiJEw9XFxzcXJ0e1xcZGZyYWN7NH17MjV9fT1cXGRmcmFjezJ9ezV9PTB7LH00JCBtIl19"
   },
   {
    "id": "97",
@@ -2503,7 +2501,7 @@ window.FULL = {
     "Fa $10$ anys, l'Elena tenia $x-10$ anys i en Tomàs, $x+5-10=x-5$. L'edat d'en Tomàs era el doble: $x-5=2(x-10)$."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJBbWIgbGVzIGR1ZXMgY29uZGljaW9ucyBzdXJ0IHVuYSBlcXVhY2nDsywgaSBhcXVlbGxhIGVxdWFjacOzIHTDqSB1bmEgc29sYSBzb2x1Y2nDsy4iLCAiQ29tcHJvdmEgbGEgc2Vnb25hIGNvbmRpY2nDszogZmEgMTAgYW55cyBlbiBUb23DoHMgdGVuaWEgJDE1JCBpIGwnRWxlbmEgJDEwJDsgJDE1JCBubyDDqXMgZWwgZG9ibGUgZGUgJDEwJC4iLCAiIiwgIkNvbXByb3ZhIGxhIHNlZ29uYSBjb25kaWNpw7M6IGZhIDEwIGFueXMgZW4gVG9tw6BzIHRlbmlhICQ1JCBpIGwnRWxlbmEgJDAkOyAkNSQgbm8gw6lzIGVsIGRvYmxlIGRlICQwJCAoaSBhIG3DqXMgJDAkIGFueXMgZmEgMTAgYW55cyBubyB0w6kgc2VudGl0IGFtYiBhcXVlc3RlcyBkYWRlcykuIl0sICJlcnIiOiBbIlBST0dSRVNTSU9fSU5WRU5UQURBIiwgIlRFUk1FX09CTElEQVRfT1BFUkFDSU8iLCAiIiwgIkRFU1BMQUNBTUVOVF9JTkRFWCJdLCAicmVzIjogWyIkeC01PTIoeC0xMCkgXFw7XFxMb25ncmlnaHRhcnJvd1xcOyB4LTU9MngtMjAkIiwgIiR4LTJ4PS0yMCs1IFxcO1xcTG9uZ3JpZ2h0YXJyb3dcXDsgLXg9LTE1IFxcO1xcTG9uZ3JpZ2h0YXJyb3dcXDsgeD0xNSQiLCAiTCdFbGVuYSB0w6kgJDE1JCBhbnlzIGkgZW4gVG9tw6BzLCAkMTUrNT0yMCQgYW55cy4iXX0="
+   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJBbWIgbGVzIGR1ZXMgY29uZGljaW9ucyBzdXJ0IHVuYSBlcXVhY2nDsywgaSBhcXVlbGxhIGVxdWFjacOzIHTDqSB1bmEgc29sYSBzb2x1Y2nDsy4iLCAiQ29tcHJvdmEgbGEgc2Vnb25hIGNvbmRpY2nDszogZmEgMTAgYW55cyBlbiBUb23DoHMgdGVuaWEgJDE1JCBpIGwnRWxlbmEgJDEwJDsgJDE1JCBubyDDqXMgZWwgZG9ibGUgZGUgJDEwJC4iLCAiIiwgIkNvbXByb3ZhIGxhIHNlZ29uYSBjb25kaWNpw7M6IGZhIDEwIGFueXMgZW4gVG9tw6BzIHRlbmlhICQ1JCBpIGwnRWxlbmEgJDAkOyAkNSQgbm8gw6lzIGVsIGRvYmxlIGRlICQwJC4iXSwgImVyciI6IFsiUFJPR1JFU1NJT19JTlZFTlRBREEiLCAiVEVSTUVfT0JMSURBVF9PUEVSQUNJTyIsICIiLCAiREVTUExBQ0FNRU5UX0lOREVYIl0sICJyZXMiOiBbIiR4LTU9Mih4LTEwKSBcXDtcXExvbmdyaWdodGFycm93XFw7IHgtNT0yeC0yMCQiLCAiJHgtMng9LTIwKzUgXFw7XFxMb25ncmlnaHRhcnJvd1xcOyAteD0tMTUgXFw7XFxMb25ncmlnaHRhcnJvd1xcOyB4PTE1JCIsICJMJ0VsZW5hIHTDqSAkMTUkIGFueXMgaSBlbiBUb23DoHMsICQxNSs1PTIwJCBhbnlzLiJdfQ=="
   },
   {
    "id": "99",
@@ -2525,7 +2523,7 @@ window.FULL = {
     "La diferència de nombre de monedes és $60$: $n-\\frac{n}{5}=60$."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJDb21wcm92YS1obzogJDYwLTEyPTQ4JCwgbm8gJDYwJDsgYXF1ZXN0YSBwYXJlbGxhIG5vIGNvbXBsZWl4IGxhIGNvbmRpY2nDsyBkZSBcIjYwIG1vbmVkZXMgbWVueXNcIi4iLCAiQ29tcHJvdmEtaG86ICQxMDAtMjA9ODAkLCBubyAkNjAkOyBhcXVlc3RhIHBhcmVsbGEgbm8gY29tcGxlaXggbGEgY29uZGljacOzIGV4YWN0YSBkZSBsJ2VudW5jaWF0LiIsICIiLCAiQ29tcHJvdmEtaG86ICQzMDAtNjA9MjQwJCwgbm8gJDYwJDsgcmV2aXNhIGwnZXF1YWNpw7MgJG4tXFxmcmFje259ezV9PTYwJC4iXSwgImVyciI6IFsiUFJPR1JFU1NJT19JTlZFTlRBREEiLCAiUFJPR1JFU1NJT19JTlZFTlRBREEiLCAiIiwgIlNJR05FX1FVT0NJRU5UIl0sICJyZXMiOiBbIiRuLVxcZGZyYWN7bn17NX09NjAkOyBtdWx0aXBsaXF1ZW0gcGVyICQ1JDogJDVuLW49MzAwIFxcO1xcTG9uZ3JpZ2h0YXJyb3dcXDsgNG49MzAwJCIsICIkbj03NSQgbW9uZWRlcyBkJzEgY8OobnRpbSIsICJFcyBjb252ZXJ0ZWl4ZW4gZW4gJFxcZGZyYWN7NzV9ezV9PTE1JCBtb25lZGVzIGRlICQ1JCBjw6hudGltcyJdfQ=="
+   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJDb21wcm92YS1obzogJDYwLTEyPTQ4JCwgbm8gJDYwJDsgYXF1ZXN0YSBwYXJlbGxhIG5vIGNvbXBsZWl4IGxhIGNvbmRpY2nDsyBkZSDCqzYwIG1vbmVkZXMgbWVueXPCuy4iLCAiQ29tcHJvdmEtaG86ICQxMDAtMjA9ODAkLCBubyAkNjAkOyBhcXVlc3RhIHBhcmVsbGEgbm8gY29tcGxlaXggbGEgY29uZGljacOzIGV4YWN0YSBkZSBsJ2VudW5jaWF0LiIsICIiLCAiQ29tcHJvdmEtaG86ICQzMDAtNjA9MjQwJCwgbm8gJDYwJDsgcmV2aXNhIGwnZXF1YWNpw7MgJG4tXFxmcmFje259ezV9PTYwJC4iXSwgImVyciI6IFsiUFJPR1JFU1NJT19JTlZFTlRBREEiLCAiUFJPR1JFU1NJT19JTlZFTlRBREEiLCAiIiwgIlNJR05FX1FVT0NJRU5UIl0sICJyZXMiOiBbIiRuLVxcZGZyYWN7bn17NX09NjAkOyBtdWx0aXBsaXF1ZW0gcGVyICQ1JDogJDVuLW49MzAwIFxcO1xcTG9uZ3JpZ2h0YXJyb3dcXDsgNG49MzAwJCIsICIkbj03NSQgbW9uZWRlcyBkJzEgY8OobnRpbSIsICJFcyBjb252ZXJ0ZWl4ZW4gZW4gJFxcZGZyYWN7NzV9ezV9PTE1JCBtb25lZGVzIGRlICQ1JCBjw6hudGltcyJdfQ=="
   },
   {
    "id": "100",
@@ -2537,7 +2535,7 @@ window.FULL = {
    "encapcalament": "",
    "enunciat": "Un matrimoni i els seus tres fills viatgen en tren. Si el bitllet d'adult costa el doble que el de nen i el cost total dels bitllets és de 8,75 €, quant ha costat cada bitllet?",
    "opcions": [
-    "Bitllet de nen: $0{,}875$ €; bitllet d'adult: $1{,}75$ €",
+    "Bitllet de nen: $2{,}92$ €; bitllet d'adult: $5{,}83$ €",
     "Bitllet de nen: $2{,}5$ €; bitllet d'adult: $1{,}25$ €",
     "Bitllet de nen: $1{,}75$ €; bitllet d'adult: $3{,}5$ €",
     "Bitllet de nen: $1{,}25$ €; bitllet d'adult: $2{,}5$ €"
@@ -2547,7 +2545,7 @@ window.FULL = {
     "Planteja el cost total: $2\\cdot(2n)+3\\cdot n=8{,}75$."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDMsICJkaWFnIjogWyJSZXZpc2EgcXVhbnRzIGFkdWx0cyBpIHF1YW50cyBuZW5zIGhpIGhhOiAyIGFkdWx0cyBpIDMgbmVucywgbm8gMSBkZSBjYWRhLCBlbiBsJ2VxdWFjacOzIGRlbCBjb3N0IHRvdGFsLiIsICJMJ2VudW5jaWF0IGRpdSBxdWUgZWwgYml0bGxldCBkJ0FEVUxUIGNvc3RhIGVsIGRvYmxlIHF1ZSBlbCBkZSBORU4sIG5vIGFsIHJldsOpczogcmV2aXNhIHF1aW4gZGVscyBkb3MgdmFsb3JzIMOpcyBtw6lzIGdyYW4uIiwgIkNvbXByb3ZhLWhvOiAkMlxcY2RvdCgyXFxjZG90MXssfTc1KSszXFxjZG90MXssfTc1PTcrNXssfTI1PTEyeyx9MjUkIOKCrCwgbm8gJDh7LH03NSQg4oKsLiIsICIiXSwgImVyciI6IFsiRkFDVE9SX0NPTVVfSU5DT01QTEVUIiwgIlZFUkVESUNURV9JTlZFUlRJVCIsICJURVJNRV9PQkxJREFUX09QRVJBQ0lPIiwgIiJdLCAicmVzIjogWyIkMlxcY2RvdCgybikrM249OHssfTc1IFxcO1xcTG9uZ3JpZ2h0YXJyb3dcXDsgNG4rM249OHssfTc1JCIsICIkN249OHssfTc1IFxcO1xcTG9uZ3JpZ2h0YXJyb3dcXDsgbj0xeyx9MjUkIiwgIkVsIGJpdGxsZXQgZCdhZHVsdCB2YWwgZWwgZG9ibGU6ICQyXFxjZG90MXssfTI1PTJ7LH01JCDigqwiXX0="
+   "clau": "eyJvayI6IDMsICJkaWFnIjogWyJIYXMgY29tcHRhdCB1biBzb2wgYWR1bHQgaSB1biBzb2wgbmVuLiBWaWF0Z2VuICQyJCBhZHVsdHMgaSAkMyQgbmVucy4iLCAiTCdlbnVuY2lhdCBkaXUgcXVlIGVsIGJpdGxsZXQgZCdBRFVMVCBjb3N0YSBlbCBkb2JsZSBxdWUgZWwgZGUgTkVOLCBubyBhbCByZXbDqXM6IHJldmlzYSBxdWluIGRlbHMgZG9zIHZhbG9ycyDDqXMgbcOpcyBncmFuLiIsICJDb21wcm92YS1obzogJDJcXGNkb3QoMlxcY2RvdDF7LH03NSkrM1xcY2RvdDF7LH03NT03KzV7LH0yNT0xMnssfTI1JCDigqwsIG5vICQ4eyx9NzUkIOKCrC4iLCAiIl0sICJlcnIiOiBbIkZBQ1RPUl9DT01VX0lOQ09NUExFVCIsICJWRVJFRElDVEVfSU5WRVJUSVQiLCAiVEVSTUVfT0JMSURBVF9PUEVSQUNJTyIsICIiXSwgInJlcyI6IFsiJDJcXGNkb3QoMm4pKzNuPTh7LH03NSBcXDtcXExvbmdyaWdodGFycm93XFw7IDRuKzNuPTh7LH03NSQiLCAiJDduPTh7LH03NSBcXDtcXExvbmdyaWdodGFycm93XFw7IG49MXssfTI1JCIsICJFbCBiaXRsbGV0IGQnYWR1bHQgdmFsIGVsIGRvYmxlOiAkMlxcY2RvdDF7LH0yNT0yeyx9NSQg4oKsIl19"
   }
  ]
 };

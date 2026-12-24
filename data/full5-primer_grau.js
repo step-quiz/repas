@@ -166,6 +166,7 @@ window.FULL = {
   "PARENTESI_NO_DISTRIBUIT": "No has canviat cap signe en treure el parèntesi. Restar un parèntesi vol dir restar-ne tots els termes.",
   "PRODUCTE_CREUAT": "Per multiplicar fraccions es fa numerador per numerador i denominador per denominador. Creuar-los és el que es fa per COMPARAR-les, no per multiplicar-les.",
   "SIGNE_FINAL": "El resultat té el signe canviat. Revisa quin dels dos termes és més gran en valor absolut.",
+  "SIGNE_QUOCIENT": "Revisa la regla dels signes del quocient: signes diferents donen resultat negatiu.",
   "SIGNE_TERME_INDEPENDENT": "Revisa el signe del terme independent (el que no porta $x$): és fàcil perdre'l en sumar o restar.",
   "SIMPLIFICACIO_INCOMPLETA": "Encara es pot simplificar més: busca el m.c.d. del numerador i el denominador i divideix-los pel m.c.d. d'un sol cop.",
   "TERME_OBLIDAT_OPERACIO": "T'has deixat algun terme pel camí en combinar els polinomis: revisa'ls tots un per un, grau a grau."
@@ -191,7 +192,7 @@ window.FULL = {
     "Resta $7$ als dos costats."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDAsICJkaWFnIjogWyIiLCAiSGFzIGZldCBsYSByZXN0YSBhbCByZXbDqXMuIERlIHF1aW4gbm9tYnJlIGNhbCByZXN0YXI/IiwgIkVsICQ3JCBzdW1hOiBwZXIgZGVzZmVyLWhvLCBlcyByZXN0YS4iLCAiRWwgJDckIG5vIG11bHRpcGxpY2EgbGEgJHgkOiBzJ2hpIHN1bWEuIEVzIGRlc2bDoCByZXN0YW50LiBIYXMgZmV0IGwnb3BlcmFjacOzIGNvbnRyw6ByaWEgYSBsYSBxdWUgdG9jYXZhIHBlciBkZXNmZXIgZWwgcGFzIGFudGVyaW9yLiJdLCAiZXJyIjogWyIiLCAiU0lHTkVfRklOQUwiLCAiT1BFUkFDSU9fSU5WRVJTQSIsICJPUEVSQUNJT19JTlZFUlNBIl0sICJyZXMiOiBbIiR4PTEyLTc9NSQiLCAiQ29tcHJvdmFjacOzOiAkNSs3PTEyJCJdfQ=="
+   "clau": "eyJvayI6IDAsICJkaWFnIjogWyIiLCAiSGFzIGZldCBsYSByZXN0YSBhbCByZXbDqXMuIERlIHF1aW4gbm9tYnJlIGNhbCByZXN0YXI/IiwgIkVsICQ3JCBzdW1hOiBwZXIgZGVzZmVyLWhvLCBlcyByZXN0YS4iLCAiRWwgJDckIG5vIG11bHRpcGxpY2EgbGEgJHgkOiBzJ2hpIHN1bWEuIEVzIGRlc2bDoCByZXN0YW50LiJdLCAiZXJyIjogWyIiLCAiU0lHTkVfRklOQUwiLCAiT1BFUkFDSU9fSU5WRVJTQSIsICJPUEVSQUNJT19JTlZFUlNBIl0sICJyZXMiOiBbIiR4PTEyLTc9NSQiLCAiQ29tcHJvdmFjacOzOiAkNSs3PTEyJCJdfQ=="
   },
   {
    "id": "350b",
@@ -213,7 +214,7 @@ window.FULL = {
     "Divideix per $3$ els dos costats."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJFbCAkMyQgbm8gc2Ugc3VtYSBhIGxhICR4JDogbGEgbXVsdGlwbGljYS4gRXMgZGVzZsOgIGRpdmlkaW50LiBIYXMgZmV0IGwnb3BlcmFjacOzIGNvbnRyw6ByaWEgYSBsYSBxdWUgdG9jYXZhIHBlciBkZXNmZXIgZWwgcGFzIGFudGVyaW9yLiIsICJFbCAkMyQgbXVsdGlwbGljYTogcGVyIGRlc2Zlci1obywgZXMgZGl2aWRlaXguIiwgIiIsICJIYXMgZmV0IGxhIGRpdmlzacOzIGFsIHJldsOpcy4gUXVpbiBub21icmUgY2FsIGRpdmlkaXI/Il0sICJlcnIiOiBbIk9QRVJBQ0lPX0lOVkVSU0EiLCAiT1BFUkFDSU9fSU5WRVJTQSIsICIiLCAiSU5WRVJUSURBIl0sICJyZXMiOiBbIiR4PVxcZGZyYWN7MjF9ezN9PTckIiwgIkNvbXByb3ZhY2nDszogJDNcXGNkb3Q3PTIxJCJdfQ=="
+   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJFbCAkMyQgbm8gc2Ugc3VtYSBhIGxhICR4JDogbGEgbXVsdGlwbGljYS4gRXMgZGVzZsOgIGRpdmlkaW50LiIsICJFbCAkMyQgbXVsdGlwbGljYTogcGVyIGRlc2Zlci1obywgZXMgZGl2aWRlaXguIiwgIiIsICJIYXMgZmV0IGxhIGRpdmlzacOzIGFsIHJldsOpcy4gUXVpbiBub21icmUgY2FsIGRpdmlkaXI/Il0sICJlcnIiOiBbIk9QRVJBQ0lPX0lOVkVSU0EiLCAiT1BFUkFDSU9fSU5WRVJTQSIsICIiLCAiSU5WRVJUSURBIl0sICJyZXMiOiBbIiR4PVxcZGZyYWN7MjF9ezN9PTckIiwgIkNvbXByb3ZhY2nDszogJDNcXGNkb3Q3PTIxJCJdfQ=="
   },
   {
    "id": "76a",
@@ -228,14 +229,14 @@ window.FULL = {
     "$x=3$",
     "$x=15$",
     "$x=-15$",
-    "$x=16$"
+    "$x=\\dfrac{3}{5}$"
    ],
    "pistes": [
     "Multiplica els dos costats per $5$ per fer desaparèixer el denominador.",
     "$\\dfrac{x}{5}=3$ vol dir que $x$ és $5$ vegades $3$."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJFbCBxdWUgdmFsICQzJCBubyDDqXMgbGEgJHgkLCBzaW7DsyAkXFxmcmFje3h9ezV9JC4iLCAiIiwgIiRcXGZyYWN7eH17NX0kIMOpcyBwb3NpdGl1LiBRdWluIHNpZ25lIGhhIGRlIHRlbmlyIGxhICR4JD8iLCAiUmV2aXNhIGVsIGPDoGxjdWw6IHF1YW50IMOpcyAkNSQgdmVnYWRlcyAkMyQ/Il0sICJlcnIiOiBbIkRFTk9NSU5BRE9SX05PX0VMSU1JTkFUIiwgIiIsICJFTlRFUl9NVUxUSVBMSUNBX0RFTk9NSU5BRE9SIiwgIlNJR05FX0ZJTkFMIl0sICJyZXMiOiBbIiRcXGRmcmFje3h9ezV9PTMgXFw7XFxMb25ncmlnaHRhcnJvd1xcOyB4PTE1JCJdfQ=="
+   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJFbCBxdWUgdmFsICQzJCBubyDDqXMgbGEgJHgkLCBzaW7DsyAkXFxmcmFje3h9ezV9JC4iLCAiIiwgIiRcXGZyYWN7eH17NX0kIMOpcyBwb3NpdGl1LiBRdWluIHNpZ25lIGhhIGRlIHRlbmlyIGxhICR4JD8iLCAiSGFzIGRpdmlkaXQgZW50cmUgJDUkLiBFbCAkNSQgamEgZGl2aWRlaXggbGEgJHgkOiBwZXIgdHJldXJlJ2wsIGVzIG11bHRpcGxpY2EuIl0sICJlcnIiOiBbIkRFTk9NSU5BRE9SX05PX0VMSU1JTkFUIiwgIiIsICJFTlRFUl9NVUxUSVBMSUNBX0RFTk9NSU5BRE9SIiwgIk9QRVJBQ0lPX0lOVkVSU0EiXSwgInJlcyI6IFsiJFxcZGZyYWN7eH17NX09MyBcXDtcXExvbmdyaWdodGFycm93XFw7IHg9MTUkIl19"
   },
   {
    "id": "76b",
@@ -248,7 +249,7 @@ window.FULL = {
    "enunciat": "$\\dfrac{x}{2} = -21$",
    "opcions": [
     "$x=-42$",
-    "$x=-41$",
+    "$x=-\\dfrac{21}{2}$",
     "$x=-21$",
     "$x=42$"
    ],
@@ -257,7 +258,7 @@ window.FULL = {
     "$\\dfrac{x}{2}=-21$ vol dir que $x$ és $2$ vegades $-21$."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDAsICJkaWFnIjogWyIiLCAiUmV2aXNhIGVsIGPDoGxjdWw6IHF1YW50IMOpcyAkMiQgdmVnYWRlcyAkLTIxJD8iLCAiRWwgcXVlIHZhbCAkLTIxJCBubyDDqXMgbGEgJHgkLCBzaW7DsyAkXFxmcmFje3h9ezJ9JC4iLCAiTGEgbWVpdGF0IGRlIGxhICR4JCDDqXMgbmVnYXRpdmEuIFF1aW4gc2lnbmUgaGEgZGUgdGVuaXIgbGEgJHgkPyJdLCAiZXJyIjogWyIiLCAiU0lHTkVfRklOQUwiLCAiREVOT01JTkFET1JfTk9fRUxJTUlOQVQiLCAiRU5URVJfTVVMVElQTElDQV9ERU5PTUlOQURPUiJdLCAicmVzIjogWyIkXFxkZnJhY3t4fXsyfT0tMjEgXFw7XFxMb25ncmlnaHRhcnJvd1xcOyB4PS00MiQiXX0="
+   "clau": "eyJvayI6IDAsICJkaWFnIjogWyIiLCAiSGFzIGRpdmlkaXQgZW50cmUgJDIkLiBFbCAkMiQgamEgZGl2aWRlaXggbGEgJHgkOiBwZXIgdHJldXJlJ2wsIGVzIG11bHRpcGxpY2EuIiwgIkVsIHF1ZSB2YWwgJC0yMSQgbm8gw6lzIGxhICR4JCwgc2luw7MgJFxcZnJhY3t4fXsyfSQuIiwgIkxhIG1laXRhdCBkZSBsYSAkeCQgw6lzIG5lZ2F0aXZhLiBRdWluIHNpZ25lIGhhIGRlIHRlbmlyIGxhICR4JD8iXSwgImVyciI6IFsiIiwgIk9QRVJBQ0lPX0lOVkVSU0EiLCAiREVOT01JTkFET1JfTk9fRUxJTUlOQVQiLCAiRU5URVJfTVVMVElQTElDQV9ERU5PTUlOQURPUiJdLCAicmVzIjogWyIkXFxkZnJhY3t4fXsyfT0tMjEgXFw7XFxMb25ncmlnaHRhcnJvd1xcOyB4PS00MiQiXX0="
   },
   {
    "id": "76c",
@@ -315,7 +316,7 @@ window.FULL = {
    "opcions": [
     "$x=-5$",
     "$x=-\\dfrac{5}{3}$",
-    "$x=-\\dfrac{2}{3}$",
+    "$x=-8$",
     "$x=\\dfrac{5}{3}$"
    ],
    "pistes": [
@@ -323,7 +324,7 @@ window.FULL = {
     "Divideix els dos costats per $3$. Si la divisió no és exacta, deixa el resultat en forma de fracció, amb el seu signe."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJFbCBxdWUgdmFsICQtNSQgbm8gw6lzIGxhICR4JCwgc2luw7MgJDN4JC4gRXQgZmFsdGEgdW4gcGFzLiIsICIiLCAiUmV2aXNhIGVsIGPDoGxjdWw6IGEgbGEgZHJldGEgaGkgaGEgJC01JCwgbm8gJC0yJC4iLCAiJDN4JCDDqXMgbmVnYXRpdS4gUXVpbiBzaWduZSBoYSBkZSB0ZW5pciBsYSAkeCQ/Il0sICJlcnIiOiBbIkRFTk9NSU5BRE9SX05PX0VMSU1JTkFUIiwgIiIsICJTSUdORV9GSU5BTCIsICJFTlRFUl9NVUxUSVBMSUNBX0RFTk9NSU5BRE9SIl0sICJyZXMiOiBbIiQzeD0tNSBcXDtcXExvbmdyaWdodGFycm93XFw7IHg9LVxcZGZyYWN7NX17M30kIl19"
+   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJFbCBxdWUgdmFsICQtNSQgbm8gw6lzIGxhICR4JCwgc2luw7MgJDN4JC4gRXQgZmFsdGEgdW4gcGFzLiIsICIiLCAiSGFzIHJlc3RhdCAkMyQuIEVsICQzJCBtdWx0aXBsaWNhIGxhICR4JDogcGVyIHRyZXVyZSdsLCBlcyBkaXZpZGVpeC4iLCAiJDN4JCDDqXMgbmVnYXRpdS4gUXVpbiBzaWduZSBoYSBkZSB0ZW5pciBsYSAkeCQ/Il0sICJlcnIiOiBbIkRFTk9NSU5BRE9SX05PX0VMSU1JTkFUIiwgIiIsICJPUEVSQUNJT19JTlZFUlNBIiwgIkVOVEVSX01VTFRJUExJQ0FfREVOT01JTkFET1IiXSwgInJlcyI6IFsiJDN4PS01IFxcO1xcTG9uZ3JpZ2h0YXJyb3dcXDsgeD0tXFxkZnJhY3s1fXszfSQiXX0="
   },
   {
    "id": "76f",
@@ -358,16 +359,16 @@ window.FULL = {
    "enunciat": "$\\dfrac{x-2}{5} = 1$",
    "opcions": [
     "$x=3$",
-    "$x=\\dfrac{1}{5}$",
+    "$x=\\dfrac{11}{5}$",
     "$x=7$",
-    "$x=-3$"
+    "$x=-2$"
    ],
    "pistes": [
     "Multiplica els dos costats per $5$ per eliminar el denominador.",
     "A l'esquerra et queda tot el numerador, $x-2$. Aïlla la $x$ i comprova el resultat substituint-lo a l'equació."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJUJ2hhcyBkZWl4YXQgZWwgZGVub21pbmFkb3I6IG11bHRpcGxpY2EgcHJpbWVyIGVscyBkb3MgY29zdGF0cyBwZXIgJDUkLiIsICJFbCAkNSQgZGl2aWRlaXg6IHBlciB0cmV1cmUnbCwgZXMgbXVsdGlwbGljYS4iLCAiIiwgIkEgbCdlc3F1ZXJyYSwgbGEgJHgkIHTDqSB1biAkLTIkIGFsIGNvc3RhdC4gQ29tIHBhc3NhIGEgbGEgZHJldGE/Il0sICJlcnIiOiBbIlBST0RVQ1RFX0NSRVVBVCIsICJJTlZFUlRJREEiLCAiIiwgIlNJR05FX0ZJTkFMIl0sICJyZXMiOiBbIiRcXGRmcmFje3gtMn17NX09MSBcXDtcXExvbmdyaWdodGFycm93XFw7IHgtMj01JCIsICIkeD03JCJdfQ=="
+   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJUJ2hhcyBkZWl4YXQgZWwgZGVub21pbmFkb3I6IG11bHRpcGxpY2EgcHJpbWVyIGVscyBkb3MgY29zdGF0cyBwZXIgJDUkLiIsICJFbCAkNSQgZGl2aWRlaXg6IHBlciB0cmV1cmUnbCwgZXMgbXVsdGlwbGljYS4iLCAiIiwgIkhhcyByZXN0YXQgZWwgJDUkLiBFbCAkNSQgZGl2aWRlaXg6IHBlciB0cmV1cmUnbCwgZXMgbXVsdGlwbGljYS4iXSwgImVyciI6IFsiUFJPRFVDVEVfQ1JFVUFUIiwgIklOVkVSVElEQSIsICIiLCAiT1BFUkFDSU9fSU5WRVJTQSJdLCAicmVzIjogWyIkXFxkZnJhY3t4LTJ9ezV9PTEgXFw7XFxMb25ncmlnaHRhcnJvd1xcOyB4LTI9NSQiLCAiJHg9NyQiXX0="
   },
   {
    "id": "77b",
@@ -382,14 +383,14 @@ window.FULL = {
     "$x=-9$",
     "$x=19$",
     "$x=-19$",
-    "$x=-3$"
+    "$x=-\\dfrac{22}{3}$"
    ],
    "pistes": [
     "Multiplica els dos costats per $6$ per eliminar el denominador.",
     "Aïlla $x$: primer passa el $15$ a l'altre costat, després divideix."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJFbiBwYXNzYXIgZWwgJDE1JCBhIGwnYWx0cmUgY29zdGF0LCByZXZpc2EgZWwgc2lnbmU6ICQzeD0tNDItMTUkLiIsICJSZXZpc2EgZWxzIHNpZ25lczogZWxzIGRlbHMgdGVybWVzIHF1ZSBjYW52aWVuIGRlIGNvc3RhdCBpIGVsIGRlIGwnw7psdGltYSBkaXZpc2nDsy4iLCAiIiwgIlF1YW4gbXVsdGlwbGlxdWVzIGVscyBkb3MgY29zdGF0cyBwZXIgJDYkLCBlbCAkLTckIGRlIGxhIGRyZXRhIHRhbWLDqSBlcyBtdWx0aXBsaWNhIHNlbmNlcjogJDZcXGNkb3QoLTcpPS00MiQuIl0sICJlcnIiOiBbIlRFUk1FX09CTElEQVRfT1BFUkFDSU8iLCAiU0lHTkVfRklOQUwiLCAiIiwgIkVOVEVSX01VTFRJUExJQ0FfREVOT01JTkFET1IiXSwgInJlcyI6IFsiJFxcZGZyYWN7M3grMTV9ezZ9PS03IFxcO1xcTG9uZ3JpZ2h0YXJyb3dcXDsgM3grMTU9LTQyJCIsICIkM3g9LTU3JCIsICIkeD0tMTkkIl19"
+   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJFbiBwYXNzYXIgZWwgJDE1JCBhIGwnYWx0cmUgY29zdGF0LCByZXZpc2EgZWwgc2lnbmU6ICQzeD0tNDItMTUkLiIsICJSZXZpc2EgZWxzIHNpZ25lczogZWxzIGRlbHMgdGVybWVzIHF1ZSBjYW52aWVuIGRlIGNvc3RhdCBpIGVsIGRlIGwnw7psdGltYSBkaXZpc2nDsy4iLCAiIiwgIlQnaGFzIGRlaXhhdCBlbCBkZW5vbWluYWRvcjogbXVsdGlwbGljYSBwcmltZXIgZWxzIGRvcyBjb3N0YXRzIHBlciAkNiQuIl0sICJlcnIiOiBbIlRFUk1FX09CTElEQVRfT1BFUkFDSU8iLCAiU0lHTkVfRklOQUwiLCAiIiwgIkRFTk9NSU5BRE9SX05PX0VMSU1JTkFUIl0sICJyZXMiOiBbIiRcXGRmcmFjezN4KzE1fXs2fT0tNyBcXDtcXExvbmdyaWdodGFycm93XFw7IDN4KzE1PS00MiQiLCAiJDN4PS01NyQiLCAiJHg9LTE5JCJdfQ=="
   },
   {
    "id": "77c",
@@ -446,16 +447,16 @@ window.FULL = {
    "enunciat": "$6(x+11) = 40 + 6(x+2)$",
    "opcions": [
     "$x=0$",
-    "$x=\\dfrac{26}{33}$",
+    "$x=-\\dfrac{13}{20}$",
     "Sense solució",
-    "$x=-\\dfrac{26}{3}$"
+    "$x=-\\dfrac{7}{6}$"
    ],
    "pistes": [
     "Distribueix el $6$ a dins de cada parèntesi abans de res.",
     "Un cop distribuïts els parèntesis, agrupa els termes amb $x$ a un costat i els números a l'altre."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJQb3NhICQwJCBlbiBsbG9jIGRlIGxhICR4JDogZWxzIGRvcyBjb3N0YXRzIGRvbmVuIGVsIG1hdGVpeD8iLCAiVHJldSBwcmltZXIgZWxzIGRvcyBwYXLDqG50ZXNpcyBpIG1pcmEgcXXDqCBwYXNzYSBhbWIgZWxzIHRlcm1lcyBhbWIgJHgkLiIsICIiLCAiVHJldSBlbHMgZG9zIHBhcsOobnRlc2lzIGkgcGFzc2EgZWxzIHRlcm1lcyBhbWIgJHgkIGEgbCdlc3F1ZXJyYS4gUXVhbnRzIGVuIHF1ZWRlbj8iXSwgImVyciI6IFsiVEVSTUVfT0JMSURBVF9PUEVSQUNJTyIsICJKRVJBUlFVSUEiLCAiIiwgIlBBUkVOVEVTSV9OT19ESVNUUklCVUlUIl0sICJyZXMiOiBbIiQ2KHgrMTEpPTQwKzYoeCsyKSBcXDtcXExvbmdyaWdodGFycm93XFw7IDZ4KzY2PTQwKzZ4KzEyJCIsICIkNngrNjY9NngrNTIkOiBlbHMgdGVybWVzIGFtYiAkeCQgZXMgY2FuY2VswrdsZW4gaSBxdWVkYSAkNjY9NTIkLCB1bmEgaWd1YWx0YXQgbnVtw6hyaWNhIGZhbHNhLiIsICJDb20gcXVlIG5vIGhpIGhhIGNhcCB2YWxvciBkZSAkeCQgcXVlIGZhY2kgY2VydGEgYXF1ZXN0YSBpZ3VhbHRhdCwgbCdlcXVhY2nDsyBubyB0w6kgc29sdWNpw7MuIl19"
+   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJQb3NhICQwJCBlbiBsbG9jIGRlIGxhICR4JDogZWxzIGRvcyBjb3N0YXRzIGRvbmVuIGVsIG1hdGVpeD8iLCAiSGFzIHN1bWF0IHByaW1lciAkNDArNiQuIEVsICQ2JCBtdWx0aXBsaWNhIGVsIHBhcsOobnRlc2ksIGkgYWl4w7IgZXMgZmEgYWJhbnMuIiwgIiIsICJFbCAkNngkIGRlIGxhIGRyZXRhIGNhbnZpYSBkZSBzaWduZSBxdWFuIHBhc3NhIGEgbCdlc3F1ZXJyYS4gUXXDqCBxdWVkYSBhbWIgJHgkPyJdLCAiZXJyIjogWyJURVJNRV9PQkxJREFUX09QRVJBQ0lPIiwgIkpFUkFSUVVJQSIsICIiLCAiQUdSVVBBQ0lPX1RFUk1FU19NQUwiXSwgInJlcyI6IFsiJDYoeCsxMSk9NDArNih4KzIpIFxcO1xcTG9uZ3JpZ2h0YXJyb3dcXDsgNngrNjY9NDArNngrMTIkIiwgIiQ2eCs2Nj02eCs1MiQ6IGVscyB0ZXJtZXMgYW1iICR4JCBlcyBjYW5jZWzCt2xlbiBpIHF1ZWRhICQ2Nj01MiQsIHVuYSBpZ3VhbHRhdCBudW3DqHJpY2EgZmFsc2EuIiwgIkNvbSBxdWUgbm8gaGkgaGEgY2FwIHZhbG9yIGRlICR4JCBxdWUgZmFjaSBjZXJ0YSBhcXVlc3RhIGlndWFsdGF0LCBsJ2VxdWFjacOzIG5vIHTDqSBzb2x1Y2nDsy4iXX0="
   },
   {
    "id": "75b",
@@ -470,14 +471,14 @@ window.FULL = {
     "$x=-\\dfrac{2}{5}$",
     "$x=\\dfrac{2}{5}$",
     "$x=14$",
-    "$x=\\dfrac{2}{11}$"
+    "$x=-\\dfrac{2}{7}$"
    ],
    "pistes": [
     "Distribueix els dos parèntesis: el de l'esquerra ($2$) i el de la dreta, on el $-3$ afecta els dos termes de dins.",
     "Un cop sense parèntesis, agrupa els termes amb $x$ a un costat i els números a l'altre."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJSZXZpc2EgZWxzIHNpZ25lczogZWxzIGRlbHMgdGVybWVzIHF1ZSBjYW52aWVuIGRlIGNvc3RhdCBpIGVsIGRlIGwnw7psdGltYSBkaXZpc2nDsy4iLCAiIiwgIlMnaGEgcGVyZHV0IGFsZ3VuIHRlcm1lIGVuIGFncnVwYXI7IHJldmlzYSBxdWUgaGFzIHBhc3NhdCBUT1RTIGVscyB0ZXJtZXMgYW1iICR4JCBhIHVuIGNvc3RhdCBpIHRvdHMgZWxzIG7Dum1lcm9zIGEgbCdhbHRyZS4iLCAiRW4gZGlzdHJpYnVpciAkLTMoMTItMngpJCBlbCBzaWduZSAkLSQgaGEgZCdhZmVjdGFyIGVscyBET1MgdGVybWVzIGRlIGRpbnM6ICQtM1xcY2RvdDEyPS0zNiQgaSAkLTNcXGNkb3QoLTJ4KT0rNngkLiJdLCAiZXJyIjogWyJTSUdORV9GSU5BTCIsICIiLCAiVEVSTUVfT0JMSURBVF9PUEVSQUNJTyIsICJNRU5ZU19QQVJFTlRFU0kiXSwgInJlcyI6IFsiJDIoeC0xNyk9eC0zKDEyLTJ4KSBcXDtcXExvbmdyaWdodGFycm93XFw7IDJ4LTM0PXgtMzYrNngkIiwgIiQyeC0zND03eC0zNiBcXDtcXExvbmdyaWdodGFycm93XFw7IDJ4LTd4PS0zNiszNCBcXDtcXExvbmdyaWdodGFycm93XFw7IC01eD0tMiQiLCAiJHg9XFxkZnJhY3syfXs1fSQiXX0="
+   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJSZXZpc2EgZWxzIHNpZ25lczogZWxzIGRlbHMgdGVybWVzIHF1ZSBjYW52aWVuIGRlIGNvc3RhdCBpIGVsIGRlIGwnw7psdGltYSBkaXZpc2nDsy4iLCAiIiwgIkVsICQtMzQkIGRlIGwnZXNxdWVycmEgY2FudmlhIGRlIHNpZ25lIHF1YW4gcGFzc2EgYSBsYSBkcmV0YS4iLCAiRW4gZGlzdHJpYnVpciAkLTMoMTItMngpJCBlbCBzaWduZSAkLSQgaGEgZCdhZmVjdGFyIGVscyBET1MgdGVybWVzIGRlIGRpbnM6ICQtM1xcY2RvdDEyPS0zNiQgaSAkLTNcXGNkb3QoLTJ4KT0rNngkLiJdLCAiZXJyIjogWyJTSUdORV9GSU5BTCIsICIiLCAiU0lHTkVfVEVSTUVfSU5ERVBFTkRFTlQiLCAiTUVOWVNfUEFSRU5URVNJIl0sICJyZXMiOiBbIiQyKHgtMTcpPXgtMygxMi0yeCkgXFw7XFxMb25ncmlnaHRhcnJvd1xcOyAyeC0zND14LTM2KzZ4JCIsICIkMngtMzQ9N3gtMzYgXFw7XFxMb25ncmlnaHRhcnJvd1xcOyAyeC03eD0tMzYrMzQgXFw7XFxMb25ncmlnaHRhcnJvd1xcOyAtNXg9LTIkIiwgIiR4PVxcZGZyYWN7Mn17NX0kIl19"
   },
   {
    "id": "75c",
@@ -490,16 +491,16 @@ window.FULL = {
    "enunciat": "$x - 5(x-2) = 6$",
    "opcions": [
     "$x=1$",
-    "$x=-\\dfrac{1}{4}$",
+    "$x=-1$",
     "$x=-4$",
-    "$x=2$"
+    "$x=-2$"
    ],
    "pistes": [
     "Distribueix $-5(x-2)$: el signe $-$ afecta els dos termes de dins.",
     "Agrupa els termes amb $x$ a un costat i els números a l'altre."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDAsICJkaWFnIjogWyIiLCAiQXF1ZXN0YSBlcXVhY2nDsyBubyB0w6kgZGVub21pbmFkb3JzOiBubyBjYWwgY3JldWFyIHJlcywgbm9tw6lzIGRpc3RyaWJ1aXIgZWwgcGFyw6hudGVzaSBpIGHDr2xsYXIgJHgkLiIsICJFbCAkLTUkIGhhIGQnYWZlY3RhciBlbHMgRE9TIHRlcm1lcyBkZSBkaW5zIGRlbCBwYXLDqG50ZXNpOiAkLTVcXGNkb3QgeD0tNXgkIGkgJC01XFxjZG90KC0yKT0rMTAkLCBubyBub23DqXMgZWwgcHJpbWVyLiIsICJSZXZpc2EgZWwgc2lnbmUgZGVsICQxMCQgcXVlIHN1cnQgZGUgZGlzdHJpYnVpciAkLTUoeC0yKSQ6IGNvbSBxdWUgJC01XFxjZG90KC0yKT0rMTAkLCBlbCB0ZXJtZSBpbmRlcGVuZGVudCDDqXMgcG9zaXRpdS4iXSwgImVyciI6IFsiIiwgIlBST0RVQ1RFX0NSRVVBVCIsICJNRU5ZU19QQVJFTlRFU0kiLCAiU0lHTkVfVEVSTUVfSU5ERVBFTkRFTlQiXSwgInJlcyI6IFsiJHgtNSh4LTIpPTYgXFw7XFxMb25ncmlnaHRhcnJvd1xcOyB4LTV4KzEwPTYkIiwgIiQtNHg9Ni0xMCBcXDtcXExvbmdyaWdodGFycm93XFw7IC00eD0tNCQiLCAiJHg9MSQiXX0="
+   "clau": "eyJvayI6IDAsICJkaWFnIjogWyIiLCAiUmV2aXNhIGwnw7psdGltYSBkaXZpc2nDszogbWVueXMgZW50cmUgbWVueXMsIHF1w6ggZG9uYT8iLCAiRWwgJC01JCBoYSBkJ2FmZWN0YXIgZWxzIERPUyB0ZXJtZXMgZGUgZGlucyBkZWwgcGFyw6hudGVzaTogJC01XFxjZG90IHg9LTV4JCBpICQtNVxcY2RvdCgtMik9KzEwJCwgbm8gbm9tw6lzIGVsIHByaW1lci4iLCAiRWwgJC01JCBtdWx0aXBsaWNhIGVscyBkb3MgdGVybWVzIGRlbCBwYXLDqG50ZXNpOiAkLTVcXGNkb3QoLTIpPSsxMCQuIEVsICQtMiQgbm8gZXMgcG90IHF1ZWRhciBpZ3VhbC4iXSwgImVyciI6IFsiIiwgIlNJR05FX1FVT0NJRU5UIiwgIk1FTllTX1BBUkVOVEVTSSIsICJQQVJFTlRFU0lfTk9fRElTVFJJQlVJVCJdLCAicmVzIjogWyIkeC01KHgtMik9NiBcXDtcXExvbmdyaWdodGFycm93XFw7IHgtNXgrMTA9NiQiLCAiJC00eD02LTEwIFxcO1xcTG9uZ3JpZ2h0YXJyb3dcXDsgLTR4PS00JCIsICIkeD0xJCJdfQ=="
   },
   {
    "id": "75d",
@@ -543,7 +544,7 @@ window.FULL = {
     "Agrupa els termes amb $x$ a un costat i els números a l'altre."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJIYXMgYWdydXBhdCBtYWxhbWVudCBlbHMgdGVybWVzIGFtYiAkeCQgYW1iIGVscyB0ZXJtZXMgaW5kZXBlbmRlbnRzOyByZXZpc2EgcXVpbnMgdmFuIGp1bnRzIGEgY2FkYSBjb3N0YXQuIiwgIiIsICJSZXZpc2EgZWxzIHNpZ25lczogZWxzIGRlbHMgdGVybWVzIHF1ZSBjYW52aWVuIGRlIGNvc3RhdCBpIGVsIGRlIGwnw7psdGltYSBkaXZpc2nDsy4iLCAiUmV2aXNhIHF1ZSBoYXMgZGlzdHJpYnXDr3QgYsOpIGVscyBET1MgcGFyw6hudGVzaXMgYWJhbnMgZCdhZ3J1cGFyOiAkNSh4KzQpPTV4KzIwJCBpICQ3KHgtMik9N3gtMTQkLiJdLCAiZXJyIjogWyJHUkFVU19NQUxfQUdSVVBBVFMiLCAiIiwgIlNJR05FX0ZJTkFMIiwgIlRFUk1FX09CTElEQVRfT1BFUkFDSU8iXSwgInJlcyI6IFsiJDUoeCs0KT03KHgtMikgXFw7XFxMb25ncmlnaHRhcnJvd1xcOyA1eCsyMD03eC0xNCQiLCAiJDV4LTd4PS0xNC0yMCBcXDtcXExvbmdyaWdodGFycm93XFw7IC0yeD0tMzQkIiwgIiR4PTE3JCJdfQ=="
+   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJFbCAkNXgkIGRlIGwnZXNxdWVycmEgY2FudmlhIGRlIHNpZ25lIHF1YW4gcGFzc2EgYSBsYSBkcmV0YS4iLCAiIiwgIlJldmlzYSBlbHMgc2lnbmVzOiBlbHMgZGVscyB0ZXJtZXMgcXVlIGNhbnZpZW4gZGUgY29zdGF0IGkgZWwgZGUgbCfDumx0aW1hIGRpdmlzacOzLiIsICJSZXZpc2EgcXVlIGhhcyBkaXN0cmlidcOvdCBiw6kgZWxzIERPUyBwYXLDqG50ZXNpcyBhYmFucyBkJ2FncnVwYXI6ICQ1KHgrNCk9NXgrMjAkIGkgJDcoeC0yKT03eC0xNCQuIl0sICJlcnIiOiBbIkFHUlVQQUNJT19URVJNRVNfTUFMIiwgIiIsICJTSUdORV9GSU5BTCIsICJURVJNRV9PQkxJREFUX09QRVJBQ0lPIl0sICJyZXMiOiBbIiQ1KHgrNCk9Nyh4LTIpIFxcO1xcTG9uZ3JpZ2h0YXJyb3dcXDsgNXgrMjA9N3gtMTQkIiwgIiQ1eC03eD0tMTQtMjAgXFw7XFxMb25ncmlnaHRhcnJvd1xcOyAtMng9LTM0JCIsICIkeD0xNyQiXX0="
   },
   {
    "id": "75f",
@@ -555,7 +556,7 @@ window.FULL = {
    "encapcalament": "Resol.",
    "enunciat": "$3(x+7) - 6 = 2(x+8)$",
    "opcions": [
-    "$x=\\dfrac{37}{5}$",
+    "$x=\\dfrac{1}{5}$",
     "$x=-1$",
     "$x=1$",
     "$x=31$"
@@ -565,7 +566,7 @@ window.FULL = {
     "El $-6$ no forma part de cap parèntesi: es queda tal qual en agrupar."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJSZXZpc2EgZWxzIHNpZ25lczogZWxzIGRlbHMgdGVybWVzIHF1ZSBjYW52aWVuIGRlIGNvc3RhdCBpIGVsIGRlIGwnw7psdGltYSBkaXZpc2nDsy4iLCAiUmV2aXNhIGVscyBzaWduZXM6IGVscyBkZWxzIHRlcm1lcyBxdWUgY2FudmllbiBkZSBjb3N0YXQgaSBlbCBkZSBsJ8O6bHRpbWEgZGl2aXNpw7MuIiwgIiIsICJFbCAkMTUkIGRlIGwnZXNxdWVycmEgY2FudmlhIGRlIHNpZ25lIHF1YW4gcGFzc2EgYSBsYSBkcmV0YS4iXSwgImVyciI6IFsiVEVSTUVfT0JMSURBVF9PUEVSQUNJTyIsICJTSUdORV9GSU5BTCIsICIiLCAiU0lHTkVfVEVSTUVfSU5ERVBFTkRFTlQiXSwgInJlcyI6IFsiJDMoeCs3KS02PTIoeCs4KSBcXDtcXExvbmdyaWdodGFycm93XFw7IDN4KzIxLTY9MngrMTYkIiwgIiQzeCsxNT0yeCsxNiBcXDtcXExvbmdyaWdodGFycm93XFw7IDN4LTJ4PTE2LTE1JCIsICIkeD0xJCJdfQ=="
+   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJFbCAkMngkIGRlIGxhIGRyZXRhIGNhbnZpYSBkZSBzaWduZSBxdWFuIHBhc3NhIGEgbCdlc3F1ZXJyYS4iLCAiUmV2aXNhIGVscyBzaWduZXM6IGVscyBkZWxzIHRlcm1lcyBxdWUgY2FudmllbiBkZSBjb3N0YXQgaSBlbCBkZSBsJ8O6bHRpbWEgZGl2aXNpw7MuIiwgIiIsICJFbCAkMTUkIGRlIGwnZXNxdWVycmEgY2FudmlhIGRlIHNpZ25lIHF1YW4gcGFzc2EgYSBsYSBkcmV0YS4iXSwgImVyciI6IFsiQUdSVVBBQ0lPX1RFUk1FU19NQUwiLCAiU0lHTkVfRklOQUwiLCAiIiwgIlNJR05FX1RFUk1FX0lOREVQRU5ERU5UIl0sICJyZXMiOiBbIiQzKHgrNyktNj0yKHgrOCkgXFw7XFxMb25ncmlnaHRhcnJvd1xcOyAzeCsyMS02PTJ4KzE2JCIsICIkM3grMTU9MngrMTYgXFw7XFxMb25ncmlnaHRhcnJvd1xcOyAzeC0yeD0xNi0xNSQiLCAiJHg9MSQiXX0="
   },
   {
    "id": "78a",
@@ -580,14 +581,14 @@ window.FULL = {
     "$x=\\dfrac{15}{7}$",
     "$x=\\dfrac{15}{2}$",
     "$x=-\\dfrac{15}{2}$",
-    "$x=\\dfrac{1}{2}$"
+    "$x=\\dfrac{1}{4}$"
    ],
    "pistes": [
     "El m.c.m.$(5,6)=30$: multiplica tota l'equació per $30$.",
     "Un cop sense denominadors, agrupa termes amb $x$ i números."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJFbCAkMTB4JCBkZSBsYSBkcmV0YSBjYW52aWEgZGUgc2lnbmUgcXVhbiBwYXNzYSBhIGwnZXNxdWVycmEuIiwgIiIsICJSZXZpc2EgZWxzIHNpZ25lczogZWxzIGRlbHMgdGVybWVzIHF1ZSBjYW52aWVuIGRlIGNvc3RhdCBpIGVsIGRlIGwnw7psdGltYSBkaXZpc2nDsy4iLCAiUmV2aXNhIGVsIHByaW1lciBwYXM6IGVuIG11bHRpcGxpY2FyIHBlciAkMzAkLCBxdWFudCB2YWwgY2FkYSB0ZXJtZT8iXSwgImVyciI6IFsiU0lNUExJRklDQUNJT19JTkNPTVBMRVRBIiwgIiIsICJTSUdORV9GSU5BTCIsICJOVU1FUkFET1JTX1NFTlNFX0FKVVNUQVIiXSwgInJlcyI6IFsiTS5jLm0uJCg1LDYpPTMwJDogJFxcZGZyYWN7M3h9ezV9Kzc9XFxkZnJhY3syeH17Nn0rOSBcXDtcXExvbmdyaWdodGFycm93XFw7IDE4eCsyMTA9MTB4KzI3MCQiLCAiJDE4eC0xMHg9MjcwLTIxMCBcXDtcXExvbmdyaWdodGFycm93XFw7IDh4PTYwJCIsICIkeD1cXGRmcmFjezYwfXs4fT1cXGRmcmFjezE1fXsyfSQiXX0="
+   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJFbCAkMTB4JCBkZSBsYSBkcmV0YSBjYW52aWEgZGUgc2lnbmUgcXVhbiBwYXNzYSBhIGwnZXNxdWVycmEuIiwgIiIsICJSZXZpc2EgZWxzIHNpZ25lczogZWxzIGRlbHMgdGVybWVzIHF1ZSBjYW52aWVuIGRlIGNvc3RhdCBpIGVsIGRlIGwnw7psdGltYSBkaXZpc2nDsy4iLCAiRWwgJDckIGkgZWwgJDkkIHRhbWLDqSBlcyBtdWx0aXBsaXF1ZW4gcGVyICQzMCQuIl0sICJlcnIiOiBbIlNJTVBMSUZJQ0FDSU9fSU5DT01QTEVUQSIsICIiLCAiU0lHTkVfRklOQUwiLCAiTlVNRVJBRE9SU19TRU5TRV9BSlVTVEFSIl0sICJyZXMiOiBbIk0uYy5tLiQoNSw2KT0zMCQ6ICRcXGRmcmFjezN4fXs1fSs3PVxcZGZyYWN7Mnh9ezZ9KzkgXFw7XFxMb25ncmlnaHRhcnJvd1xcOyAxOHgrMjEwPTEweCsyNzAkIiwgIiQxOHgtMTB4PTI3MC0yMTAgXFw7XFxMb25ncmlnaHRhcnJvd1xcOyA4eD02MCQiLCAiJHg9XFxkZnJhY3s2MH17OH09XFxkZnJhY3sxNX17Mn0kIl19"
   },
   {
    "id": "78b",
@@ -621,7 +622,7 @@ window.FULL = {
    "encapcalament": "Calcula el valor de $x$.",
    "enunciat": "$x - \\dfrac{x+4}{5} = 1 + \\dfrac{x}{2}$",
    "opcions": [
-    "$x=2$",
+    "$x=3$",
     "$x=6$",
     "$x=-6$",
     "$x=\\dfrac{18}{13}$"
@@ -631,7 +632,7 @@ window.FULL = {
     "Compte amb el signe: $-\\frac{x+4}{5}$ multiplicat per $10$ dona $-2(x+4)$, i el parèntesi s'ha de distribuir sencer."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJFbiBtdWx0aXBsaWNhciBwZWwgbS5jLm0uJCg1LDIpPTEwJCwgY2FkYSB0ZXJtZSBzJ2hhIGRlIG11bHRpcGxpY2FyIHBlbCBmYWN0b3IgcXVlIGxpIGNvcnJlc3BvbiBzZWdvbnMgZWwgc2V1IHByb3BpIGRlbm9taW5hZG9yLCBubyB0b3RzIHBlbCBtYXRlaXggbm9tYnJlLiIsICIiLCAiUmV2aXNhIGVscyBzaWduZXM6IGVscyBkZWxzIHRlcm1lcyBxdWUgY2FudmllbiBkZSBjb3N0YXQgaSBlbCBkZSBsJ8O6bHRpbWEgZGl2aXNpw7MuIiwgIlJldmlzYSBxdWUgaGFzIGFncnVwYXQgYsOpIGVscyB0ZXJtZXMgYW1iICR4JDogJDEweC0yeC01eD0zeCQsIG5vIHVuIGFsdHJlIGNvZWZpY2llbnQuIl0sICJlcnIiOiBbIk5VTUVSQURPUlNfU0VOU0VfQUpVU1RBUiIsICIiLCAiU0lHTkVfRklOQUwiLCAiQUdSVVBBQ0lPX1RFUk1FU19NQUwiXSwgInJlcyI6IFsiTS5jLm0uJCg1LDIpPTEwJDogJHgtXFxkZnJhY3t4KzR9ezV9PTErXFxkZnJhY3t4fXsyfSBcXDtcXExvbmdyaWdodGFycm93XFw7IDEweC0yKHgrNCk9MTArNXgkIiwgIiQxMHgtMngtOD0xMCs1eCBcXDtcXExvbmdyaWdodGFycm93XFw7IDh4LTV4PTEwKzgkIiwgIiQzeD0xOCBcXDtcXExvbmdyaWdodGFycm93XFw7IHg9NiQiXX0="
+   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJMJyQxJCBkZSBsYSBkcmV0YSB0YW1iw6kgZXMgbXVsdGlwbGljYSBwZXIgJDEwJC4iLCAiIiwgIlJldmlzYSBlbHMgc2lnbmVzOiBlbHMgZGVscyB0ZXJtZXMgcXVlIGNhbnZpZW4gZGUgY29zdGF0IGkgZWwgZGUgbCfDumx0aW1hIGRpdmlzacOzLiIsICJSZXZpc2EgcXVlIGhhcyBhZ3J1cGF0IGLDqSBlbHMgdGVybWVzIGFtYiAkeCQ6ICQxMHgtMngtNXg9M3gkLCBubyB1biBhbHRyZSBjb2VmaWNpZW50LiJdLCAiZXJyIjogWyJOVU1FUkFET1JTX1NFTlNFX0FKVVNUQVIiLCAiIiwgIlNJR05FX0ZJTkFMIiwgIkFHUlVQQUNJT19URVJNRVNfTUFMIl0sICJyZXMiOiBbIk0uYy5tLiQoNSwyKT0xMCQ6ICR4LVxcZGZyYWN7eCs0fXs1fT0xK1xcZGZyYWN7eH17Mn0gXFw7XFxMb25ncmlnaHRhcnJvd1xcOyAxMHgtMih4KzQpPTEwKzV4JCIsICIkMTB4LTJ4LTg9MTArNXggXFw7XFxMb25ncmlnaHRhcnJvd1xcOyA4eC01eD0xMCs4JCIsICIkM3g9MTggXFw7XFxMb25ncmlnaHRhcnJvd1xcOyB4PTYkIl19"
   },
   {
    "id": "78d",
@@ -644,7 +645,7 @@ window.FULL = {
    "enunciat": "$\\dfrac{x+8}{2} - \\dfrac{x-4}{6} = 2$",
    "opcions": [
     "$x=8$",
-    "$x=2$",
+    "$x=20$",
     "$x=-4$",
     "$x=-8$"
    ],
@@ -653,7 +654,7 @@ window.FULL = {
     "El $-\\frac{x-4}{6}$ es converteix en $-(x-4)$: distribueix el signe menys als dos termes."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDMsICJkaWFnIjogWyJSZXZpc2EgZWxzIHNpZ25lczogZWxzIGRlbHMgdGVybWVzIHF1ZSBjYW52aWVuIGRlIGNvc3RhdCBpIGVsIGRlIGwnw7psdGltYSBkaXZpc2nDsy4iLCAiUmV2aXNhIHF1ZSBoYXMgcGFzc2F0IFRPVFMgZWxzIG7Dum1lcm9zIGEgbCdlc3F1ZXJyYTogJDEyLTI4PS0xNiQsIG5vIHVuIGFsdHJlIHZhbG9yLiIsICJFbiBkaXN0cmlidWlyICQtKHgtNCkkIChxdWUgdmUgZGUgJC1cXGZyYWN7eC00fXs2fVxcY2RvdDYkKSwgZWwgc2lnbmUgJC0kIGFmZWN0YSBlbHMgZG9zIHRlcm1lczogJC14KzQkLCBubyBub23DqXMgZWwgcHJpbWVyLiIsICIiXSwgImVyciI6IFsiU0lHTkVfRklOQUwiLCAiVEVSTUVfT0JMSURBVF9PUEVSQUNJTyIsICJNRU5ZU19QQVJFTlRFU0kiLCAiIl0sICJyZXMiOiBbIk0uYy5tLiQoMiw2KT02JDogJFxcZGZyYWN7eCs4fXsyfS1cXGRmcmFje3gtNH17Nn09MiBcXDtcXExvbmdyaWdodGFycm93XFw7IDMoeCs4KS0oeC00KT0xMiQiLCAiJDN4KzI0LXgrND0xMiBcXDtcXExvbmdyaWdodGFycm93XFw7IDJ4PTEyLTI4JCIsICIkMng9LTE2IFxcO1xcTG9uZ3JpZ2h0YXJyb3dcXDsgeD0tOCQiXX0="
+   "clau": "eyJvayI6IDMsICJkaWFnIjogWyJSZXZpc2EgZWxzIHNpZ25lczogZWxzIGRlbHMgdGVybWVzIHF1ZSBjYW52aWVuIGRlIGNvc3RhdCBpIGVsIGRlIGwnw7psdGltYSBkaXZpc2nDsy4iLCAiRWwgJDI4JCBkZSBsJ2VzcXVlcnJhIGNhbnZpYSBkZSBzaWduZSBxdWFuIHBhc3NhIGEgbGEgZHJldGEuIiwgIkVuIGRpc3RyaWJ1aXIgJC0oeC00KSQgKHF1ZSB2ZSBkZSAkLVxcZnJhY3t4LTR9ezZ9XFxjZG90NiQpLCBlbCBzaWduZSAkLSQgYWZlY3RhIGVscyBkb3MgdGVybWVzOiAkLXgrNCQsIG5vIG5vbcOpcyBlbCBwcmltZXIuIiwgIiJdLCAiZXJyIjogWyJTSUdORV9GSU5BTCIsICJTSUdORV9URVJNRV9JTkRFUEVOREVOVCIsICJNRU5ZU19QQVJFTlRFU0kiLCAiIl0sICJyZXMiOiBbIk0uYy5tLiQoMiw2KT02JDogJFxcZGZyYWN7eCs4fXsyfS1cXGRmcmFje3gtNH17Nn09MiBcXDtcXExvbmdyaWdodGFycm93XFw7IDMoeCs4KS0oeC00KT0xMiQiLCAiJDN4KzI0LXgrND0xMiBcXDtcXExvbmdyaWdodGFycm93XFw7IDJ4PTEyLTI4JCIsICIkMng9LTE2IFxcO1xcTG9uZ3JpZ2h0YXJyb3dcXDsgeD0tOCQiXX0="
   },
   {
    "id": "78e",
@@ -687,8 +688,8 @@ window.FULL = {
    "encapcalament": "Calcula el valor de $x$.",
    "enunciat": "$\\dfrac{x-10}{2} - \\dfrac{x-20}{4} - \\dfrac{x-30}{3} = 5$",
    "opcions": [
-    "$x=180$",
-    "$x=20$",
+    "$x=-180$",
+    "$x=-300$",
     "$x=-60$",
     "$x=60$"
    ],
@@ -697,7 +698,7 @@ window.FULL = {
     "Compte amb els signes en distribuir cada parèntesi que resulta de multiplicar pel m.c.m."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDMsICJkaWFnIjogWyJSZXZpc2EgZWwgcGFzICQteCsxMjA9NjAkOiBlbCAkMTIwJCBoYSBkZSByZXN0YXIgYSBiYW5kYSBpIGJhbmRhLCBubyBzdW1hci1zZSBkdWVzIHZlZ2FkZXMuIiwgIlF1YW4gZGlzdHJpYnVlaXhlcyAkLTMoeC0yMCkkIGkgJC00KHgtMzApJCwgZWwgc2lnbmUgJC0kIGhhIGQnYWZlY3RhciBlbHMgZG9zIHRlcm1lcyBkZSBjYWRhIHBhcsOobnRlc2kuIiwgIlJldmlzYSBlbHMgc2lnbmVzOiBlbHMgZGVscyB0ZXJtZXMgcXVlIGNhbnZpZW4gZGUgY29zdGF0IGkgZWwgZGUgbCfDumx0aW1hIGRpdmlzacOzLiIsICIiXSwgImVyciI6IFsiU0lHTkVfVEVSTUVfSU5ERVBFTkRFTlQiLCAiTUVOWVNfUEFSRU5URVNJIiwgIlNJR05FX0ZJTkFMIiwgIiJdLCAicmVzIjogWyJNLmMubS4kKDIsNCwzKT0xMiQ6ICQ2KHgtMTApLTMoeC0yMCktNCh4LTMwKT02MCQiLCAiJDZ4LTYwLTN4KzYwLTR4KzEyMD02MCBcXDtcXExvbmdyaWdodGFycm93XFw7IC14KzEyMD02MCQiLCAiJC14PS02MCBcXDtcXExvbmdyaWdodGFycm93XFw7IHg9NjAkIl19"
+   "clau": "eyJvayI6IDMsICJkaWFnIjogWyJFbCAkMTIwJCBkZSBsJ2VzcXVlcnJhIGNhbnZpYSBkZSBzaWduZSBxdWFuIHBhc3NhIGEgbGEgZHJldGEuIiwgIlF1YW4gZGlzdHJpYnVlaXhlcyAkLTMoeC0yMCkkIGkgJC00KHgtMzApJCwgZWwgc2lnbmUgJC0kIGhhIGQnYWZlY3RhciBlbHMgZG9zIHRlcm1lcyBkZSBjYWRhIHBhcsOobnRlc2kuIiwgIlJldmlzYSBlbHMgc2lnbmVzOiBlbHMgZGVscyB0ZXJtZXMgcXVlIGNhbnZpZW4gZGUgY29zdGF0IGkgZWwgZGUgbCfDumx0aW1hIGRpdmlzacOzLiIsICIiXSwgImVyciI6IFsiU0lHTkVfVEVSTUVfSU5ERVBFTkRFTlQiLCAiTUVOWVNfUEFSRU5URVNJIiwgIlNJR05FX0ZJTkFMIiwgIiJdLCAicmVzIjogWyJNLmMubS4kKDIsNCwzKT0xMiQ6ICQ2KHgtMTApLTMoeC0yMCktNCh4LTMwKT02MCQiLCAiJDZ4LTYwLTN4KzYwLTR4KzEyMD02MCBcXDtcXExvbmdyaWdodGFycm93XFw7IC14KzEyMD02MCQiLCAiJC14PS02MCBcXDtcXExvbmdyaWdodGFycm93XFw7IHg9NjAkIl19"
   },
   {
    "id": "79a",
@@ -710,16 +711,16 @@ window.FULL = {
    "enunciat": "$\\dfrac{2x-10}{3} - \\dfrac{3(x-12)}{4} = -1$",
    "opcions": [
     "$x=-80$",
-    "$x=48$",
+    "$x=-56$",
     "$x=80$",
-    "$x=37$"
+    "$x=-16$"
    ],
    "pistes": [
     "El m.c.m.$(3,4)=12$: multiplica tota l'equació per $12$.",
     "Distribueix amb cura: el $-3(x-12)$ multiplicat per $3$ dona $-9(x-12)=-9x+108$."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJSZXZpc2EgZWxzIHNpZ25lczogZWxzIGRlbHMgdGVybWVzIHF1ZSBjYW52aWVuIGRlIGNvc3RhdCBpIGVsIGRlIGwnw7psdGltYSBkaXZpc2nDsy4iLCAiUmV2aXNhIGVsIHBhcyAkLXgrNjg9LTEyJDogY2FsIGHDr2xsYXIgY29ycmVjdGFtZW50IHBhc3NhbnQgZWwgJDY4JCBhIGwnYWx0cmUgY29zdGF0LiIsICIiLCAiRW4gZGlzdHJpYnVpciAkLTNcXGNkb3QzKHgtMTIpJCwgZWwgZmFjdG9yICQ5JCBoYSBkZSBtdWx0aXBsaWNhciBlbHMgRE9TIHRlcm1lcyBkZWwgcGFyw6hudGVzaTogJDl4LTEwOCQuIl0sICJlcnIiOiBbIlNJR05FX0ZJTkFMIiwgIlRFUk1FX09CTElEQVRfT1BFUkFDSU8iLCAiIiwgIkRJU1RSSUJVQ0lPX0lOQ09NUExFVEEiXSwgInJlcyI6IFsiTS5jLm0uJCgzLDQpPTEyJDogJDQoMngtMTApLTNcXGNkb3QzKHgtMTIpPS0xMiQiLCAiJDh4LTQwLTl4KzEwOD0tMTIgXFw7XFxMb25ncmlnaHRhcnJvd1xcOyAteCs2OD0tMTIkIiwgIiQteD0tODAgXFw7XFxMb25ncmlnaHRhcnJvd1xcOyB4PTgwJCJdfQ=="
+   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJSZXZpc2EgZWxzIHNpZ25lczogZWxzIGRlbHMgdGVybWVzIHF1ZSBjYW52aWVuIGRlIGNvc3RhdCBpIGVsIGRlIGwnw7psdGltYSBkaXZpc2nDsy4iLCAiRWwgJDY4JCBkZSBsJ2VzcXVlcnJhIGNhbnZpYSBkZSBzaWduZSBxdWFuIHBhc3NhIGEgbGEgZHJldGEuIiwgIiIsICJFbCAkOSQgbXVsdGlwbGljYSBlbHMgZG9zIHRlcm1lcyBkZWwgcGFyw6hudGVzaTogJC05KHgtMTIpPS05eCsxMDgkLiJdLCAiZXJyIjogWyJTSUdORV9GSU5BTCIsICJTSUdORV9URVJNRV9JTkRFUEVOREVOVCIsICIiLCAiRElTVFJJQlVDSU9fSU5DT01QTEVUQSJdLCAicmVzIjogWyJNLmMubS4kKDMsNCk9MTIkOiAkNCgyeC0xMCktM1xcY2RvdDMoeC0xMik9LTEyJCIsICIkOHgtNDAtOXgrMTA4PS0xMiBcXDtcXExvbmdyaWdodGFycm93XFw7IC14KzY4PS0xMiQiLCAiJC14PS04MCBcXDtcXExvbmdyaWdodGFycm93XFw7IHg9ODAkIl19"
   },
   {
    "id": "79b",
@@ -733,8 +734,8 @@ window.FULL = {
    "opcions": [
     "$x=\\dfrac{22}{17}$",
     "$x=-\\dfrac{22}{17}$",
-    "$x=-\\dfrac{28}{17}$",
-    "$x=-\\dfrac{22}{23}$"
+    "$x=\\dfrac{58}{17}$",
+    "$x=\\dfrac{22}{23}$"
    ],
    "pistes": [
     "Multiplica els dos costats per $5$ per eliminar el denominador.",
@@ -763,7 +764,7 @@ window.FULL = {
     "Un cop sense denominadors, passa tots els termes amb $x$ a un costat i els números a l'altre."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJSZXZpc2EgbGEgc3VtYSBkZWxzIGNvZWZpY2llbnRzIGRlICR4JCBhbCBwYXMgZmluYWw6ICQxM3grMjB4PTMzeCQsIG5vIHVuIGFsdHJlIGNvZWZpY2llbnQuIiwgIiIsICJSZXZpc2EgbGEgc3VtYSBkZWxzIG5vbWJyZXMgZGUgbCdlc3F1ZXJyYTogJC0yMCs1JC4iLCAiUmV2aXNhIGVscyBzaWduZXM6IGVscyBkZWxzIHRlcm1lcyBxdWUgY2FudmllbiBkZSBjb3N0YXQgaSBlbCBkZSBsJ8O6bHRpbWEgZGl2aXNpw7MuIl0sICJlcnIiOiBbIkdSQVVTX01BTF9BR1JVUEFUUyIsICIiLCAiVEVSTUVfT0JMSURBVF9PUEVSQUNJTyIsICJTSUdORV9GSU5BTCJdLCAicmVzIjogWyJNLmMubS4kKDUsNCk9MjAkOiAkNCgyeC01KSs1KHgrMSk9MjAoMjAteCkkIiwgIiQ4eC0yMCs1eCs1PTQwMC0yMHggXFw7XFxMb25ncmlnaHRhcnJvd1xcOyAxM3gtMTU9NDAwLTIweCQiLCAiJDEzeCsyMHg9NDAwKzE1IFxcO1xcTG9uZ3JpZ2h0YXJyb3dcXDsgMzN4PTQxNSBcXDtcXExvbmdyaWdodGFycm93XFw7IHg9XFxkZnJhY3s0MTV9ezMzfSQiXX0="
+   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJIYXMgcGVyZHV0IHVuIHRlcm1lIGFtYiAkeCQ6IGEgbGEgZHJldGEgdGFtYsOpIG4naGkgaGEgdW4uIiwgIiIsICJSZXZpc2EgbGEgc3VtYSBkZWxzIG5vbWJyZXMgZGUgbCdlc3F1ZXJyYTogJC0yMCs1JC4iLCAiUmV2aXNhIGVscyBzaWduZXM6IGVscyBkZWxzIHRlcm1lcyBxdWUgY2FudmllbiBkZSBjb3N0YXQgaSBlbCBkZSBsJ8O6bHRpbWEgZGl2aXNpw7MuIl0sICJlcnIiOiBbIkdSQVVTX01BTF9BR1JVUEFUUyIsICIiLCAiVEVSTUVfT0JMSURBVF9PUEVSQUNJTyIsICJTSUdORV9GSU5BTCJdLCAicmVzIjogWyJNLmMubS4kKDUsNCk9MjAkOiAkNCgyeC01KSs1KHgrMSk9MjAoMjAteCkkIiwgIiQ4eC0yMCs1eCs1PTQwMC0yMHggXFw7XFxMb25ncmlnaHRhcnJvd1xcOyAxM3gtMTU9NDAwLTIweCQiLCAiJDEzeCsyMHg9NDAwKzE1IFxcO1xcTG9uZ3JpZ2h0YXJyb3dcXDsgMzN4PTQxNSBcXDtcXExvbmdyaWdodGFycm93XFw7IHg9XFxkZnJhY3s0MTV9ezMzfSQiXX0="
   },
   {
    "id": "79d",
@@ -776,7 +777,7 @@ window.FULL = {
    "enunciat": "$\\dfrac{3-x}{7} - x = \\dfrac{3+2(x-1)}{14}$",
    "opcions": [
     "$x=\\dfrac{5}{18}$",
-    "$x=\\dfrac{1}{18}$",
+    "$x=-\\dfrac{7}{18}$",
     "$x=\\dfrac{5}{14}$",
     "$x=-\\dfrac{5}{18}$"
    ],
@@ -785,7 +786,7 @@ window.FULL = {
     "El numerador de la dreta ja porta un parèntesi a dins, $3+2(x-1)$: distribueix-lo abans de simplificar."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDAsICJkaWFnIjogWyIiLCAiUmV2aXNhIGxhIHN1bWEgZmluYWw6ICQxLTY9LTUkLCBubyB1biBhbHRyZSB2YWxvci4iLCAiUmV2aXNhIGVsIHRlcm1lICQyKHgtMSkkIGRpbnMgZGVsIG51bWVyYWRvciBkZSBsYSBkcmV0YTogJDJ4LTIkLCBpIGRlc3Byw6lzICQzKzJ4LTI9MngrMSQuIiwgIlJldmlzYSBlbHMgc2lnbmVzOiBlbHMgZGVscyB0ZXJtZXMgcXVlIGNhbnZpZW4gZGUgY29zdGF0IGkgZWwgZGUgbCfDumx0aW1hIGRpdmlzacOzLiJdLCAiZXJyIjogWyIiLCAiVEVSTUVfT0JMSURBVF9PUEVSQUNJTyIsICJESVNUUklCVUNJT19JTkNPTVBMRVRBIiwgIlNJR05FX0ZJTkFMIl0sICJyZXMiOiBbIk0uYy5tLiQoNywxNCk9MTQkOiAkMigzLXgpLTE0eD0zKzIoeC0xKSQiLCAiJDYtMngtMTR4PTMrMngtMiBcXDtcXExvbmdyaWdodGFycm93XFw7IDYtMTZ4PTErMngkIiwgIiQtMTZ4LTJ4PTEtNiBcXDtcXExvbmdyaWdodGFycm93XFw7IC0xOHg9LTUgXFw7XFxMb25ncmlnaHRhcnJvd1xcOyB4PVxcZGZyYWN7NX17MTh9JCJdfQ=="
+   "clau": "eyJvayI6IDAsICJkaWFnIjogWyIiLCAiRWwgJDYkIGRlIGwnZXNxdWVycmEgY2FudmlhIGRlIHNpZ25lIHF1YW4gcGFzc2EgYSBsYSBkcmV0YS4iLCAiRWwgJDJ4JCBkZSBsYSBkcmV0YSBjYW52aWEgZGUgc2lnbmUgcXVhbiBwYXNzYSBhIGwnZXNxdWVycmEuIiwgIlJldmlzYSBlbHMgc2lnbmVzOiBlbHMgZGVscyB0ZXJtZXMgcXVlIGNhbnZpZW4gZGUgY29zdGF0IGkgZWwgZGUgbCfDumx0aW1hIGRpdmlzacOzLiJdLCAiZXJyIjogWyIiLCAiU0lHTkVfVEVSTUVfSU5ERVBFTkRFTlQiLCAiQUdSVVBBQ0lPX1RFUk1FU19NQUwiLCAiU0lHTkVfRklOQUwiXSwgInJlcyI6IFsiTS5jLm0uJCg3LDE0KT0xNCQ6ICQyKDMteCktMTR4PTMrMih4LTEpJCIsICIkNi0yeC0xNHg9MysyeC0yIFxcO1xcTG9uZ3JpZ2h0YXJyb3dcXDsgNi0xNng9MSsyeCQiLCAiJC0xNngtMng9MS02IFxcO1xcTG9uZ3JpZ2h0YXJyb3dcXDsgLTE4eD0tNSBcXDtcXExvbmdyaWdodGFycm93XFw7IHg9XFxkZnJhY3s1fXsxOH0kIl19"
   },
   {
    "id": "79e",
@@ -797,7 +798,7 @@ window.FULL = {
    "encapcalament": "Busca la solució d'aquestes equacions.",
    "enunciat": "$\\dfrac{4x-6}{10} + 2x = 21 - \\dfrac{3(x+1)}{12}$",
    "opcions": [
-    "$x=\\dfrac{405}{53}$",
+    "$x=\\dfrac{403}{53}$",
     "$x=-\\dfrac{427}{53}$",
     "$x=\\dfrac{427}{53}$",
     "$x=\\dfrac{427}{159}$"

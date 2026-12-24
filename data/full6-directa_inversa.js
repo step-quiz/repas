@@ -102,6 +102,7 @@ window.FULL = {
   "FORMULA_INVERTIDA": "Has dividit on la fórmula multiplica (o al revés). Escriu la fórmula sencera abans de substituir-hi els valors.",
   "MAGNITUD_NO_CONVERTIDA": "Has donat el mateix número per a dues magnituds diferents. Fes servir la constant que les relaciona (densitat, preu unitari, velocitat) per passar d'una a l'altra.",
   "ORDRE_MULTIPLICACIO_DIVISIO": "La divisió i la multiplicació tenen la mateixa prioritat i es fan d'esquerra a dreta: no es pot agrupar la multiplicació primer perquè \"queda més bé\".",
+  "PAS_INTERMEDI_PER_RESPOSTA": "El valor que has triat és correcte, però és un pas intermedi, no el que et demanen. Torna a llegir la pregunta i mira quina magnitud has d'acabar donant: sovint només falta una operació més.",
   "PRODUCTE_PER_SUMA": "Has sumat on tocava multiplicar (o al revés). Torna a llegir quina operació es fa sobre les dades.",
   "PROGRESSIO_INVENTADA": "El terme s'ha de calcular seguint estrictament la regla que defineix la successió (el terme general o la relació de recurrència), no un patró aproximat o inventat.",
   "RAONAMENT_ADDITIU": "Has passat d'una fracció a l'altra sumant. Dues fraccions són equivalents quan es passa d'una a l'altra MULTIPLICANT els dos termes pel mateix nombre.",
@@ -164,7 +165,7 @@ window.FULL = {
    "enunciat": "Per elaborar una recepta per a 6 persones es necessiten 240 g de salmó. Esbrina quina quantitat de salmó necessito per a 8 persones.",
    "opcions": [
     "$180$ g",
-    "$300$ g",
+    "$40$ g",
     "$320$ g",
     "$242$ g"
    ],
@@ -173,7 +174,7 @@ window.FULL = {
     "Planteja la regla de tres directa $\\dfrac{6\\text{ persones}}{240\\text{ g}}=\\dfrac{8\\text{ persones}}{x}$."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJIYXMgZmV0IHNlcnZpciBsYSByZWdsYSBkZSB0cmVzIGFsIHJldsOpczogYSBNw4lTIHBlcnNvbmVzIGVscyBjb3JyZXNwb24gTcOJUyBzYWxtw7MsIG5vIG1lbnlzLiBQbGFudGVqYSAkXFxmcmFjezZ9ezI0MH09XFxmcmFjezh9e3h9JCwgbm8gbGEgZnJhY2Npw7MgaW52ZXJ0aWRhLiIsICJBcXVlc3QgdmFsb3Igbm8gc3VydCBkZSBsYSBwcm9wb3JjacOzIGRvbmFkYTogY29tcHJvdmEtaG8gYW1iIGxhIHJlZ2xhIGRlIHRyZXMgJFxcZnJhY3s2fXsyNDB9PVxcZnJhY3s4fXt4fSQgZW4gY29tcHRlcyBkJ2VzdGltYXItbG8uIiwgIiIsICJIYXMgc3VtYXQgJDIkIHBlcnF1w6ggaGkgaGEgJDIkIHBlcnNvbmVzIG3DqXMuIExhIHF1YW50aXRhdCBubyBjcmVpeCBzdW1hbnQ6IGNhZGEgcGVyc29uYSBuZWNlc3NpdGEgJDI0MDo2PTQwJCBnLiJdLCAiZXJyIjogWyJDUkVVQU1FTlRfSU5WRVJUSVQiLCAiUFJPR1JFU1NJT19JTlZFTlRBREEiLCAiIiwgIlJBT05BTUVOVF9BRERJVElVIl0sICJyZXMiOiBbIiRcXGRmcmFjezZ9ezI0MH09XFxkZnJhY3s4fXt4fSBcXDtcXExvbmdyaWdodGFycm93XFw7IHg9XFxkZnJhY3syNDBcXGNkb3Q4fXs2fSQiLCAiJHg9MzIwJCBnIGRlIHNhbG3DsyJdfQ=="
+   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJIYXMgZmV0IHNlcnZpciBsYSByZWdsYSBkZSB0cmVzIGFsIHJldsOpczogYSBNw4lTIHBlcnNvbmVzIGVscyBjb3JyZXNwb24gTcOJUyBzYWxtw7MsIG5vIG1lbnlzLiBQbGFudGVqYSAkXFxmcmFjezZ9ezI0MH09XFxmcmFjezh9e3h9JCwgbm8gbGEgZnJhY2Npw7MgaW52ZXJ0aWRhLiIsICJBaXjDsiDDqXMgZWwgcXVlIG5lY2Vzc2l0YSB1bmEgc29sYSBwZXJzb25hLiBGYWx0YSBtdWx0aXBsaWNhciBwZXIgJDgkLiIsICIiLCAiSGFzIHN1bWF0ICQyJCBwZXJxdcOoIGhpIGhhICQyJCBwZXJzb25lcyBtw6lzLiBMYSBxdWFudGl0YXQgbm8gY3JlaXggc3VtYW50OiBjYWRhIHBlcnNvbmEgbmVjZXNzaXRhICQyNDA6Nj00MCQgZy4iXSwgImVyciI6IFsiQ1JFVUFNRU5UX0lOVkVSVElUIiwgIlBBU19JTlRFUk1FRElfUEVSX1JFU1BPU1RBIiwgIiIsICJSQU9OQU1FTlRfQURESVRJVSJdLCAicmVzIjogWyIkXFxkZnJhY3s2fXsyNDB9PVxcZGZyYWN7OH17eH0gXFw7XFxMb25ncmlnaHRhcnJvd1xcOyB4PVxcZGZyYWN7MjQwXFxjZG90OH17Nn0kIiwgIiR4PTMyMCQgZyBkZSBzYWxtw7MiXX0="
   },
   {
    "id": "104",
@@ -185,8 +186,8 @@ window.FULL = {
    "encapcalament": "",
    "enunciat": "Un coet espacial tarda 2 minuts a assolir una velocitat de $30\\,000$ km/h. A aquest mateix ritme, quina velocitat pot assolir en 5 minuts?",
    "opcions": [
-    "$60\\,000$ km/h",
-    "$45\\,000$ km/h",
+    "$150\\,000$ km/h",
+    "$15\\,000$ km/h",
     "$12\\,000$ km/h",
     "$75\\,000$ km/h"
    ],
@@ -195,7 +196,7 @@ window.FULL = {
     "Planteja la regla de tres directa $\\dfrac{2\\text{ min}}{30\\,000\\text{ km/h}}=\\dfrac{5\\text{ min}}{x}$."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDMsICJkaWFnIjogWyJBcXVlc3QgdmFsb3Igbm8gc3VydCBkZSBsYSByZWdsYSBkZSB0cmVzIGRvbmFkYTogY29tcHJvdmEgJHg9XFxkZnJhY3szMFxcLDAwMFxcY2RvdDV9ezJ9JCBwYXMgYSBwYXMuIiwgIk5vIGNvaW5jaWRlaXggYW1iICRcXGRmcmFjezMwXFwsMDAwXFxjZG90NX17Mn0kOiByZXZpc2EgZWwgcHJvZHVjdGUgaSBsYSBkaXZpc2nDsyBwZXIgc2VwYXJhdC4iLCAiSGFzIGludmVydGl0IGxhIHByb3BvcmNpw7M6IGEgTcOJUyB0ZW1wcyBhY2NlbGVyYW50LCBNw4lTIHZlbG9jaXRhdCBzJ2Fzc29sZWl4LCBubyBtZW55cy4gUGxhbnRlamEgJFxcZnJhY3syfXszMFxcLDAwMH09XFxmcmFjezV9e3h9JC4iLCAiIl0sICJlcnIiOiBbIlBST0dSRVNTSU9fSU5WRU5UQURBIiwgIlRFUk1FX09CTElEQVRfT1BFUkFDSU8iLCAiQ1JFVUFNRU5UX0lOVkVSVElUIiwgIiJdLCAicmVzIjogWyIkXFxkZnJhY3syfXszMFxcLDAwMH09XFxkZnJhY3s1fXt4fSBcXDtcXExvbmdyaWdodGFycm93XFw7IHg9XFxkZnJhY3szMFxcLDAwMFxcY2RvdDV9ezJ9JCIsICIkeD03NVxcLDAwMCQga20vaCJdfQ=="
+   "clau": "eyJvayI6IDMsICJkaWFnIjogWyJIYXMgbXVsdGlwbGljYXQgcGVyICQ1JCwgcGVyw7IgZWxzICQzMFxcLDAwMCQga20vaCBzw7NuIGRlICQyJCBtaW51dHMuIEZhbHRhIGRpdmlkaXIgZW50cmUgJDIkLiIsICJBcXVlc3RhIMOpcyBsYSB2ZWxvY2l0YXQgZW4gJDEkIG1pbnV0LiBGYWx0YSBtdWx0aXBsaWNhciBwZXIgJDUkLiIsICJIYXMgaW52ZXJ0aXQgbGEgcHJvcG9yY2nDszogYSBNw4lTIHRlbXBzIGFjY2VsZXJhbnQsIE3DiVMgdmVsb2NpdGF0IHMnYXNzb2xlaXgsIG5vIG1lbnlzLiBQbGFudGVqYSAkXFxmcmFjezJ9ezMwXFwsMDAwfT1cXGZyYWN7NX17eH0kLiIsICIiXSwgImVyciI6IFsiVEVSTUVfT0JMSURBVF9PUEVSQUNJTyIsICJQQVNfSU5URVJNRURJX1BFUl9SRVNQT1NUQSIsICJDUkVVQU1FTlRfSU5WRVJUSVQiLCAiIl0sICJyZXMiOiBbIiRcXGRmcmFjezJ9ezMwXFwsMDAwfT1cXGRmcmFjezV9e3h9IFxcO1xcTG9uZ3JpZ2h0YXJyb3dcXDsgeD1cXGRmcmFjezMwXFwsMDAwXFxjZG90NX17Mn0kIiwgIiR4PTc1XFwsMDAwJCBrbS9oIl19"
   },
   {
    "id": "102",
@@ -217,7 +218,7 @@ window.FULL = {
     "El nombre de pots i la seva mida són inversament proporcionals: reparteix els $24$ kg entre pots de $3$ kg dividint directament."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDMsICJkaWFnIjogWyJBcXVlc3QgdmFsb3Igc3VydCBkZSBtdWx0aXBsaWNhciAkNlxcY2RvdDMkIGVuIGNvbXB0ZXMgZGUgZGl2aWRpciBsYSBwaW50dXJhIHRvdGFsICgkMjQkIGtnKSBlbnRyZSBsYSBtaWRhIGRlbCBwb3Qgbm91LiIsICJIYXMgcGxhbnRlamF0IGxhIHByb3BvcmNpw7MgY29tIHNpIGZvcyBkaXJlY3RhLiBBcXXDrSBsYSBtaWRhIGRlbCBwb3QgaSBlbCBub21icmUgZGUgcG90cyBzw7NuIElOVkVSU0FNRU5UIHByb3BvcmNpb25hbHM6IGEgcG90cyBtw6lzIHBldGl0cywgZW4gY2FsZW4gbcOpcywgbm8gbWVueXMuIiwgIlNlbWJsYSBxdWUgaGFzIGRpdmlkaXQgJDM6MjQkIGVuIGNvbXB0ZXMgZGUgJDI0OjMkOiBsYSBxdWFudGl0YXQgdG90YWwgZGUgcGludHVyYSBlcyByZXBhcnRlaXggZW50cmUgbGEgbWlkYSBkZSBjYWRhIHBvdCBub3UsIG5vIGFsIHJldsOpcy4iLCAiIl0sICJlcnIiOiBbIk9SRFJFX01VTFRJUExJQ0FDSU9fRElWSVNJTyIsICJDUkVVQU1FTlRfSU5WRVJUSVQiLCAiRElWSVNJT19RVU9DSUVOVF9SRVNJRFVfQ0FOVklBVFMiLCAiIl0sICJyZXMiOiBbIlBpbnR1cmEgdG90YWw6ICQ2XFxjZG90ND0yNCQga2ciLCAiJFxcZGZyYWN7MjR9ezN9PTgkIHBvdHMgZGUgJDMkIGtnIl19"
+   "clau": "eyJvayI6IDMsICJkaWFnIjogWyJBcXVlc3QgdmFsb3Igc3VydCBkZSBtdWx0aXBsaWNhciAkNlxcY2RvdDMkIGVuIGNvbXB0ZXMgZGUgZGl2aWRpciBsYSBwaW50dXJhIHRvdGFsICgkMjQkIGtnKSBlbnRyZSBsYSBtaWRhIGRlbCBwb3Qgbm91LiIsICJIYXMgcGxhbnRlamF0IGxhIHByb3BvcmNpw7MgY29tIHNpIGZvcyBkaXJlY3RhLiBBcXXDrSBsYSBtaWRhIGRlbCBwb3QgaSBlbCBub21icmUgZGUgcG90cyBzw7NuIElOVkVSU0FNRU5UIHByb3BvcmNpb25hbHM6IGEgcG90cyBtw6lzIHBldGl0cywgZW4gY2FsZW4gbcOpcywgbm8gbWVueXMuIiwgIkhhcyBkaXZpZGl0IGVscyAkNiQgcG90cyBlbnRyZSAkMyQuIFByaW1lciBjYWwgc2FiZXIgcXVhbnRhIHBpbnR1cmEgaGkgaGE6ICQ2XFxjZG90ND0yNCQga2cuIiwgIiJdLCAiZXJyIjogWyJPUkRSRV9NVUxUSVBMSUNBQ0lPX0RJVklTSU8iLCAiQ1JFVUFNRU5UX0lOVkVSVElUIiwgIlRFUk1FX09CTElEQVRfT1BFUkFDSU8iLCAiIl0sICJyZXMiOiBbIlBpbnR1cmEgdG90YWw6ICQ2XFxjZG90ND0yNCQga2ciLCAiJFxcZGZyYWN7MjR9ezN9PTgkIHBvdHMgZGUgJDMkIGtnIl19"
   },
   {
    "id": "103",
@@ -231,7 +232,7 @@ window.FULL = {
    "opcions": [
     "$22{,}5$ €",
     "$10$ €",
-    "$13{,}5$ €",
+    "$12$ €",
     "$1{,}67$ €"
    ],
    "pistes": [
@@ -239,7 +240,7 @@ window.FULL = {
     "Dies i despesa diària són inversament proporcionals: reparteix els $90$ € entre els $9$ dies nous dividint directament."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJIYXMgdHJhY3RhdCBkaWVzIGkgZGVzcGVzYSBkacOgcmlhIGNvbSBhIG1hZ25pdHVkcyBkaXJlY3RhbWVudCBwcm9wb3JjaW9uYWxzOyBhcXXDrSBzw7NuIElOVkVSU0FNRU5UIHByb3BvcmNpb25hbHM6IHNpIHZvbHMgcXVlIGV0IGR1cmluIG3DqXMgZGllcywgaGFzIGRlIGdhc3RhciBtZW55cyBjYWRhIGRpYS4iLCAiIiwgIk5vIHN1cnQgZGUgcmVwYXJ0aXIgZWxzIGRpbmVycyB0b3RhbHMgZW50cmUgZWxzIDkgZGllcyBub3VzOiBjYWxjdWxhIHByaW1lciBlbCB0b3RhbCAoJDE1XFxjZG90Nj05MCQg4oKsKSBpIGRlc3Byw6lzICQ5MDo5JC4iLCAiU2VtYmxhIHF1ZSBoYXMgZGl2aWRpdCAkOToxNSQgZW4gY29tcHRlcyBkZSByZXBhcnRpciBlbHMgJDkwJCDigqwgdG90YWxzIGVudHJlIGVscyAkOSQgZGllcy4iXSwgImVyciI6IFsiQ1JFVUFNRU5UX0lOVkVSVElUIiwgIiIsICJURVJNRV9PQkxJREFUX09QRVJBQ0lPIiwgIkRJVklTSU9fUVVPQ0lFTlRfUkVTSURVX0NBTlZJQVRTIl0sICJyZXMiOiBbIkRpbmVycyB0b3RhbHM6ICQxNVxcY2RvdDY9OTAkIOKCrCIsICIkXFxkZnJhY3s5MH17OX09MTAkIOKCrCBkaWFyaXMiXX0="
+   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJIYXMgdHJhY3RhdCBkaWVzIGkgZGVzcGVzYSBkacOgcmlhIGNvbSBhIG1hZ25pdHVkcyBkaXJlY3RhbWVudCBwcm9wb3JjaW9uYWxzOyBhcXXDrSBzw7NuIElOVkVSU0FNRU5UIHByb3BvcmNpb25hbHM6IHNpIHZvbHMgcXVlIGV0IGR1cmluIG3DqXMgZGllcywgaGFzIGRlIGdhc3RhciBtZW55cyBjYWRhIGRpYS4iLCAiIiwgIkhhcyByZXN0YXQgJDMkIHBlcnF1w6ggc8OzbiAkMyQgZGllcyBtw6lzLiBSZXBhcnRlaXggZWxzIGRpbmVycyBxdWUgdGVuczogJDE1XFxjZG90Nj05MCQg4oKsIGVudHJlICQ5JCBkaWVzLiIsICJIYXMgZGl2aWRpdCAkMTUkIGVudHJlICQ5JC4gRWwgcXVlIGVzIHJlcGFydGVpeCBzw7NuIHRvdHMgZWxzIGRpbmVyczogJDE1XFxjZG90Nj05MCQg4oKsLiJdLCAiZXJyIjogWyJDUkVVQU1FTlRfSU5WRVJUSVQiLCAiIiwgIlJBT05BTUVOVF9BRERJVElVIiwgIkRJVklTSU9fUVVPQ0lFTlRfUkVTSURVX0NBTlZJQVRTIl0sICJyZXMiOiBbIkRpbmVycyB0b3RhbHM6ICQxNVxcY2RvdDY9OTAkIOKCrCIsICIkXFxkZnJhY3s5MH17OX09MTAkIOKCrCBkaWFyaXMiXX0="
   },
   {
    "id": "105a",
@@ -297,7 +298,7 @@ window.FULL = {
    "opcions": [
     "$0{,}1875$ s",
     "$0{,}48$ s",
-    "$1{,}33$ s",
+    "$5{,}33$ s",
     "$0{,}3$ s"
    ],
    "pistes": [
@@ -305,7 +306,7 @@ window.FULL = {
     "Planteja la regla de tres directa $\\dfrac{50\\text{ m}}{0{,}3\\text{ s}}=\\dfrac{80\\text{ m}}{x}$."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJBcXVlc3QgdmFsb3Igc3VydCBkJ2ludmVydGlyIGxhIHByb3BvcmNpw7M6IGEgTcOJUyBkaXN0w6BuY2lhLCBsJ2VjbyB0cmlnYSBNw4lTIGEgYXJyaWJhciwgbm8gbWVueXMuIFBsYW50ZWphICRcXGZyYWN7NTB9ezB7LH0zfT1cXGZyYWN7ODB9e3h9JC4iLCAiIiwgIlNlbWJsYSBxdWUgaGFzIGRpdmlkaXQgJDgwOjB7LH0zXFxjZG90NTAkIGVuIHVuIG9yZHJlIGVxdWl2b2NhdDogcmV2aXNhIGxhIHJlZ2xhIGRlIHRyZXMgJFxcZnJhY3s1MH17MHssfTN9PVxcZnJhY3s4MH17eH0kIHBhcyBhIHBhcy4iLCAiQXF1ZXN0IMOpcyBlbCB0ZW1wcyBkZSBsJ2VjbyBhICQ1MCQgbSwgbm8gYSAkODAkIG06IGxhIGRpc3TDoG5jaWEgaGEgY2FudmlhdCwgYWl4w60gcXVlIGVsIHRlbXBzIHRhbWLDqSBoYSBkZSBjYW52aWFyIGVuIGxhIG1hdGVpeGEgcHJvcG9yY2nDsy4iXSwgImVyciI6IFsiQ1JFVUFNRU5UX0lOVkVSVElUIiwgIiIsICJESVZJU0lPX1FVT0NJRU5UX1JFU0lEVV9DQU5WSUFUUyIsICJQUk9HUkVTU0lPX0lOVkVOVEFEQSJdLCAicmVzIjogWyIkXFxkZnJhY3s1MH17MHssfTN9PVxcZGZyYWN7ODB9e3h9IFxcO1xcTG9uZ3JpZ2h0YXJyb3dcXDsgeD1cXGRmcmFjezB7LH0zXFxjZG90ODB9ezUwfSQiLCAiJHg9MHssfTQ4JCBzIl19"
+   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJBcXVlc3QgdmFsb3Igc3VydCBkJ2ludmVydGlyIGxhIHByb3BvcmNpw7M6IGEgTcOJUyBkaXN0w6BuY2lhLCBsJ2VjbyB0cmlnYSBNw4lTIGEgYXJyaWJhciwgbm8gbWVueXMuIFBsYW50ZWphICRcXGZyYWN7NTB9ezB7LH0zfT1cXGZyYWN7ODB9e3h9JC4iLCAiIiwgIkhhcyBkaXZpZGl0IGVudHJlICQweyx9MyQgZW4gY29tcHRlcyBkZSBtdWx0aXBsaWNhcjogZWwgdGVtcHMgw6lzICQweyx9M1xcY2RvdFxcZGZyYWN7ODB9ezUwfSQuIiwgIkFxdWVzdCDDqXMgZWwgdGVtcHMgZGUgbCdlY28gYSAkNTAkIG0sIG5vIGEgJDgwJCBtOiBsYSBkaXN0w6BuY2lhIGhhIGNhbnZpYXQsIGFpeMOtIHF1ZSBlbCB0ZW1wcyB0YW1iw6kgaGEgZGUgY2FudmlhciBlbiBsYSBtYXRlaXhhIHByb3BvcmNpw7MuIl0sICJlcnIiOiBbIkNSRVVBTUVOVF9JTlZFUlRJVCIsICIiLCAiRElWSVNJT19RVU9DSUVOVF9SRVNJRFVfQ0FOVklBVFMiLCAiUFJPR1JFU1NJT19JTlZFTlRBREEiXSwgInJlcyI6IFsiJFxcZGZyYWN7NTB9ezB7LH0zfT1cXGRmcmFjezgwfXt4fSBcXDtcXExvbmdyaWdodGFycm93XFw7IHg9XFxkZnJhY3sweyx9M1xcY2RvdDgwfXs1MH0kIiwgIiR4PTB7LH00OCQgcyJdfQ=="
   },
   {
    "id": "106b",
@@ -327,7 +328,7 @@ window.FULL = {
     "Aïlla $x$ multiplicant en creu."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDAsICJkaWFnIjogWyIiLCAiQXF1ZXN0IHZhbG9yIHN1cnQgZCdpbnZlcnRpciBsYSBwcm9wb3JjacOzOiBjYWwgJFxcZnJhY3s1MH17MHssfTN9PVxcZnJhY3t4fXsxfSQsIG5vIGxhIGZyYWNjacOzIGFsIHJldsOpcy4iLCAiSGFzIHN1bWF0ICQ1MCQgaSAkMHssfTMkIGVuIGNvbXB0ZXMgZGUgcGxhbnRlamFyIGxhIHJlZ2xhIGRlIHRyZXMgJFxcZnJhY3s1MH17MHssfTN9PVxcZnJhY3t4fXsxfSQuIiwgIk5vIGNvaW5jaWRlaXggYW1iICRcXGRmcmFjezUwXFxjZG90MX17MHssfTN9JDogY29tcHJvdmEgcXVlIGhhcyBkaXZpZGl0IHBlciAkMHssfTMkIGkgbm8gcXVlIGhpIGhhcyBtdWx0aXBsaWNhdC4iXSwgImVyciI6IFsiIiwgIkNSRVVBTUVOVF9JTlZFUlRJVCIsICJTVU1BX0VOX0xMT0NfUkVTVEEiLCAiT1JEUkVfTVVMVElQTElDQUNJT19ESVZJU0lPIl0sICJyZXMiOiBbIiRcXGRmcmFjezUwfXsweyx9M309XFxkZnJhY3t4fXsxfSBcXDtcXExvbmdyaWdodGFycm93XFw7IHg9XFxkZnJhY3s1MFxcY2RvdDF9ezB7LH0zfT1cXGRmcmFjezUwMH17M30kIiwgIiR4XFxhcHByb3gxNjZ7LH02NyQgbSJdfQ=="
+   "clau": "eyJvayI6IDAsICJkaWFnIjogWyIiLCAiQXF1ZXN0IHZhbG9yIHN1cnQgZCdpbnZlcnRpciBsYSBwcm9wb3JjacOzOiBjYWwgJFxcZnJhY3s1MH17MHssfTN9PVxcZnJhY3t4fXsxfSQsIG5vIGxhIGZyYWNjacOzIGFsIHJldsOpcy4iLCAiSGFzIHN1bWF0ICQ1MCQgaSAkMHssfTMkIGVuIGNvbXB0ZXMgZGUgcGxhbnRlamFyIGxhIHJlZ2xhIGRlIHRyZXMgJFxcZnJhY3s1MH17MHssfTN9PVxcZnJhY3t4fXsxfSQuIiwgIkhhcyBtdWx0aXBsaWNhdCAkNTBcXGNkb3Qweyx9MyQuIENhbCBkaXZpZGlyOiAkNTA6MHssfTMkLiJdLCAiZXJyIjogWyIiLCAiQ1JFVUFNRU5UX0lOVkVSVElUIiwgIlNVTUFfRU5fTExPQ19SRVNUQSIsICJPUkRSRV9NVUxUSVBMSUNBQ0lPX0RJVklTSU8iXSwgInJlcyI6IFsiJFxcZGZyYWN7NTB9ezB7LH0zfT1cXGRmcmFje3h9ezF9IFxcO1xcTG9uZ3JpZ2h0YXJyb3dcXDsgeD1cXGRmcmFjezUwXFxjZG90MX17MHssfTN9PVxcZGZyYWN7NTAwfXszfSQiLCAiJHhcXGFwcHJveDE2NnssfTY3JCBtIl19"
   },
   {
    "id": "107",
@@ -361,17 +362,17 @@ window.FULL = {
    "encapcalament": "",
    "enunciat": "La propietària d'una pensió disposa de menjar per alimentar els seus 18 hostes durant 12 dies. A última hora, el nombre d'hostes ha augmentat en 6 persones. Per a quants dies tindrà menjar?",
    "opcions": [
-    "$8$ dies",
+    "$36$ dies",
     "$16$ dies",
     "$9$ dies",
-    "$3$ dies"
+    "$6$ dies"
    ],
    "pistes": [
     "Calcula primer la quantitat total de menjar en «dies-hoste»: $18\\cdot12=216$.",
     "Ara hi ha $18+6=24$ hostes. Hostes i dies són inversament proporcionals: reparteix el total entre els $24$ hostes."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJSZXZpc2EgZWwgbm9tYnJlIHRvdGFsIGQnaG9zdGVzOiBhcmEgbidoaSBoYSAkMTgrNj0yNCQsIG5vICQxOCs2KzE9MjUkIG5pIGNhcCBhbHRyYSB4aWZyYTsgcmVwYXJ0ZWl4IGVscyAkMjE2JCBkaWVzLWhvc3RlIGVudHJlICQyNCQgaG9zdGVzLiIsICJIYXMgdHJhY3RhdCBob3N0ZXMgaSBkaWVzIGNvbSBhIG1hZ25pdHVkcyBkaXJlY3RhbWVudCBwcm9wb3JjaW9uYWxzOyBhcXXDrSBzw7NuIElOVkVSU0FNRU5UIHByb3BvcmNpb25hbHM6IGEgTcOJUyBob3N0ZXMsIGVsIG1lbmphciBkdXJhIE1FTllTIGRpZXMsIG5vIG3DqXMuIiwgIiIsICJBcXVlc3QgdmFsb3Igbm8gc3VydCBkZSByZXBhcnRpciBlbCB0b3RhbCBkZSBkaWVzLWhvc3RlICgkMjE2JCkgZW50cmUgZWxzICQyNCQgaG9zdGVzIGFjdHVhbHM6IHJldmlzYSBlbCBjw6BsY3VsICQyMTY6MjQkLiJdLCAiZXJyIjogWyJURVJNRV9PQkxJREFUX09QRVJBQ0lPIiwgIkNSRVVBTUVOVF9JTlZFUlRJVCIsICIiLCAiT1JEUkVfTVVMVElQTElDQUNJT19ESVZJU0lPIl0sICJyZXMiOiBbIk1lbmphciB0b3RhbDogJDE4XFxjZG90MTI9MjE2JCBkaWVzLWhvc3RlIiwgIkhvc3RlcyBhY3R1YWxzOiAkMTgrNj0yNCQiLCAiJFxcZGZyYWN7MjE2fXsyNH09OSQgZGllcyJdfQ=="
+   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJIYXMgcmVwYXJ0aXQgZWwgbWVuamFyIG5vbcOpcyBlbnRyZSBlbHMgJDYkIGhvc3RlcyBub3VzLiBBcmEgbidoaSBoYSAkMTgrNj0yNCQuIiwgIkhhcyB0cmFjdGF0IGhvc3RlcyBpIGRpZXMgY29tIGEgbWFnbml0dWRzIGRpcmVjdGFtZW50IHByb3BvcmNpb25hbHM7IGFxdcOtIHPDs24gSU5WRVJTQU1FTlQgcHJvcG9yY2lvbmFsczogYSBNw4lTIGhvc3RlcywgZWwgbWVuamFyIGR1cmEgTUVOWVMgZGllcywgbm8gbcOpcy4iLCAiIiwgIkhhcyByZXN0YXQgaG9zdGVzIGFscyBkaWVzLCAkMTItNiQuIENhbGN1bGEgbGVzIHJhY2lvbnMsICQxOFxcY2RvdDEyPTIxNiQsIGkgcmVwYXJ0ZWl4LWxlcyBlbnRyZSAkMjQkIGhvc3Rlcy4iXSwgImVyciI6IFsiVEVSTUVfT0JMSURBVF9PUEVSQUNJTyIsICJDUkVVQU1FTlRfSU5WRVJUSVQiLCAiIiwgIlJBT05BTUVOVF9BRERJVElVIl0sICJyZXMiOiBbIk1lbmphciB0b3RhbDogJDE4XFxjZG90MTI9MjE2JCBkaWVzLWhvc3RlIiwgIkhvc3RlcyBhY3R1YWxzOiAkMTgrNj0yNCQiLCAiJFxcZGZyYWN7MjE2fXsyNH09OSQgZGllcyJdfQ=="
   }
  ]
 };

@@ -82,9 +82,8 @@ Q("101", 101, "", B1, tipus="A",
    D("$242$ g", "RAONAMENT_ADDITIU",
      "Has sumat $2$ perquè hi ha $2$ persones més. La quantitat no creix "
      "sumant: cada persona necessita $240:6=40$ g."),
-   D("$300$ g", "PROGRESSIO_INVENTADA",
-     "Aquest valor no surt de la proporció donada: comprova-ho amb la "
-     "regla de tres $\\frac{6}{240}=\\frac{8}{x}$ en comptes d'estimar-lo.")],
+   D("$40$ g", "PAS_INTERMEDI_PER_RESPOSTA",
+     "Això és el que necessita una sola persona. Falta multiplicar per $8$.")],
   pistes=["Persones i quantitat de salmó són magnituds directament "
    "proporcionals: a més persones, més salmó.",
    "Planteja la regla de tres directa "
@@ -110,10 +109,9 @@ Q("102", 102, "", B1, tipus="A",
    D("$18$ pots", "ORDRE_MULTIPLICACIO_DIVISIO",
      "Aquest valor surt de multiplicar $6\\cdot3$ en comptes de "
      "dividir la pintura total ($24$ kg) entre la mida del pot nou."),
-   D("$2$ pots", "DIVISIO_QUOCIENT_RESIDU_CANVIATS",
-     "Sembla que has dividit $3:24$ en comptes de $24:3$: la "
-     "quantitat total de pintura es reparteix entre la mida de cada "
-     "pot nou, no al revés.")],
+   D("$2$ pots", "TERME_OBLIDAT_OPERACIO",
+     "Has dividit els $6$ pots entre $3$. Primer cal saber quanta pintura hi "
+     "ha: $6\\cdot4=24$ kg.")],
   pistes=["Calcula primer la pintura total: $6$ pots de $4$ kg són "
    "$6\\cdot4=24$ kg.",
    "El nombre de pots i la seva mida són inversament proporcionals: "
@@ -131,13 +129,12 @@ Q("103", 103, "", B1, tipus="A",
      "Has tractat dies i despesa diària com a magnituds directament "
      "proporcionals; aquí són INVERSAMENT proporcionals: si vols que "
      "et durin més dies, has de gastar menys cada dia."),
-   D("$13{,}5$ €", "TERME_OBLIDAT_OPERACIO",
-     "No surt de repartir els diners totals entre els 9 dies nous: "
-     "calcula primer el total ($15\\cdot6=90$ €) i després "
-     "$90:9$."),
+   D("$12$ €", "RAONAMENT_ADDITIU",
+     "Has restat $3$ perquè són $3$ dies més. Reparteix els diners que tens: "
+     "$15\\cdot6=90$ € entre $9$ dies."),
    D("$1{,}67$ €", "DIVISIO_QUOCIENT_RESIDU_CANVIATS",
-     "Sembla que has dividit $9:15$ en comptes de repartir els $90$ € "
-     "totals entre els $9$ dies.")],
+     "Has dividit $15$ entre $9$. El que es reparteix són tots els diners: "
+     "$15\\cdot6=90$ €.")],
   pistes=["Calcula primer els diners totals de què disposes: "
    "$15\\cdot6=90$ €.",
    "Dies i despesa diària són inversament proporcionals: reparteix "
@@ -156,12 +153,11 @@ Q("104", 104, "", B1, tipus="A",
      "Has invertit la proporció: a MÉS temps accelerant, MÉS "
      "velocitat s'assoleix, no menys. Planteja "
      "$\\frac{2}{30\\,000}=\\frac{5}{x}$."),
-   D("$60\\,000$ km/h", "PROGRESSIO_INVENTADA",
-     "Aquest valor no surt de la regla de tres donada: comprova "
-     "$x=\\dfrac{30\\,000\\cdot5}{2}$ pas a pas."),
-   D("$45\\,000$ km/h", "TERME_OBLIDAT_OPERACIO",
-     "No coincideix amb $\\dfrac{30\\,000\\cdot5}{2}$: revisa "
-     "el producte i la divisió per separat.")],
+   D("$150\\,000$ km/h", "TERME_OBLIDAT_OPERACIO",
+     "Has multiplicat per $5$, però els $30\\,000$ km/h són de $2$ minuts. "
+     "Falta dividir entre $2$."),
+   D("$15\\,000$ km/h", "PAS_INTERMEDI_PER_RESPOSTA",
+     "Aquesta és la velocitat en $1$ minut. Falta multiplicar per $5$.")],
   pistes=["Temps i velocitat assolida són directament proporcionals: el coet "
    "accelera a ritme constant.",
    "Planteja la regla de tres directa "
@@ -235,10 +231,9 @@ Q("106a", 106, "a", B1, tipus="A",
      "Aquest és el temps de l'eco a $50$ m, no a $80$ m: la distància "
      "ha canviat, així que el temps també ha de canviar en la "
      "mateixa proporció."),
-   D("$1{,}33$ s", "DIVISIO_QUOCIENT_RESIDU_CANVIATS",
-     "Sembla que has dividit $80:0{,}3\\cdot50$ en un ordre "
-     "equivocat: revisa la regla de tres $\\frac{50}{0{,}3}="
-     "\\frac{80}{x}$ pas a pas.")],
+   D("$5{,}33$ s", "DIVISIO_QUOCIENT_RESIDU_CANVIATS",
+     "Has dividit entre $0{,}3$ en comptes de multiplicar: el temps és "
+     "$0{,}3\\cdot\\dfrac{80}{50}$.")],
   pistes=["Distància i temps de l'eco són directament proporcionals: a $50$ "
    "m corresponen $0{,}3$ s.",
    "Planteja la regla de tres directa "
@@ -257,8 +252,7 @@ Q("106b", 106, "b", B1, tipus="A",
      "Aquest valor surt d'invertir la proporció: cal "
      "$\\frac{50}{0{,}3}=\\frac{x}{1}$, no la fracció al revés."),
    D("$15$ m", "ORDRE_MULTIPLICACIO_DIVISIO",
-     "No coincideix amb $\\dfrac{50\\cdot1}{0{,}3}$: comprova que has "
-     "dividit per $0{,}3$ i no que hi has multiplicat."),
+     "Has multiplicat $50\\cdot0{,}3$. Cal dividir: $50:0{,}3$."),
    D("$50{,}3$ m", "SUMA_EN_LLOC_RESTA",
      "Has sumat $50$ i $0{,}3$ en comptes de plantejar la regla de "
      "tres $\\frac{50}{0{,}3}=\\frac{x}{1}$.")],
@@ -304,14 +298,12 @@ Q("108", 108, "", B1, tipus="A",
      "Has tractat hostes i dies com a magnituds directament "
      "proporcionals; aquí són INVERSAMENT proporcionals: a MÉS "
      "hostes, el menjar dura MENYS dies, no més."),
-   D("$8$ dies", "TERME_OBLIDAT_OPERACIO",
-     "Revisa el nombre total d'hostes: ara n'hi ha $18+6=24$, no "
-     "$18+6+1=25$ ni cap altra xifra; reparteix els $216$ dies-hoste "
-     "entre $24$ hostes."),
-   D("$3$ dies", "ORDRE_MULTIPLICACIO_DIVISIO",
-     "Aquest valor no surt de repartir el total de dies-hoste ($216$) "
-     "entre els $24$ hostes actuals: revisa el càlcul "
-     "$216:24$.")],
+   D("$36$ dies", "TERME_OBLIDAT_OPERACIO",
+     "Has repartit el menjar només entre els $6$ hostes nous. Ara n'hi ha "
+     "$18+6=24$."),
+   D("$6$ dies", "RAONAMENT_ADDITIU",
+     "Has restat hostes als dies, $12-6$. Calcula les racions, "
+     "$18\\cdot12=216$, i reparteix-les entre $24$ hostes.")],
   pistes=["Calcula primer la quantitat total de menjar en «dies-hoste»: "
    "$18\\cdot12=216$.",
    "Ara hi ha $18+6=24$ hostes. Hostes i dies són inversament "
@@ -358,11 +350,10 @@ Q("110", 110, "", B2, tipus="A",
      "(els diners que et descompten): l'enunciat pregunta quant "
      "t'estalvies, no quant pagues."),
    D("$1{,}4$ €", "ORDRE_MULTIPLICACIO_DIVISIO",
-     "No coincideix amb $21\\cdot\\dfrac{15}{100}$: revisa el "
-     "producte pas a pas, sense arrodonir abans d'hora."),
-   D("$6$ €", "PROGRESSIO_INVENTADA",
-     "Aquest valor no surt de calcular el $15\\,\\%$ de $21$: fes "
-     "$21\\cdot\\dfrac{15}{100}$ i comprova el resultat.")],
+     "Has dividit $21$ entre $15$. El $15\\,\\%$ és $\\dfrac{15}{100}$: cal "
+     "calcular $21\\cdot\\dfrac{15}{100}$."),
+   D("$6$ €", "PRODUCTE_PER_SUMA",
+     "Has restat $21-15$. El $15$ és un percentatge, no euros.")],
   pistes=["L'estalvi és el $15\\,\\%$ del preu original, $21$ €.",
    "Calcula'l com $21\\cdot\\dfrac{15}{100}$."],
   resolucio=[r"$21\cdot\dfrac{15}{100}=21\cdot0{,}15$",
@@ -381,9 +372,9 @@ Q("111", 111, "", B2, tipus="A",
    D("$78$ alumnes", "SUMA_EN_LLOC_RESTA",
      "Sembla que has sumat $63+15$ en comptes de plantejar "
      "l'equació $0{,}15\\cdot T=63$ i aïllar $T$."),
-   D("$630$ alumnes", "ORDRE_MULTIPLICACIO_DIVISIO",
-     "No coincideix amb $\\dfrac{63}{0{,}15}$: revisa la divisió, "
-     "sobretot la posició de la coma.")],
+   D("$4\\,200$ alumnes", "PERCENTATGE_DECIMAL_MAL",
+     "El $15\\,\\%$ és $0{,}15$, no $0{,}015$: es divideix entre $100$, no "
+     "entre $1\\,000$.")],
   pistes=["Anomena $T$ el total d'alumnes de l'institut. Els $63$ que han "
    "viatjat són el $15\\,\\%$ d'aquest total: $0{,}15\\cdot T=63$.",
    "Aïlla $T$ dividint: $T=\\dfrac{63}{0{,}15}$."],
@@ -403,9 +394,7 @@ Q("112a", 112, "a", B2, tipus="A",
      "de dividir: com que $300$ és el resultat d'aplicar el "
      "$0{,}8\\,\\%$ a les vendes, cal dividir $300$ entre $0{,}008$."),
    D("$375$ €", "PERCENTATGE_DECIMAL_MAL",
-     "No coincideix amb $\\dfrac{300}{0{,}008}$: revisa que has "
-     "passat correctament el $0{,}8\\,\\%$ a la seva forma decimal "
-     "($0{,}008$, no $0{,}08$)."),
+     "El $0{,}8\\,\\%$ és $0{,}008$, no $0{,}8$: falta dividir entre $100$."),
    D("$3\\,750$ €", "PERCENTATGE_DECIMAL_MAL",
      "T'has deixat una xifra pel camí en convertir el $0{,}8\\,\\%$ a "
      "decimal: $0{,}8\\,\\%=0{,}008$, no $0{,}08$; revisa la divisió "
@@ -426,13 +415,13 @@ Q("112b", 112, "b", B2, tipus="A",
      "T'has deixat una xifra pel camí en convertir el $0{,}8\\,\\%$ a "
      "decimal: $0{,}8\\,\\%=0{,}008$, no $0{,}08$; multiplica de nou "
      "$45\\,000\\cdot0{,}008$."),
-   D("$56{,}25$ €", "CREUAMENT_INVERTIT",
+   D("$5\\,625\\,000$ €", "CREUAMENT_INVERTIT",
      "Aquest valor surt de dividir $45\\,000:0{,}008$ en comptes de "
      "multiplicar: aquí es demana la comissió a partir de les "
      "vendes, així que cal $0{,}008\\cdot45\\,000$."),
    D("$36$ €", "PERCENTATGE_DECIMAL_MAL",
-     "T'has deixat una xifra pel camí en convertir el $0{,}8\\,\\%$ a "
-     "decimal: revisa que $0{,}8\\,\\%=0{,}008$, i multiplica de nou.")],
+     "El $0{,}8\\,\\%$ és $0{,}008$, no $0{,}0008$: es divideix entre $100$, "
+     "no entre $1\\,000$.")],
   pistes=["La comissió és el $0{,}8\\,\\%$ de les vendes: "
    "$0{,}008\\cdot45\\,000$.",
    "Multiplica amb cura la posició de la coma decimal."],
@@ -459,9 +448,9 @@ Q("113", 113, "", B3, tipus="A",
      "Aquest és el preu després NOMÉS del primer augment: encara "
      "falta aplicar el segon $3\\,\\%$ sobre aquest nou preu, no "
      "aturar-se aquí."),
-   D("$78{,}48$ €", "PROGRESSIO_INVENTADA",
-     "No coincideix amb aplicar el factor $1{,}03$ dues vegades "
-     "seguides sobre $72$: torna a fer el càlcul pas a pas.")],
+   D("$78{,}48$ €", "PERCENTATGES_SUMATS",
+     "Has fet $3\\cdot3=9$ i has apujat un $9\\,\\%$. El que es multiplica són "
+     "els factors: $1{,}03\\cdot1{,}03$.")],
   pistes=["Apujar un preu un $3\\,\\%$ equival a multiplicar-lo per "
    "$1{,}03$.",
    "El segon augment es calcula sobre el preu JA apujat: cal "
@@ -485,10 +474,9 @@ Q("114", 114, "", B3, tipus="A",
      "calculés sobre el preu ORIGINAL; com que es calcula sobre el "
      "preu ja incrementat la primera setmana, els factors "
      "s'han de MULTIPLICAR, no sumar."),
-   D("$10{,}0\\,\\%$", "PRODUCTE_MAL",
-     "Aquest valor no surt de multiplicar els factors "
-     "$1{,}02\\cdot1{,}05$: revisa el producte i resta-hi $1$ al "
-     "final per obtenir el percentatge d'increment."),
+   D("$10\\,\\%$", "PRODUCTE_MAL",
+     "Has multiplicat els percentatges, $2\\cdot5$. Es multipliquen els "
+     "factors, $1{,}02\\cdot1{,}05$, i després es resta $1$."),
    D("$1{,}071\\,\\%$", "ORDRE_MULTIPLICACIO_DIVISIO",
      "El factor global és $1{,}071$, però el percentatge d'increment "
      "és $(1{,}071-1)\\cdot100=7{,}1\\,\\%$, no el factor tal qual "
@@ -522,11 +510,9 @@ Q("115", 115, "", B3, tipus="A",
      "Aquest és el preu just DESPRÉS de l'augment, abans d'aplicar "
      "la rebaixa del $10\\,\\%$ que ve tot seguit: encara falta "
      "aquest segon pas."),
-   D("El preu final és $180$ €, $20$ € menys que el preu inicial",
-     "ORDRE_MULTIPLICACIO_DIVISIO",
-     "No coincideix amb aplicar primer el factor $1{,}10$ i després "
-     "el factor $0{,}90$ sobre el preu ja apujat: torna a fer els "
-     "dos passos per separat.")],
+   D("El preu final és $180$ €, $20$ € menys que el preu inicial", "TERME_OBLIDAT_OPERACIO",
+     "Has aplicat la rebaixa al preu inicial. Es fa sobre el preu ja apujat, "
+     "$220$ €.")],
   pistes=["Apujar un $10\\,\\%$ multiplica per $1{,}10$; rebaixar un "
    "$10\\,\\%$ (sobre el preu ja apujat) multiplica per $0{,}90$.",
    "Aplica els dos factors seguits, sobre el preu que resulti de "

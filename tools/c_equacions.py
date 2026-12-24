@@ -219,14 +219,14 @@ E75 = "Resol."
 Q("75a", 75, "a", B1, tipus="A",
   enunciat=r"$6(x+11) = 40 + 6(x+2)$",
   correcta=sense_solucio_tex(),
-  distractors=[D(x_tex(F(-52, 6)), "PARENTESI_NO_DISTRIBUIT",
-     "Treu els dos parèntesis i passa els termes amb $x$ a "
-     "l'esquerra. Quants en queden?"),
+  distractors=[D("$x=-\\dfrac{7}{6}$", "AGRUPACIO_TERMES_MAL",
+     "El $6x$ de la dreta canvia de signe quan passa a l'esquerra. Què queda "
+     "amb $x$?"),
    D(x_tex(F(0, 1)), "TERME_OBLIDAT_OPERACIO",
      "Posa $0$ en lloc de la $x$: els dos costats donen el mateix?"),
-   D(x_tex(F(52, 66)), "JERARQUIA",
-     "Treu primer els dos parèntesis i mira què passa amb els "
-     "termes amb $x$.")],
+   D("$x=-\\dfrac{13}{20}$", "JERARQUIA",
+     "Has sumat primer $40+6$. El $6$ multiplica el parèntesi, i això es fa "
+     "abans.")],
   pistes=["Distribueix el $6$ a dins de cada parèntesi abans de res.",
    "Un cop distribuïts els parèntesis, agrupa els termes amb $x$ a un "
    "costat i els números a l'altre."],
@@ -244,12 +244,11 @@ Q("75b", 75, "b", B1, tipus="A",
   distractors=[D(x_tex(F(-2, 5)), "SIGNE_FINAL",
      "Revisa els signes: els dels termes que canvien de costat i el "
      "de l'última divisió."),
-   D(x_tex(F(2, 11)), "MENYS_PARENTESI",
+   D("$x=-\\dfrac{2}{7}$", "MENYS_PARENTESI",
      "En distribuir $-3(12-2x)$ el signe $-$ ha d'afectar els DOS "
      "termes de dins: $-3\\cdot12=-36$ i $-3\\cdot(-2x)=+6x$."),
-   D(x_tex(F(70, 5)), "TERME_OBLIDAT_OPERACIO",
-     "S'ha perdut algun terme en agrupar; revisa que has passat TOTS "
-     "els termes amb $x$ a un costat i tots els números a l'altre.")],
+   D(x_tex(F(70, 5)), "SIGNE_TERME_INDEPENDENT",
+     "El $-34$ de l'esquerra canvia de signe quan passa a la dreta.")],
   pistes=["Distribueix els dos parèntesis: el de l'esquerra ($2$) i el de la "
    "dreta, on el $-3$ afecta els dos termes de dins.",
    "Un cop sense parèntesis, agrupa els termes amb $x$ a un costat i "
@@ -267,12 +266,11 @@ Q("75c", 75, "c", B1, tipus="A",
   distractors=[D(x_tex(F(-4, 1)), "MENYS_PARENTESI",
      "El $-5$ ha d'afectar els DOS termes de dins del parèntesi: "
      "$-5\\cdot x=-5x$ i $-5\\cdot(-2)=+10$, no només el primer."),
-   D(x_tex(F(2, 1)), "SIGNE_TERME_INDEPENDENT",
-     "Revisa el signe del $10$ que surt de distribuir $-5(x-2)$: "
-     "com que $-5\\cdot(-2)=+10$, el terme independent és positiu."),
-   D(x_tex(F(-1, 4)), "PRODUCTE_CREUAT",
-     "Aquesta equació no té denominadors: no cal creuar res, només "
-     "distribuir el parèntesi i aïllar $x$.")],
+   D("$x=-2$", "PARENTESI_NO_DISTRIBUIT",
+     "El $-5$ multiplica els dos termes del parèntesi: $-5\\cdot(-2)=+10$. El "
+     "$-2$ no es pot quedar igual."),
+   D("$x=-1$", "SIGNE_QUOCIENT",
+     "Revisa l'última divisió: menys entre menys, què dona?")],
   pistes=["Distribueix $-5(x-2)$: el signe $-$ afecta els dos termes de dins.",
    "Agrupa els termes amb $x$ a un costat i els números a l'altre."],
   resolucio=["$x-5(x-2)=6 \\;\\Longrightarrow\\; x-5x+10=6$",
@@ -309,9 +307,8 @@ Q("75e", 75, "e", B1, tipus="A",
    D(x_tex(F(6, 2)), "TERME_OBLIDAT_OPERACIO",
      "Revisa que has distribuït bé els DOS parèntesis abans "
      "d'agrupar: $5(x+4)=5x+20$ i $7(x-2)=7x-14$."),
-   D(x_tex(F(34, 12)), "GRAUS_MAL_AGRUPATS",
-     "Has agrupat malament els termes amb $x$ amb els termes "
-     "independents; revisa quins van junts a cada costat.")],
+   D(x_tex(F(34, 12)), "AGRUPACIO_TERMES_MAL",
+     "El $5x$ de l'esquerra canvia de signe quan passa a la dreta.")],
   pistes=["Distribueix els dos parèntesis per separat.",
    "Agrupa els termes amb $x$ a un costat i els números a l'altre."],
   resolucio=["$5(x+4)=7(x-2) \\;\\Longrightarrow\\; 5x+20=7x-14$",
@@ -328,9 +325,8 @@ Q("75f", 75, "f", B1, tipus="A",
    D(x_tex(F(-1, 1)), "SIGNE_FINAL",
      "Revisa els signes: els dels termes que canvien de costat i el "
      "de l'última divisió."),
-   D(x_tex(F(37, 5)), "TERME_OBLIDAT_OPERACIO",
-     "Revisa els signes: els dels termes que canvien de costat i el "
-     "de l'última divisió.")],
+   D("$x=\\dfrac{1}{5}$", "AGRUPACIO_TERMES_MAL",
+     "El $2x$ de la dreta canvia de signe quan passa a l'esquerra.")],
   pistes=["Distribueix el parèntesi de l'esquerra ($3$) i el de la dreta ($2$).",
    "El $-6$ no forma part de cap parèntesi: es queda tal qual en agrupar."],
   resolucio=["$3(x+7)-6=2(x+8) \\;\\Longrightarrow\\; 3x+21-6=2x+16$",
@@ -356,10 +352,10 @@ DIAG_76 = {
         r"El que val $3$ no és la $x$, sinó $\frac{x}{5}$.",
     ("a", r"$x=-15$"):
         r"$\frac{x}{5}$ és positiu. Quin signe ha de tenir la $x$?",
-    ("a", r"$x=16$"):
-        r"Revisa el càlcul: quant és $5$ vegades $3$?",
-    ("b", r"$x=-41$"):
-        r"Revisa el càlcul: quant és $2$ vegades $-21$?",
+    ("a", r"$x=\dfrac{3}{5}$"):
+        r"Has dividit entre $5$. El $5$ ja divideix la $x$: per treure'l, es multiplica.",
+    ("b", r"$x=-\dfrac{21}{2}$"):
+        r"Has dividit entre $2$. El $2$ ja divideix la $x$: per treure'l, es multiplica.",
     ("b", r"$x=-21$"):
         r"El que val $-21$ no és la $x$, sinó $\frac{x}{2}$.",
     ("b", r"$x=42$"):
@@ -378,8 +374,8 @@ DIAG_76 = {
         r"El que val $28$ no és la $x$, sinó $\frac{7x}{4}$. Comença per treure el denominador.",
     ("e", r"$x=-5$"):
         r"El que val $-5$ no és la $x$, sinó $3x$. Et falta un pas.",
-    ("e", r"$x=-\dfrac{2}{3}$"):
-        r"Revisa el càlcul: a la dreta hi ha $-5$, no $-2$.",
+    ("e", r"$x=-8$"):
+        r"Has restat $3$. El $3$ multiplica la $x$: per treure'l, es divideix.",
     ("e", r"$x=\dfrac{5}{3}$"):
         r"$3x$ és negatiu. Quin signe ha de tenir la $x$?",
     ("f", r"$x=\dfrac{25}{3}$"):
@@ -460,12 +456,17 @@ for letra, coef, dreta, correcta in casos_76:
             seen.add(cand)
             finals.append(cand)
     d1, d2, d3 = finals[:3]
+    # Els tres casos on la reserva donava «la solució bona més 1»: en lloc
+    # d'això, desfer l'operació amb la contrària de la que toca.
+    t3 = "SIGNE_FINAL"
+    if letra in ("a", "b", "e"):
+        d3, t3 = {"a": F(3, 5), "b": F(-21, 2), "e": F(-8)}[letra], "OPERACIO_INVERSA"
     Q("76" + letra, 76, letra, B1, tipus="A", enunciat=enun, correcta=x_tex(correcta),
       distractors=[D(x_tex(d1), "DENOMINADOR_NO_ELIMINAT",
          DIAG_76[letra, x_tex(d1)]),
        D(x_tex(d2), "ENTER_MULTIPLICA_DENOMINADOR",
          DIAG_76[letra, x_tex(d2)]),
-       D(x_tex(d3), "SIGNE_FINAL",
+       D(x_tex(d3), t3,
          DIAG_76[letra, x_tex(d3)])],
       pistes=pistes_76,
       resolucio=passos_76,
@@ -481,10 +482,9 @@ Q("77a", 77, "a", B1, tipus="A",
   distractors=[D(x_tex(F(3, 1)), "PRODUCTE_CREUAT",
      "T'has deixat el denominador: multiplica primer els dos "
      "costats per $5$."),
-   D(x_tex(F(-3, 1)), "SIGNE_FINAL",
-     "A l'esquerra, la $x$ té un $-2$ al costat. Com passa a la "
-     "dreta?"),
-   D(x_tex(F(1, 5)), "INVERTIDA",
+   D("$x=-2$", "OPERACIO_INVERSA",
+     "Has restat el $5$. El $5$ divideix: per treure'l, es multiplica."),
+   D("$x=\\dfrac{11}{5}$", "INVERTIDA",
      "El $5$ divideix: per treure'l, es multiplica.")],
   pistes=["Multiplica els dos costats per $5$ per eliminar el denominador.",
    "A l'esquerra et queda tot el numerador, $x-2$. Aïlla la $x$ i "
@@ -501,9 +501,8 @@ Q("77b", 77, "b", B1, tipus="A",
    D(x_tex(F(19, 1)), "SIGNE_FINAL",
      "Revisa els signes: els dels termes que canvien de costat i el "
      "de l'última divisió."),
-   D(x_tex(F(-3, 1)), "ENTER_MULTIPLICA_DENOMINADOR",
-     "Quan multipliques els dos costats per $6$, el $-7$ de la dreta "
-     "també es multiplica sencer: $6\\cdot(-7)=-42$.")],
+   D("$x=-\\dfrac{22}{3}$", "DENOMINADOR_NO_ELIMINAT",
+     "T'has deixat el denominador: multiplica primer els dos costats per $6$.")],
   pistes=["Multiplica els dos costats per $6$ per eliminar el denominador.",
    "Aïlla $x$: primer passa el $15$ a l'altre costat, després divideix."],
   resolucio=[r"$\dfrac{3x+15}{6}=-7 \;\Longrightarrow\; 3x+15=-42$",
@@ -554,9 +553,8 @@ E78 = "Calcula el valor de $x$."
 Q("78a", 78, "a", B1, tipus="A",
   enunciat=r"$\dfrac{3x}{5} + 7 = \dfrac{2x}{6} + 9$",
   correcta=x_tex(F(15, 2)),
-  distractors=[D(x_tex(F(1, 2)), "NUMERADORS_SENSE_AJUSTAR",
-     "Revisa el primer pas: en multiplicar per $30$, quant val cada "
-     "terme?"),
+  distractors=[D("$x=\\dfrac{1}{4}$", "NUMERADORS_SENSE_AJUSTAR",
+     "El $7$ i el $9$ també es multipliquen per $30$."),
    D(x_tex(F(60, 28)), "SIMPLIFICACIO_INCOMPLETA",
      "El $10x$ de la dreta canvia de signe quan passa a l'esquerra."),
    D(x_tex(F(-15, 2)), "SIGNE_FINAL",
@@ -596,10 +594,8 @@ Q("78c", 78, "c", B1, tipus="A",
    D(x_tex(F(-6, 1)), "SIGNE_FINAL",
      "Revisa els signes: els dels termes que canvien de costat i el "
      "de l'última divisió."),
-   D(x_tex(F(2, 1)), "NUMERADORS_SENSE_AJUSTAR",
-     "En multiplicar pel m.c.m.$(5,2)=10$, cada terme s'ha de "
-     "multiplicar pel factor que li correspon segons el seu propi "
-     "denominador, no tots pel mateix nombre.")],
+   D("$x=3$", "NUMERADORS_SENSE_AJUSTAR",
+     "L'$1$ de la dreta també es multiplica per $10$.")],
   pistes=["El m.c.m.$(5,2)=10$: multiplica tota l'equació per $10$.",
    "Compte amb el signe: $-\\frac{x+4}{5}$ multiplicat per $10$ dona "
    "$-2(x+4)$, i el parèntesi s'ha de distribuir sencer."],
@@ -618,9 +614,8 @@ Q("78d", 78, "d", B1, tipus="A",
    D(x_tex(F(-4, 1)), "MENYS_PARENTESI",
      "En distribuir $-(x-4)$ (que ve de $-\\frac{x-4}{6}\\cdot6$), el "
      "signe $-$ afecta els dos termes: $-x+4$, no només el primer."),
-   D(x_tex(F(2, 1)), "TERME_OBLIDAT_OPERACIO",
-     "Revisa que has passat TOTS els números a l'esquerra: "
-     "$12-28=-16$, no un altre valor.")],
+   D("$x=20$", "SIGNE_TERME_INDEPENDENT",
+     "El $28$ de l'esquerra canvia de signe quan passa a la dreta.")],
   pistes=["El m.c.m.$(2,6)=6$: multiplica tota l'equació per $6$.",
    "El $-\\frac{x-4}{6}$ es converteix en $-(x-4)$: distribueix el "
    "signe menys als dos termes."],
@@ -657,10 +652,9 @@ Q("78f", 78, "f", B1, tipus="A",
   distractors=[D(x_tex(F(-60, 1)), "SIGNE_FINAL",
      "Revisa els signes: els dels termes que canvien de costat i el "
      "de l'última divisió."),
-   D(x_tex(F(180, 1)), "SIGNE_TERME_INDEPENDENT",
-     "Revisa el pas $-x+120=60$: el $120$ ha de restar a banda i "
-     "banda, no sumar-se dues vegades."),
-   D(x_tex(F(20, 1)), "MENYS_PARENTESI",
+   D("$x=-180$", "SIGNE_TERME_INDEPENDENT",
+     "El $120$ de l'esquerra canvia de signe quan passa a la dreta."),
+   D("$x=-300$", "MENYS_PARENTESI",
      "Quan distribueixes $-3(x-20)$ i $-4(x-30)$, el signe $-$ ha "
      "d'afectar els dos termes de cada parèntesi.")],
   pistes=["El m.c.m.$(2,4,3)=12$: multiplica tota l'equació per $12$.",
@@ -681,12 +675,10 @@ Q("79a", 79, "a", B1, tipus="A",
   distractors=[D(x_tex(F(-80, 1)), "SIGNE_FINAL",
      "Revisa els signes: els dels termes que canvien de costat i el "
      "de l'última divisió."),
-   D(x_tex(F(148, 4)), "DISTRIBUCIO_INCOMPLETA",
-     "En distribuir $-3\\cdot3(x-12)$, el factor $9$ ha de "
-     "multiplicar els DOS termes del parèntesi: $9x-108$."),
-   D(x_tex(F(48, 1)), "TERME_OBLIDAT_OPERACIO",
-     "Revisa el pas $-x+68=-12$: cal aïllar correctament passant "
-     "el $68$ a l'altre costat.")],
+   D("$x=-16$", "DISTRIBUCIO_INCOMPLETA",
+     "El $9$ multiplica els dos termes del parèntesi: $-9(x-12)=-9x+108$."),
+   D("$x=-56$", "SIGNE_TERME_INDEPENDENT",
+     "El $68$ de l'esquerra canvia de signe quan passa a la dreta.")],
   pistes=["El m.c.m.$(3,4)=12$: multiplica tota l'equació per $12$.",
    "Distribueix amb cura: el $-3(x-12)$ multiplicat per $3$ dona "
    "$-9(x-12)=-9x+108$."],
@@ -701,10 +693,10 @@ Q("79b", 79, "b", B1, tipus="A",
   distractors=[D(x_tex(F(22, 17)), "SIGNE_FINAL",
      "Revisa els signes: els dels termes que canvien de costat i el "
      "de l'última divisió."),
-   D(x_tex(F(-28, 17)), "MENYS_PARENTESI",
+   D("$x=\\dfrac{58}{17}$", "MENYS_PARENTESI",
      "En distribuir $-4(x+2)$, el signe $-$ afecta els dos termes: "
      "$-4x-8$, no només el primer."),
-   D(x_tex(F(-22, 23)), "GRAUS_MAL_AGRUPATS",
+   D("$x=\\dfrac{22}{23}$", "GRAUS_MAL_AGRUPATS",
      "Revisa la suma final dels coeficients de $x$: "
      "$-3x+20x=17x$, no un altre coeficient.")],
   pistes=["Multiplica els dos costats per $5$ per eliminar el denominador.",
@@ -725,8 +717,7 @@ Q("79c", 79, "c", B1, tipus="A",
    D(x_tex(F(400, 33)), "TERME_OBLIDAT_OPERACIO",
      "Revisa la suma dels nombres de l'esquerra: $-20+5$."),
    D(x_tex(F(415, 13)), "GRAUS_MAL_AGRUPATS",
-     "Revisa la suma dels coeficients de $x$ al pas final: "
-     "$13x+20x=33x$, no un altre coeficient.")],
+     "Has perdut un terme amb $x$: a la dreta també n'hi ha un.")],
   pistes=["El m.c.m.$(5,4)=20$: multiplica tota l'equació per $20$.",
    "Un cop sense denominadors, passa tots els termes amb $x$ a un "
    "costat i els números a l'altre."],
@@ -742,11 +733,10 @@ Q("79d", 79, "d", B1, tipus="A",
   distractors=[D(x_tex(F(-5, 18)), "SIGNE_FINAL",
      "Revisa els signes: els dels termes que canvien de costat i el "
      "de l'última divisió."),
-   D(x_tex(F(5, 14)), "DISTRIBUCIO_INCOMPLETA",
-     "Revisa el terme $2(x-1)$ dins del numerador de la dreta: "
-     "$2x-2$, i després $3+2x-2=2x+1$."),
-   D(x_tex(F(1, 18)), "TERME_OBLIDAT_OPERACIO",
-     "Revisa la suma final: $1-6=-5$, no un altre valor.")],
+   D(x_tex(F(5, 14)), "AGRUPACIO_TERMES_MAL",
+     "El $2x$ de la dreta canvia de signe quan passa a l'esquerra."),
+   D("$x=-\\dfrac{7}{18}$", "SIGNE_TERME_INDEPENDENT",
+     "El $6$ de l'esquerra canvia de signe quan passa a la dreta.")],
   pistes=["El m.c.m.$(7,14)=14$: multiplica tota l'equació per $14$.",
    "El numerador de la dreta ja porta un parèntesi a dins, "
    "$3+2(x-1)$: distribueix-lo abans de simplificar."],
@@ -762,7 +752,7 @@ Q("79e", 79, "e", B1, tipus="A",
   distractors=[D(x_tex(F(-427, 53)), "SIGNE_FINAL",
      "Revisa els signes: els dels termes que canvien de costat i el "
      "de l'última divisió."),
-   D("$x=\\dfrac{405}{53}$", "SIGNE_TERME_INDEPENDENT",
+   D("$x=\\dfrac{403}{53}$", "SIGNE_TERME_INDEPENDENT",
      "El $-36$ de l'esquerra canvia de signe quan passa a la dreta."),
    D("$x=\\dfrac{427}{159}$", "SIMPLIFICACIO_PARCIAL",
      "En simplificar una fracció, es divideixen el numerador i el "
@@ -838,10 +828,9 @@ _q80("b", 2, -4, 13, sense_reals_tex(),
       D(x_multi_tex([F(-1), F(1)]), "SIGNE_PRODUCTE",
         "Revisa el càlcul del discriminant amb cura: "
         "$\\Delta=(-4)^2-4\\cdot2\\cdot13=16-104=-88$, negatiu."),
-      D(sense_solucio_tex(), "VEREDICTE_INVERTIT",
-        "\"Sense solucions reals\" no és el mateix que \"sense "
-        "solució\": aquí ens referim a nombres reals, i el "
-        "discriminant negatiu ho confirma.")])
+      # «Sense solució» no pot ser un error: qui ho tria té raó.
+      D(r"$x=1\pm\dfrac{\sqrt{30}}{2}$", "SUMA_EN_LLOC_RESTA",
+        "Has sumat $4ac$ en comptes de restar-lo: $\\Delta=16-104=-88$, negatiu.")])
 
 # 80c: x^2+8x+16=0 -> Δ=0, x=-4 (doble)
 _q80("c", 1, 8, 16, x_doble_tex(F(-4)),
@@ -861,9 +850,8 @@ _q80("d", 3, 2, -16, x_multi_tex([F(-8, 3), F(2)]),
      [D(x_multi_tex([F(8, 3), F(-2)]), "SIGNE_QUOCIENT",
         "Revisa el signe de $-b$ al numerador: amb $b=2$, el "
         "numerador porta $-2$."),
-      D(x_multi_tex([F(-8, 6), F(2, 6)]), "SIMPLIFICACIO_INCOMPLETA",
-        "Les fraccions finals encara es poden simplificar dividint "
-        "numerador i denominador entre $2$."),
+      D(x_multi_tex([F(-16, 12), F(12, 12)]), "ORDRE_MULTIPLICACIO_DIVISIO",
+        "Has dividit entre $12$. El denominador de la fórmula és $2a=6$."),
       D(x_multi_tex([F(-8, 3), F(-2)]), "SIGNE_FINAL",
         "Revisa el signe de la segona solució: "
         "$\\frac{-2+14}{6}=\\frac{12}{6}=2$, positiu.")])
@@ -890,10 +878,8 @@ _q80("f", 7, -3, 1, sense_reals_tex(),
       D(x_multi_tex([F(-3, 14), F(3, 14)]), "SIGNE_PRODUCTE",
         "Revisa el càlcul del discriminant: "
         "$\\Delta=(-3)^2-4\\cdot7\\cdot1=9-28=-19$, negatiu."),
-      D(sense_solucio_tex(), "VEREDICTE_INVERTIT",
-        "\"Sense solucions reals\" no és el mateix que \"sense "
-        "solució\": el discriminant negatiu confirma que no n'hi ha "
-        "cap de real.")])
+      D(r"$x=\dfrac{3\pm\sqrt{37}}{14}$", "SUMA_EN_LLOC_RESTA",
+        "Has sumat $4ac$ en comptes de restar-lo: $\\Delta=9-28=-19$, negatiu.")])
 
 # 80g: -x^2-4x+5=0 -> Δ=36, x=-5, 1
 _q80("g", -1, -4, 5, x_multi_tex([F(-5), F(1)]),
@@ -901,12 +887,10 @@ _q80("g", -1, -4, 5, x_multi_tex([F(-5), F(1)]),
         "Revisa el signe de $-b$ al numerador: amb $b=-4$, el "
         "numerador porta $+4$; i el denominador $2a=-2$ és "
         "negatiu, cosa que també afecta el signe final."),
-      D(x_multi_tex([F(-1), F(5)]), "SIGNE_FINAL",
-        "Revisa quin dels dos casos del $\\pm$ dona cada solució: "
-        "$\\frac{4+6}{-2}=-5$ i $\\frac{4-6}{-2}=1$."),
-      D(x_multi_tex([F(-9), F(5)]), "ORDRE_MULTIPLICACIO_DIVISIO",
-        "Revisa l'aritmètica del numerador abans de dividir: "
-        "$4+\\sqrt{36}=4+6=10$, no un altre valor.")])
+      D(sense_reals_tex(), "SIGNE_PRODUCTE",
+        "Has restat $20$. Com que $a=-1$, $-4ac$ és $+20$: $\\Delta=16+20=36$."),
+      D(x_multi_tex([F(10, -1), F(-2, -1)]), "ORDRE_MULTIPLICACIO_DIVISIO",
+        "Has dividit entre $-1$. El denominador de la fórmula és $2a=-2$.")])
 
 
 # ---- exercici 81: nombre de solucions (sense resoldre) ----
@@ -925,20 +909,19 @@ for letra, a, b, c in casos_81:
         dists_tags = ["VEREDICTE_INVERTIT", "SIGNE_PRODUCTE", "PARITAT_EXPONENT"]
     elif d == 0:
         correcta = "1 solució (doble)"
-        dists_vals = ["2 solucions", "Cap solució real", "0 solucions"]
-        dists_tags = ["VEREDICTE_INVERTIT", "SIGNE_PRODUCTE", "VEREDICTE_INVERTIT"]
+        dists_vals = ["2 solucions", "Cap solució real", "3 solucions"]
+        dists_tags = ["VEREDICTE_INVERTIT", "SIGNE_PRODUCTE", "PARITAT_EXPONENT"]
     else:
         correcta = "Cap solució real"
         dists_vals = ["2 solucions", "1 solució (doble)", "Infinites solucions"]
-        dists_tags = ["SIGNE_PRODUCTE", "VEREDICTE_INVERTIT", "SIGNE_PRODUCTE"]
+        dists_tags = ["SIGNE_PRODUCTE", "VEREDICTE_INVERTIT", "PARITAT_EXPONENT"]
     fb = {
-        "VEREDICTE_INVERTIT": "El veredicte no coincideix amb el signe real del "
-            "discriminant que has (o hauries d'haver) calculat: torna-hi a mirar.",
+        "VEREDICTE_INVERTIT": "Mira el signe del discriminant. Positiu: dues "
+            "solucions. Zero: una de doble. Negatiu: cap de real.",
         "SIGNE_PRODUCTE": "Revisa el càlcul de $\\Delta=b^2-4ac$ amb els signes "
             "correctes de $a$, $b$ i $c$: un error de signe aquí canvia "
             "completament el veredicte.",
-        "PARITAT_EXPONENT": "Una equació de segon grau (grau 2) té com a molt "
-            "2 solucions reals, mai 3: revisa que has identificat bé el grau.",
+        "PARITAT_EXPONENT": "Una equació de segon grau té com a molt $2$ solucions.",
     }
     Q("81" + letra, 81, letra, B2, tipus="A",
       enunciat=r"$%s$" % eq2_tex(a, b, c), correcta=correcta,
@@ -1037,9 +1020,9 @@ for letra, a, b, sols in casos_82:
           "Revisa el signe de la segona solució: iguala cada factor a "
           "zero per separat i aïlla $x$ amb cura."),
         D(x_multi_tex([zero, altra * 2]) if altra != 0 else x_multi_tex([F(-1), F(0)]),
-          "FACTOR_COMU_MAL_DIVIDIT",
-          "En dividir pel factor comú, revisa que cada terme quedi "
-          "dividit correctament, no només un.")]
+          "ORDRE_MULTIPLICACIO_DIVISIO",
+          "És el doble de la solució bona. A la fórmula es divideix entre "
+          "$2a$, no entre $a$.")]
     Q("82" + letra, 82, letra, B3, tipus="A", enunciat=enuncs_82[letra], correcta=correcta, distractors=dists,
       pistes=pistes_82[letra],
       resolucio=res_82[letra] + [correcta],
@@ -1058,10 +1041,9 @@ Q("83a", 83, "a", B3, tipus="A",
    D(x_tex(F(2)), "FACTOR_COMU_INCOMPLET",
      "Un producte de dos factors igualat a zero té DUES solucions, "
      "una per cada factor: no en descartis cap."),
-   D(x_tex(F(4)), "POTENCIA_DE_SUMA",
-     "No cal desenvolupar el producte com $x^2-4=0$ i després "
-     "\"sumar\" res: amb els factors ja donats, iguala cadascun a "
-     "zero directament.")],
+   D(x_tex(F(4)), "ARREL_OBLIDADA",
+     "De $x^2=4$ encara falta fer l'arrel. És més curt igualar cada factor a "
+     "zero.")],
   pistes=["Un producte val zero quan algun dels seus factors ho és.",
    "Iguala cada factor a zero per separat i aïlla $x$."],
   resolucio=["$(x+2)(x-2)=0 \\;\\Longrightarrow\\; x+2=0$ o $x-2=0$",
@@ -1077,9 +1059,9 @@ Q("83b", 83, "b", B3, tipus="A",
    D(x_tex(F(-3)), "FACTOR_COMU_INCOMPLET",
      "Aquest producte té DUES solucions, una per cada factor: no en "
      "descartis cap."),
-   D(x_tex(F(9)), "POTENCIA_DE_SUMA",
-     "No cal calcular cap quadrat: amb els factors ja donats, iguala "
-     "cadascun a zero directament.")],
+   D(x_tex(F(9)), "ARREL_OBLIDADA",
+     "De $x^2=9$ encara falta fer l'arrel. És més curt igualar cada factor a "
+     "zero.")],
   pistes=["Un producte val zero quan algun dels seus factors ho és.",
    "Iguala cada factor a zero per separat."],
   resolucio=["$(x-3)(x+3)=0 \\;\\Longrightarrow\\; x-3=0$ o $x+3=0$",
@@ -1177,10 +1159,8 @@ Q("84a", 84, "a", B3, tipus="A",
    D(x_multi_tex([F(-2), F(0)]), "SIGNE_FINAL",
      "Revisa el signe de la segona solució: de $x(x-2)=0$ surt "
      "$x=0$ o $x=2$, no $x=-2$."),
-   D(x_multi_tex([F(0), F(-2)]), "DISTRIBUCIO_INCOMPLETA",
-     "Revisa el desenvolupament de $(x+1)(x-3)$: el terme en $x$ "
-     "surt de $-3x+x=-2x$, i sumant el $+3$ final el terme "
-     "independent s'anul·la.")],
+   D("$x=0,\\ 4$", "AGRUPACIO_TERMES_MAL",
+     "El terme en $x$ surt de $-3x+x=-2x$, no de $-3x-x$.")],
   pistes=["Desenvolupa el producte $(x+1)(x-3)$ i simplifica sumant-hi el $3$.",
    "Un cop simplificat, hauria de quedar una equació incompleta "
    "(sense terme independent)."],
@@ -1198,9 +1178,8 @@ Q("84b", 84, "b", B3, tipus="A",
      "passar a l'esquerra abans de resoldre."),
    D(x_multi_tex([F(0), F(-3)]), "SIGNE_FINAL",
      "Revisa el signe: de $x(x-3)=0$ surt $x=0$ o $x=3$, no $x=-3$."),
-   D(x_multi_tex([F(0), F(9)]), "DISTRIBUCIO_INCOMPLETA",
-     "Revisa el pas $x^2-81=3x-81$: el $-81$ es cancel·la als dos "
-     "costats, i queda $x^2=3x$, no $x^2=9x$.")],
+   D("$x=-6,\\ 9$", "DISTRIBUCIO_INCOMPLETA",
+     "El $3$ multiplica els dos termes del parèntesi: $3(x-27)=3x-81$.")],
   pistes=["Desenvolupa $(x+9)(x-9)$ com a diferència de quadrats i el "
    "costat dret per separat.",
    "Passa tot a un costat: hauria de quedar una equació incompleta."],
@@ -1236,12 +1215,11 @@ Q("84d", 84, "d", B3, tipus="A",
   distractors=[D(x_multi_tex([F(2), F(-4)]), "SIGNE_QUOCIENT",
      "Revisa el signe de $-b$ al numerador: l'equació reordenada és "
      "$-x^2+2x+8=0$, amb $b=2$, així que el numerador porta $-2$."),
-   D(x_multi_tex([F(-8), F(1)]), "MENYS_PARENTESI",
+   D("$x=0,\\ 2$", "MENYS_PARENTESI",
      "Revisa el signe en distribuir $-(x^2-4)$: el $-$ afecta els "
      "dos termes, donant $-x^2+4$, no només el primer."),
-   D(x_multi_tex([F(2), F(4)]), "TERME_OBLIDAT_OPERACIO",
-     "Revisa que has passat TOTS els termes a un costat: "
-     "$4x-x^2+4-2x+4=0$ dona $-x^2+2x+8=0$.")],
+   D(x_multi_tex([F(2), F(4)]), "SIGNE_FINAL",
+     "Revisa el signe de la primera solució: $\\dfrac{-2+6}{-2}=-2$.")],
   pistes=["Distribueix el $-(x^2-4)$ i passa tots els termes a un costat.",
    "Aplica la fórmula general amb $a=-1,\\ b=2,\\ c=8$."],
   resolucio=["$4x-(x^2-4)=2x-4 \\;\\Longrightarrow\\; 4x-x^2+4=2x-4$",
@@ -1256,13 +1234,11 @@ Q("84e", 84, "e", B3, tipus="A",
   distractors=[D(x_tex(F(6)), "FACTOR_COMU_INCOMPLET",
      "Un quadrat $x^2=36$ té DUES solucions, $x=6$ i $x=-6$: no en "
      "descartis cap arran de l'arrel quadrada."),
-   D(x_multi_tex([F(-72), F(72)]), "ORDRE_ARREL_DIVISIO",
-     "Revisa el pas $4x^2=144 \\Rightarrow x^2=36$: cal dividir "
-     "entre $4$ abans de fer l'arrel quadrada, no fer-la directament "
-     "sobre $144$."),
-   D(x_multi_tex([F(-3), F(3)]), "QUADRAT_INCOMPLET",
-     "Revisa el desenvolupament $(2x+3)(2x-3)=4x^2-9$: el terme en "
-     "$x$ va multiplicat per $4$, no per $1$.")],
+   D("$x=-12,\\ 12$", "QUADRAT_INCOMPLET",
+     "T'has deixat el $4$: $(2x)^2=4x^2$, no $x^2$."),
+   D(x_multi_tex([F(-3), F(3)]), "ORDRE_ARREL_DIVISIO",
+     "Has fet l'arrel de $144$ i has dividit el $12$ entre $4$. Primer es "
+     "divideix: $x^2=144:4=36$.")],
   pistes=["Desenvolupa el producte com a diferència de quadrats: "
    "$(2x+3)(2x-3)=4x^2-9$.",
    "Aïlla $x^2$ i fes l'arrel quadrada als dos costats (recorda el "
@@ -1281,9 +1257,8 @@ Q("84f", 84, "f", B3, tipus="A",
    D(x_multi_tex([F(-9, 8), F(4)]), "ORDRE_DIVISIONS",
      "Al final cal dividir entre $2a=8$, no entre un altre valor: "
      "revisa el denominador de les dues solucions."),
-   D(x_multi_tex([F(-72, 4), F(64, 4)]), "SIMPLIFICACIO_INCOMPLETA",
-     "Les fraccions finals encara es poden simplificar: revisa el "
-     "m.c.d. de numerador i denominador a cada solució.")],
+   D("$x=-\\dfrac{9}{2},\\ 16$", "ORDRE_MULTIPLICACIO_DIVISIO",
+     "Has dividit entre $a=4$. El denominador de la fórmula és $2a=8$.")],
   pistes=["Multiplica tota l'equació per $4$ per eliminar el denominador i "
    "obtenir una equació de segon grau amb coeficients enters.",
    "Aplica la fórmula general amb $a=4,\\ b=-23,\\ c=-72$."],
@@ -1373,9 +1348,8 @@ Q("85c", 85, "c", B4, tipus="A",
      "Has intercanviat $x$ i $y$: substitueix a l'equació original "
      "per comprovar quin valor correspon a quina incògnita."),
    D(xy_tex(F(3), F(-1)), "SIGNE_FINAL",
-     "Un cop $y=1$, substitueix a $x+2y=5$ amb cura: "
-     "$x+2\\cdot1=5 \\Rightarrow x=3$."),
-   D(xy_tex(F(-5), F(1)), "ENTER_MULTIPLICA_DENOMINADOR",
+     "Substitueix $x=3$ a $x+2y=5$: surt $y=1$, positiu."),
+   D("$x=-27,\\ y=16$", "ENTER_MULTIPLICA_DENOMINADOR",
      "En multiplicar la primera equació per $-2$, TOTS els seus "
      "termes es multipliquen, incloent-hi el $5$ de la dreta.")],
   pistes=["Multiplica la primera equació per $-2$ perquè els coeficients "
@@ -1396,7 +1370,7 @@ Q("85d", 85, "d", B4, tipus="A",
    D(xy_tex(F(7), F(2)), "SIGNE_FINAL",
      "Un cop $x=7$, substitueix a $x+2y=3$: "
      "$7+2y=3 \\Rightarrow y=-2$, amb signe negatiu."),
-   D(xy_tex(F(1), F(2)), "ENTER_MULTIPLICA_DENOMINADOR",
+   D("$x=25,\\ y=-11$", "ENTER_MULTIPLICA_DENOMINADOR",
      "En multiplicar la segona equació per $-2$, TOTS els seus "
      "termes es multipliquen, incloent-hi el $3$ de la dreta.")],
   pistes=["Multiplica la segona equació per $-2$ perquè els coeficients "
@@ -1413,12 +1387,10 @@ Q("85e", 85, "e", B4, tipus="A",
   distractors=[D(xy_tex(F(8), F(1)), "DIVISIO_QUOCIENT_RESIDU_CANVIATS",
      "Has intercanviat $x$ i $y$: substitueix a l'equació original "
      "per comprovar-ho."),
-   D(xy_tex(F(-1), F(10)), "SIGNE_FINAL",
-     "Revisa el signe en aïllar $y$ de la segona equació: "
-     "$-23y=-184 \\Rightarrow y=8$, no un altre valor."),
+   D("$x=17,\\ y=-8$", "SIGNE_FINAL",
+     "Revisa el signe de l'última divisió: $-23y=-184$ dona $y=8$, positiu."),
    D(xy_tex(F(1), F(-8)), "TERME_OBLIDAT_OPERACIO",
-     "Un cop $y=8$, substitueix a $x+y=9$: "
-     "$x=9-8=1$, amb signe positiu.")],
+     "Substitueix $x=1$ a $x+y=9$: surt $y=8$, positiu.")],
   pistes=["Aïlla $x=9-y$ de la primera equació (substitució).",
    "Substitueix aquesta expressió a la segona equació i resol per $y$."],
   resolucio=["Aïllem $x=9-y$ i ho posem a la segona: "
@@ -1455,7 +1427,7 @@ Q("85g", 85, "g", B4, tipus="A",
    D(xy_tex(F(3), F(-1)), "SIGNE_FINAL",
      "Un cop $x=3$, substitueix a $x+2y=5$: "
      "$3+2y=5 \\Rightarrow y=1$, positiu."),
-   D(xy_tex(F(9), F(-2)), "ENTER_MULTIPLICA_DENOMINADOR",
+   D("$x=-4,\\ y=\\dfrac{9}{2}$", "ENTER_MULTIPLICA_DENOMINADOR",
      "En multiplicar la segona equació per $-2$, TOTS els seus "
      "termes es multipliquen, incloent-hi el $7$ de la dreta.")],
   pistes=["Multiplica la segona equació per $-2$ perquè els coeficients "
@@ -1497,9 +1469,9 @@ Q("86a", 86, "a", B4, tipus="A",
    D(xy_tex(F(-4), F(0)), "SIGNE_FINAL",
      "Un cop $y=0$, substitueix a $x-3y=4$: "
      "$x-0=4 \\Rightarrow x=4$, positiu."),
-   D(xy_tex(F(4), F(-8)), "TERME_OBLIDAT_OPERACIO",
-     "Revisa el resultat de sumar les dues equacions "
-     "transformades: hauria de quedar $y=0$, no un altre valor.")],
+   D("$x=40,\\ y=12$", "ENTER_MULTIPLICA_DENOMINADOR",
+     "En multiplicar la primera equació per $-2$, també es multiplica el $4$ "
+     "de la dreta.")],
   pistes=["Multiplica la primera equació per $-2$ perquè els coeficients "
    "de $x$ es cancel·lin (reducció).",
    "Un cop trobada $y$, substitueix a qualsevol equació original."],
@@ -1576,10 +1548,9 @@ Q("86e", 86, "e", B4, tipus="A",
      "Has intercanviat $x$ i $y$: comprova-ho substituint a "
      "l'equació original."),
    D(xy_tex(F(-1), F(-1)), "SIGNE_FINAL",
-     "Revisa el signe de $y$: $6y=-6 \\Rightarrow y=-1$."),
+     "Un cop $y=-1$, substitueix a $x=-y$: $x=-(-1)=1$, positiu."),
    D(xy_tex(F(1), F(1)), "TERME_OBLIDAT_OPERACIO",
-     "Un cop $y=-1$, substitueix a $x=-y$: "
-     "$x=-(-1)=1$, amb signe positiu.")],
+     "Revisa el signe de $y$: de $6y=-6$ surt $y=-1$, negatiu.")],
   pistes=["Aïlla $x=-y$ de la segona equació (substitució).",
    "Substitueix aquesta expressió a la primera equació."],
   resolucio=["Aïllem $x=-y$ i ho posem a la primera: "
@@ -1596,10 +1567,8 @@ Q("86f", 86, "f", B4, tipus="A",
      "l'equació original."),
    D(xy_tex(F(-243, 13), F(700, 13)), "SIGNE_FINAL",
      "Revisa el signe de $x$: $65x=1215$ dona un valor positiu."),
-   D(xy_tex(F(1215, 65), F(700, 13)) if F(1215,65) != F(243,13) else
-     xy_tex(F(1215, 60), F(700, 13)), "SIMPLIFICACIO_INCOMPLETA",
-     "$\\frac{1215}{65}$ encara es pot simplificar dividint "
-     "numerador i denominador pel seu m.c.d.")],
+   D("$x=\\dfrac{243}{13},\\ y=\\dfrac{648}{13}$", "TERME_OBLIDAT_OPERACIO",
+     "T'has deixat el $+4$: de la segona equació surt $y=\\dfrac{8}{3}x+4$.")],
   pistes=["Multiplica cada equació pel denominador del seu terme "
    "fraccionari (m.c.m.$(5,1)=5$ i m.c.m.$(3,1)=3$) per treure "
    "denominadors.",
@@ -1653,11 +1622,10 @@ Q("88a", 88, "a", B4, tipus="A",
      "Has intercanviat $x$ i $y$: comprova-ho substituint a una "
      "equació original."),
    D(xy_tex(F(4), F(-1)), "SIGNE_FINAL",
-     "Un cop $y=1$, substitueix a $x+y=5$: "
-     "$x+1=5 \\Rightarrow x=4$, positiu."),
+     "Substitueix $x=4$ a $x+y=5$: surt $y=1$, positiu."),
    D(xy_tex(F(5), F(0)), "TERME_OBLIDAT_OPERACIO",
-     "Revisa que has agrupat bé els termes en simplificar cada "
-     "equació abans de resoldre el sistema.")],
+     "Compleix la primera equació, però no la segona: $5-0-3=2$, i "
+     "$3-4\\cdot0=3$.")],
   pistes=["Simplifica cada equació agrupant termes amb $x$/$y$ a "
    "l'esquerra i números a la dreta.",
    "Un cop simplificades, resta-les per eliminar la $x$ (reducció)."],
@@ -1673,11 +1641,10 @@ Q("88b", 88, "b", B4, tipus="A",
      "Has intercanviat $x$ i $y$: comprova-ho substituint a una "
      "equació original."),
    D(xy_tex(F(2), F(-1)), "SIGNE_FINAL",
-     "Un cop $y=1$, substitueix a $x-y=1$: "
-     "$x-1=1 \\Rightarrow x=2$, positiu."),
-   D(xy_tex(F(0), F(1, 3)), "EQUACIO_NO_SIMPLIFICADA",
-     "Revisa la simplificació de cada equació per separat abans de "
-     "combinar-les.")],
+     "Substitueix $x=2$ a $x-y=1$: surt $y=1$, positiu."),
+   D("$x=\\dfrac{3}{2},\\ y=\\dfrac{1}{2}$", "SIGNE_TERME_INDEPENDENT",
+     "El $-1$ de la primera equació canvia de signe quan passa a la dreta. "
+     "Queda $x+3y=5$.")],
   pistes=["Simplifica cada equació: agrupa termes amb $x$/$y$ a "
    "l'esquerra.",
    "Un cop simplificades ($x+3y=5$ i $x-y=1$), resta-les per "
@@ -1715,11 +1682,9 @@ Q("88d", 88, "d", B4, tipus="A",
      "Has intercanviat $x$ i $y$: comprova-ho substituint a una "
      "equació original."),
    D(xy_tex(F(5), F(-7)), "SIGNE_FINAL",
-     "Un cop $y=7$, substitueix a $x-2y=-9$: "
-     "$x-14=-9 \\Rightarrow x=5$, positiu."),
-   D(xy_tex(F(-1), F(-2)), "EQUACIO_NO_SIMPLIFICADA",
-     "Revisa la simplificació de cada equació per separat abans de "
-     "combinar-les.")],
+     "Substitueix $x=5$ a $x-2y=-9$: surt $y=7$, positiu."),
+   D("$x=\\dfrac{33}{5},\\ y=\\dfrac{39}{5}$", "MENYS_PARENTESI",
+     "Revisa el signe del parèntesi: $-2(y-1)=-2y+2$.")],
   pistes=["Simplifica cada equació distribuint el parèntesi i agrupant "
    "termes.",
    "Un cop simplificades ($4x-3y=-1$ i $x-2y=-9$), aplica reducció."],
@@ -1806,9 +1771,8 @@ Q("89b", 89, "b", B4, tipus="A",
      "positiu."),
    D(xy_tex(F(2), F(-2)), "SIGNE_FINAL",
      "Revisa el signe de $y$: $8y=16 \\Rightarrow y=2$, positiu."),
-   D(xy_tex(F(12), F(2)), "EQUACIO_NO_SIMPLIFICADA",
-     "Revisa la simplificació de la primera equació abans de "
-     "combinar-la amb la segona.")],
+   D("$x=-\\dfrac{11}{2},\\ y=-\\dfrac{1}{2}$", "MENYS_PARENTESI",
+     "Revisa el signe del parèntesi: $-5(y-2)=-5y+10$.")],
   pistes=["Distribueix el parèntesi de la primera equació.",
    "Un cop en forma $x+5y=12$ i $x-3y=-4$, resta-les (reducció)."],
   resolucio=["Simplificant la primera: $-5(y-2)=x-2 \\;\\Longrightarrow\\; "
@@ -1874,8 +1838,8 @@ Q("90", 90, "", B5, tipus="A",
      "Comprova-ho: $283^2-282^2=80\\,089-79\\,524=565$, i ha de donar $567$. "
      "Torna a resoldre $(x+1)^2-x^2=567$."),
    D("$283$ i $285$", "DESPLACAMENT_INDEX",
-     "\"Consecutius\" vol dir que difereixen en $1$, no en $2$: si "
-     "un és $x$, l'altre és $x+1$."),
+     "«Consecutius» vol dir que difereixen en $1$, no en $2$: si un és $x$, "
+     "l'altre és $x+1$."),
    D("$567$ i $568$", "PROGRESSIO_INVENTADA",
      "El $567$ és la diferència de quadrats que dona l'enunciat, "
      "no un dels dos nombres que busques.")],
@@ -1921,10 +1885,9 @@ Q("92", 92, "", B5, tipus="A",
   distractors=[D("$60\\,000$ barrils", "EXPONENT_SENSE_DESPLACAR",
      "Aquest seria el resultat de considerar només UNA de les dues "
      "exportacions; l'enunciat en descriu dues seguides."),
-   D("$180\\,000$ barrils", "ORDRE_MULTIPLICACIO_DIVISIO",
-     "Revisa quina fracció li queda després de les DUES "
-     "exportacions seguides: la meitat, i després dos terços "
-     "d'aquesta meitat."),
+   D("$240\\,000$ barrils", "ORDRE_MULTIPLICACIO_DIVISIO",
+     "Has comptat que en queda un terç de la meitat. Si n'exporta un terç, en "
+     "queden dos terços."),
    D("$40\\,000$ barrils", "PROGRESSIO_INVENTADA",
      "$40\\,000$ és el nombre de barrils ARA, després de les dues "
      "exportacions, no el nombre inicial que es demana.")],
@@ -1947,8 +1910,8 @@ Q("93", 93, "", B5, tipus="A",
    D("En Miquel té $8$ anys i l'Ignasi, $4$ anys", "SIGNE_FINAL",
      "Comprova-ho: d'aquí a 3 anys sumarien $11+7=18$, no $20$."),
    D("En Miquel té $10$ anys i l'Ignasi, $6$ anys", "DESPLACAMENT_INDEX",
-     "Comprova-ho: d'aquí a 3 anys sumarien $13+9=22$, no $20$; "
-     "revisa l'equació que expressa \"d'aquí a 3 anys\".")],
+     "Comprova-ho: d'aquí a 3 anys sumarien $13+9=22$, no $20$; revisa "
+     "l'equació que expressa «d'aquí a 3 anys».")],
   pistes=["Anomena $x$ l'edat de l'Ignasi. En Miquel té $4$ anys més: "
      "$x+4$.",
    "D'aquí a $3$ anys, l'Ignasi tindrà $x+3$ anys i en Miquel, "
@@ -1990,12 +1953,9 @@ Q("95", 95, "", B5, tipus="A",
    D("Catets de $8$ m i $6$ m, i hipotenusa de $16$ m", "TERME_OBLIDAT_OPERACIO",
      "Comprova per Pitàgores: $8^2+6^2=64+36=100=10^2$, no $16^2$; "
      "revisa el càlcul de l'arrel quadrada final."),
-   D("Catets de $10$ m i $7{,}5$ m, i hipotenusa de $6{,}5$ m",
-     "TERME_OBLIDAT_OPERACIO",
-     "El perímetre d'aquesta opció no dona $24$ m "
-     "($10+7{,}5+6{,}5=24$, sí que hi quadra la suma, però "
-     "comprova Pitàgores: $10^2+7{,}5^2\\ne6{,}5^2$, així que no "
-     "pot ser un triangle rectangle amb aquests costats).")],
+   D("Catets de $10$ m i $7{,}5$ m, i hipotenusa de $6{,}5$ m", "TERME_OBLIDAT_OPERACIO",
+     "La suma dona $24$ m, però els costats no compleixen Pitàgores: "
+     "$10^2+7{,}5^2\\ne6{,}5^2$.")],
   pistes=["Anomena $a$ el catet més llarg; l'altre val $\\frac{3}{4}a$. "
    "La hipotenusa és $\\sqrt{a^2+\\left(\\frac34a\\right)^2}$.",
    "Com que el perímetre és $24$, planteja "
@@ -2018,10 +1978,9 @@ Q("96", 96, "", B5, tipus="A",
      "Aquest seria el valor de $L^2$ (l'àrea d'una rajola), no de "
      "$L$ (el costat): encara falta fer l'arrel quadrada."),
    D("$4$ m de costat", "ORDRE_MULTIPLICACIO_DIVISIO",
-     "Comprova-ho: una rajola de $4$ m de costat tindria $16$ "
-     "m$^2$, molt més gran que tota la sala; revisa l'equació "
-     "$300\\cdot L^2=48$."),
-   D("$1{,}25$ m de costat", "DIVISIO_QUOCIENT_RESIDU_CANVIATS",
+     "Amb $4$ m de costat, una rajola faria $16$ m$^2$, i amb tres ja "
+     "s'ompliria la sala. Se n'han fet servir $300$."),
+   D("$2{,}5$ m de costat", "DIVISIO_QUOCIENT_RESIDU_CANVIATS",
      "Aquest valor surt de dividir $300$ entre $48$ en lloc de $48$ entre "
      "$300$ dins de l'equació $300\\cdot L^2=48$.")],
   pistes=["La superfície de la sala és $8\\cdot6=48$ m$^2$. Si $L$ és el "
@@ -2059,9 +2018,8 @@ Q("98", 98, "", B5, tipus="A",
   "Tomàs era el doble de l'edat de l'Elena. Quina edat té en Tomàs?",
   correcta="En Tomàs té $20$ anys (i l'Elena, $15$)",
   distractors=[D("En Tomàs té $15$ anys (i l'Elena, $10$)", "DESPLACAMENT_INDEX",
-     "Comprova la segona condició: fa 10 anys en Tomàs tenia $5$ i "
-     "l'Elena $0$; $5$ no és el doble de $0$ (i a més $0$ anys fa "
-     "10 anys no té sentit amb aquestes dades)."),
+     "Comprova la segona condició: fa 10 anys en Tomàs tenia $5$ i l'Elena "
+     "$0$; $5$ no és el doble de $0$."),
    D("En Tomàs té $25$ anys (i l'Elena, $20$)", "TERME_OBLIDAT_OPERACIO",
      "Comprova la segona condició: fa 10 anys en Tomàs tenia $15$ "
      "i l'Elena $10$; $15$ no és el doble de $10$."),
@@ -2084,10 +2042,9 @@ Q("99", 99, "", B5, tipus="A",
   "monedes de 5 cèntims, amb la qual cosa obtenim 60 monedes menys. "
   "Quantes monedes hi ha de cada classe?",
   correcta="$75$ monedes d'1 cèntim, que es canvien per $15$ monedes de $5$ cèntims",
-  distractors=[D("$60$ monedes d'1 cèntim, que es canvien per $12$ monedes de $5$ cèntims",
-     "PROGRESSIO_INVENTADA",
-     "Comprova-ho: $60-12=48$, no $60$; aquesta parella no compleix "
-     "la condició de \"60 monedes menys\"."),
+  distractors=[D("$60$ monedes d'1 cèntim, que es canvien per $12$ monedes de $5$ cèntims", "PROGRESSIO_INVENTADA",
+     "Comprova-ho: $60-12=48$, no $60$; aquesta parella no compleix la "
+     "condició de «60 monedes menys»."),
    D("$300$ monedes d'1 cèntim, que es canvien per $60$ monedes de $5$ cèntims",
      "SIGNE_QUOCIENT",
      "Comprova-ho: $300-60=240$, no $60$; revisa l'equació "
@@ -2120,10 +2077,8 @@ Q("100", 100, "", B5, tipus="A",
      "VEREDICTE_INVERTIT",
      "L'enunciat diu que el bitllet d'ADULT costa el doble que el "
      "de NEN, no al revés: revisa quin dels dos valors és més gran."),
-   D("Bitllet de nen: $0{,}875$ €; bitllet d'adult: $1{,}75$ €",
-     "FACTOR_COMU_INCOMPLET",
-     "Revisa quants adults i quants nens hi ha: 2 adults i 3 "
-     "nens, no 1 de cada, en l'equació del cost total.")],
+   D("Bitllet de nen: $2{,}92$ €; bitllet d'adult: $5{,}83$ €", "FACTOR_COMU_INCOMPLET",
+     "Has comptat un sol adult i un sol nen. Viatgen $2$ adults i $3$ nens.")],
   pistes=["Anomena $n$ el preu del bitllet de nen; el d'adult val $2n$. "
    "Hi ha $2$ adults i $3$ nens.",
    "Planteja el cost total: $2\\cdot(2n)+3\\cdot n=8{,}75$."],
@@ -2160,8 +2115,8 @@ Q("350a", 350, "a", B1, tipus="A",
       "El $7$ suma: per desfer-ho, es resta."),
    D("$x=-5$", "SIGNE_FINAL",
      "Has fet la resta al revés. De quin nombre cal restar?"),
-   DT(r"$x=\dfrac{12}{7}$", "OPERACIO_INVERSA",
-      extra="El $7$ no multiplica la $x$: s'hi suma. Es desfà restant.")],
+   D(r"$x=\dfrac{12}{7}$", "OPERACIO_INVERSA",
+     "El $7$ no multiplica la $x$: s'hi suma. Es desfà restant.")],
   pistes=["Quina operació fa el $7$ amb la $x$?",
    "Resta $7$ als dos costats."],
   resolucio=[r"$x=12-7=5$", "Comprovació: $5+7=12$"],
@@ -2172,8 +2127,8 @@ Q("350b", 350, "b", B1, tipus="A",
   correcta="$x=7$",
   distractors=[D("$x=63$", "OPERACIO_INVERSA",
       "El $3$ multiplica: per desfer-ho, es divideix."),
-   DT("$x=18$", "OPERACIO_INVERSA",
-      extra="El $3$ no se suma a la $x$: la multiplica. Es desfà dividint."),
+   D("$x=18$", "OPERACIO_INVERSA",
+     "El $3$ no se suma a la $x$: la multiplica. Es desfà dividint."),
    D(r"$x=\dfrac{1}{7}$", "INVERTIDA",
      "Has fet la divisió al revés. Quin nombre cal dividir?")],
   pistes=["Quina operació fa el $3$ amb la $x$?",
@@ -2190,8 +2145,8 @@ Q("351a", 351, "a", B2, tipus="A",
   correcta=r"$\Delta=9$",
   distractors=[D(r"$\Delta=41$", "SUMA_EN_LLOC_RESTA",
      "Has sumat $4ac$. La fórmula el RESTA: $25-16$."),
-   DT(r"$\Delta=-6$", "POTENCIA_COM_PRODUCTE",
-      extra="$b^2=5^2=25$, no $2\\cdot5=10$."),
+   D(r"$\Delta=-6$", "POTENCIA_COM_PRODUCTE",
+     "$b^2=5^2=25$, no $2\\cdot5=10$."),
    D(r"$\Delta=21$", "FACTOR_OBLIDAT",
      "Has restat només el $4$. Són $4\\cdot a\\cdot c=4\\cdot1\\cdot4=16$.")],
   pistes=["Aquí $a=1$, $b=5$ i $c=4$.",
@@ -2203,12 +2158,12 @@ Q("351a", 351, "a", B2, tipus="A",
 Q("351b", 351, "b", B2, tipus="A",
   enunciat=r"$x^2-6x+5=0$",
   correcta=r"$\Delta=16$",
-  distractors=[DT(r"$\Delta=-56$", "PARITAT_EXPONENT",
-      extra="$(-6)^2=+36$, no $-36$."),
+  distractors=[D(r"$\Delta=-56$", "PARITAT_EXPONENT",
+     "$(-6)^2=+36$, no $-36$."),
    D(r"$\Delta=56$", "SUMA_EN_LLOC_RESTA",
      "Has sumat $4ac$. La fórmula el RESTA: $36-20$."),
-   DT(r"$\Delta=-32$", "POTENCIA_COM_PRODUCTE",
-      extra="$b^2=(-6)^2=36$, no $2\\cdot(-6)=-12$.")],
+   D(r"$\Delta=-32$", "POTENCIA_COM_PRODUCTE",
+     "$b^2=(-6)^2=36$, no $2\\cdot(-6)=-12$.")],
   pistes=["Aquí $a=1$, $b=-6$ i $c=5$.",
    "$\\Delta=(-6)^2-4\\cdot1\\cdot5$."],
   resolucio=[r"$a=1,\ b=-6,\ c=5$",
@@ -2225,8 +2180,8 @@ Q("352a", 352, "a", B3, tipus="A",
   distractors=[D(r"$x=4$", "AILLAMENT_INCOMPLET",
      "T'has deixat una solució: el primer factor, $x$, també pot valer "
      "zero. Comprova-ho: $0\\cdot(0-4)=0$."),
-   DT(r"$x=0,\ -4$", "SIGNE_ARRELS",
-      extra="De $x-4=0$ surt $x=4$, no $-4$."),
+   D(r"$x=0,\ -4$", "SIGNE_ARRELS",
+     "De $x-4=0$ surt $x=4$, no $-4$."),
    D(r"$x=-4$", "SIGNE_ARRELS",
      "T'has deixat la solució $x=0$, i de $x-4=0$ surt $x=4$, no $-4$.")],
   pistes=["Hi ha dos factors: $x$ i $(x-4)$.",
@@ -2237,7 +2192,9 @@ Q("352a", 352, "a", B3, tipus="A",
 Q("352b", 352, "b", B3, tipus="A",
   enunciat=r"$(x-3)(x+1)=0$",
   correcta=r"$x=3,\ -1$",
-  distractors=[DT(r"$x=-3,\ 1$", "SIGNE_ARRELS"),
+  distractors=[D(r"$x=-3,\ 1$", "SIGNE_ARRELS",
+     "Els signes són al revés: de $x-3=0$ surt $x=3$, i de $x+1=0$ surt "
+     "$x=-1$."),
    D(r"$x=3$", "AILLAMENT_INCOMPLET",
      "T'has deixat una solució: el segon factor també pot valer zero, "
      "amb $x=-1$."),

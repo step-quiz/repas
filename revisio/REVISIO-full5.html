@@ -52,7 +52,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <ol class="op"><li><span class="ok">$x=5$</span> — resposta correcta</li>
 <li>$x=19$<br><span class="err">OPERACIO_INVERSA</span><span class="fb">El $7$ suma: per desfer-ho, es resta.</span></li>
 <li>$x=-5$<br><span class="err">SIGNE_FINAL</span><span class="fb">Has fet la resta al revés. De quin nombre cal restar?</span></li>
-<li>$x=\dfrac{12}{7}$<br><span class="err">OPERACIO_INVERSA</span><span class="fb">El $7$ no multiplica la $x$: s'hi suma. Es desfà restant. Has fet l'operació contrària a la que tocava per desfer el pas anterior.</span></li>
+<li>$x=\dfrac{12}{7}$<br><span class="err">OPERACIO_INVERSA</span><span class="fb">El $7$ no multiplica la $x$: s'hi suma. Es desfà restant.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Quina operació fa el $7$ amb la $x$?</li><li>Resta $7$ als dos costats.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>$x=12-7=5$</li><li>Comprovació: $5+7=12$</li></ol>
@@ -61,7 +61,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="enun">$3x=21$</div>
 <ol class="op"><li><span class="ok">$x=7$</span> — resposta correcta</li>
 <li>$x=63$<br><span class="err">OPERACIO_INVERSA</span><span class="fb">El $3$ multiplica: per desfer-ho, es divideix.</span></li>
-<li>$x=18$<br><span class="err">OPERACIO_INVERSA</span><span class="fb">El $3$ no se suma a la $x$: la multiplica. Es desfà dividint. Has fet l'operació contrària a la que tocava per desfer el pas anterior.</span></li>
+<li>$x=18$<br><span class="err">OPERACIO_INVERSA</span><span class="fb">El $3$ no se suma a la $x$: la multiplica. Es desfà dividint.</span></li>
 <li>$x=\dfrac{1}{7}$<br><span class="err">INVERTIDA</span><span class="fb">Has fet la divisió al revés. Quin nombre cal dividir?</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Quina operació fa el $3$ amb la $x$?</li><li>Divideix per $3$ els dos costats.</li></ol>
@@ -73,7 +73,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <ol class="op"><li><span class="ok">$x=15$</span> — resposta correcta</li>
 <li>$x=3$<br><span class="err">DENOMINADOR_NO_ELIMINAT</span><span class="fb">El que val $3$ no és la $x$, sinó $\frac{x}{5}$.</span></li>
 <li>$x=-15$<br><span class="err">ENTER_MULTIPLICA_DENOMINADOR</span><span class="fb">$\frac{x}{5}$ és positiu. Quin signe ha de tenir la $x$?</span></li>
-<li>$x=16$<br><span class="err">SIGNE_FINAL</span><span class="fb">Revisa el càlcul: quant és $5$ vegades $3$?</span></li>
+<li>$x=\dfrac{3}{5}$<br><span class="err">OPERACIO_INVERSA</span><span class="fb">Has dividit entre $5$. El $5$ ja divideix la $x$: per treure'l, es multiplica.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Multiplica els dos costats per $5$ per fer desaparèixer el denominador.</li><li>$\dfrac{x}{5}=3$ vol dir que $x$ és $5$ vegades $3$.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>$\dfrac{x}{5}=3 \;\Longrightarrow\; x=15$</li></ol>
@@ -83,7 +83,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <ol class="op"><li><span class="ok">$x=-42$</span> — resposta correcta</li>
 <li>$x=-21$<br><span class="err">DENOMINADOR_NO_ELIMINAT</span><span class="fb">El que val $-21$ no és la $x$, sinó $\frac{x}{2}$.</span></li>
 <li>$x=42$<br><span class="err">ENTER_MULTIPLICA_DENOMINADOR</span><span class="fb">La meitat de la $x$ és negativa. Quin signe ha de tenir la $x$?</span></li>
-<li>$x=-41$<br><span class="err">SIGNE_FINAL</span><span class="fb">Revisa el càlcul: quant és $2$ vegades $-21$?</span></li>
+<li>$x=-\dfrac{21}{2}$<br><span class="err">OPERACIO_INVERSA</span><span class="fb">Has dividit entre $2$. El $2$ ja divideix la $x$: per treure'l, es multiplica.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Multiplica els dos costats per $2$ per fer desaparèixer el denominador.</li><li>$\dfrac{x}{2}=-21$ vol dir que $x$ és $2$ vegades $-21$.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>$\dfrac{x}{2}=-21 \;\Longrightarrow\; x=-42$</li></ol>
@@ -113,7 +113,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <ol class="op"><li><span class="ok">$x=-\dfrac{5}{3}$</span> — resposta correcta</li>
 <li>$x=-5$<br><span class="err">DENOMINADOR_NO_ELIMINAT</span><span class="fb">El que val $-5$ no és la $x$, sinó $3x$. Et falta un pas.</span></li>
 <li>$x=\dfrac{5}{3}$<br><span class="err">ENTER_MULTIPLICA_DENOMINADOR</span><span class="fb">$3x$ és negatiu. Quin signe ha de tenir la $x$?</span></li>
-<li>$x=-\dfrac{2}{3}$<br><span class="err">SIGNE_FINAL</span><span class="fb">Revisa el càlcul: a la dreta hi ha $-5$, no $-2$.</span></li>
+<li>$x=-8$<br><span class="err">OPERACIO_INVERSA</span><span class="fb">Has restat $3$. El $3$ multiplica la $x$: per treure'l, es divideix.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Aquí no hi ha cap denominador: la $x$ ja només porta un coeficient al davant.</li><li>Divideix els dos costats per $3$. Si la divisió no és exacta, deixa el resultat en forma de fracció, amb el seu signe.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>$3x=-5 \;\Longrightarrow\; x=-\dfrac{5}{3}$</li></ol>
@@ -133,8 +133,8 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="enun">$\dfrac{x-2}{5} = 1$</div>
 <ol class="op"><li><span class="ok">$x=7$</span> — resposta correcta</li>
 <li>$x=3$<br><span class="err">PRODUCTE_CREUAT</span><span class="fb">T'has deixat el denominador: multiplica primer els dos costats per $5$.</span></li>
-<li>$x=-3$<br><span class="err">SIGNE_FINAL</span><span class="fb">A l'esquerra, la $x$ té un $-2$ al costat. Com passa a la dreta?</span></li>
-<li>$x=\dfrac{1}{5}$<br><span class="err">INVERTIDA</span><span class="fb">El $5$ divideix: per treure'l, es multiplica.</span></li>
+<li>$x=-2$<br><span class="err">OPERACIO_INVERSA</span><span class="fb">Has restat el $5$. El $5$ divideix: per treure'l, es multiplica.</span></li>
+<li>$x=\dfrac{11}{5}$<br><span class="err">INVERTIDA</span><span class="fb">El $5$ divideix: per treure'l, es multiplica.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Multiplica els dos costats per $5$ per eliminar el denominador.</li><li>A l'esquerra et queda tot el numerador, $x-2$. Aïlla la $x$ i comprova el resultat substituint-lo a l'equació.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>$\dfrac{x-2}{5}=1 \;\Longrightarrow\; x-2=5$</li><li>$x=7$</li></ol>
@@ -144,7 +144,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <ol class="op"><li><span class="ok">$x=-19$</span> — resposta correcta</li>
 <li>$x=-9$<br><span class="err">TERME_OBLIDAT_OPERACIO</span><span class="fb">En passar el $15$ a l'altre costat, revisa el signe: $3x=-42-15$.</span></li>
 <li>$x=19$<br><span class="err">SIGNE_FINAL</span><span class="fb">Revisa els signes: els dels termes que canvien de costat i el de l'última divisió.</span></li>
-<li>$x=-3$<br><span class="err">ENTER_MULTIPLICA_DENOMINADOR</span><span class="fb">Quan multipliques els dos costats per $6$, el $-7$ de la dreta també es multiplica sencer: $6\cdot(-7)=-42$.</span></li>
+<li>$x=-\dfrac{22}{3}$<br><span class="err">DENOMINADOR_NO_ELIMINAT</span><span class="fb">T'has deixat el denominador: multiplica primer els dos costats per $6$.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Multiplica els dos costats per $6$ per eliminar el denominador.</li><li>Aïlla $x$: primer passa el $15$ a l'altre costat, després divideix.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>$\dfrac{3x+15}{6}=-7 \;\Longrightarrow\; 3x+15=-42$</li><li>$3x=-57$</li><li>$x=-19$</li></ol>
@@ -173,9 +173,9 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="it"><div class="cap"><span class="cod">75a</span><span class="tip">tipus A · dificultat 3 (encadenada)</span></div>
 <div class="enun">$6(x+11) = 40 + 6(x+2)$</div>
 <ol class="op"><li><span class="ok">Sense solució</span> — resposta correcta</li>
-<li>$x=-\dfrac{26}{3}$<br><span class="err">PARENTESI_NO_DISTRIBUIT</span><span class="fb">Treu els dos parèntesis i passa els termes amb $x$ a l'esquerra. Quants en queden?</span></li>
+<li>$x=-\dfrac{7}{6}$<br><span class="err">AGRUPACIO_TERMES_MAL</span><span class="fb">El $6x$ de la dreta canvia de signe quan passa a l'esquerra. Què queda amb $x$?</span></li>
 <li>$x=0$<br><span class="err">TERME_OBLIDAT_OPERACIO</span><span class="fb">Posa $0$ en lloc de la $x$: els dos costats donen el mateix?</span></li>
-<li>$x=\dfrac{26}{33}$<br><span class="err">JERARQUIA</span><span class="fb">Treu primer els dos parèntesis i mira què passa amb els termes amb $x$.</span></li>
+<li>$x=-\dfrac{13}{20}$<br><span class="err">JERARQUIA</span><span class="fb">Has sumat primer $40+6$. El $6$ multiplica el parèntesi, i això es fa abans.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Distribueix el $6$ a dins de cada parèntesi abans de res.</li><li>Un cop distribuïts els parèntesis, agrupa els termes amb $x$ a un costat i els números a l'altre.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>$6(x+11)=40+6(x+2) \;\Longrightarrow\; 6x+66=40+6x+12$</li><li>$6x+66=6x+52$: els termes amb $x$ es cancel·len i queda $66=52$, una igualtat numèrica falsa.</li><li>Com que no hi ha cap valor de $x$ que faci certa aquesta igualtat, l'equació no té solució.</li></ol>
@@ -184,8 +184,8 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="enun">$2(x-17) = x - 3(12-2x)$</div>
 <ol class="op"><li><span class="ok">$x=\dfrac{2}{5}$</span> — resposta correcta</li>
 <li>$x=-\dfrac{2}{5}$<br><span class="err">SIGNE_FINAL</span><span class="fb">Revisa els signes: els dels termes que canvien de costat i el de l'última divisió.</span></li>
-<li>$x=\dfrac{2}{11}$<br><span class="err">MENYS_PARENTESI</span><span class="fb">En distribuir $-3(12-2x)$ el signe $-$ ha d'afectar els DOS termes de dins: $-3\cdot12=-36$ i $-3\cdot(-2x)=+6x$.</span></li>
-<li>$x=14$<br><span class="err">TERME_OBLIDAT_OPERACIO</span><span class="fb">S'ha perdut algun terme en agrupar; revisa que has passat TOTS els termes amb $x$ a un costat i tots els números a l'altre.</span></li>
+<li>$x=-\dfrac{2}{7}$<br><span class="err">MENYS_PARENTESI</span><span class="fb">En distribuir $-3(12-2x)$ el signe $-$ ha d'afectar els DOS termes de dins: $-3\cdot12=-36$ i $-3\cdot(-2x)=+6x$.</span></li>
+<li>$x=14$<br><span class="err">SIGNE_TERME_INDEPENDENT</span><span class="fb">El $-34$ de l'esquerra canvia de signe quan passa a la dreta.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Distribueix els dos parèntesis: el de l'esquerra ($2$) i el de la dreta, on el $-3$ afecta els dos termes de dins.</li><li>Un cop sense parèntesis, agrupa els termes amb $x$ a un costat i els números a l'altre.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>$2(x-17)=x-3(12-2x) \;\Longrightarrow\; 2x-34=x-36+6x$</li><li>$2x-34=7x-36 \;\Longrightarrow\; 2x-7x=-36+34 \;\Longrightarrow\; -5x=-2$</li><li>$x=\dfrac{2}{5}$</li></ol>
@@ -194,8 +194,8 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="enun">$x - 5(x-2) = 6$</div>
 <ol class="op"><li><span class="ok">$x=1$</span> — resposta correcta</li>
 <li>$x=-4$<br><span class="err">MENYS_PARENTESI</span><span class="fb">El $-5$ ha d'afectar els DOS termes de dins del parèntesi: $-5\cdot x=-5x$ i $-5\cdot(-2)=+10$, no només el primer.</span></li>
-<li>$x=2$<br><span class="err">SIGNE_TERME_INDEPENDENT</span><span class="fb">Revisa el signe del $10$ que surt de distribuir $-5(x-2)$: com que $-5\cdot(-2)=+10$, el terme independent és positiu.</span></li>
-<li>$x=-\dfrac{1}{4}$<br><span class="err">PRODUCTE_CREUAT</span><span class="fb">Aquesta equació no té denominadors: no cal creuar res, només distribuir el parèntesi i aïllar $x$.</span></li>
+<li>$x=-2$<br><span class="err">PARENTESI_NO_DISTRIBUIT</span><span class="fb">El $-5$ multiplica els dos termes del parèntesi: $-5\cdot(-2)=+10$. El $-2$ no es pot quedar igual.</span></li>
+<li>$x=-1$<br><span class="err">SIGNE_QUOCIENT</span><span class="fb">Revisa l'última divisió: menys entre menys, què dona?</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Distribueix $-5(x-2)$: el signe $-$ afecta els dos termes de dins.</li><li>Agrupa els termes amb $x$ a un costat i els números a l'altre.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>$x-5(x-2)=6 \;\Longrightarrow\; x-5x+10=6$</li><li>$-4x=6-10 \;\Longrightarrow\; -4x=-4$</li><li>$x=1$</li></ol>
@@ -215,7 +215,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <ol class="op"><li><span class="ok">$x=17$</span> — resposta correcta</li>
 <li>$x=-17$<br><span class="err">SIGNE_FINAL</span><span class="fb">Revisa els signes: els dels termes que canvien de costat i el de l'última divisió.</span></li>
 <li>$x=3$<br><span class="err">TERME_OBLIDAT_OPERACIO</span><span class="fb">Revisa que has distribuït bé els DOS parèntesis abans d'agrupar: $5(x+4)=5x+20$ i $7(x-2)=7x-14$.</span></li>
-<li>$x=\dfrac{17}{6}$<br><span class="err">GRAUS_MAL_AGRUPATS</span><span class="fb">Has agrupat malament els termes amb $x$ amb els termes independents; revisa quins van junts a cada costat.</span></li>
+<li>$x=\dfrac{17}{6}$<br><span class="err">AGRUPACIO_TERMES_MAL</span><span class="fb">El $5x$ de l'esquerra canvia de signe quan passa a la dreta.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Distribueix els dos parèntesis per separat.</li><li>Agrupa els termes amb $x$ a un costat i els números a l'altre.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>$5(x+4)=7(x-2) \;\Longrightarrow\; 5x+20=7x-14$</li><li>$5x-7x=-14-20 \;\Longrightarrow\; -2x=-34$</li><li>$x=17$</li></ol>
@@ -225,7 +225,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <ol class="op"><li><span class="ok">$x=1$</span> — resposta correcta</li>
 <li>$x=31$<br><span class="err">SIGNE_TERME_INDEPENDENT</span><span class="fb">El $15$ de l'esquerra canvia de signe quan passa a la dreta.</span></li>
 <li>$x=-1$<br><span class="err">SIGNE_FINAL</span><span class="fb">Revisa els signes: els dels termes que canvien de costat i el de l'última divisió.</span></li>
-<li>$x=\dfrac{37}{5}$<br><span class="err">TERME_OBLIDAT_OPERACIO</span><span class="fb">Revisa els signes: els dels termes que canvien de costat i el de l'última divisió.</span></li>
+<li>$x=\dfrac{1}{5}$<br><span class="err">AGRUPACIO_TERMES_MAL</span><span class="fb">El $2x$ de la dreta canvia de signe quan passa a l'esquerra.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Distribueix el parèntesi de l'esquerra ($3$) i el de la dreta ($2$).</li><li>El $-6$ no forma part de cap parèntesi: es queda tal qual en agrupar.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>$3(x+7)-6=2(x+8) \;\Longrightarrow\; 3x+21-6=2x+16$</li><li>$3x+15=2x+16 \;\Longrightarrow\; 3x-2x=16-15$</li><li>$x=1$</li></ol>
@@ -234,7 +234,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="it"><div class="cap"><span class="cod">78a</span><span class="tip">tipus A · dificultat 3 (encadenada)</span></div>
 <div class="enun">$\dfrac{3x}{5} + 7 = \dfrac{2x}{6} + 9$</div>
 <ol class="op"><li><span class="ok">$x=\dfrac{15}{2}$</span> — resposta correcta</li>
-<li>$x=\dfrac{1}{2}$<br><span class="err">NUMERADORS_SENSE_AJUSTAR</span><span class="fb">Revisa el primer pas: en multiplicar per $30$, quant val cada terme?</span></li>
+<li>$x=\dfrac{1}{4}$<br><span class="err">NUMERADORS_SENSE_AJUSTAR</span><span class="fb">El $7$ i el $9$ també es multipliquen per $30$.</span></li>
 <li>$x=\dfrac{15}{7}$<br><span class="err">SIMPLIFICACIO_INCOMPLETA</span><span class="fb">El $10x$ de la dreta canvia de signe quan passa a l'esquerra.</span></li>
 <li>$x=-\dfrac{15}{2}$<br><span class="err">SIGNE_FINAL</span><span class="fb">Revisa els signes: els dels termes que canvien de costat i el de l'última divisió.</span></li>
 </ol>
@@ -256,7 +256,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <ol class="op"><li><span class="ok">$x=6$</span> — resposta correcta</li>
 <li>$x=\dfrac{18}{13}$<br><span class="err">AGRUPACIO_TERMES_MAL</span><span class="fb">Revisa que has agrupat bé els termes amb $x$: $10x-2x-5x=3x$, no un altre coeficient.</span></li>
 <li>$x=-6$<br><span class="err">SIGNE_FINAL</span><span class="fb">Revisa els signes: els dels termes que canvien de costat i el de l'última divisió.</span></li>
-<li>$x=2$<br><span class="err">NUMERADORS_SENSE_AJUSTAR</span><span class="fb">En multiplicar pel m.c.m.$(5,2)=10$, cada terme s'ha de multiplicar pel factor que li correspon segons el seu propi denominador, no tots pel mateix nombre.</span></li>
+<li>$x=3$<br><span class="err">NUMERADORS_SENSE_AJUSTAR</span><span class="fb">L'$1$ de la dreta també es multiplica per $10$.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>El m.c.m.$(5,2)=10$: multiplica tota l'equació per $10$.</li><li>Compte amb el signe: $-\frac{x+4}{5}$ multiplicat per $10$ dona $-2(x+4)$, i el parèntesi s'ha de distribuir sencer.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>M.c.m.$(5,2)=10$: $x-\dfrac{x+4}{5}=1+\dfrac{x}{2} \;\Longrightarrow\; 10x-2(x+4)=10+5x$</li><li>$10x-2x-8=10+5x \;\Longrightarrow\; 8x-5x=10+8$</li><li>$3x=18 \;\Longrightarrow\; x=6$</li></ol>
@@ -266,7 +266,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <ol class="op"><li><span class="ok">$x=-8$</span> — resposta correcta</li>
 <li>$x=8$<br><span class="err">SIGNE_FINAL</span><span class="fb">Revisa els signes: els dels termes que canvien de costat i el de l'última divisió.</span></li>
 <li>$x=-4$<br><span class="err">MENYS_PARENTESI</span><span class="fb">En distribuir $-(x-4)$ (que ve de $-\frac{x-4}{6}\cdot6$), el signe $-$ afecta els dos termes: $-x+4$, no només el primer.</span></li>
-<li>$x=2$<br><span class="err">TERME_OBLIDAT_OPERACIO</span><span class="fb">Revisa que has passat TOTS els números a l'esquerra: $12-28=-16$, no un altre valor.</span></li>
+<li>$x=20$<br><span class="err">SIGNE_TERME_INDEPENDENT</span><span class="fb">El $28$ de l'esquerra canvia de signe quan passa a la dreta.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>El m.c.m.$(2,6)=6$: multiplica tota l'equació per $6$.</li><li>El $-\frac{x-4}{6}$ es converteix en $-(x-4)$: distribueix el signe menys als dos termes.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>M.c.m.$(2,6)=6$: $\dfrac{x+8}{2}-\dfrac{x-4}{6}=2 \;\Longrightarrow\; 3(x+8)-(x-4)=12$</li><li>$3x+24-x+4=12 \;\Longrightarrow\; 2x=12-28$</li><li>$2x=-16 \;\Longrightarrow\; x=-8$</li></ol>
@@ -285,8 +285,8 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="enun">$\dfrac{x-10}{2} - \dfrac{x-20}{4} - \dfrac{x-30}{3} = 5$</div>
 <ol class="op"><li><span class="ok">$x=60$</span> — resposta correcta</li>
 <li>$x=-60$<br><span class="err">SIGNE_FINAL</span><span class="fb">Revisa els signes: els dels termes que canvien de costat i el de l'última divisió.</span></li>
-<li>$x=180$<br><span class="err">SIGNE_TERME_INDEPENDENT</span><span class="fb">Revisa el pas $-x+120=60$: el $120$ ha de restar a banda i banda, no sumar-se dues vegades.</span></li>
-<li>$x=20$<br><span class="err">MENYS_PARENTESI</span><span class="fb">Quan distribueixes $-3(x-20)$ i $-4(x-30)$, el signe $-$ ha d'afectar els dos termes de cada parèntesi.</span></li>
+<li>$x=-180$<br><span class="err">SIGNE_TERME_INDEPENDENT</span><span class="fb">El $120$ de l'esquerra canvia de signe quan passa a la dreta.</span></li>
+<li>$x=-300$<br><span class="err">MENYS_PARENTESI</span><span class="fb">Quan distribueixes $-3(x-20)$ i $-4(x-30)$, el signe $-$ ha d'afectar els dos termes de cada parèntesi.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>El m.c.m.$(2,4,3)=12$: multiplica tota l'equació per $12$.</li><li>Compte amb els signes en distribuir cada parèntesi que resulta de multiplicar pel m.c.m.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>M.c.m.$(2,4,3)=12$: $6(x-10)-3(x-20)-4(x-30)=60$</li><li>$6x-60-3x+60-4x+120=60 \;\Longrightarrow\; -x+120=60$</li><li>$-x=-60 \;\Longrightarrow\; x=60$</li></ol>
@@ -296,8 +296,8 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="enun">$\dfrac{2x-10}{3} - \dfrac{3(x-12)}{4} = -1$</div>
 <ol class="op"><li><span class="ok">$x=80$</span> — resposta correcta</li>
 <li>$x=-80$<br><span class="err">SIGNE_FINAL</span><span class="fb">Revisa els signes: els dels termes que canvien de costat i el de l'última divisió.</span></li>
-<li>$x=37$<br><span class="err">DISTRIBUCIO_INCOMPLETA</span><span class="fb">En distribuir $-3\cdot3(x-12)$, el factor $9$ ha de multiplicar els DOS termes del parèntesi: $9x-108$.</span></li>
-<li>$x=48$<br><span class="err">TERME_OBLIDAT_OPERACIO</span><span class="fb">Revisa el pas $-x+68=-12$: cal aïllar correctament passant el $68$ a l'altre costat.</span></li>
+<li>$x=-16$<br><span class="err">DISTRIBUCIO_INCOMPLETA</span><span class="fb">El $9$ multiplica els dos termes del parèntesi: $-9(x-12)=-9x+108$.</span></li>
+<li>$x=-56$<br><span class="err">SIGNE_TERME_INDEPENDENT</span><span class="fb">El $68$ de l'esquerra canvia de signe quan passa a la dreta.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>El m.c.m.$(3,4)=12$: multiplica tota l'equació per $12$.</li><li>Distribueix amb cura: el $-3(x-12)$ multiplicat per $3$ dona $-9(x-12)=-9x+108$.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>M.c.m.$(3,4)=12$: $4(2x-10)-3\cdot3(x-12)=-12$</li><li>$8x-40-9x+108=-12 \;\Longrightarrow\; -x+68=-12$</li><li>$-x=-80 \;\Longrightarrow\; x=80$</li></ol>
@@ -306,8 +306,8 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="enun">$\dfrac{-3x-3}{5} = 3 - 4(x+2)$</div>
 <ol class="op"><li><span class="ok">$x=-\dfrac{22}{17}$</span> — resposta correcta</li>
 <li>$x=\dfrac{22}{17}$<br><span class="err">SIGNE_FINAL</span><span class="fb">Revisa els signes: els dels termes que canvien de costat i el de l'última divisió.</span></li>
-<li>$x=-\dfrac{28}{17}$<br><span class="err">MENYS_PARENTESI</span><span class="fb">En distribuir $-4(x+2)$, el signe $-$ afecta els dos termes: $-4x-8$, no només el primer.</span></li>
-<li>$x=-\dfrac{22}{23}$<br><span class="err">GRAUS_MAL_AGRUPATS</span><span class="fb">Revisa la suma final dels coeficients de $x$: $-3x+20x=17x$, no un altre coeficient.</span></li>
+<li>$x=\dfrac{58}{17}$<br><span class="err">MENYS_PARENTESI</span><span class="fb">En distribuir $-4(x+2)$, el signe $-$ afecta els dos termes: $-4x-8$, no només el primer.</span></li>
+<li>$x=\dfrac{22}{23}$<br><span class="err">GRAUS_MAL_AGRUPATS</span><span class="fb">Revisa la suma final dels coeficients de $x$: $-3x+20x=17x$, no un altre coeficient.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Multiplica els dos costats per $5$ per eliminar el denominador.</li><li>Distribueix $5\cdot(3-4(x+2))$ amb cura: primer el $-4(x+2)$, després el $5$ per tot.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>Multipliquem per $5$: $-3x-3=5(3-4x-8)$</li><li>$-3x-3=15-20x-40 \;\Longrightarrow\; -3x-3=-20x-25$</li><li>$-3x+20x=-25+3 \;\Longrightarrow\; 17x=-22 \;\Longrightarrow\; x=-\dfrac{22}{17}$</li></ol>
@@ -317,7 +317,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <ol class="op"><li><span class="ok">$x=\dfrac{415}{33}$</span> — resposta correcta</li>
 <li>$x=-\dfrac{415}{33}$<br><span class="err">SIGNE_FINAL</span><span class="fb">Revisa els signes: els dels termes que canvien de costat i el de l'última divisió.</span></li>
 <li>$x=\dfrac{400}{33}$<br><span class="err">TERME_OBLIDAT_OPERACIO</span><span class="fb">Revisa la suma dels nombres de l'esquerra: $-20+5$.</span></li>
-<li>$x=\dfrac{415}{13}$<br><span class="err">GRAUS_MAL_AGRUPATS</span><span class="fb">Revisa la suma dels coeficients de $x$ al pas final: $13x+20x=33x$, no un altre coeficient.</span></li>
+<li>$x=\dfrac{415}{13}$<br><span class="err">GRAUS_MAL_AGRUPATS</span><span class="fb">Has perdut un terme amb $x$: a la dreta també n'hi ha un.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>El m.c.m.$(5,4)=20$: multiplica tota l'equació per $20$.</li><li>Un cop sense denominadors, passa tots els termes amb $x$ a un costat i els números a l'altre.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>M.c.m.$(5,4)=20$: $4(2x-5)+5(x+1)=20(20-x)$</li><li>$8x-20+5x+5=400-20x \;\Longrightarrow\; 13x-15=400-20x$</li><li>$13x+20x=400+15 \;\Longrightarrow\; 33x=415 \;\Longrightarrow\; x=\dfrac{415}{33}$</li></ol>
@@ -326,8 +326,8 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="enun">$\dfrac{3-x}{7} - x = \dfrac{3+2(x-1)}{14}$</div>
 <ol class="op"><li><span class="ok">$x=\dfrac{5}{18}$</span> — resposta correcta</li>
 <li>$x=-\dfrac{5}{18}$<br><span class="err">SIGNE_FINAL</span><span class="fb">Revisa els signes: els dels termes que canvien de costat i el de l'última divisió.</span></li>
-<li>$x=\dfrac{5}{14}$<br><span class="err">DISTRIBUCIO_INCOMPLETA</span><span class="fb">Revisa el terme $2(x-1)$ dins del numerador de la dreta: $2x-2$, i després $3+2x-2=2x+1$.</span></li>
-<li>$x=\dfrac{1}{18}$<br><span class="err">TERME_OBLIDAT_OPERACIO</span><span class="fb">Revisa la suma final: $1-6=-5$, no un altre valor.</span></li>
+<li>$x=\dfrac{5}{14}$<br><span class="err">AGRUPACIO_TERMES_MAL</span><span class="fb">El $2x$ de la dreta canvia de signe quan passa a l'esquerra.</span></li>
+<li>$x=-\dfrac{7}{18}$<br><span class="err">SIGNE_TERME_INDEPENDENT</span><span class="fb">El $6$ de l'esquerra canvia de signe quan passa a la dreta.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>El m.c.m.$(7,14)=14$: multiplica tota l'equació per $14$.</li><li>El numerador de la dreta ja porta un parèntesi a dins, $3+2(x-1)$: distribueix-lo abans de simplificar.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>M.c.m.$(7,14)=14$: $2(3-x)-14x=3+2(x-1)$</li><li>$6-2x-14x=3+2x-2 \;\Longrightarrow\; 6-16x=1+2x$</li><li>$-16x-2x=1-6 \;\Longrightarrow\; -18x=-5 \;\Longrightarrow\; x=\dfrac{5}{18}$</li></ol>
@@ -336,7 +336,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="enun">$\dfrac{4x-6}{10} + 2x = 21 - \dfrac{3(x+1)}{12}$</div>
 <ol class="op"><li><span class="ok">$x=\dfrac{427}{53}$</span> — resposta correcta</li>
 <li>$x=-\dfrac{427}{53}$<br><span class="err">SIGNE_FINAL</span><span class="fb">Revisa els signes: els dels termes que canvien de costat i el de l'última divisió.</span></li>
-<li>$x=\dfrac{405}{53}$<br><span class="err">SIGNE_TERME_INDEPENDENT</span><span class="fb">El $-36$ de l'esquerra canvia de signe quan passa a la dreta.</span></li>
+<li>$x=\dfrac{403}{53}$<br><span class="err">SIGNE_TERME_INDEPENDENT</span><span class="fb">El $-36$ de l'esquerra canvia de signe quan passa a la dreta.</span></li>
 <li>$x=\dfrac{427}{159}$<br><span class="err">SIMPLIFICACIO_PARCIAL</span><span class="fb">En simplificar una fracció, es divideixen el numerador i el denominador.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>El m.c.m.$(10,1,12)=60$: multiplica tota l'equació per $60$.</li><li>Un cop sense denominadors, agrupa termes amb $x$ i números, i simplifica la fracció final al màxim.</li></ol>
@@ -348,7 +348,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="enun">$x^2+5x+4=0$</div>
 <ol class="op"><li><span class="ok">$\Delta=9$</span> — resposta correcta</li>
 <li>$\Delta=41$<br><span class="err">SUMA_EN_LLOC_RESTA</span><span class="fb">Has sumat $4ac$. La fórmula el RESTA: $25-16$.</span></li>
-<li>$\Delta=-6$<br><span class="err">POTENCIA_COM_PRODUCTE</span><span class="fb">$b^2=5^2=25$, no $2\cdot5=10$. $x^2$ no és $2x$: és $x\cdot x$. Prova-ho amb $x=3$, que dona $9$ i no $6$.</span></li>
+<li>$\Delta=-6$<br><span class="err">POTENCIA_COM_PRODUCTE</span><span class="fb">$b^2=5^2=25$, no $2\cdot5=10$.</span></li>
 <li>$\Delta=21$<br><span class="err">FACTOR_OBLIDAT</span><span class="fb">Has restat només el $4$. Són $4\cdot a\cdot c=4\cdot1\cdot4=16$.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Aquí $a=1$, $b=5$ i $c=4$.</li><li>$\Delta=5^2-4\cdot1\cdot4$.</li></ol>
@@ -357,9 +357,9 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="it"><div class="cap"><span class="cod">351b</span><span class="tip">tipus A · dificultat 1 (trivial)</span></div>
 <div class="enun">$x^2-6x+5=0$</div>
 <ol class="op"><li><span class="ok">$\Delta=16$</span> — resposta correcta</li>
-<li>$\Delta=-56$<br><span class="err">PARITAT_EXPONENT</span><span class="fb">$(-6)^2=+36$, no $-36$. Revisa la paritat de l'exponent: amb exponent parell, una base negativa dona resultat positiu; amb exponent senar, el resultat es queda negatiu.</span></li>
+<li>$\Delta=-56$<br><span class="err">PARITAT_EXPONENT</span><span class="fb">$(-6)^2=+36$, no $-36$.</span></li>
 <li>$\Delta=56$<br><span class="err">SUMA_EN_LLOC_RESTA</span><span class="fb">Has sumat $4ac$. La fórmula el RESTA: $36-20$.</span></li>
-<li>$\Delta=-32$<br><span class="err">POTENCIA_COM_PRODUCTE</span><span class="fb">$b^2=(-6)^2=36$, no $2\cdot(-6)=-12$. $x^2$ no és $2x$: és $x\cdot x$. Prova-ho amb $x=3$, que dona $9$ i no $6$.</span></li>
+<li>$\Delta=-32$<br><span class="err">POTENCIA_COM_PRODUCTE</span><span class="fb">$b^2=(-6)^2=36$, no $2\cdot(-6)=-12$.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Aquí $a=1$, $b=-6$ i $c=5$.</li><li>$\Delta=(-6)^2-4\cdot1\cdot5$.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>$a=1,\ b=-6,\ c=5$</li><li>$\Delta=(-6)^2-4\cdot1\cdot5=36-20=16$</li></ol>
@@ -380,7 +380,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <ol class="op"><li><span class="ok">Sense solucions reals</span> — resposta correcta</li>
 <li>$x=1$ (doble)<br><span class="err">PARITAT_EXPONENT</span><span class="fb">Un discriminant negatiu vol dir que NO hi ha cap solució real, ni tan sols una de doble: torna a calcular $\Delta=b^2-4ac$.</span></li>
 <li>$x=-1,\ 1$<br><span class="err">SIGNE_PRODUCTE</span><span class="fb">Revisa el càlcul del discriminant amb cura: $\Delta=(-4)^2-4\cdot2\cdot13=16-104=-88$, negatiu.</span></li>
-<li>Sense solució<br><span class="err">VEREDICTE_INVERTIT</span><span class="fb">"Sense solucions reals" no és el mateix que "sense solució": aquí ens referim a nombres reals, i el discriminant negatiu ho confirma.</span></li>
+<li>$x=1\pm\dfrac{\sqrt{30}}{2}$<br><span class="err">SUMA_EN_LLOC_RESTA</span><span class="fb">Has sumat $4ac$ en comptes de restar-lo: $\Delta=16-104=-88$, negatiu.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Identifica $a$, $b$ i $c$ amb el seu signe: aquí $a=2$, $b=-4$ i $c=13$.</li><li>Calcula primer $\Delta=(-4)^2-4\cdot 2\cdot 13$. Si surt negatiu, no hi ha solucions reals; si no, aplica $x=\dfrac{-b\pm\sqrt{\Delta}}{2a}$.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>$a=2,\ b=-4,\ c=13$: $\Delta=(-4)^2-4\cdot2\cdot13=16-104=-88$</li><li>Com que $\Delta<0$, l'equació no té solucions reals.</li></ol>
@@ -399,7 +399,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="enun">$3x^2+2x-16=0$</div>
 <ol class="op"><li><span class="ok">$x=-\dfrac{8}{3},\ 2$</span> — resposta correcta</li>
 <li>$x=\dfrac{8}{3},\ -2$<br><span class="err">SIGNE_QUOCIENT</span><span class="fb">Revisa el signe de $-b$ al numerador: amb $b=2$, el numerador porta $-2$.</span></li>
-<li>$x=-\dfrac{4}{3},\ \dfrac{1}{3}$<br><span class="err">SIMPLIFICACIO_INCOMPLETA</span><span class="fb">Les fraccions finals encara es poden simplificar dividint numerador i denominador entre $2$.</span></li>
+<li>$x=-\dfrac{4}{3},\ 1$<br><span class="err">ORDRE_MULTIPLICACIO_DIVISIO</span><span class="fb">Has dividit entre $12$. El denominador de la fórmula és $2a=6$.</span></li>
 <li>$x=-\dfrac{8}{3},\ -2$<br><span class="err">SIGNE_FINAL</span><span class="fb">Revisa el signe de la segona solució: $\frac{-2+14}{6}=\frac{12}{6}=2$, positiu.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Identifica $a$, $b$ i $c$ amb el seu signe: aquí $a=3$, $b=2$ i $c=-16$.</li><li>Calcula primer $\Delta=2^2-4\cdot 3\cdot (-16)$. Si surt negatiu, no hi ha solucions reals; si no, aplica $x=\dfrac{-b\pm\sqrt{\Delta}}{2a}$.</li></ol>
@@ -420,7 +420,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <ol class="op"><li><span class="ok">Sense solucions reals</span> — resposta correcta</li>
 <li>$x=\dfrac{3}{14}$ (doble)<br><span class="err">PARITAT_EXPONENT</span><span class="fb">Un discriminant negatiu vol dir que NO hi ha cap solució real, ni tan sols una de doble: torna a calcular $\Delta=b^2-4ac$.</span></li>
 <li>$x=-\dfrac{3}{14},\ \dfrac{3}{14}$<br><span class="err">SIGNE_PRODUCTE</span><span class="fb">Revisa el càlcul del discriminant: $\Delta=(-3)^2-4\cdot7\cdot1=9-28=-19$, negatiu.</span></li>
-<li>Sense solució<br><span class="err">VEREDICTE_INVERTIT</span><span class="fb">"Sense solucions reals" no és el mateix que "sense solució": el discriminant negatiu confirma que no n'hi ha cap de real.</span></li>
+<li>$x=\dfrac{3\pm\sqrt{37}}{14}$<br><span class="err">SUMA_EN_LLOC_RESTA</span><span class="fb">Has sumat $4ac$ en comptes de restar-lo: $\Delta=9-28=-19$, negatiu.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Identifica $a$, $b$ i $c$ amb el seu signe: aquí $a=7$, $b=-3$ i $c=1$.</li><li>Calcula primer $\Delta=(-3)^2-4\cdot 7\cdot 1$. Si surt negatiu, no hi ha solucions reals; si no, aplica $x=\dfrac{-b\pm\sqrt{\Delta}}{2a}$.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>$a=7,\ b=-3,\ c=1$: $\Delta=(-3)^2-4\cdot7\cdot1=9-28=-19$</li><li>Com que $\Delta<0$, l'equació no té solucions reals.</li></ol>
@@ -429,8 +429,8 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="enun">$-x^2-4x+5=0$</div>
 <ol class="op"><li><span class="ok">$x=-5,\ 1$</span> — resposta correcta</li>
 <li>$x=5,\ -1$<br><span class="err">SIGNE_QUOCIENT</span><span class="fb">Revisa el signe de $-b$ al numerador: amb $b=-4$, el numerador porta $+4$; i el denominador $2a=-2$ és negatiu, cosa que també afecta el signe final.</span></li>
-<li>$x=-1,\ 5$<br><span class="err">SIGNE_FINAL</span><span class="fb">Revisa quin dels dos casos del $\pm$ dona cada solució: $\frac{4+6}{-2}=-5$ i $\frac{4-6}{-2}=1$.</span></li>
-<li>$x=-9,\ 5$<br><span class="err">ORDRE_MULTIPLICACIO_DIVISIO</span><span class="fb">Revisa l'aritmètica del numerador abans de dividir: $4+\sqrt{36}=4+6=10$, no un altre valor.</span></li>
+<li>Sense solucions reals<br><span class="err">SIGNE_PRODUCTE</span><span class="fb">Has restat $20$. Com que $a=-1$, $-4ac$ és $+20$: $\Delta=16+20=36$.</span></li>
+<li>$x=-10,\ 2$<br><span class="err">ORDRE_MULTIPLICACIO_DIVISIO</span><span class="fb">Has dividit entre $-1$. El denominador de la fórmula és $2a=-2$.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Identifica $a$, $b$ i $c$ amb el seu signe: aquí $a=-1$, $b=-4$ i $c=5$.</li><li>Calcula primer $\Delta=(-4)^2-4\cdot (-1)\cdot 5$. Si surt negatiu, no hi ha solucions reals; si no, aplica $x=\dfrac{-b\pm\sqrt{\Delta}}{2a}$. Compte: com que $a$ és negatiu, el denominador $2a$ també ho és.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>$a=-1,\ b=-4,\ c=5$: $\Delta=(-4)^2-4\cdot(-1)\cdot5=16+20=36$</li><li>$x=\dfrac{4\pm\sqrt{36}}{-2}$</li><li>$x=-5,\ 1$</li></ol>
@@ -439,9 +439,9 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="it"><div class="cap"><span class="cod">81a</span><span class="tip">tipus A · dificultat 3 (encadenada)</span></div>
 <div class="enun">$x^2+5x+6=0$</div>
 <ol class="op"><li><span class="ok">2 solucions</span> — resposta correcta</li>
-<li>1 solució (doble)<br><span class="err">VEREDICTE_INVERTIT</span><span class="fb">El veredicte no coincideix amb el signe real del discriminant que has (o hauries d'haver) calculat: torna-hi a mirar.</span></li>
+<li>1 solució (doble)<br><span class="err">VEREDICTE_INVERTIT</span><span class="fb">Mira el signe del discriminant. Positiu: dues solucions. Zero: una de doble. Negatiu: cap de real.</span></li>
 <li>Cap solució real<br><span class="err">SIGNE_PRODUCTE</span><span class="fb">Revisa el càlcul de $\Delta=b^2-4ac$ amb els signes correctes de $a$, $b$ i $c$: un error de signe aquí canvia completament el veredicte.</span></li>
-<li>3 solucions<br><span class="err">PARITAT_EXPONENT</span><span class="fb">Una equació de segon grau (grau 2) té com a molt 2 solucions reals, mai 3: revisa que has identificat bé el grau.</span></li>
+<li>3 solucions<br><span class="err">PARITAT_EXPONENT</span><span class="fb">Una equació de segon grau té com a molt $2$ solucions.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>No cal resoldre l'equació: només calcula el discriminant $\Delta=b^2-4ac$ i mira'n el signe.</li><li>Aquí $\Delta=5^2-4\cdot 1\cdot 6$: compte amb els signes. Després: $\Delta>0$, dues solucions; $\Delta=0$, una (doble); $\Delta<0$, cap de real.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>$a=1,\ b=5,\ c=6$: $\Delta=(5)^2-4\cdot1\cdot6=25-24=1$</li><li>$\Delta>0$ $\Rightarrow$ 2 solucions</li></ol>
@@ -449,9 +449,9 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="it"><div class="cap"><span class="cod">81b</span><span class="tip">tipus A · dificultat 3 (encadenada)</span></div>
 <div class="enun">$-2x^2-6x+8=0$</div>
 <ol class="op"><li><span class="ok">2 solucions</span> — resposta correcta</li>
-<li>1 solució (doble)<br><span class="err">VEREDICTE_INVERTIT</span><span class="fb">El veredicte no coincideix amb el signe real del discriminant que has (o hauries d'haver) calculat: torna-hi a mirar.</span></li>
+<li>1 solució (doble)<br><span class="err">VEREDICTE_INVERTIT</span><span class="fb">Mira el signe del discriminant. Positiu: dues solucions. Zero: una de doble. Negatiu: cap de real.</span></li>
 <li>Cap solució real<br><span class="err">SIGNE_PRODUCTE</span><span class="fb">Revisa el càlcul de $\Delta=b^2-4ac$ amb els signes correctes de $a$, $b$ i $c$: un error de signe aquí canvia completament el veredicte.</span></li>
-<li>3 solucions<br><span class="err">PARITAT_EXPONENT</span><span class="fb">Una equació de segon grau (grau 2) té com a molt 2 solucions reals, mai 3: revisa que has identificat bé el grau.</span></li>
+<li>3 solucions<br><span class="err">PARITAT_EXPONENT</span><span class="fb">Una equació de segon grau té com a molt $2$ solucions.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>No cal resoldre l'equació: només calcula el discriminant $\Delta=b^2-4ac$ i mira'n el signe.</li><li>Aquí $\Delta=(-6)^2-4\cdot (-2)\cdot 8$: compte amb els signes. Després: $\Delta>0$, dues solucions; $\Delta=0$, una (doble); $\Delta<0$, cap de real.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>$a=-2,\ b=-6,\ c=8$: $\Delta=(-6)^2-4\cdot(-2)\cdot8=36+64=100$</li><li>$\Delta>0$ $\Rightarrow$ 2 solucions</li></ol>
@@ -459,9 +459,9 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="it"><div class="cap"><span class="cod">81c</span><span class="tip">tipus A · dificultat 3 (encadenada)</span></div>
 <div class="enun">$x^2-8x+16=0$</div>
 <ol class="op"><li><span class="ok">1 solució (doble)</span> — resposta correcta</li>
-<li>2 solucions<br><span class="err">VEREDICTE_INVERTIT</span><span class="fb">El veredicte no coincideix amb el signe real del discriminant que has (o hauries d'haver) calculat: torna-hi a mirar.</span></li>
+<li>2 solucions<br><span class="err">VEREDICTE_INVERTIT</span><span class="fb">Mira el signe del discriminant. Positiu: dues solucions. Zero: una de doble. Negatiu: cap de real.</span></li>
 <li>Cap solució real<br><span class="err">SIGNE_PRODUCTE</span><span class="fb">Revisa el càlcul de $\Delta=b^2-4ac$ amb els signes correctes de $a$, $b$ i $c$: un error de signe aquí canvia completament el veredicte.</span></li>
-<li>0 solucions<br><span class="err">VEREDICTE_INVERTIT</span><span class="fb">El veredicte no coincideix amb el signe real del discriminant que has (o hauries d'haver) calculat: torna-hi a mirar.</span></li>
+<li>3 solucions<br><span class="err">PARITAT_EXPONENT</span><span class="fb">Una equació de segon grau té com a molt $2$ solucions.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>No cal resoldre l'equació: només calcula el discriminant $\Delta=b^2-4ac$ i mira'n el signe.</li><li>Aquí $\Delta=(-8)^2-4\cdot 1\cdot 16$: compte amb els signes. Després: $\Delta>0$, dues solucions; $\Delta=0$, una (doble); $\Delta<0$, cap de real.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>$a=1,\ b=-8,\ c=16$: $\Delta=(-8)^2-4\cdot1\cdot16=64-64=0$</li><li>$\Delta=0$ $\Rightarrow$ 1 solució (doble)</li></ol>
@@ -469,9 +469,9 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="it"><div class="cap"><span class="cod">81d</span><span class="tip">tipus A · dificultat 3 (encadenada)</span></div>
 <div class="enun">$-x^2+x+1=0$</div>
 <ol class="op"><li><span class="ok">2 solucions</span> — resposta correcta</li>
-<li>1 solució (doble)<br><span class="err">VEREDICTE_INVERTIT</span><span class="fb">El veredicte no coincideix amb el signe real del discriminant que has (o hauries d'haver) calculat: torna-hi a mirar.</span></li>
+<li>1 solució (doble)<br><span class="err">VEREDICTE_INVERTIT</span><span class="fb">Mira el signe del discriminant. Positiu: dues solucions. Zero: una de doble. Negatiu: cap de real.</span></li>
 <li>Cap solució real<br><span class="err">SIGNE_PRODUCTE</span><span class="fb">Revisa el càlcul de $\Delta=b^2-4ac$ amb els signes correctes de $a$, $b$ i $c$: un error de signe aquí canvia completament el veredicte.</span></li>
-<li>3 solucions<br><span class="err">PARITAT_EXPONENT</span><span class="fb">Una equació de segon grau (grau 2) té com a molt 2 solucions reals, mai 3: revisa que has identificat bé el grau.</span></li>
+<li>3 solucions<br><span class="err">PARITAT_EXPONENT</span><span class="fb">Una equació de segon grau té com a molt $2$ solucions.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>No cal resoldre l'equació: només calcula el discriminant $\Delta=b^2-4ac$ i mira'n el signe.</li><li>Aquí $\Delta=1^2-4\cdot (-1)\cdot 1$: compte amb els signes. Després: $\Delta>0$, dues solucions; $\Delta=0$, una (doble); $\Delta<0$, cap de real.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>$a=-1,\ b=1,\ c=1$: $\Delta=(1)^2-4\cdot(-1)\cdot1=1+4=5$</li><li>$\Delta>0$ $\Rightarrow$ 2 solucions</li></ol>
@@ -479,9 +479,9 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="it"><div class="cap"><span class="cod">81e</span><span class="tip">tipus A · dificultat 3 (encadenada)</span></div>
 <div class="enun">$x^2+8x+16=0$</div>
 <ol class="op"><li><span class="ok">1 solució (doble)</span> — resposta correcta</li>
-<li>2 solucions<br><span class="err">VEREDICTE_INVERTIT</span><span class="fb">El veredicte no coincideix amb el signe real del discriminant que has (o hauries d'haver) calculat: torna-hi a mirar.</span></li>
+<li>2 solucions<br><span class="err">VEREDICTE_INVERTIT</span><span class="fb">Mira el signe del discriminant. Positiu: dues solucions. Zero: una de doble. Negatiu: cap de real.</span></li>
 <li>Cap solució real<br><span class="err">SIGNE_PRODUCTE</span><span class="fb">Revisa el càlcul de $\Delta=b^2-4ac$ amb els signes correctes de $a$, $b$ i $c$: un error de signe aquí canvia completament el veredicte.</span></li>
-<li>0 solucions<br><span class="err">VEREDICTE_INVERTIT</span><span class="fb">El veredicte no coincideix amb el signe real del discriminant que has (o hauries d'haver) calculat: torna-hi a mirar.</span></li>
+<li>3 solucions<br><span class="err">PARITAT_EXPONENT</span><span class="fb">Una equació de segon grau té com a molt $2$ solucions.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>No cal resoldre l'equació: només calcula el discriminant $\Delta=b^2-4ac$ i mira'n el signe.</li><li>Aquí $\Delta=8^2-4\cdot 1\cdot 16$: compte amb els signes. Després: $\Delta>0$, dues solucions; $\Delta=0$, una (doble); $\Delta<0$, cap de real.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>$a=1,\ b=8,\ c=16$: $\Delta=(8)^2-4\cdot1\cdot16=64-64=0$</li><li>$\Delta=0$ $\Rightarrow$ 1 solució (doble)</li></ol>
@@ -490,8 +490,8 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="enun">$2x^2-4x+13=0$</div>
 <ol class="op"><li><span class="ok">Cap solució real</span> — resposta correcta</li>
 <li>2 solucions<br><span class="err">SIGNE_PRODUCTE</span><span class="fb">Revisa el càlcul de $\Delta=b^2-4ac$ amb els signes correctes de $a$, $b$ i $c$: un error de signe aquí canvia completament el veredicte.</span></li>
-<li>1 solució (doble)<br><span class="err">VEREDICTE_INVERTIT</span><span class="fb">El veredicte no coincideix amb el signe real del discriminant que has (o hauries d'haver) calculat: torna-hi a mirar.</span></li>
-<li>Infinites solucions<br><span class="err">SIGNE_PRODUCTE</span><span class="fb">Revisa el càlcul de $\Delta=b^2-4ac$ amb els signes correctes de $a$, $b$ i $c$: un error de signe aquí canvia completament el veredicte.</span></li>
+<li>1 solució (doble)<br><span class="err">VEREDICTE_INVERTIT</span><span class="fb">Mira el signe del discriminant. Positiu: dues solucions. Zero: una de doble. Negatiu: cap de real.</span></li>
+<li>Infinites solucions<br><span class="err">PARITAT_EXPONENT</span><span class="fb">Una equació de segon grau té com a molt $2$ solucions.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>No cal resoldre l'equació: només calcula el discriminant $\Delta=b^2-4ac$ i mira'n el signe.</li><li>Aquí $\Delta=(-4)^2-4\cdot 2\cdot 13$: compte amb els signes. Després: $\Delta>0$, dues solucions; $\Delta=0$, una (doble); $\Delta<0$, cap de real.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>$a=2,\ b=-4,\ c=13$: $\Delta=(-4)^2-4\cdot2\cdot13=16-104=-88$</li><li>$\Delta<0$ $\Rightarrow$ Cap solució real</li></ol>
@@ -500,8 +500,8 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="enun">$7x^2-3x+1=0$</div>
 <ol class="op"><li><span class="ok">Cap solució real</span> — resposta correcta</li>
 <li>2 solucions<br><span class="err">SIGNE_PRODUCTE</span><span class="fb">Revisa el càlcul de $\Delta=b^2-4ac$ amb els signes correctes de $a$, $b$ i $c$: un error de signe aquí canvia completament el veredicte.</span></li>
-<li>1 solució (doble)<br><span class="err">VEREDICTE_INVERTIT</span><span class="fb">El veredicte no coincideix amb el signe real del discriminant que has (o hauries d'haver) calculat: torna-hi a mirar.</span></li>
-<li>Infinites solucions<br><span class="err">SIGNE_PRODUCTE</span><span class="fb">Revisa el càlcul de $\Delta=b^2-4ac$ amb els signes correctes de $a$, $b$ i $c$: un error de signe aquí canvia completament el veredicte.</span></li>
+<li>1 solució (doble)<br><span class="err">VEREDICTE_INVERTIT</span><span class="fb">Mira el signe del discriminant. Positiu: dues solucions. Zero: una de doble. Negatiu: cap de real.</span></li>
+<li>Infinites solucions<br><span class="err">PARITAT_EXPONENT</span><span class="fb">Una equació de segon grau té com a molt $2$ solucions.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>No cal resoldre l'equació: només calcula el discriminant $\Delta=b^2-4ac$ i mira'n el signe.</li><li>Aquí $\Delta=(-3)^2-4\cdot 7\cdot 1$: compte amb els signes. Després: $\Delta>0$, dues solucions; $\Delta=0$, una (doble); $\Delta<0$, cap de real.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>$a=7,\ b=-3,\ c=1$: $\Delta=(-3)^2-4\cdot7\cdot1=9-28=-19$</li><li>$\Delta<0$ $\Rightarrow$ Cap solució real</li></ol>
@@ -512,7 +512,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="enun">$x(x-4)=0$</div>
 <ol class="op"><li><span class="ok">$x=0,\ 4$</span> — resposta correcta</li>
 <li>$x=4$<br><span class="err">AILLAMENT_INCOMPLET</span><span class="fb">T'has deixat una solució: el primer factor, $x$, també pot valer zero. Comprova-ho: $0\cdot(0-4)=0$.</span></li>
-<li>$x=0,\ -4$<br><span class="err">SIGNE_ARRELS</span><span class="fb">De $x-4=0$ surt $x=4$, no $-4$. Les arrels tenen el signe canviat. Comprova-les substituint-les: han de fer que la funció valgui $0$.</span></li>
+<li>$x=0,\ -4$<br><span class="err">SIGNE_ARRELS</span><span class="fb">De $x-4=0$ surt $x=4$, no $-4$.</span></li>
 <li>$x=-4$<br><span class="err">SIGNE_ARRELS</span><span class="fb">T'has deixat la solució $x=0$, i de $x-4=0$ surt $x=4$, no $-4$.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Hi ha dos factors: $x$ i $(x-4)$.</li><li>Iguala cada factor a zero: $x=0$, i $x-4=0$.</li></ol>
@@ -521,7 +521,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="it"><div class="cap"><span class="cod">352b</span><span class="tip">tipus A · dificultat 1 (trivial)</span></div>
 <div class="enun">$(x-3)(x+1)=0$</div>
 <ol class="op"><li><span class="ok">$x=3,\ -1$</span> — resposta correcta</li>
-<li>$x=-3,\ 1$<br><span class="err">SIGNE_ARRELS</span><span class="fb">Les arrels tenen el signe canviat. Comprova-les substituint-les: han de fer que la funció valgui $0$.</span></li>
+<li>$x=-3,\ 1$<br><span class="err">SIGNE_ARRELS</span><span class="fb">Els signes són al revés: de $x-3=0$ surt $x=3$, i de $x+1=0$ surt $x=-1$.</span></li>
 <li>$x=3$<br><span class="err">AILLAMENT_INCOMPLET</span><span class="fb">T'has deixat una solució: el segon factor també pot valer zero, amb $x=-1$.</span></li>
 <li>$x=3,\ 1$<br><span class="err">SIGNE_ARRELS</span><span class="fb">De $x+1=0$ surt $x=-1$, no $1$. Comprova-ho: $1+1=2\ne0$.</span></li>
 </ol>
@@ -534,7 +534,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <ol class="op"><li><span class="ok">$x=0,\ 7$</span> — resposta correcta</li>
 <li>$x=7$<br><span class="err">FACTOR_COMU_INCOMPLET</span><span class="fb">En treure factor comú $x$, l'equació té DUES solucions (una és sempre $x=0$): no la descartis.</span></li>
 <li>$x=-7,\ 0$<br><span class="err">SIGNE_FINAL</span><span class="fb">Revisa el signe de la segona solució: iguala cada factor a zero per separat i aïlla $x$ amb cura.</span></li>
-<li>$x=0,\ 14$<br><span class="err">FACTOR_COMU_MAL_DIVIDIT</span><span class="fb">En dividir pel factor comú, revisa que cada terme quedi dividit correctament, no només un.</span></li>
+<li>$x=0,\ 14$<br><span class="err">ORDRE_MULTIPLICACIO_DIVISIO</span><span class="fb">És el doble de la solució bona. A la fórmula es divideix entre $2a$, no entre $a$.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Els dos termes, $x^2$ i $-7x$, porten $x$: treu-la factor comú.</li><li>Et queda un producte igualat a zero: iguala cada factor a zero per separat. No t'oblidis de la solució que dona el factor $x$.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>$x^2-7x=x(x-7)=0$</li><li>$x=0$ o $x-7=0$</li><li>$x=0,\ 7$</li></ol>
@@ -544,7 +544,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <ol class="op"><li><span class="ok">$x=0,\ -3$</span> — resposta correcta</li>
 <li>$x=-3$<br><span class="err">FACTOR_COMU_INCOMPLET</span><span class="fb">En treure factor comú $x$, l'equació té DUES solucions (una és sempre $x=0$): no la descartis.</span></li>
 <li>$x=3,\ 0$<br><span class="err">SIGNE_FINAL</span><span class="fb">Revisa el signe de la segona solució: iguala cada factor a zero per separat i aïlla $x$ amb cura.</span></li>
-<li>$x=0,\ -6$<br><span class="err">FACTOR_COMU_MAL_DIVIDIT</span><span class="fb">En dividir pel factor comú, revisa que cada terme quedi dividit correctament, no només un.</span></li>
+<li>$x=0,\ -6$<br><span class="err">ORDRE_MULTIPLICACIO_DIVISIO</span><span class="fb">És el doble de la solució bona. A la fórmula es divideix entre $2a$, no entre $a$.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Els dos termes, $x^2$ i $3x$, porten $x$: treu-la factor comú.</li><li>Et queda un producte igualat a zero: iguala cada factor a zero per separat. No t'oblidis de la solució que dona el factor $x$.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>$x^2+3x=x(x+3)=0$</li><li>$x=0$ o $x+3=0$</li><li>$x=0,\ -3$</li></ol>
@@ -554,7 +554,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <ol class="op"><li><span class="ok">$x=0,\ 25$</span> — resposta correcta</li>
 <li>$x=25$<br><span class="err">FACTOR_COMU_INCOMPLET</span><span class="fb">En treure factor comú $x$, l'equació té DUES solucions (una és sempre $x=0$): no la descartis.</span></li>
 <li>$x=-25,\ 0$<br><span class="err">SIGNE_FINAL</span><span class="fb">Revisa el signe de la segona solució: iguala cada factor a zero per separat i aïlla $x$ amb cura.</span></li>
-<li>$x=0,\ 50$<br><span class="err">FACTOR_COMU_MAL_DIVIDIT</span><span class="fb">En dividir pel factor comú, revisa que cada terme quedi dividit correctament, no només un.</span></li>
+<li>$x=0,\ 50$<br><span class="err">ORDRE_MULTIPLICACIO_DIVISIO</span><span class="fb">És el doble de la solució bona. A la fórmula es divideix entre $2a$, no entre $a$.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Els dos termes, $x^2$ i $-25x$, porten $x$: treu-la factor comú.</li><li>Et queda un producte igualat a zero: iguala cada factor a zero per separat. No t'oblidis de la solució que dona el factor $x$.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>$x^2-25x=x(x-25)=0$</li><li>$x=0$ o $x-25=0$</li><li>$x=0,\ 25$</li></ol>
@@ -564,7 +564,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <ol class="op"><li><span class="ok">$x=0,\ 10$</span> — resposta correcta</li>
 <li>$x=10$<br><span class="err">FACTOR_COMU_INCOMPLET</span><span class="fb">En treure factor comú $x$, l'equació té DUES solucions (una és sempre $x=0$): no la descartis.</span></li>
 <li>$x=-10,\ 0$<br><span class="err">SIGNE_FINAL</span><span class="fb">Revisa el signe de la segona solució: iguala cada factor a zero per separat i aïlla $x$ amb cura.</span></li>
-<li>$x=0,\ 20$<br><span class="err">FACTOR_COMU_MAL_DIVIDIT</span><span class="fb">En dividir pel factor comú, revisa que cada terme quedi dividit correctament, no només un.</span></li>
+<li>$x=0,\ 20$<br><span class="err">ORDRE_MULTIPLICACIO_DIVISIO</span><span class="fb">És el doble de la solució bona. A la fórmula es divideix entre $2a$, no entre $a$.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Els dos termes, $x^2$ i $-10x$, porten $x$: treu-la factor comú.</li><li>Et queda un producte igualat a zero: iguala cada factor a zero per separat. No t'oblidis de la solució que dona el factor $x$.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>$x^2-10x=x(x-10)=0$</li><li>$x=0$ o $x-10=0$</li><li>$x=0,\ 10$</li></ol>
@@ -574,7 +574,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <ol class="op"><li><span class="ok">$x=0,\ 5$</span> — resposta correcta</li>
 <li>$x=5$<br><span class="err">FACTOR_COMU_INCOMPLET</span><span class="fb">En treure factor comú $x$, l'equació té DUES solucions (una és sempre $x=0$): no la descartis.</span></li>
 <li>$x=-5,\ 0$<br><span class="err">SIGNE_FINAL</span><span class="fb">Revisa el signe de la segona solució: iguala cada factor a zero per separat i aïlla $x$ amb cura.</span></li>
-<li>$x=0,\ 10$<br><span class="err">FACTOR_COMU_MAL_DIVIDIT</span><span class="fb">En dividir pel factor comú, revisa que cada terme quedi dividit correctament, no només un.</span></li>
+<li>$x=0,\ 10$<br><span class="err">ORDRE_MULTIPLICACIO_DIVISIO</span><span class="fb">És el doble de la solució bona. A la fórmula es divideix entre $2a$, no entre $a$.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Ja és un producte igualat a zero: no cal factoritzar res.</li><li>Iguala a zero cada factor que porta $x$. El $16$ no hi canvia res: si $16x=0$, quant val $x$?</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>$16x(x-5)=0$ ja és un producte igualat a zero</li><li>$16x=0$ o $x-5=0$</li><li>$x=0,\ 5$</li></ol>
@@ -584,7 +584,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <ol class="op"><li><span class="ok">$x=0,\ 4$</span> — resposta correcta</li>
 <li>$x=4$<br><span class="err">FACTOR_COMU_INCOMPLET</span><span class="fb">En treure factor comú $x$, l'equació té DUES solucions (una és sempre $x=0$): no la descartis.</span></li>
 <li>$x=-4,\ 0$<br><span class="err">SIGNE_FINAL</span><span class="fb">Revisa el signe de la segona solució: iguala cada factor a zero per separat i aïlla $x$ amb cura.</span></li>
-<li>$x=0,\ 8$<br><span class="err">FACTOR_COMU_MAL_DIVIDIT</span><span class="fb">En dividir pel factor comú, revisa que cada terme quedi dividit correctament, no només un.</span></li>
+<li>$x=0,\ 8$<br><span class="err">ORDRE_MULTIPLICACIO_DIVISIO</span><span class="fb">És el doble de la solució bona. A la fórmula es divideix entre $2a$, no entre $a$.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Els dos termes, $3x^2$ i $-12x$, tenen en comú $3x$: treu-lo factor comú.</li><li>Et queda un producte igualat a zero: iguala cada factor a zero per separat. No t'oblidis de la solució que dona el factor $3x$.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>$3x^2-12x=3x(x-4)=0$</li><li>$3x=0$ o $x-4=0$</li><li>$x=0,\ 4$</li></ol>
@@ -594,7 +594,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <ol class="op"><li><span class="ok">$x=0,\ \dfrac{5}{4}$</span> — resposta correcta</li>
 <li>$x=\dfrac{5}{4}$<br><span class="err">FACTOR_COMU_INCOMPLET</span><span class="fb">En treure factor comú $x$, l'equació té DUES solucions (una és sempre $x=0$): no la descartis.</span></li>
 <li>$x=-\dfrac{5}{4},\ 0$<br><span class="err">SIGNE_FINAL</span><span class="fb">Revisa el signe de la segona solució: iguala cada factor a zero per separat i aïlla $x$ amb cura.</span></li>
-<li>$x=0,\ \dfrac{5}{2}$<br><span class="err">FACTOR_COMU_MAL_DIVIDIT</span><span class="fb">En dividir pel factor comú, revisa que cada terme quedi dividit correctament, no només un.</span></li>
+<li>$x=0,\ \dfrac{5}{2}$<br><span class="err">ORDRE_MULTIPLICACIO_DIVISIO</span><span class="fb">És el doble de la solució bona. A la fórmula es divideix entre $2a$, no entre $a$.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Primer passa-ho tot a un costat i ajunta els termes en $x$: l'equació ha de quedar igualada a zero.</li><li>Queda $4x^2-5x=0$: treu factor comú $x$ i iguala cada factor a zero.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>$3x=4x^2-2x \;\Longrightarrow\; 0=4x^2-5x=x(4x-5)$</li><li>$x=0$ o $4x-5=0$</li><li>$x=0,\ \dfrac{5}{4}$</li></ol>
@@ -604,7 +604,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <ol class="op"><li><span class="ok">$x=0,\ \dfrac{5}{4}$</span> — resposta correcta</li>
 <li>$x=\dfrac{5}{4}$<br><span class="err">FACTOR_COMU_INCOMPLET</span><span class="fb">En treure factor comú $x$, l'equació té DUES solucions (una és sempre $x=0$): no la descartis.</span></li>
 <li>$x=-\dfrac{5}{4},\ 0$<br><span class="err">SIGNE_FINAL</span><span class="fb">Revisa el signe de la segona solució: iguala cada factor a zero per separat i aïlla $x$ amb cura.</span></li>
-<li>$x=0,\ \dfrac{5}{2}$<br><span class="err">FACTOR_COMU_MAL_DIVIDIT</span><span class="fb">En dividir pel factor comú, revisa que cada terme quedi dividit correctament, no només un.</span></li>
+<li>$x=0,\ \dfrac{5}{2}$<br><span class="err">ORDRE_MULTIPLICACIO_DIVISIO</span><span class="fb">És el doble de la solució bona. A la fórmula es divideix entre $2a$, no entre $a$.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Passa-ho tot a un costat: $4x^2-5x=0$.</li><li>Treu factor comú $x$ i iguala cada factor a zero. No divideixis els dos costats per $x$: perdries la solució $x=0$.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>$4x^2=5x \;\Longrightarrow\; 4x^2-5x=0 \;\Longrightarrow\; x(4x-5)=0$</li><li>$x=0$ o $4x-5=0$</li><li>$x=0,\ \dfrac{5}{4}$</li></ol>
@@ -614,7 +614,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <ol class="op"><li><span class="ok">$x=0,\ 4$</span> — resposta correcta</li>
 <li>$x=4$<br><span class="err">FACTOR_COMU_INCOMPLET</span><span class="fb">En treure factor comú $x$, l'equació té DUES solucions (una és sempre $x=0$): no la descartis.</span></li>
 <li>$x=-4,\ 0$<br><span class="err">SIGNE_FINAL</span><span class="fb">Revisa el signe de la segona solució: iguala cada factor a zero per separat i aïlla $x$ amb cura.</span></li>
-<li>$x=0,\ 8$<br><span class="err">FACTOR_COMU_MAL_DIVIDIT</span><span class="fb">En dividir pel factor comú, revisa que cada terme quedi dividit correctament, no només un.</span></li>
+<li>$x=0,\ 8$<br><span class="err">ORDRE_MULTIPLICACIO_DIVISIO</span><span class="fb">És el doble de la solució bona. A la fórmula es divideix entre $2a$, no entre $a$.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Els dos termes, $25x^2$ i $-100x$, tenen en comú $25x$: treu-lo factor comú.</li><li>Et queda un producte igualat a zero: iguala cada factor a zero per separat. No t'oblidis de la solució que dona el factor $25x$.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>$25x^2-100x=25x(x-4)=0$</li><li>$25x=0$ o $x-4=0$</li><li>$x=0,\ 4$</li></ol>
@@ -625,7 +625,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <ol class="op"><li><span class="ok">$x=-2,\ 2$</span> — resposta correcta</li>
 <li>$x=-2$<br><span class="err">FACTOR_COMU_INCOMPLET</span><span class="fb">Un producte de dos factors igualat a zero té DUES solucions, una per cada factor: no en descartis cap.</span></li>
 <li>$x=2$<br><span class="err">FACTOR_COMU_INCOMPLET</span><span class="fb">Un producte de dos factors igualat a zero té DUES solucions, una per cada factor: no en descartis cap.</span></li>
-<li>$x=4$<br><span class="err">POTENCIA_DE_SUMA</span><span class="fb">No cal desenvolupar el producte com $x^2-4=0$ i després "sumar" res: amb els factors ja donats, iguala cadascun a zero directament.</span></li>
+<li>$x=4$<br><span class="err">ARREL_OBLIDADA</span><span class="fb">De $x^2=4$ encara falta fer l'arrel. És més curt igualar cada factor a zero.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Un producte val zero quan algun dels seus factors ho és.</li><li>Iguala cada factor a zero per separat i aïlla $x$.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>$(x+2)(x-2)=0 \;\Longrightarrow\; x+2=0$ o $x-2=0$</li><li>$x=-2$ o $x=2$</li></ol>
@@ -635,7 +635,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <ol class="op"><li><span class="ok">$x=-3,\ 3$</span> — resposta correcta</li>
 <li>$x=3$<br><span class="err">FACTOR_COMU_INCOMPLET</span><span class="fb">Aquest producte té DUES solucions, una per cada factor: no en descartis cap.</span></li>
 <li>$x=-3$<br><span class="err">FACTOR_COMU_INCOMPLET</span><span class="fb">Aquest producte té DUES solucions, una per cada factor: no en descartis cap.</span></li>
-<li>$x=9$<br><span class="err">POTENCIA_DE_SUMA</span><span class="fb">No cal calcular cap quadrat: amb els factors ja donats, iguala cadascun a zero directament.</span></li>
+<li>$x=9$<br><span class="err">ARREL_OBLIDADA</span><span class="fb">De $x^2=9$ encara falta fer l'arrel. És més curt igualar cada factor a zero.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Un producte val zero quan algun dels seus factors ho és.</li><li>Iguala cada factor a zero per separat.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>$(x-3)(x+3)=0 \;\Longrightarrow\; x-3=0$ o $x+3=0$</li><li>$x=3$ o $x=-3$</li></ol>
@@ -686,7 +686,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <ol class="op"><li><span class="ok">$x=0,\ 2$</span> — resposta correcta</li>
 <li>$x=-1,\ 3$<br><span class="err">FACTOR_COMU_INCOMPLET</span><span class="fb">Aquests serien els valors que anul·len $(x+1)$ i $(x-3)$ per separat, però l'equació té un $+3$ addicional que canvia el resultat: primer cal desenvolupar i simplificar.</span></li>
 <li>$x=-2,\ 0$<br><span class="err">SIGNE_FINAL</span><span class="fb">Revisa el signe de la segona solució: de $x(x-2)=0$ surt $x=0$ o $x=2$, no $x=-2$.</span></li>
-<li>$x=0,\ -2$<br><span class="err">DISTRIBUCIO_INCOMPLETA</span><span class="fb">Revisa el desenvolupament de $(x+1)(x-3)$: el terme en $x$ surt de $-3x+x=-2x$, i sumant el $+3$ final el terme independent s'anul·la.</span></li>
+<li>$x=0,\ 4$<br><span class="err">AGRUPACIO_TERMES_MAL</span><span class="fb">El terme en $x$ surt de $-3x+x=-2x$, no de $-3x-x$.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Desenvolupa el producte $(x+1)(x-3)$ i simplifica sumant-hi el $3$.</li><li>Un cop simplificat, hauria de quedar una equació incompleta (sense terme independent).</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>$(x+1)(x-3)+3=0 \;\Longrightarrow\; x^2-3x+x-3+3=0$</li><li>$x^2-2x=0 \;\Longrightarrow\; x(x-2)=0$</li><li>$x=0$ o $x=2$</li></ol>
@@ -696,7 +696,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <ol class="op"><li><span class="ok">$x=0,\ 3$</span> — resposta correcta</li>
 <li>$x=-9,\ 9$<br><span class="err">TERME_OBLIDAT_OPERACIO</span><span class="fb">Aquests serien els valors que anul·len el costat esquerre tot sol, però l'equació té un costat dret que cal desenvolupar i passar a l'esquerra abans de resoldre.</span></li>
 <li>$x=0,\ -3$<br><span class="err">SIGNE_FINAL</span><span class="fb">Revisa el signe: de $x(x-3)=0$ surt $x=0$ o $x=3$, no $x=-3$.</span></li>
-<li>$x=0,\ 9$<br><span class="err">DISTRIBUCIO_INCOMPLETA</span><span class="fb">Revisa el pas $x^2-81=3x-81$: el $-81$ es cancel·la als dos costats, i queda $x^2=3x$, no $x^2=9x$.</span></li>
+<li>$x=-6,\ 9$<br><span class="err">DISTRIBUCIO_INCOMPLETA</span><span class="fb">El $3$ multiplica els dos termes del parèntesi: $3(x-27)=3x-81$.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Desenvolupa $(x+9)(x-9)$ com a diferència de quadrats i el costat dret per separat.</li><li>Passa tot a un costat: hauria de quedar una equació incompleta.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>$(x+9)(x-9)=3(x-27) \;\Longrightarrow\; x^2-81=3x-81$</li><li>$x^2-3x=0 \;\Longrightarrow\; x(x-3)=0$</li><li>$x=0$ o $x=3$</li></ol>
@@ -715,8 +715,8 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="enun">$4x - (x^2-4) = 2x - 4$</div>
 <ol class="op"><li><span class="ok">$x=-2,\ 4$</span> — resposta correcta</li>
 <li>$x=2,\ -4$<br><span class="err">SIGNE_QUOCIENT</span><span class="fb">Revisa el signe de $-b$ al numerador: l'equació reordenada és $-x^2+2x+8=0$, amb $b=2$, així que el numerador porta $-2$.</span></li>
-<li>$x=-8,\ 1$<br><span class="err">MENYS_PARENTESI</span><span class="fb">Revisa el signe en distribuir $-(x^2-4)$: el $-$ afecta els dos termes, donant $-x^2+4$, no només el primer.</span></li>
-<li>$x=2,\ 4$<br><span class="err">TERME_OBLIDAT_OPERACIO</span><span class="fb">Revisa que has passat TOTS els termes a un costat: $4x-x^2+4-2x+4=0$ dona $-x^2+2x+8=0$.</span></li>
+<li>$x=0,\ 2$<br><span class="err">MENYS_PARENTESI</span><span class="fb">Revisa el signe en distribuir $-(x^2-4)$: el $-$ afecta els dos termes, donant $-x^2+4$, no només el primer.</span></li>
+<li>$x=2,\ 4$<br><span class="err">SIGNE_FINAL</span><span class="fb">Revisa el signe de la primera solució: $\dfrac{-2+6}{-2}=-2$.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Distribueix el $-(x^2-4)$ i passa tots els termes a un costat.</li><li>Aplica la fórmula general amb $a=-1,\ b=2,\ c=8$.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>$4x-(x^2-4)=2x-4 \;\Longrightarrow\; 4x-x^2+4=2x-4$</li><li>$-x^2+4x-2x+4+4=0 \;\Longrightarrow\; -x^2+2x+8=0$</li><li>$\Delta=2^2-4\cdot(-1)\cdot8=4+32=36$, $\sqrt{36}=6$: $x=\dfrac{-2\pm6}{-2} \;\Longrightarrow\; x=-2$ o $x=4$</li></ol>
@@ -725,8 +725,8 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="enun">$(2x+3)(2x-3) = 135$</div>
 <ol class="op"><li><span class="ok">$x=-6,\ 6$</span> — resposta correcta</li>
 <li>$x=6$<br><span class="err">FACTOR_COMU_INCOMPLET</span><span class="fb">Un quadrat $x^2=36$ té DUES solucions, $x=6$ i $x=-6$: no en descartis cap arran de l'arrel quadrada.</span></li>
-<li>$x=-72,\ 72$<br><span class="err">ORDRE_ARREL_DIVISIO</span><span class="fb">Revisa el pas $4x^2=144 \Rightarrow x^2=36$: cal dividir entre $4$ abans de fer l'arrel quadrada, no fer-la directament sobre $144$.</span></li>
-<li>$x=-3,\ 3$<br><span class="err">QUADRAT_INCOMPLET</span><span class="fb">Revisa el desenvolupament $(2x+3)(2x-3)=4x^2-9$: el terme en $x$ va multiplicat per $4$, no per $1$.</span></li>
+<li>$x=-12,\ 12$<br><span class="err">QUADRAT_INCOMPLET</span><span class="fb">T'has deixat el $4$: $(2x)^2=4x^2$, no $x^2$.</span></li>
+<li>$x=-3,\ 3$<br><span class="err">ORDRE_ARREL_DIVISIO</span><span class="fb">Has fet l'arrel de $144$ i has dividit el $12$ entre $4$. Primer es divideix: $x^2=144:4=36$.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Desenvolupa el producte com a diferència de quadrats: $(2x+3)(2x-3)=4x^2-9$.</li><li>Aïlla $x^2$ i fes l'arrel quadrada als dos costats (recorda el $\pm$).</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>$(2x+3)(2x-3)=135 \;\Longrightarrow\; 4x^2-9=135$</li><li>$4x^2=144 \;\Longrightarrow\; x^2=36$</li><li>$x=\pm6$</li></ol>
@@ -736,7 +736,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <ol class="op"><li><span class="ok">$x=-\dfrac{9}{4},\ 8$</span> — resposta correcta</li>
 <li>$x=\dfrac{9}{4},\ -8$<br><span class="err">SIGNE_QUOCIENT</span><span class="fb">Revisa el signe de $-b$ al numerador: amb $b=-23$, el numerador porta $+23$.</span></li>
 <li>$x=-\dfrac{9}{8},\ 4$<br><span class="err">ORDRE_DIVISIONS</span><span class="fb">Al final cal dividir entre $2a=8$, no entre un altre valor: revisa el denominador de les dues solucions.</span></li>
-<li>$x=-18,\ 16$<br><span class="err">SIMPLIFICACIO_INCOMPLETA</span><span class="fb">Les fraccions finals encara es poden simplificar: revisa el m.c.d. de numerador i denominador a cada solució.</span></li>
+<li>$x=-\dfrac{9}{2},\ 16$<br><span class="err">ORDRE_MULTIPLICACIO_DIVISIO</span><span class="fb">Has dividit entre $a=4$. El denominador de la fórmula és $2a=8$.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Multiplica tota l'equació per $4$ per eliminar el denominador i obtenir una equació de segon grau amb coeficients enters.</li><li>Aplica la fórmula general amb $a=4,\ b=-23,\ c=-72$.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>Multipliquem per $4$: $4x^2-23x=72 \;\Longrightarrow\; 4x^2-23x-72=0$</li><li>$\Delta=(-23)^2-4\cdot4\cdot(-72)=529+1152=1681$, $\sqrt{1681}=41$</li><li>$x=\dfrac{23\pm41}{8} \;\Longrightarrow\; x=8$ o $x=\dfrac{-18}{8}=-\dfrac{9}{4}$</li></ol>
@@ -798,8 +798,8 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="enun">$\left.\begin{array}{r}x+2y=5\\ 2x+5y=11\end{array}\right\}$</div>
 <ol class="op"><li><span class="ok">$x=3,\ y=1$</span> — resposta correcta</li>
 <li>$x=1,\ y=3$<br><span class="err">DIVISIO_QUOCIENT_RESIDU_CANVIATS</span><span class="fb">Has intercanviat $x$ i $y$: substitueix a l'equació original per comprovar quin valor correspon a quina incògnita.</span></li>
-<li>$x=3,\ y=-1$<br><span class="err">SIGNE_FINAL</span><span class="fb">Un cop $y=1$, substitueix a $x+2y=5$ amb cura: $x+2\cdot1=5 \Rightarrow x=3$.</span></li>
-<li>$x=-5,\ y=1$<br><span class="err">ENTER_MULTIPLICA_DENOMINADOR</span><span class="fb">En multiplicar la primera equació per $-2$, TOTS els seus termes es multipliquen, incloent-hi el $5$ de la dreta.</span></li>
+<li>$x=3,\ y=-1$<br><span class="err">SIGNE_FINAL</span><span class="fb">Substitueix $x=3$ a $x+2y=5$: surt $y=1$, positiu.</span></li>
+<li>$x=-27,\ y=16$<br><span class="err">ENTER_MULTIPLICA_DENOMINADOR</span><span class="fb">En multiplicar la primera equació per $-2$, TOTS els seus termes es multipliquen, incloent-hi el $5$ de la dreta.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Multiplica la primera equació per $-2$ perquè els coeficients de $x$ es cancel·lin en sumar (reducció).</li><li>Un cop trobada $y$, substitueix a qualsevol equació original per trobar $x$.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>Multipliquem la primera per $-2$: $\begin{array}{r}-2x-4y=-10\\2x+5y=11\\\hline y=1\end{array}$</li><li>Amb $y=1$: $x+2\cdot1=5 \Rightarrow x=3$</li></ol>
@@ -809,7 +809,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <ol class="op"><li><span class="ok">$x=7,\ y=-2$</span> — resposta correcta</li>
 <li>$x=-2,\ y=7$<br><span class="err">DIVISIO_QUOCIENT_RESIDU_CANVIATS</span><span class="fb">Has intercanviat $x$ i $y$: comprova-ho substituint a l'equació original.</span></li>
 <li>$x=7,\ y=2$<br><span class="err">SIGNE_FINAL</span><span class="fb">Un cop $x=7$, substitueix a $x+2y=3$: $7+2y=3 \Rightarrow y=-2$, amb signe negatiu.</span></li>
-<li>$x=1,\ y=2$<br><span class="err">ENTER_MULTIPLICA_DENOMINADOR</span><span class="fb">En multiplicar la segona equació per $-2$, TOTS els seus termes es multipliquen, incloent-hi el $3$ de la dreta.</span></li>
+<li>$x=25,\ y=-11$<br><span class="err">ENTER_MULTIPLICA_DENOMINADOR</span><span class="fb">En multiplicar la segona equació per $-2$, TOTS els seus termes es multipliquen, incloent-hi el $3$ de la dreta.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Multiplica la segona equació per $-2$ perquè els coeficients de $x$ es cancel·lin en sumar.</li><li>Un cop trobada $y$, substitueix a qualsevol equació original.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>Multipliquem la segona per $-2$: $\begin{array}{r}2x+3y=8\\-2x-4y=-6\\\hline -y=2\end{array}$</li><li>$y=-2$; substituint: $x+2\cdot(-2)=3 \Rightarrow x=7$</li></ol>
@@ -818,8 +818,8 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="enun">$\left.\begin{array}{r}x+y=9\\ 20x-3y=-4\end{array}\right\}$</div>
 <ol class="op"><li><span class="ok">$x=1,\ y=8$</span> — resposta correcta</li>
 <li>$x=8,\ y=1$<br><span class="err">DIVISIO_QUOCIENT_RESIDU_CANVIATS</span><span class="fb">Has intercanviat $x$ i $y$: substitueix a l'equació original per comprovar-ho.</span></li>
-<li>$x=-1,\ y=10$<br><span class="err">SIGNE_FINAL</span><span class="fb">Revisa el signe en aïllar $y$ de la segona equació: $-23y=-184 \Rightarrow y=8$, no un altre valor.</span></li>
-<li>$x=1,\ y=-8$<br><span class="err">TERME_OBLIDAT_OPERACIO</span><span class="fb">Un cop $y=8$, substitueix a $x+y=9$: $x=9-8=1$, amb signe positiu.</span></li>
+<li>$x=17,\ y=-8$<br><span class="err">SIGNE_FINAL</span><span class="fb">Revisa el signe de l'última divisió: $-23y=-184$ dona $y=8$, positiu.</span></li>
+<li>$x=1,\ y=-8$<br><span class="err">TERME_OBLIDAT_OPERACIO</span><span class="fb">Substitueix $x=1$ a $x+y=9$: surt $y=8$, positiu.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Aïlla $x=9-y$ de la primera equació (substitució).</li><li>Substitueix aquesta expressió a la segona equació i resol per $y$.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>Aïllem $x=9-y$ i ho posem a la segona: $20(9-y)-3y=-4 \;\Longrightarrow\; 180-20y-3y=-4$</li><li>$-23y=-184 \Rightarrow y=8$</li><li>$x=9-8=1$</li></ol>
@@ -839,7 +839,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <ol class="op"><li><span class="ok">$x=3,\ y=1$</span> — resposta correcta</li>
 <li>$x=1,\ y=3$<br><span class="err">DIVISIO_QUOCIENT_RESIDU_CANVIATS</span><span class="fb">Has intercanviat $x$ i $y$: comprova-ho substituint a l'equació original.</span></li>
 <li>$x=3,\ y=-1$<br><span class="err">SIGNE_FINAL</span><span class="fb">Un cop $x=3$, substitueix a $x+2y=5$: $3+2y=5 \Rightarrow y=1$, positiu.</span></li>
-<li>$x=9,\ y=-2$<br><span class="err">ENTER_MULTIPLICA_DENOMINADOR</span><span class="fb">En multiplicar la segona equació per $-2$, TOTS els seus termes es multipliquen, incloent-hi el $7$ de la dreta.</span></li>
+<li>$x=-4,\ y=\dfrac{9}{2}$<br><span class="err">ENTER_MULTIPLICA_DENOMINADOR</span><span class="fb">En multiplicar la segona equació per $-2$, TOTS els seus termes es multipliquen, incloent-hi el $7$ de la dreta.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Multiplica la segona equació per $-2$ perquè els coeficients de $x$ es cancel·lin en sumar.</li><li>Un cop trobada $x$, substitueix a qualsevol equació original.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>Multipliquem la segona per $-2$: $\begin{array}{r}x+2y=5\\-4x-2y=-14\\\hline -3x=-9\end{array}$</li><li>$x=3$; substituint: $3+2y=5 \Rightarrow y=1$</li></ol>
@@ -860,7 +860,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <ol class="op"><li><span class="ok">$x=4,\ y=0$</span> — resposta correcta</li>
 <li>$x=0,\ y=4$<br><span class="err">DIVISIO_QUOCIENT_RESIDU_CANVIATS</span><span class="fb">Has intercanviat $x$ i $y$: comprova-ho substituint a l'equació original.</span></li>
 <li>$x=-4,\ y=0$<br><span class="err">SIGNE_FINAL</span><span class="fb">Un cop $y=0$, substitueix a $x-3y=4$: $x-0=4 \Rightarrow x=4$, positiu.</span></li>
-<li>$x=4,\ y=-8$<br><span class="err">TERME_OBLIDAT_OPERACIO</span><span class="fb">Revisa el resultat de sumar les dues equacions transformades: hauria de quedar $y=0$, no un altre valor.</span></li>
+<li>$x=40,\ y=12$<br><span class="err">ENTER_MULTIPLICA_DENOMINADOR</span><span class="fb">En multiplicar la primera equació per $-2$, també es multiplica el $4$ de la dreta.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Multiplica la primera equació per $-2$ perquè els coeficients de $x$ es cancel·lin (reducció).</li><li>Un cop trobada $y$, substitueix a qualsevol equació original.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>Multipliquem la primera per $-2$: $\begin{array}{r}-2x+6y=-8\\2x-5y=8\\\hline y=0\end{array}$</li><li>Amb $y=0$: $x-3\cdot0=4 \Rightarrow x=4$</li></ol>
@@ -899,8 +899,8 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="enun">$\left.\begin{array}{r}8x+14y=-6\\ x+y=0\end{array}\right\}$</div>
 <ol class="op"><li><span class="ok">$x=1,\ y=-1$</span> — resposta correcta</li>
 <li>$x=-1,\ y=1$<br><span class="err">DIVISIO_QUOCIENT_RESIDU_CANVIATS</span><span class="fb">Has intercanviat $x$ i $y$: comprova-ho substituint a l'equació original.</span></li>
-<li>$x=-1,\ y=-1$<br><span class="err">SIGNE_FINAL</span><span class="fb">Revisa el signe de $y$: $6y=-6 \Rightarrow y=-1$.</span></li>
-<li>$x=1,\ y=1$<br><span class="err">TERME_OBLIDAT_OPERACIO</span><span class="fb">Un cop $y=-1$, substitueix a $x=-y$: $x=-(-1)=1$, amb signe positiu.</span></li>
+<li>$x=-1,\ y=-1$<br><span class="err">SIGNE_FINAL</span><span class="fb">Un cop $y=-1$, substitueix a $x=-y$: $x=-(-1)=1$, positiu.</span></li>
+<li>$x=1,\ y=1$<br><span class="err">TERME_OBLIDAT_OPERACIO</span><span class="fb">Revisa el signe de $y$: de $6y=-6$ surt $y=-1$, negatiu.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Aïlla $x=-y$ de la segona equació (substitució).</li><li>Substitueix aquesta expressió a la primera equació.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>Aïllem $x=-y$ i ho posem a la primera: $8(-y)+14y=-6 \;\Longrightarrow\; 6y=-6$</li><li>$y=-1$</li><li>$x=-(-1)=1$</li></ol>
@@ -910,7 +910,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <ol class="op"><li><span class="ok">$x=\dfrac{243}{13},\ y=\dfrac{700}{13}$</span> — resposta correcta</li>
 <li>$x=\dfrac{700}{13},\ y=\dfrac{243}{13}$<br><span class="err">DIVISIO_QUOCIENT_RESIDU_CANVIATS</span><span class="fb">Has intercanviat $x$ i $y$: comprova-ho substituint a l'equació original.</span></li>
 <li>$x=-\dfrac{243}{13},\ y=\dfrac{700}{13}$<br><span class="err">SIGNE_FINAL</span><span class="fb">Revisa el signe de $x$: $65x=1215$ dona un valor positiu.</span></li>
-<li>$x=\dfrac{81}{4},\ y=\dfrac{700}{13}$<br><span class="err">SIMPLIFICACIO_INCOMPLETA</span><span class="fb">$\frac{1215}{65}$ encara es pot simplificar dividint numerador i denominador pel seu m.c.d.</span></li>
+<li>$x=\dfrac{243}{13},\ y=\dfrac{648}{13}$<br><span class="err">TERME_OBLIDAT_OPERACIO</span><span class="fb">T'has deixat el $+4$: de la segona equació surt $y=\dfrac{8}{3}x+4$.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Multiplica cada equació pel denominador del seu terme fraccionari (m.c.m.$(5,1)=5$ i m.c.m.$(3,1)=3$) per treure denominadors.</li><li>Un cop sense fraccions, multiplica per igualar un dels coeficients i aplica reducció.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>Multiplicant per treure denominadors: $45x-12y=195$ i $40x-15y=-60$</li><li>Multipliquem la primera per $5$ i la segona per $4$: $\begin{array}{r}225x-60y=975\\160x-60y=-240\\\hline 65x=1215\end{array}$</li><li>$x=\dfrac{1215}{65}=\dfrac{243}{13}$; substituint: $12y=45\cdot\dfrac{243}{13}-195=\dfrac{8400}{13} \Rightarrow y=\dfrac{700}{13}$</li></ol>
@@ -920,8 +920,8 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="enun">$\left.\begin{array}{r}2x+3y=5+x+2y\\ x-2y-3=3-4y\end{array}\right\}$</div>
 <ol class="op"><li><span class="ok">$x=4,\ y=1$</span> — resposta correcta</li>
 <li>$x=1,\ y=4$<br><span class="err">DIVISIO_QUOCIENT_RESIDU_CANVIATS</span><span class="fb">Has intercanviat $x$ i $y$: comprova-ho substituint a una equació original.</span></li>
-<li>$x=4,\ y=-1$<br><span class="err">SIGNE_FINAL</span><span class="fb">Un cop $y=1$, substitueix a $x+y=5$: $x+1=5 \Rightarrow x=4$, positiu.</span></li>
-<li>$x=5,\ y=0$<br><span class="err">TERME_OBLIDAT_OPERACIO</span><span class="fb">Revisa que has agrupat bé els termes en simplificar cada equació abans de resoldre el sistema.</span></li>
+<li>$x=4,\ y=-1$<br><span class="err">SIGNE_FINAL</span><span class="fb">Substitueix $x=4$ a $x+y=5$: surt $y=1$, positiu.</span></li>
+<li>$x=5,\ y=0$<br><span class="err">TERME_OBLIDAT_OPERACIO</span><span class="fb">Compleix la primera equació, però no la segona: $5-0-3=2$, i $3-4\cdot0=3$.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Simplifica cada equació agrupant termes amb $x$/$y$ a l'esquerra i números a la dreta.</li><li>Un cop simplificades, resta-les per eliminar la $x$ (reducció).</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>Simplificant: $x+y=5$ i $x+2y=6$</li><li>Restant la primera de la segona: $y=1$</li><li>Substituint: $x+1=5 \Rightarrow x=4$</li></ol>
@@ -930,8 +930,8 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="enun">$\left.\begin{array}{r}2y-x-1=4-y-2x\\ 2x-y=1+x\end{array}\right\}$</div>
 <ol class="op"><li><span class="ok">$x=2,\ y=1$</span> — resposta correcta</li>
 <li>$x=1,\ y=2$<br><span class="err">DIVISIO_QUOCIENT_RESIDU_CANVIATS</span><span class="fb">Has intercanviat $x$ i $y$: comprova-ho substituint a una equació original.</span></li>
-<li>$x=2,\ y=-1$<br><span class="err">SIGNE_FINAL</span><span class="fb">Un cop $y=1$, substitueix a $x-y=1$: $x-1=1 \Rightarrow x=2$, positiu.</span></li>
-<li>$x=0,\ y=\dfrac{1}{3}$<br><span class="err">EQUACIO_NO_SIMPLIFICADA</span><span class="fb">Revisa la simplificació de cada equació per separat abans de combinar-les.</span></li>
+<li>$x=2,\ y=-1$<br><span class="err">SIGNE_FINAL</span><span class="fb">Substitueix $x=2$ a $x-y=1$: surt $y=1$, positiu.</span></li>
+<li>$x=\dfrac{3}{2},\ y=\dfrac{1}{2}$<br><span class="err">SIGNE_TERME_INDEPENDENT</span><span class="fb">El $-1$ de la primera equació canvia de signe quan passa a la dreta. Queda $x+3y=5$.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Simplifica cada equació: agrupa termes amb $x$/$y$ a l'esquerra.</li><li>Un cop simplificades ($x+3y=5$ i $x-y=1$), resta-les per eliminar la $x$.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>Simplificant: $x+3y=5$ i $x-y=1$</li><li>Restant: $(x+3y)-(x-y)=5-1 \Rightarrow 4y=4 \Rightarrow y=1$</li><li>Substituint: $x-1=1 \Rightarrow x=2$</li></ol>
@@ -950,8 +950,8 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="enun">$\left.\begin{array}{r}3x-2(y-1)=y-x+1\\ 2x-y=x+y-9\end{array}\right\}$</div>
 <ol class="op"><li><span class="ok">$x=5,\ y=7$</span> — resposta correcta</li>
 <li>$x=7,\ y=5$<br><span class="err">DIVISIO_QUOCIENT_RESIDU_CANVIATS</span><span class="fb">Has intercanviat $x$ i $y$: comprova-ho substituint a una equació original.</span></li>
-<li>$x=5,\ y=-7$<br><span class="err">SIGNE_FINAL</span><span class="fb">Un cop $y=7$, substitueix a $x-2y=-9$: $x-14=-9 \Rightarrow x=5$, positiu.</span></li>
-<li>$x=-1,\ y=-2$<br><span class="err">EQUACIO_NO_SIMPLIFICADA</span><span class="fb">Revisa la simplificació de cada equació per separat abans de combinar-les.</span></li>
+<li>$x=5,\ y=-7$<br><span class="err">SIGNE_FINAL</span><span class="fb">Substitueix $x=5$ a $x-2y=-9$: surt $y=7$, positiu.</span></li>
+<li>$x=\dfrac{33}{5},\ y=\dfrac{39}{5}$<br><span class="err">MENYS_PARENTESI</span><span class="fb">Revisa el signe del parèntesi: $-2(y-1)=-2y+2$.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Simplifica cada equació distribuint el parèntesi i agrupant termes.</li><li>Un cop simplificades ($4x-3y=-1$ i $x-2y=-9$), aplica reducció.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>Simplificant: $4x-3y=-1$ i $x-2y=-9$</li><li>Multipliquem la segona per $-4$: $\begin{array}{r}4x-3y=-1\\-4x+8y=36\\\hline 5y=35\end{array}$</li><li>$y=7$; substituint a $x-2y=-9$: $x-14=-9 \Rightarrow x=5$</li></ol>
@@ -992,7 +992,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <ol class="op"><li><span class="ok">$x=2,\ y=2$</span> — resposta correcta</li>
 <li>$x=-2,\ y=2$<br><span class="err">SIGNE_FINAL</span><span class="fb">Revisa el signe de $x$: $x-3\cdot2=-4 \Rightarrow x=2$, positiu.</span></li>
 <li>$x=2,\ y=-2$<br><span class="err">SIGNE_FINAL</span><span class="fb">Revisa el signe de $y$: $8y=16 \Rightarrow y=2$, positiu.</span></li>
-<li>$x=12,\ y=2$<br><span class="err">EQUACIO_NO_SIMPLIFICADA</span><span class="fb">Revisa la simplificació de la primera equació abans de combinar-la amb la segona.</span></li>
+<li>$x=-\dfrac{11}{2},\ y=-\dfrac{1}{2}$<br><span class="err">MENYS_PARENTESI</span><span class="fb">Revisa el signe del parèntesi: $-5(y-2)=-5y+10$.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Distribueix el parèntesi de la primera equació.</li><li>Un cop en forma $x+5y=12$ i $x-3y=-4$, resta-les (reducció).</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>Simplificant la primera: $-5(y-2)=x-2 \;\Longrightarrow\; x+5y=12$</li><li>Restant amb $x-3y=-4$: $\begin{array}{r}x+5y=12\\x-3y=-4\\\hline 8y=16\end{array}$</li><li>$y=2$; substituint: $x-3\cdot2=-4 \Rightarrow x=2$</li></ol>
@@ -1034,7 +1034,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="enun">Troba dos nombres consecutius, sabent que la diferència dels seus quadrats és 567.</div>
 <ol class="op"><li><span class="ok">$283$ i $284$</span> — resposta correcta</li>
 <li>$282$ i $283$<br><span class="err">TERME_OBLIDAT_OPERACIO</span><span class="fb">Comprova-ho: $283^2-282^2=80\,089-79\,524=565$, i ha de donar $567$. Torna a resoldre $(x+1)^2-x^2=567$.</span></li>
-<li>$283$ i $285$<br><span class="err">DESPLACAMENT_INDEX</span><span class="fb">"Consecutius" vol dir que difereixen en $1$, no en $2$: si un és $x$, l'altre és $x+1$.</span></li>
+<li>$283$ i $285$<br><span class="err">DESPLACAMENT_INDEX</span><span class="fb">«Consecutius» vol dir que difereixen en $1$, no en $2$: si un és $x$, l'altre és $x+1$.</span></li>
 <li>$567$ i $568$<br><span class="err">PROGRESSIO_INVENTADA</span><span class="fb">El $567$ és la diferència de quadrats que dona l'enunciat, no un dels dos nombres que busques.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Anomena $x$ el primer nombre; el consecutiu és $x+1$.</li><li>Planteja l'equació $(x+1)^2-x^2=567$ i observa que el terme $x^2$ es cancel·la en desenvolupar-la.</li></ol>
@@ -1056,7 +1056,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="enun">Una bodega va exportar al gener la meitat dels seus barrils i, al cap de dos mesos, un terç dels que li quedaven. Quants barrils tenia al començament si ara hi ha $40\,000$ barrils?</div>
 <ol class="op"><li><span class="ok">$120\,000$ barrils</span> — resposta correcta</li>
 <li>$60\,000$ barrils<br><span class="err">EXPONENT_SENSE_DESPLACAR</span><span class="fb">Aquest seria el resultat de considerar només UNA de les dues exportacions; l'enunciat en descriu dues seguides.</span></li>
-<li>$180\,000$ barrils<br><span class="err">ORDRE_MULTIPLICACIO_DIVISIO</span><span class="fb">Revisa quina fracció li queda després de les DUES exportacions seguides: la meitat, i després dos terços d'aquesta meitat.</span></li>
+<li>$240\,000$ barrils<br><span class="err">ORDRE_MULTIPLICACIO_DIVISIO</span><span class="fb">Has comptat que en queda un terç de la meitat. Si n'exporta un terç, en queden dos terços.</span></li>
 <li>$40\,000$ barrils<br><span class="err">PROGRESSIO_INVENTADA</span><span class="fb">$40\,000$ és el nombre de barrils ARA, després de les dues exportacions, no el nombre inicial que es demana.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Anomena $B$ el nombre inicial de barrils. Després del gener en queden $\frac{B}{2}$.</li><li>Al cap de dos mesos n'exporta un terç DELS QUE LI QUEDAVEN: li'n queden els altres dos terços d'aquesta meitat.</li></ol>
@@ -1068,7 +1068,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <ol class="op"><li><span class="ok">En Miquel té $9$ anys i l'Ignasi, $5$ anys</span> — resposta correcta</li>
 <li>En Miquel té $12$ anys i l'Ignasi, $8$ anys<br><span class="err">TERME_OBLIDAT_OPERACIO</span><span class="fb">Comprova la primera condició: $12-8=4$ (hi quadra), però revisa la segona: d'aquí a 3 anys sumarien $15+11=26$, no $20$.</span></li>
 <li>En Miquel té $8$ anys i l'Ignasi, $4$ anys<br><span class="err">SIGNE_FINAL</span><span class="fb">Comprova-ho: d'aquí a 3 anys sumarien $11+7=18$, no $20$.</span></li>
-<li>En Miquel té $10$ anys i l'Ignasi, $6$ anys<br><span class="err">DESPLACAMENT_INDEX</span><span class="fb">Comprova-ho: d'aquí a 3 anys sumarien $13+9=22$, no $20$; revisa l'equació que expressa "d'aquí a 3 anys".</span></li>
+<li>En Miquel té $10$ anys i l'Ignasi, $6$ anys<br><span class="err">DESPLACAMENT_INDEX</span><span class="fb">Comprova-ho: d'aquí a 3 anys sumarien $13+9=22$, no $20$; revisa l'equació que expressa «d'aquí a 3 anys».</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Anomena $x$ l'edat de l'Ignasi. En Miquel té $4$ anys més: $x+4$.</li><li>D'aquí a $3$ anys, l'Ignasi tindrà $x+3$ anys i en Miquel, $x+7$. Entre tots dos han de sumar $20$: $(x+3)+(x+7)=20$.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>$(x+3)+(x+7)=20 \;\Longrightarrow\; 2x+10=20$</li><li>$2x=10 \;\Longrightarrow\; x=5$</li><li>L'Ignasi té $5$ anys i en Miquel, $5+4=9$ anys.</li></ol>
@@ -1090,7 +1090,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <ol class="op"><li><span class="ok">Catets de $8$ m i $6$ m, i hipotenusa de $10$ m</span> — resposta correcta</li>
 <li>Catets de $9$ m i $12$ m, i hipotenusa de $3$ m<br><span class="err">VEREDICTE_INVERTIT</span><span class="fb">La hipotenusa ha de ser el costat MÉS LLARG del triangle rectangle, mai el més curt: revisa quin dels tres valors surt de l'arrel quadrada.</span></li>
 <li>Catets de $8$ m i $6$ m, i hipotenusa de $16$ m<br><span class="err">TERME_OBLIDAT_OPERACIO</span><span class="fb">Comprova per Pitàgores: $8^2+6^2=64+36=100=10^2$, no $16^2$; revisa el càlcul de l'arrel quadrada final.</span></li>
-<li>Catets de $10$ m i $7{,}5$ m, i hipotenusa de $6{,}5$ m<br><span class="err">TERME_OBLIDAT_OPERACIO</span><span class="fb">El perímetre d'aquesta opció no dona $24$ m ($10+7{,}5+6{,}5=24$, sí que hi quadra la suma, però comprova Pitàgores: $10^2+7{,}5^2\ne6{,}5^2$, així que no pot ser un triangle rectangle amb aquests costats).</span></li>
+<li>Catets de $10$ m i $7{,}5$ m, i hipotenusa de $6{,}5$ m<br><span class="err">TERME_OBLIDAT_OPERACIO</span><span class="fb">La suma dona $24$ m, però els costats no compleixen Pitàgores: $10^2+7{,}5^2\ne6{,}5^2$.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Anomena $a$ el catet més llarg; l'altre val $\frac{3}{4}a$. La hipotenusa és $\sqrt{a^2+\left(\frac34a\right)^2}$.</li><li>Com que el perímetre és $24$, planteja $a+\frac34a+\sqrt{a^2+\frac{9}{16}a^2}=24$ i simplifica l'arrel abans de resoldre.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>Dins l'arrel: $a^2+\dfrac{9}{16}a^2=\dfrac{25}{16}a^2$, i com que $a>0$: $\sqrt{\dfrac{25}{16}a^2}=\dfrac{5}{4}a$</li><li>L'equació queda $a+\dfrac34a+\dfrac54a=24 \;\Longrightarrow\; 3a=24 \;\Longrightarrow\; a=8$</li><li>Catet curt: $\dfrac34\cdot8=6$ m; hipotenusa: $\dfrac54\cdot8=10$ m</li></ol>
@@ -1100,8 +1100,8 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="enun">Per enrajolar una sala de 8 m de llarg per 6 m d'ample s'han fet servir 300 rajoles quadrades. Quant mesura el costat de les rajoles?</div>
 <ol class="op"><li><span class="ok">$0{,}4$ m (és a dir, $40$ cm) de costat</span> — resposta correcta</li>
 <li>$0{,}16$ m de costat<br><span class="err">ARREL_OBLIDADA</span><span class="fb">Aquest seria el valor de $L^2$ (l'àrea d'una rajola), no de $L$ (el costat): encara falta fer l'arrel quadrada.</span></li>
-<li>$4$ m de costat<br><span class="err">ORDRE_MULTIPLICACIO_DIVISIO</span><span class="fb">Comprova-ho: una rajola de $4$ m de costat tindria $16$ m$^2$, molt més gran que tota la sala; revisa l'equació $300\cdot L^2=48$.</span></li>
-<li>$1{,}25$ m de costat<br><span class="err">DIVISIO_QUOCIENT_RESIDU_CANVIATS</span><span class="fb">Aquest valor surt de dividir $300$ entre $48$ en lloc de $48$ entre $300$ dins de l'equació $300\cdot L^2=48$.</span></li>
+<li>$4$ m de costat<br><span class="err">ORDRE_MULTIPLICACIO_DIVISIO</span><span class="fb">Amb $4$ m de costat, una rajola faria $16$ m$^2$, i amb tres ja s'ompliria la sala. Se n'han fet servir $300$.</span></li>
+<li>$2{,}5$ m de costat<br><span class="err">DIVISIO_QUOCIENT_RESIDU_CANVIATS</span><span class="fb">Aquest valor surt de dividir $300$ entre $48$ en lloc de $48$ entre $300$ dins de l'equació $300\cdot L^2=48$.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>La superfície de la sala és $8\cdot6=48$ m$^2$. Si $L$ és el costat d'una rajola, la seva àrea és $L^2$.</li><li>Com que se n'han fet servir $300$ per cobrir tota la sala: $300\cdot L^2=48$.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>$300\cdot L^2=48 \;\Longrightarrow\; L^2=\dfrac{48}{300}=\dfrac{4}{25}$</li><li>$L=\sqrt{\dfrac{4}{25}}=\dfrac{2}{5}=0{,}4$ m</li></ol>
@@ -1121,7 +1121,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="it"><div class="cap"><span class="cod">98</span><span class="tip">tipus A · dificultat 4 (completa)</span></div>
 <div class="enun">En Tomàs és 5 anys més gran que l'Elena i, fa 10 anys, l'edat d'en Tomàs era el doble de l'edat de l'Elena. Quina edat té en Tomàs?</div>
 <ol class="op"><li><span class="ok">En Tomàs té $20$ anys (i l'Elena, $15$)</span> — resposta correcta</li>
-<li>En Tomàs té $15$ anys (i l'Elena, $10$)<br><span class="err">DESPLACAMENT_INDEX</span><span class="fb">Comprova la segona condició: fa 10 anys en Tomàs tenia $5$ i l'Elena $0$; $5$ no és el doble de $0$ (i a més $0$ anys fa 10 anys no té sentit amb aquestes dades).</span></li>
+<li>En Tomàs té $15$ anys (i l'Elena, $10$)<br><span class="err">DESPLACAMENT_INDEX</span><span class="fb">Comprova la segona condició: fa 10 anys en Tomàs tenia $5$ i l'Elena $0$; $5$ no és el doble de $0$.</span></li>
 <li>En Tomàs té $25$ anys (i l'Elena, $20$)<br><span class="err">TERME_OBLIDAT_OPERACIO</span><span class="fb">Comprova la segona condició: fa 10 anys en Tomàs tenia $15$ i l'Elena $10$; $15$ no és el doble de $10$.</span></li>
 <li>L'edat d'en Tomàs no es pot determinar amb aquestes dades<br><span class="err">PROGRESSIO_INVENTADA</span><span class="fb">Amb les dues condicions surt una equació, i aquella equació té una sola solució.</span></li>
 </ol>
@@ -1132,7 +1132,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="it"><div class="cap"><span class="cod">99</span><span class="tip">tipus A · dificultat 4 (completa)</span></div>
 <div class="enun">Canviem el valor de diverses monedes d'1 cèntim d'euro per monedes de 5 cèntims, amb la qual cosa obtenim 60 monedes menys. Quantes monedes hi ha de cada classe?</div>
 <ol class="op"><li><span class="ok">$75$ monedes d'1 cèntim, que es canvien per $15$ monedes de $5$ cèntims</span> — resposta correcta</li>
-<li>$60$ monedes d'1 cèntim, que es canvien per $12$ monedes de $5$ cèntims<br><span class="err">PROGRESSIO_INVENTADA</span><span class="fb">Comprova-ho: $60-12=48$, no $60$; aquesta parella no compleix la condició de "60 monedes menys".</span></li>
+<li>$60$ monedes d'1 cèntim, que es canvien per $12$ monedes de $5$ cèntims<br><span class="err">PROGRESSIO_INVENTADA</span><span class="fb">Comprova-ho: $60-12=48$, no $60$; aquesta parella no compleix la condició de «60 monedes menys».</span></li>
 <li>$300$ monedes d'1 cèntim, que es canvien per $60$ monedes de $5$ cèntims<br><span class="err">SIGNE_QUOCIENT</span><span class="fb">Comprova-ho: $300-60=240$, no $60$; revisa l'equació $n-\frac{n}{5}=60$.</span></li>
 <li>$100$ monedes d'1 cèntim, que es canvien per $20$ monedes de $5$ cèntims<br><span class="err">PROGRESSIO_INVENTADA</span><span class="fb">Comprova-ho: $100-20=80$, no $60$; aquesta parella no compleix la condició exacta de l'enunciat.</span></li>
 </ol>
@@ -1145,7 +1145,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <ol class="op"><li><span class="ok">Bitllet de nen: $1{,}25$ €; bitllet d'adult: $2{,}5$ €</span> — resposta correcta</li>
 <li>Bitllet de nen: $1{,}75$ €; bitllet d'adult: $3{,}5$ €<br><span class="err">TERME_OBLIDAT_OPERACIO</span><span class="fb">Comprova-ho: $2\cdot(2\cdot1{,}75)+3\cdot1{,}75=7+5{,}25=12{,}25$ €, no $8{,}75$ €.</span></li>
 <li>Bitllet de nen: $2{,}5$ €; bitllet d'adult: $1{,}25$ €<br><span class="err">VEREDICTE_INVERTIT</span><span class="fb">L'enunciat diu que el bitllet d'ADULT costa el doble que el de NEN, no al revés: revisa quin dels dos valors és més gran.</span></li>
-<li>Bitllet de nen: $0{,}875$ €; bitllet d'adult: $1{,}75$ €<br><span class="err">FACTOR_COMU_INCOMPLET</span><span class="fb">Revisa quants adults i quants nens hi ha: 2 adults i 3 nens, no 1 de cada, en l'equació del cost total.</span></li>
+<li>Bitllet de nen: $2{,}92$ €; bitllet d'adult: $5{,}83$ €<br><span class="err">FACTOR_COMU_INCOMPLET</span><span class="fb">Has comptat un sol adult i un sol nen. Viatgen $2$ adults i $3$ nens.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Anomena $n$ el preu del bitllet de nen; el d'adult val $2n$. Hi ha $2$ adults i $3$ nens.</li><li>Planteja el cost total: $2\cdot(2n)+3\cdot n=8{,}75$.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>$2\cdot(2n)+3n=8{,}75 \;\Longrightarrow\; 4n+3n=8{,}75$</li><li>$7n=8{,}75 \;\Longrightarrow\; n=1{,}25$</li><li>El bitllet d'adult val el doble: $2\cdot1{,}25=2{,}5$ €</li></ol>
@@ -1158,49 +1158,47 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <tr><td>Problemes amb equacions i sistemes <span class="tip">nivell avançat</span></td><td>0</td><td>0</td><td>0</td><td>11</td><td>avançat a posta</td></tr>
 </table>
 <h2>Catàleg d'errors utilitzats</h2><table><tr><th>Etiqueta</th><th>Vegades</th><th>Preguntes</th></tr>
-<tr><td><code>SIGNE_FINAL</code></td><td>80</td><td>350a, 76a, 76b, 76c, 76d, 76e, 76f, 77a, 77b, 77c, 77d, 75b, 75e, 75f…</td></tr>
-<tr><td><code>TERME_OBLIDAT_OPERACIO</code></td><td>27</td><td>77b, 77c, 75a, 75b, 75d, 75e, 75f, 78d, 78e, 79a, 79c, 79d, 83e, 84b…</td></tr>
+<tr><td><code>SIGNE_FINAL</code></td><td>76</td><td>350a, 76c, 76d, 76f, 77b, 77c, 77d, 75b, 75e, 75f, 78a, 78c, 78d, 78e…</td></tr>
 <tr><td><code>DIVISIO_QUOCIENT_RESIDU_CANVIATS</code></td><td>25</td><td>85a, 85b, 85c, 85d, 85e, 85f, 85g, 85h, 86a, 86b, 86c, 86d, 86e, 86f…</td></tr>
-<tr><td><code>VEREDICTE_INVERTIT</code></td><td>20</td><td>80a, 80b, 80c, 80e, 80f, 81a, 81b, 81c, 81c, 81d, 81e, 81e, 81f, 81g…</td></tr>
+<tr><td><code>TERME_OBLIDAT_OPERACIO</code></td><td>21</td><td>77b, 77c, 75a, 75d, 75e, 78e, 79c, 83e, 84b, 85e, 86e, 86f, 88a, 90…</td></tr>
 <tr><td><code>FACTOR_COMU_INCOMPLET</code></td><td>19</td><td>77d, 82a, 82b, 82c, 82d, 82e, 82f, 82g, 82h, 82i, 83a, 83a, 83b, 83b…</td></tr>
-<tr><td><code>SIGNE_QUOCIENT</code></td><td>11</td><td>80a, 80c, 80d, 80e, 80g, 83c, 84c, 84d, 84f, 84g, 99</td></tr>
-<tr><td><code>SIGNE_PRODUCTE</code></td><td>11</td><td>80b, 80f, 81a, 81b, 81c, 81d, 81e, 81f, 81f, 81g, 81g</td></tr>
-<tr><td><code>FACTOR_COMU_MAL_DIVIDIT</code></td><td>11</td><td>82a, 82b, 82c, 82d, 82e, 82f, 82g, 82h, 82i, 85a, 85b</td></tr>
-<tr><td><code>ENTER_MULTIPLICA_DENOMINADOR</code></td><td>10</td><td>76a, 76b, 76c, 76d, 76e, 76f, 77b, 85c, 85d, 85g</td></tr>
-<tr><td><code>MENYS_PARENTESI</code></td><td>7</td><td>75b, 75c, 75d, 78d, 78f, 79b, 84d</td></tr>
-<tr><td><code>DENOMINADOR_NO_ELIMINAT</code></td><td>6</td><td>76a, 76b, 76c, 76d, 76e, 76f</td></tr>
-<tr><td><code>SIGNE_TERME_INDEPENDENT</code></td><td>6</td><td>77d, 75c, 75f, 78b, 78f, 79e</td></tr>
-<tr><td><code>PARITAT_EXPONENT</code></td><td>6</td><td>351b, 80b, 80f, 81a, 81b, 81d</td></tr>
+<tr><td><code>VEREDICTE_INVERTIT</code></td><td>16</td><td>80a, 80c, 80e, 81a, 81b, 81c, 81d, 81e, 81f, 81g, 353a, 353b, 91, 95…</td></tr>
+<tr><td><code>ORDRE_MULTIPLICACIO_DIVISIO</code></td><td>16</td><td>80c, 80d, 80e, 80g, 82a, 82b, 82c, 82d, 82e, 82f, 82g, 82h, 82i, 84f…</td></tr>
+<tr><td><code>SIGNE_QUOCIENT</code></td><td>12</td><td>75c, 80a, 80c, 80d, 80e, 80g, 83c, 84c, 84d, 84f, 84g, 99</td></tr>
+<tr><td><code>ENTER_MULTIPLICA_DENOMINADOR</code></td><td>10</td><td>76a, 76b, 76c, 76d, 76e, 76f, 85c, 85d, 85g, 86a</td></tr>
+<tr><td><code>SIGNE_TERME_INDEPENDENT</code></td><td>10</td><td>77d, 75b, 75f, 78b, 78d, 78f, 79a, 79d, 79e, 88b</td></tr>
+<tr><td><code>PARITAT_EXPONENT</code></td><td>10</td><td>351b, 80b, 80f, 81a, 81b, 81c, 81d, 81e, 81f, 81g</td></tr>
+<tr><td><code>SIGNE_PRODUCTE</code></td><td>10</td><td>80b, 80f, 80g, 81a, 81b, 81c, 81d, 81e, 81f, 81g</td></tr>
+<tr><td><code>MENYS_PARENTESI</code></td><td>9</td><td>75b, 75c, 75d, 78d, 78f, 79b, 84d, 88d, 89b</td></tr>
+<tr><td><code>OPERACIO_INVERSA</code></td><td>8</td><td>350a, 350a, 350b, 350b, 76a, 76b, 76e, 77a</td></tr>
+<tr><td><code>DENOMINADOR_NO_ELIMINAT</code></td><td>7</td><td>76a, 76b, 76c, 76d, 76e, 76f, 77b</td></tr>
+<tr><td><code>AGRUPACIO_TERMES_MAL</code></td><td>6</td><td>75a, 75e, 75f, 78c, 79d, 84a</td></tr>
 <tr><td><code>PROGRESSIO_INVENTADA</code></td><td>6</td><td>90, 92, 97, 98, 99, 99</td></tr>
-<tr><td><code>ORDRE_MULTIPLICACIO_DIVISIO</code></td><td>5</td><td>80c, 80e, 80g, 92, 96</td></tr>
-<tr><td><code>OPERACIO_INVERSA</code></td><td>4</td><td>350a, 350a, 350b, 350b</td></tr>
 <tr><td><code>AILLAMENT_INCOMPLET</code></td><td>4</td><td>75d, 352a, 352b, 83f</td></tr>
-<tr><td><code>GRAUS_MAL_AGRUPATS</code></td><td>4</td><td>75e, 78e, 79b, 79c</td></tr>
-<tr><td><code>SIMPLIFICACIO_INCOMPLETA</code></td><td>4</td><td>78a, 80d, 84f, 86f</td></tr>
-<tr><td><code>DISTRIBUCIO_INCOMPLETA</code></td><td>4</td><td>79a, 79d, 84a, 84b</td></tr>
+<tr><td><code>SUMA_EN_LLOC_RESTA</code></td><td>4</td><td>351a, 351b, 80b, 80f</td></tr>
 <tr><td><code>SIGNE_ARRELS</code></td><td>4</td><td>352a, 352a, 352b, 352b</td></tr>
 <tr><td><code>SUBSTITUCIO_MAL_FETA</code></td><td>4</td><td>353a, 353a, 353b, 353b</td></tr>
 <tr><td><code>DESPLACAMENT_INDEX</code></td><td>4</td><td>90, 93, 94, 98</td></tr>
-<tr><td><code>PRODUCTE_CREUAT</code></td><td>3</td><td>77a, 75c, 80a</td></tr>
 <tr><td><code>ARITMETICA_PAS_INTERMEDI</code></td><td>3</td><td>77c, 78b, 84g</td></tr>
+<tr><td><code>GRAUS_MAL_AGRUPATS</code></td><td>3</td><td>78e, 79b, 79c</td></tr>
+<tr><td><code>ARREL_OBLIDADA</code></td><td>3</td><td>83a, 83b, 96</td></tr>
 <tr><td><code>QUADRAT_INCOMPLET</code></td><td>3</td><td>83d, 83e, 84e</td></tr>
 <tr><td><code>ORDRE_DIVISIONS</code></td><td>3</td><td>84c, 84f, 84g</td></tr>
-<tr><td><code>EQUACIO_NO_SIMPLIFICADA</code></td><td>3</td><td>88b, 88d, 89b</td></tr>
 <tr><td><code>INVERTIDA</code></td><td>2</td><td>350b, 77a</td></tr>
+<tr><td><code>PRODUCTE_CREUAT</code></td><td>2</td><td>77a, 80a</td></tr>
 <tr><td><code>NUMERADORS_SENSE_AJUSTAR</code></td><td>2</td><td>78a, 78c</td></tr>
-<tr><td><code>SUMA_EN_LLOC_RESTA</code></td><td>2</td><td>351a, 351b</td></tr>
+<tr><td><code>DISTRIBUCIO_INCOMPLETA</code></td><td>2</td><td>79a, 84b</td></tr>
 <tr><td><code>POTENCIA_COM_PRODUCTE</code></td><td>2</td><td>351a, 351b</td></tr>
 <tr><td><code>FACTOR_OBLIDAT</code></td><td>2</td><td>351a, 86c</td></tr>
-<tr><td><code>POTENCIA_DE_SUMA</code></td><td>2</td><td>83a, 83b</td></tr>
+<tr><td><code>FACTOR_COMU_MAL_DIVIDIT</code></td><td>2</td><td>85a, 85b</td></tr>
 <tr><td><code>ORDRE_RESTA</code></td><td>2</td><td>94, 97</td></tr>
-<tr><td><code>PARENTESI_NO_DISTRIBUIT</code></td><td>1</td><td>75a</td></tr>
 <tr><td><code>JERARQUIA</code></td><td>1</td><td>75a</td></tr>
+<tr><td><code>PARENTESI_NO_DISTRIBUIT</code></td><td>1</td><td>75c</td></tr>
+<tr><td><code>SIMPLIFICACIO_INCOMPLETA</code></td><td>1</td><td>78a</td></tr>
 <tr><td><code>GRAU_PRODUCTE_MAL</code></td><td>1</td><td>78b</td></tr>
-<tr><td><code>AGRUPACIO_TERMES_MAL</code></td><td>1</td><td>78c</td></tr>
 <tr><td><code>SIMPLIFICACIO_PARCIAL</code></td><td>1</td><td>79e</td></tr>
 <tr><td><code>IGUALTAT_NOTABLE_SIGNE</code></td><td>1</td><td>83d</td></tr>
 <tr><td><code>ORDRE_ARREL_DIVISIO</code></td><td>1</td><td>84e</td></tr>
 <tr><td><code>EXPONENT_SENSE_DESPLACAR</code></td><td>1</td><td>92</td></tr>
 <tr><td><code>EXPONENT_MULTIPLICAT</code></td><td>1</td><td>94</td></tr>
-<tr><td><code>ARREL_OBLIDADA</code></td><td>1</td><td>96</td></tr>
 </table></html>
