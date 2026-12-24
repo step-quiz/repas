@@ -100,7 +100,6 @@ window.FULL = {
   "ORDRE_MULTIPLICACIO_DIVISIO": "La divisió i la multiplicació tenen la mateixa prioritat i es fan d'esquerra a dreta: no es pot agrupar la multiplicació primer perquè \"queda més bé\".",
   "PRODUCTE_MAL": "Has multiplicat els dos nombres que et donaven en comptes d'aïllar la incògnita amb els productes creuats.",
   "PRODUCTE_PER_SUMA": "Has sumat on tocava multiplicar (o al revés). Torna a llegir quina operació es fa sobre les dades.",
-  "SIGNE_TERME_INDEPENDENT": "Revisa el signe del terme independent (el que no porta $x$): és fàcil perdre'l en sumar o restar.",
   "SUMA_DE_PARTS_INCOMPLETA": "L'àrea total d'un cos és la suma de TOTES les seves cares. Has calculat bé una part (la base, o la lateral) però encara falta sumar-hi l'altra.",
   "TERME_OBLIDAT_OPERACIO": "T'has deixat algun terme pel camí en combinar els polinomis: revisa'ls tots un per un, grau a grau."
  },
@@ -125,7 +124,7 @@ window.FULL = {
     "$V=\\dfrac{12\\cdot 5}{3}$."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJIYXMgc3VtYXQgJDEyKzUkLiBBIGxhIGbDs3JtdWxhLCBsJ8OgcmVhIGRlIGxhIGJhc2UgaSBsJ2FsdHVyYSBlcyBtdWx0aXBsaXF1ZW4uIiwgIiIsICJIYXMgbXVsdGlwbGljYXQgcGVyICQzJCBlbiBsbG9jIGRlIGRpdmlkaXIuIExhIHBpcsOgbWlkZSDDqXMgTcOJUyBQRVRJVEEgcXVlIGVsIHByaXNtYSwgbm8gdHJlcyB2ZWdhZGVzIG3DqXMgZ3Jhbi4iLCAiJDEyXFxjZG90IDU9NjAkIMOpcyBlbCB2b2x1bSBkZWwgUFJJU01BIGRlIGxhIG1hdGVpeGEgYmFzZSBpIGFsdHVyYS4gTGEgcGlyw6BtaWRlIG4nw6lzIGxhIHRlcmNlcmEgcGFydC4gRWwgdGVyw6cgZGVsIHZvbHVtIHZhIG5vbcOpcyBhbWIgcGlyw6BtaWRlcyBpIGNvbnMuIFByaXNtZXMsIGNpbGluZHJlcyBpIGN1YnMgc8OzbiBiYXNlIHBlciBhbHR1cmEsIHNlbnNlIGRpdmlkaXIuIl0sICJlcnIiOiBbIlBST0RVQ1RFX1BFUl9TVU1BIiwgIiIsICJGQUNUT1JfVFJFU19WT0xVTSIsICJGQUNUT1JfVFJFU19WT0xVTSJdLCAicmVzIjogWyIkVj1cXGRmcmFje0Ffe1xcdGV4dHtiYXNlfX1cXGNkb3QgaH17M309XFxkZnJhY3sxMlxcY2RvdCA1fXszfT1cXGRmcmFjezYwfXszfT0yMCQgY20kXjMkIl19",
+   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJIYXMgc3VtYXQgJDEyKzUkLiBBIGxhIGbDs3JtdWxhLCBsJ8OgcmVhIGRlIGxhIGJhc2UgaSBsJ2FsdHVyYSBlcyBtdWx0aXBsaXF1ZW4uIiwgIiIsICJIYXMgbXVsdGlwbGljYXQgcGVyICQzJCBlbiBsbG9jIGRlIGRpdmlkaXIuIExhIHBpcsOgbWlkZSDDqXMgTcOJUyBQRVRJVEEgcXVlIGVsIHByaXNtYSwgbm8gdHJlcyB2ZWdhZGVzIG3DqXMgZ3Jhbi4iLCAiJDEyXFxjZG90IDU9NjAkIMOpcyBlbCB2b2x1bSBkZWwgUFJJU01BIGRlIGxhIG1hdGVpeGEgYmFzZSBpIGFsdHVyYS4gTGEgcGlyw6BtaWRlIG4nw6lzIGxhIHRlcmNlcmEgcGFydC4iXSwgImVyciI6IFsiUFJPRFVDVEVfUEVSX1NVTUEiLCAiIiwgIkZBQ1RPUl9UUkVTX1ZPTFVNIiwgIkZBQ1RPUl9UUkVTX1ZPTFVNIl0sICJyZXMiOiBbIiRWPVxcZGZyYWN7QV97XFx0ZXh0e2Jhc2V9fVxcY2RvdCBofXszfT1cXGRmcmFjezEyXFxjZG90IDV9ezN9PVxcZGZyYWN7NjB9ezN9PTIwJCBjbSReMyQiXX0=",
    "figura": "<svg class=\"figura\" viewBox=\"0 0 205 155\" role=\"img\" xmlns=\"http://www.w3.org/2000/svg\"><title>Piràmide recta de base quadrangular regular, en perspectiva.</title><g transform=\"translate(140.6,126.0)\"><polygon points=\"0.0,-15.0 50.0,0.0 0.0,15.0 -50.0,0.0\" fill=\"var(--fig-plena, #E9F0F6)\" stroke=\"currentColor\" stroke-width=\"1.1\" stroke-dasharray=\"4 3\"/><polygon points=\"0.0,-112.0 50.0,0.0 0.0,15.0\" fill=\"var(--fig-plena, #E9F0F6)\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"0.0,-112.0 0.0,15.0 -50.0,0.0\" fill=\"var(--fig-plena, #E9F0F6)\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"0.0\" y1=\"-112.0\" x2=\"50.0\" y2=\"0.0\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"0.0\" y1=\"-112.0\" x2=\"0.0\" y2=\"15.0\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"0.0\" y1=\"-112.0\" x2=\"-50.0\" y2=\"0.0\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"0.0\" y1=\"-112.0\" x2=\"0.0\" y2=\"0.0\" stroke=\"var(--fig-marca, #B3453C)\" stroke-width=\"1.6\"/><path d=\"M 11.0 0.0 L 11.0 -11.0 L 0.0 -11.0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\"/><line class=\"fig-cota\" x1=\"-2.5\" y1=\"-112.0\" x2=\"-71.5\" y2=\"-112.0\" stroke=\"currentColor\" stroke-width=\"0.9\" stroke-opacity=\"0.65\"/><line class=\"fig-cota\" x1=\"-2.5\" y1=\"0.0\" x2=\"-71.5\" y2=\"0.0\" stroke=\"currentColor\" stroke-width=\"0.9\" stroke-opacity=\"0.65\"/><line class=\"fig-cota\" x1=\"-68.0\" y1=\"-112.0\" x2=\"-68.0\" y2=\"0.0\" stroke=\"currentColor\" stroke-width=\"1.1\"/><line class=\"fig-cota\" x1=\"-64.0\" y1=\"-116.0\" x2=\"-72.0\" y2=\"-108.0\" stroke=\"currentColor\" stroke-width=\"1.1\"/><line class=\"fig-cota\" x1=\"-64.0\" y1=\"-4.0\" x2=\"-72.0\" y2=\"4.0\" stroke=\"currentColor\" stroke-width=\"1.1\"/><text x=\"-101\" y=\"-53.1\" text-anchor=\"middle\" class=\"fig-etq petita\">h = 5 cm</text></g></svg>"
   },
   {
@@ -148,7 +147,7 @@ window.FULL = {
     "$\\dfrac{30\\cdot 4}{3}=\\dfrac{120}{3}$."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJGYWx0YSBkaXZpZGlyIHBlciAkMyQuIEVsIHRlcsOnIGRlbCB2b2x1bSB2YSBub23DqXMgYW1iIHBpcsOgbWlkZXMgaSBjb25zLiBQcmlzbWVzLCBjaWxpbmRyZXMgaSBjdWJzIHPDs24gYmFzZSBwZXIgYWx0dXJhLCBzZW5zZSBkaXZpZGlyLiIsICJIYXMgbXVsdGlwbGljYXQgcGVyICQzJCBlbiBsbG9jIGRlIGRpdmlkaXIuIiwgIiIsICJIYXMgc3VtYXQgJDMwKzQkLiBBIGxhIGbDs3JtdWxhLCBsJ8OgcmVhIGRlIGxhIGJhc2UgaSBsJ2FsdHVyYSBlcyBtdWx0aXBsaXF1ZW4uIl0sICJlcnIiOiBbIkZBQ1RPUl9UUkVTX1ZPTFVNIiwgIkZBQ1RPUl9UUkVTX1ZPTFVNIiwgIiIsICJQUk9EVUNURV9QRVJfU1VNQSJdLCAicmVzIjogWyIkVj1cXGRmcmFjezMwXFxjZG90IDR9ezN9PVxcZGZyYWN7MTIwfXszfT00MCQgbSReMyQiXX0=",
+   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJGYWx0YSBkaXZpZGlyIHBlciAkMyQuIiwgIkhhcyBtdWx0aXBsaWNhdCBwZXIgJDMkIGVuIGxsb2MgZGUgZGl2aWRpci4iLCAiIiwgIkhhcyBzdW1hdCAkMzArNCQuIEEgbGEgZsOzcm11bGEsIGwnw6ByZWEgZGUgbGEgYmFzZSBpIGwnYWx0dXJhIGVzIG11bHRpcGxpcXVlbi4iXSwgImVyciI6IFsiRkFDVE9SX1RSRVNfVk9MVU0iLCAiRkFDVE9SX1RSRVNfVk9MVU0iLCAiIiwgIlBST0RVQ1RFX1BFUl9TVU1BIl0sICJyZXMiOiBbIiRWPVxcZGZyYWN7MzBcXGNkb3QgNH17M309XFxkZnJhY3sxMjB9ezN9PTQwJCBtJF4zJCJdfQ==",
    "figura": "<svg class=\"figura\" viewBox=\"0 0 195 155\" role=\"img\" xmlns=\"http://www.w3.org/2000/svg\"><title>Piràmide recta de base quadrangular regular, en perspectiva.</title><g transform=\"translate(130.4,126.0)\"><polygon points=\"0.0,-15.0 50.0,0.0 0.0,15.0 -50.0,0.0\" fill=\"var(--fig-plena, #E9F0F6)\" stroke=\"currentColor\" stroke-width=\"1.1\" stroke-dasharray=\"4 3\"/><polygon points=\"0.0,-112.0 50.0,0.0 0.0,15.0\" fill=\"var(--fig-plena, #E9F0F6)\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"0.0,-112.0 0.0,15.0 -50.0,0.0\" fill=\"var(--fig-plena, #E9F0F6)\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"0.0\" y1=\"-112.0\" x2=\"50.0\" y2=\"0.0\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"0.0\" y1=\"-112.0\" x2=\"0.0\" y2=\"15.0\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"0.0\" y1=\"-112.0\" x2=\"-50.0\" y2=\"0.0\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"0.0\" y1=\"-112.0\" x2=\"0.0\" y2=\"0.0\" stroke=\"var(--fig-marca, #B3453C)\" stroke-width=\"1.6\"/><path d=\"M 11.0 0.0 L 11.0 -11.0 L 0.0 -11.0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\"/><line class=\"fig-cota\" x1=\"-2.5\" y1=\"-112.0\" x2=\"-71.5\" y2=\"-112.0\" stroke=\"currentColor\" stroke-width=\"0.9\" stroke-opacity=\"0.65\"/><line class=\"fig-cota\" x1=\"-2.5\" y1=\"0.0\" x2=\"-71.5\" y2=\"0.0\" stroke=\"currentColor\" stroke-width=\"0.9\" stroke-opacity=\"0.65\"/><line class=\"fig-cota\" x1=\"-68.0\" y1=\"-112.0\" x2=\"-68.0\" y2=\"0.0\" stroke=\"currentColor\" stroke-width=\"1.1\"/><line class=\"fig-cota\" x1=\"-64.0\" y1=\"-116.0\" x2=\"-72.0\" y2=\"-108.0\" stroke=\"currentColor\" stroke-width=\"1.1\"/><line class=\"fig-cota\" x1=\"-64.0\" y1=\"-4.0\" x2=\"-72.0\" y2=\"4.0\" stroke=\"currentColor\" stroke-width=\"1.1\"/><text x=\"-94\" y=\"-53.1\" text-anchor=\"middle\" class=\"fig-etq petita\">h = 4 m</text></g></svg>"
   },
   {
@@ -171,7 +170,7 @@ window.FULL = {
     "$\\dfrac{9\\cdot 7}{3}=\\dfrac{63}{3}$."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDMsICJkaWFnIjogWyJGYWx0YSBkaXZpZGlyIHBlciAkMyQuIEVsIHRlcsOnIGRlbCB2b2x1bSB2YSBub23DqXMgYW1iIHBpcsOgbWlkZXMgaSBjb25zLiBQcmlzbWVzLCBjaWxpbmRyZXMgaSBjdWJzIHPDs24gYmFzZSBwZXIgYWx0dXJhLCBzZW5zZSBkaXZpZGlyLiIsICJIYXMgbXVsdGlwbGljYXQgcGVyICQzJCBlbiBsbG9jIGRlIGRpdmlkaXIuIiwgIkhhcyBzdW1hdCAkOSs3JC4gQSBsYSBmw7NybXVsYSwgbCfDoHJlYSBkZSBsYSBiYXNlIGkgbCdhbHR1cmEgZXMgbXVsdGlwbGlxdWVuLiIsICIiXSwgImVyciI6IFsiRkFDVE9SX1RSRVNfVk9MVU0iLCAiRkFDVE9SX1RSRVNfVk9MVU0iLCAiUFJPRFVDVEVfUEVSX1NVTUEiLCAiIl0sICJyZXMiOiBbIiRWPVxcZGZyYWN7OVxcY2RvdCA3fXszfT1cXGRmcmFjezYzfXszfT0yMSQgY20kXjMkIl19",
+   "clau": "eyJvayI6IDMsICJkaWFnIjogWyJGYWx0YSBkaXZpZGlyIHBlciAkMyQuIiwgIkhhcyBtdWx0aXBsaWNhdCBwZXIgJDMkIGVuIGxsb2MgZGUgZGl2aWRpci4iLCAiSGFzIHN1bWF0ICQ5KzckLiBBIGxhIGbDs3JtdWxhLCBsJ8OgcmVhIGRlIGxhIGJhc2UgaSBsJ2FsdHVyYSBlcyBtdWx0aXBsaXF1ZW4uIiwgIiJdLCAiZXJyIjogWyJGQUNUT1JfVFJFU19WT0xVTSIsICJGQUNUT1JfVFJFU19WT0xVTSIsICJQUk9EVUNURV9QRVJfU1VNQSIsICIiXSwgInJlcyI6IFsiJFY9XFxkZnJhY3s5XFxjZG90IDd9ezN9PVxcZGZyYWN7NjN9ezN9PTIxJCBjbSReMyQiXX0=",
    "figura": "<svg class=\"figura\" viewBox=\"0 0 205 155\" role=\"img\" xmlns=\"http://www.w3.org/2000/svg\"><title>Piràmide recta de base quadrangular regular, en perspectiva.</title><g transform=\"translate(140.6,126.0)\"><polygon points=\"0.0,-15.0 50.0,0.0 0.0,15.0 -50.0,0.0\" fill=\"var(--fig-plena, #E9F0F6)\" stroke=\"currentColor\" stroke-width=\"1.1\" stroke-dasharray=\"4 3\"/><polygon points=\"0.0,-112.0 50.0,0.0 0.0,15.0\" fill=\"var(--fig-plena, #E9F0F6)\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"0.0,-112.0 0.0,15.0 -50.0,0.0\" fill=\"var(--fig-plena, #E9F0F6)\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"0.0\" y1=\"-112.0\" x2=\"50.0\" y2=\"0.0\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"0.0\" y1=\"-112.0\" x2=\"0.0\" y2=\"15.0\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"0.0\" y1=\"-112.0\" x2=\"-50.0\" y2=\"0.0\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"0.0\" y1=\"-112.0\" x2=\"0.0\" y2=\"0.0\" stroke=\"var(--fig-marca, #B3453C)\" stroke-width=\"1.6\"/><path d=\"M 11.0 0.0 L 11.0 -11.0 L 0.0 -11.0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\"/><line class=\"fig-cota\" x1=\"-2.5\" y1=\"-112.0\" x2=\"-71.5\" y2=\"-112.0\" stroke=\"currentColor\" stroke-width=\"0.9\" stroke-opacity=\"0.65\"/><line class=\"fig-cota\" x1=\"-2.5\" y1=\"0.0\" x2=\"-71.5\" y2=\"0.0\" stroke=\"currentColor\" stroke-width=\"0.9\" stroke-opacity=\"0.65\"/><line class=\"fig-cota\" x1=\"-68.0\" y1=\"-112.0\" x2=\"-68.0\" y2=\"0.0\" stroke=\"currentColor\" stroke-width=\"1.1\"/><line class=\"fig-cota\" x1=\"-64.0\" y1=\"-116.0\" x2=\"-72.0\" y2=\"-108.0\" stroke=\"currentColor\" stroke-width=\"1.1\"/><line class=\"fig-cota\" x1=\"-64.0\" y1=\"-4.0\" x2=\"-72.0\" y2=\"4.0\" stroke=\"currentColor\" stroke-width=\"1.1\"/><text x=\"-101\" y=\"-53.1\" text-anchor=\"middle\" class=\"fig-etq petita\">h = 7 cm</text></g></svg>"
   },
   {
@@ -233,14 +232,14 @@ window.FULL = {
     "$118{,}3$ cm$^2$",
     "$145{,}8$ cm$^2$",
     "$27{,}5$ cm$^2$",
-    "$236{,}6$ cm$^2$"
+    "$264{,}1$ cm$^2$"
    ],
    "pistes": [
     "L'àrea total d'una piràmide és $A_{\\text{base}}+A_{\\text{lateral}}$ (una sola base), amb $A_{\\text{lateral}}=\\dfrac{\\text{perímetre de la base}\\cdot\\text{apotema de la piràmide}}{2}$.",
     "Perímetre de la base: $5\\cdot4=20$ cm. Llavors $A_{\\text{base}}=\\dfrac{20\\cdot2{,}75}{2}$ i $A_{\\text{lateral}}=\\dfrac{20\\cdot11{,}83}{2}$."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJBcXVlc3QgdmFsb3Igw6lzIG5vbcOpcyBsJ8OgcmVhIGxhdGVyYWw6IGVuY2FyYSBmYWx0YSBzdW1hci1oaSBsJ8OgcmVhIGRlIGxhIGJhc2UgcGVudGFnb25hbC4iLCAiIiwgIkFxdWVzdGEgw6lzIG5vbcOpcyBsJ8OgcmVhIGRlIGxhIGJhc2U6IGVuY2FyYSBmYWx0YSBzdW1hci1oaSBsJ8OgcmVhIGxhdGVyYWwuIiwgIlNlbWJsYSBxdWUgbm8gaGFzIGRpdmlkaXQgcGVyICQyJCBsJ8OgcmVhIGxhdGVyYWw6ICRBX3tcXHRleHR7bGF0ZXJhbH19PVxcZGZyYWN7XFx0ZXh0e3BlcsOtbWV0cmV9XFxjZG90XFx0ZXh0e2Fwb3RlbWEgcGlyw6BtaWRlfX17Mn0kLCBubyBzZW5zZSBkaXZpZGlyLiJdLCAiZXJyIjogWyJURVJNRV9PQkxJREFUX09QRVJBQ0lPIiwgIiIsICJTVU1BX0RFX1BBUlRTX0lOQ09NUExFVEEiLCAiU0lHTkVfVEVSTUVfSU5ERVBFTkRFTlQiXSwgInJlcyI6IFsiJEFfe1xcdGV4dHtiYXNlfX09XFxkZnJhY3syMFxcY2RvdDJ7LH03NX17Mn09Mjd7LH01JCBjbSReMiQiLCAiJEFfe1xcdGV4dHtsYXRlcmFsfX09XFxkZnJhY3syMFxcY2RvdDExeyx9ODN9ezJ9PTExOHssfTMkIGNtJF4yJCIsICIkQV97XFx0ZXh0e3RvdGFsfX09Mjd7LH01KzExOHssfTM9MTQ1eyx9OCQgY20kXjIkIl19",
+   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJBcXVlc3QgdmFsb3Igw6lzIG5vbcOpcyBsJ8OgcmVhIGxhdGVyYWw6IGVuY2FyYSBmYWx0YSBzdW1hci1oaSBsJ8OgcmVhIGRlIGxhIGJhc2UgcGVudGFnb25hbC4iLCAiIiwgIkFxdWVzdGEgw6lzIG5vbcOpcyBsJ8OgcmVhIGRlIGxhIGJhc2U6IGVuY2FyYSBmYWx0YSBzdW1hci1oaSBsJ8OgcmVhIGxhdGVyYWwuIiwgIlNlbWJsYSBxdWUgbm8gaGFzIGRpdmlkaXQgcGVyICQyJCBsJ8OgcmVhIGxhdGVyYWw6ICRBX3tcXHRleHR7bGF0ZXJhbH19PVxcZGZyYWN7XFx0ZXh0e3BlcsOtbWV0cmV9XFxjZG90XFx0ZXh0e2Fwb3RlbWEgcGlyw6BtaWRlfX17Mn0kLCBubyBzZW5zZSBkaXZpZGlyLiJdLCAiZXJyIjogWyJURVJNRV9PQkxJREFUX09QRVJBQ0lPIiwgIiIsICJTVU1BX0RFX1BBUlRTX0lOQ09NUExFVEEiLCAiTUVJVEFUX09CTElEQURBIl0sICJyZXMiOiBbIiRBX3tcXHRleHR7YmFzZX19PVxcZGZyYWN7MjBcXGNkb3Qyeyx9NzV9ezJ9PTI3eyx9NSQgY20kXjIkIiwgIiRBX3tcXHRleHR7bGF0ZXJhbH19PVxcZGZyYWN7MjBcXGNkb3QxMXssfTgzfXsyfT0xMTh7LH0zJCBjbSReMiQiLCAiJEFfe1xcdGV4dHt0b3RhbH19PTI3eyx9NSsxMTh7LH0zPTE0NXssfTgkIGNtJF4yJCJdfQ==",
    "figura": "<svg class=\"figura\" viewBox=\"0 0 286 206\" role=\"img\" xmlns=\"http://www.w3.org/2000/svg\"><title>Piràmide recta de base pentagonal regular, en perspectiva. Al costat, una cara lateral en veritable magnitud.</title><g transform=\"translate(61.6,159.2)\"><polygon points=\"0.0,-15.0 47.6,-4.6 29.4,12.1 -29.4,12.1 -47.6,-4.6\" fill=\"var(--fig-plena, #E9F0F6)\" stroke=\"currentColor\" stroke-width=\"1.1\" stroke-dasharray=\"4 3\"/><polygon points=\"0.0,-112.0 47.6,-4.6 29.4,12.1\" fill=\"var(--fig-plena, #E9F0F6)\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"0.0,-112.0 29.4,12.1 -29.4,12.1\" fill=\"var(--fig-plena, #E9F0F6)\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"0.0,-112.0 -29.4,12.1 -47.6,-4.6\" fill=\"var(--fig-plena, #E9F0F6)\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"0.0\" y1=\"-112.0\" x2=\"29.4\" y2=\"12.1\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"0.0\" y1=\"-112.0\" x2=\"-29.4\" y2=\"12.1\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"113.6,-130.0 91.6,0.0 135.5,0.0\" fill=\"var(--fig-plena, #E9F0F6)\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"113.6\" y1=\"-130.0\" x2=\"113.6\" y2=\"0.0\" stroke=\"var(--fig-marca, #B3453C)\" stroke-width=\"2\"/><path d=\"M 124.6 0.0 L 124.6 -11.0 L 113.6 -11.0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\"/><line class=\"fig-cota\" x1=\"116.1\" y1=\"-130.0\" x2=\"155.0\" y2=\"-130.0\" stroke=\"currentColor\" stroke-width=\"0.9\" stroke-opacity=\"0.65\"/><line class=\"fig-cota\" x1=\"116.1\" y1=\"0.0\" x2=\"155.0\" y2=\"0.0\" stroke=\"currentColor\" stroke-width=\"0.9\" stroke-opacity=\"0.65\"/><line class=\"fig-cota\" x1=\"151.5\" y1=\"-130.0\" x2=\"151.5\" y2=\"0.0\" stroke=\"currentColor\" stroke-width=\"1.1\"/><line class=\"fig-cota\" x1=\"147.5\" y1=\"-134.0\" x2=\"155.5\" y2=\"-126.0\" stroke=\"currentColor\" stroke-width=\"1.1\"/><line class=\"fig-cota\" x1=\"147.5\" y1=\"-4.0\" x2=\"155.5\" y2=\"4.0\" stroke=\"currentColor\" stroke-width=\"1.1\"/><line class=\"fig-cota\" x1=\"91.6\" y1=\"2.5\" x2=\"91.6\" y2=\"18.5\" stroke=\"currentColor\" stroke-width=\"0.9\" stroke-opacity=\"0.65\"/><line class=\"fig-cota\" x1=\"135.5\" y1=\"2.5\" x2=\"135.5\" y2=\"18.5\" stroke=\"currentColor\" stroke-width=\"0.9\" stroke-opacity=\"0.65\"/><line class=\"fig-cota\" x1=\"91.6\" y1=\"15.0\" x2=\"135.5\" y2=\"15.0\" stroke=\"currentColor\" stroke-width=\"1.1\"/><line class=\"fig-cota\" x1=\"87.6\" y1=\"11.0\" x2=\"95.6\" y2=\"19.0\" stroke=\"currentColor\" stroke-width=\"1.1\"/><line class=\"fig-cota\" x1=\"131.5\" y1=\"11.0\" x2=\"139.5\" y2=\"19.0\" stroke=\"currentColor\" stroke-width=\"1.1\"/><text x=\"184.5\" y=\"-62.1\" text-anchor=\"middle\" class=\"fig-etq petita\">11,83 cm</text><text x=\"113.6\" y=\"29.4\" text-anchor=\"middle\" class=\"fig-etq\">4 cm</text><text x=\"113.6\" y=\"-137.1\" text-anchor=\"middle\" class=\"fig-etq fig-etq-nom petita\">una cara</text></g></svg>"
   },
   {
@@ -253,7 +252,7 @@ window.FULL = {
    "encapcalament": "Dues piràmides regulars.",
    "enunciat": "Una piràmide quadrangular regular té la base de costat $25$ m i l'apotema de la piràmide fa $34$ m. Calcula la seva àrea total.",
    "opcions": [
-    "$3400$ m$^2$",
+    "$4025$ m$^2$",
     "$2325$ m$^2$",
     "$1700$ m$^2$",
     "$625$ m$^2$"
@@ -263,7 +262,7 @@ window.FULL = {
     "Perímetre de la base: $4\\cdot25=100$ m. Llavors $A_{\\text{base}}=25^2$ i $A_{\\text{lateral}}=\\dfrac{100\\cdot34}{2}$."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJTZW1ibGEgcXVlIG5vIGhhcyBkaXZpZGl0IHBlciAkMiQgbCfDoHJlYSBsYXRlcmFsLiIsICIiLCAiQXF1ZXN0YSDDqXMgbm9tw6lzIGwnw6ByZWEgbGF0ZXJhbDogZW5jYXJhIGZhbHRhIHN1bWFyLWhpIGwnw6ByZWEgZGUgbGEgYmFzZSBxdWFkcmFkYS4iLCAiQXF1ZXN0YSDDqXMgbm9tw6lzIGwnw6ByZWEgZGUgbGEgYmFzZTogZW5jYXJhIGZhbHRhIHN1bWFyLWhpIGwnw6ByZWEgbGF0ZXJhbC4iXSwgImVyciI6IFsiU0lHTkVfVEVSTUVfSU5ERVBFTkRFTlQiLCAiIiwgIlNVTUFfREVfUEFSVFNfSU5DT01QTEVUQSIsICJURVJNRV9PQkxJREFUX09QRVJBQ0lPIl0sICJyZXMiOiBbIiRBX3tcXHRleHR7YmFzZX19PTI1XjI9NjI1JCBtJF4yJCIsICIkQV97XFx0ZXh0e2xhdGVyYWx9fT1cXGRmcmFjezEwMFxcY2RvdDM0fXsyfT0xNzAwJCBtJF4yJCIsICIkQV97XFx0ZXh0e3RvdGFsfX09NjI1KzE3MDA9MjMyNSQgbSReMiQiXX0=",
+   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJTZW1ibGEgcXVlIG5vIGhhcyBkaXZpZGl0IHBlciAkMiQgbCfDoHJlYSBsYXRlcmFsLiIsICIiLCAiQXF1ZXN0YSDDqXMgbm9tw6lzIGwnw6ByZWEgbGF0ZXJhbDogZW5jYXJhIGZhbHRhIHN1bWFyLWhpIGwnw6ByZWEgZGUgbGEgYmFzZSBxdWFkcmFkYS4iLCAiQXF1ZXN0YSDDqXMgbm9tw6lzIGwnw6ByZWEgZGUgbGEgYmFzZTogZW5jYXJhIGZhbHRhIHN1bWFyLWhpIGwnw6ByZWEgbGF0ZXJhbC4iXSwgImVyciI6IFsiTUVJVEFUX09CTElEQURBIiwgIiIsICJTVU1BX0RFX1BBUlRTX0lOQ09NUExFVEEiLCAiVEVSTUVfT0JMSURBVF9PUEVSQUNJTyJdLCAicmVzIjogWyIkQV97XFx0ZXh0e2Jhc2V9fT0yNV4yPTYyNSQgbSReMiQiLCAiJEFfe1xcdGV4dHtsYXRlcmFsfX09XFxkZnJhY3sxMDBcXGNkb3QzNH17Mn09MTcwMCQgbSReMiQiLCAiJEFfe1xcdGV4dHt0b3RhbH19PTYyNSsxNzAwPTIzMjUkIG0kXjIkIl19",
    "figura": "<svg class=\"figura\" viewBox=\"0 0 284 201\" role=\"img\" xmlns=\"http://www.w3.org/2000/svg\"><title>Piràmide recta de base quadrangular regular, en perspectiva. Al costat, una cara lateral en veritable magnitud.</title><g transform=\"translate(64.0,154.4)\"><polygon points=\"0.0,-15.0 50.0,0.0 0.0,15.0 -50.0,0.0\" fill=\"var(--fig-plena, #E9F0F6)\" stroke=\"currentColor\" stroke-width=\"1.1\" stroke-dasharray=\"4 3\"/><polygon points=\"0.0,-112.0 50.0,0.0 0.0,15.0\" fill=\"var(--fig-plena, #E9F0F6)\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"0.0,-112.0 0.0,15.0 -50.0,0.0\" fill=\"var(--fig-plena, #E9F0F6)\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"0.0\" y1=\"-112.0\" x2=\"50.0\" y2=\"0.0\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"0.0\" y1=\"-112.0\" x2=\"0.0\" y2=\"15.0\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"0.0\" y1=\"-112.0\" x2=\"-50.0\" y2=\"0.0\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"116.0,-125.1 70.0,0.0 162.0,0.0\" fill=\"var(--fig-plena, #E9F0F6)\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"116.0\" y1=\"-125.1\" x2=\"116.0\" y2=\"0.0\" stroke=\"var(--fig-marca, #B3453C)\" stroke-width=\"2\"/><path d=\"M 127.0 0.0 L 127.0 -11.0 L 116.0 -11.0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\"/><line class=\"fig-cota\" x1=\"118.5\" y1=\"-125.1\" x2=\"181.5\" y2=\"-125.1\" stroke=\"currentColor\" stroke-width=\"0.9\" stroke-opacity=\"0.65\"/><line class=\"fig-cota\" x1=\"118.5\" y1=\"0.0\" x2=\"181.5\" y2=\"0.0\" stroke=\"currentColor\" stroke-width=\"0.9\" stroke-opacity=\"0.65\"/><line class=\"fig-cota\" x1=\"178.0\" y1=\"-125.1\" x2=\"178.0\" y2=\"0.0\" stroke=\"currentColor\" stroke-width=\"1.1\"/><line class=\"fig-cota\" x1=\"174.0\" y1=\"-129.1\" x2=\"182.0\" y2=\"-121.1\" stroke=\"currentColor\" stroke-width=\"1.1\"/><line class=\"fig-cota\" x1=\"174.0\" y1=\"-4.0\" x2=\"182.0\" y2=\"4.0\" stroke=\"currentColor\" stroke-width=\"1.1\"/><line class=\"fig-cota\" x1=\"70.0\" y1=\"2.5\" x2=\"70.0\" y2=\"18.5\" stroke=\"currentColor\" stroke-width=\"0.9\" stroke-opacity=\"0.65\"/><line class=\"fig-cota\" x1=\"162.0\" y1=\"2.5\" x2=\"162.0\" y2=\"18.5\" stroke=\"currentColor\" stroke-width=\"0.9\" stroke-opacity=\"0.65\"/><line class=\"fig-cota\" x1=\"70.0\" y1=\"15.0\" x2=\"162.0\" y2=\"15.0\" stroke=\"currentColor\" stroke-width=\"1.1\"/><line class=\"fig-cota\" x1=\"66.0\" y1=\"11.0\" x2=\"74.0\" y2=\"19.0\" stroke=\"currentColor\" stroke-width=\"1.1\"/><line class=\"fig-cota\" x1=\"158.0\" y1=\"11.0\" x2=\"166.0\" y2=\"19.0\" stroke=\"currentColor\" stroke-width=\"1.1\"/><text x=\"193\" y=\"-59.6\" text-anchor=\"middle\" class=\"fig-etq petita\">34 m</text><text x=\"116\" y=\"29.4\" text-anchor=\"middle\" class=\"fig-etq\">25 m</text><text x=\"116\" y=\"-132.2\" text-anchor=\"middle\" class=\"fig-etq fig-etq-nom petita\">una cara</text></g></svg>"
   },
   {
@@ -276,7 +275,7 @@ window.FULL = {
    "encapcalament": "Dues piràmides regulars.",
    "enunciat": "Una piràmide hexagonal regular té la base de costat $6$ m i l'altura de la piràmide (no l'apotema) fa $9$ m. Calcula la seva àrea total.",
    "opcions": [
-    "$\\approx254{,}53$ m$^2$",
+    "$\\approx255{,}53$ m$^2$",
     "$\\approx187{,}06$ m$^2$",
     "$\\approx280{,}59$ m$^2$",
     "$\\approx93{,}53$ m$^2$"
@@ -301,7 +300,7 @@ window.FULL = {
    "opcions": [
     "$\\approx15{,}59$ cm$^2$",
     "$\\approx3{,}9$ cm$^2$",
-    "$\\approx9$ cm$^2$",
+    "$9$ cm$^2$",
     "$\\approx31{,}18$ cm$^2$"
    ],
    "pistes": [
@@ -322,9 +321,9 @@ window.FULL = {
    "encapcalament": "Calcula l'àrea total d'un tetraedre regular d'aresta:",
    "enunciat": "Calcula l'àrea total d'un tetraedre regular d'aresta: $5$ cm.",
    "opcions": [
-    "$\\approx10{,}82$ cm$^2$",
+    "$\\approx10{,}83$ cm$^2$",
     "$\\approx43{,}3$ cm$^2$",
-    "$\\approx25$ cm$^2$",
+    "$25$ cm$^2$",
     "$\\approx86{,}6$ cm$^2$"
    ],
    "pistes": [
@@ -345,10 +344,10 @@ window.FULL = {
    "encapcalament": "Calcula l'àrea total d'un tetraedre regular d'aresta:",
    "enunciat": "Calcula l'àrea total d'un tetraedre regular d'aresta: $9$ cm.",
    "opcions": [
-    "$\\approx35{,}08$ cm$^2$",
+    "$\\approx35{,}07$ cm$^2$",
     "$\\approx140{,}3$ cm$^2$",
     "$\\approx280{,}59$ cm$^2$",
-    "$\\approx81$ cm$^2$"
+    "$81$ cm$^2$"
    ],
    "pistes": [
     "Cada cara és un triangle equilàter d'àrea $\\dfrac{L^2\\sqrt3}{4}$, i n'hi ha $4$ d'iguals.",
@@ -369,9 +368,9 @@ window.FULL = {
    "enunciat": "Calcula l'àrea total d'un tetraedre regular d'aresta: $6{,}2$ cm.",
    "opcions": [
     "$\\approx133{,}16$ cm$^2$",
-    "$\\approx38{,}44$ cm$^2$",
+    "$38{,}44$ cm$^2$",
     "$\\approx66{,}58$ cm$^2$",
-    "$\\approx16{,}64$ cm$^2$"
+    "$\\approx16{,}65$ cm$^2$"
    ],
    "pistes": [
     "Cada cara és un triangle equilàter d'àrea $\\dfrac{L^2\\sqrt3}{4}$, i n'hi ha $4$ d'iguals.",
@@ -391,7 +390,7 @@ window.FULL = {
    "encapcalament": "",
    "enunciat": "Una piràmide hexagonal regular té la base de costat $3$ cm i l'apotema de la piràmide fa $10$ cm. Quina aresta ha de tenir un tetraedre regular perquè la seva àrea total sigui la mateixa?",
    "opcions": [
-    "$\\approx6{,}53$ cm",
+    "$\\approx6{,}15$ cm",
     "$\\approx113{,}38$ cm",
     "$\\approx8{,}09$ cm",
     "$\\approx65{,}46$ cm"
@@ -402,7 +401,7 @@ window.FULL = {
     "Iguala aquesta àrea a la del tetraedre, $L^2\\sqrt3$, i aïlla $L$."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJObyBjb2luY2lkZWl4IGFtYiAkXFxzcXJ0ezExM3ssfTM4Olxcc3FydDN9JDogY29tcHJvdmEgcXVlIGRpdmlkZWl4ZXMgcGVyICRcXHNxcnQzJCAobm8gcGVyICQzJCkgYWJhbnMgZGUgZmVyIGwnYXJyZWwuIiwgIkFxdWVzdGEgw6lzIGwnw6ByZWEgdG90YWwgZGUgbGEgcGlyw6BtaWRlIChlbiBjbSReMiQpLCBubyBsJ2FyZXN0YSBkZWwgdGV0cmFlZHJlOiBlbmNhcmEgZmFsdGEgYcOvbGxhciAkTCQgZGUgJExeMlxcc3FydDNcXGFwcHJveDExM3ssfTM4JC4iLCAiIiwgIkFxdWVzdCDDqXMgZWwgdmFsb3IgZGUgJExeMiQgKCQxMTN7LH0zODpcXHNxcnQzJCksIG5vIGRlICRMJDogZW5jYXJhIGZhbHRhIGZlciBsJ2FycmVsIHF1YWRyYWRhLiJdLCAiZXJyIjogWyJPUkRSRV9NVUxUSVBMSUNBQ0lPX0RJVklTSU8iLCAiQVJSRUxfT0JMSURBREEiLCAiIiwgIkFSUkVMX01BTF9BUExJQ0FEQSJdLCAicmVzIjogWyIkYV97XFx0ZXh0e2Jhc2V9fVxcYXBwcm94MnssfTYkIGNtOyAkQV97XFx0ZXh0e2Jhc2V9fVxcYXBwcm94MjN7LH0zOCQgY20kXjIkIiwgIiRBX3tcXHRleHR7bGF0ZXJhbH19PVxcZGZyYWN7MThcXGNkb3QxMH17Mn09OTAkIGNtJF4yJCIsICIkQV97XFx0ZXh0e3RvdGFsLHBpcsOgbWlkZX19XFxhcHByb3gyM3ssfTM4KzkwXFxhcHByb3gxMTN7LH0zOCQgY20kXjIkIiwgIiRMXjJcXHNxcnQzXFxhcHByb3gxMTN7LH0zOCBcXFJpZ2h0YXJyb3cgTF4yXFxhcHByb3g2NXssfTQ2JCIsICIkTFxcYXBwcm94OHssfTA5JCBjbSJdfQ==",
+   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJIYXMgZGl2aWRpdCBwZXIgJDMkIGVuIGNvbXB0ZXMgZGUgcGVyICRcXHNxcnQzJC4iLCAiQXF1ZXN0YSDDqXMgbCfDoHJlYSB0b3RhbCBkZSBsYSBwaXLDoG1pZGUgKGVuIGNtJF4yJCksIG5vIGwnYXJlc3RhIGRlbCB0ZXRyYWVkcmU6IGVuY2FyYSBmYWx0YSBhw69sbGFyICRMJCBkZSAkTF4yXFxzcXJ0M1xcYXBwcm94MTEzeyx9MzgkLiIsICIiLCAiQXF1ZXN0IMOpcyBlbCB2YWxvciBkZSAkTF4yJCAoJDExM3ssfTM4Olxcc3FydDMkKSwgbm8gZGUgJEwkOiBlbmNhcmEgZmFsdGEgZmVyIGwnYXJyZWwgcXVhZHJhZGEuIl0sICJlcnIiOiBbIk9SRFJFX01VTFRJUExJQ0FDSU9fRElWSVNJTyIsICJBUlJFTF9PQkxJREFEQSIsICIiLCAiQVJSRUxfTUFMX0FQTElDQURBIl0sICJyZXMiOiBbIiRhX3tcXHRleHR7YmFzZX19XFxhcHByb3gyeyx9NiQgY207ICRBX3tcXHRleHR7YmFzZX19XFxhcHByb3gyM3ssfTM4JCBjbSReMiQiLCAiJEFfe1xcdGV4dHtsYXRlcmFsfX09XFxkZnJhY3sxOFxcY2RvdDEwfXsyfT05MCQgY20kXjIkIiwgIiRBX3tcXHRleHR7dG90YWwscGlyw6BtaWRlfX1cXGFwcHJveDIzeyx9MzgrOTBcXGFwcHJveDExM3ssfTM4JCBjbSReMiQiLCAiJExeMlxcc3FydDNcXGFwcHJveDExM3ssfTM4IFxcUmlnaHRhcnJvdyBMXjJcXGFwcHJveDY1eyx9NDYkIiwgIiRMXFxhcHByb3g4eyx9MDkkIGNtIl19",
    "figura": "<svg class=\"figura\" viewBox=\"0 0 253 206\" role=\"img\" xmlns=\"http://www.w3.org/2000/svg\"><title>Piràmide recta de base hexagonal regular, en perspectiva. Al costat, una cara lateral en veritable magnitud.</title><g transform=\"translate(57.3,159.2)\"><polygon points=\"0.0,-15.0 43.3,-7.5 43.3,7.5 0.0,15.0 -43.3,7.5 -43.3,-7.5\" fill=\"var(--fig-plena, #E9F0F6)\" stroke=\"currentColor\" stroke-width=\"1.1\" stroke-dasharray=\"4 3\"/><polygon points=\"0.0,-112.0 43.3,-7.5 43.3,7.5\" fill=\"var(--fig-plena, #E9F0F6)\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"0.0,-112.0 43.3,7.5 0.0,15.0\" fill=\"var(--fig-plena, #E9F0F6)\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"0.0,-112.0 0.0,15.0 -43.3,7.5\" fill=\"var(--fig-plena, #E9F0F6)\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"0.0,-112.0 -43.3,7.5 -43.3,-7.5\" fill=\"var(--fig-plena, #E9F0F6)\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"0.0\" y1=\"-112.0\" x2=\"43.3\" y2=\"7.5\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"0.0\" y1=\"-112.0\" x2=\"0.0\" y2=\"15.0\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"0.0\" y1=\"-112.0\" x2=\"-43.3\" y2=\"7.5\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"109.3,-130.0 89.8,0.0 128.8,0.0\" fill=\"var(--fig-plena, #E9F0F6)\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"109.3\" y1=\"-130.0\" x2=\"109.3\" y2=\"0.0\" stroke=\"var(--fig-marca, #B3453C)\" stroke-width=\"2\"/><path d=\"M 120.3 0.0 L 120.3 -11.0 L 109.3 -11.0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\"/><line class=\"fig-cota\" x1=\"111.8\" y1=\"-130.0\" x2=\"148.3\" y2=\"-130.0\" stroke=\"currentColor\" stroke-width=\"0.9\" stroke-opacity=\"0.65\"/><line class=\"fig-cota\" x1=\"111.8\" y1=\"0.0\" x2=\"148.3\" y2=\"0.0\" stroke=\"currentColor\" stroke-width=\"0.9\" stroke-opacity=\"0.65\"/><line class=\"fig-cota\" x1=\"144.8\" y1=\"-130.0\" x2=\"144.8\" y2=\"0.0\" stroke=\"currentColor\" stroke-width=\"1.1\"/><line class=\"fig-cota\" x1=\"140.8\" y1=\"-134.0\" x2=\"148.8\" y2=\"-126.0\" stroke=\"currentColor\" stroke-width=\"1.1\"/><line class=\"fig-cota\" x1=\"140.8\" y1=\"-4.0\" x2=\"148.8\" y2=\"4.0\" stroke=\"currentColor\" stroke-width=\"1.1\"/><line class=\"fig-cota\" x1=\"89.8\" y1=\"2.5\" x2=\"89.8\" y2=\"18.5\" stroke=\"currentColor\" stroke-width=\"0.9\" stroke-opacity=\"0.65\"/><line class=\"fig-cota\" x1=\"128.8\" y1=\"2.5\" x2=\"128.8\" y2=\"18.5\" stroke=\"currentColor\" stroke-width=\"0.9\" stroke-opacity=\"0.65\"/><line class=\"fig-cota\" x1=\"89.8\" y1=\"15.0\" x2=\"128.8\" y2=\"15.0\" stroke=\"currentColor\" stroke-width=\"1.1\"/><line class=\"fig-cota\" x1=\"85.8\" y1=\"11.0\" x2=\"93.8\" y2=\"19.0\" stroke=\"currentColor\" stroke-width=\"1.1\"/><line class=\"fig-cota\" x1=\"124.8\" y1=\"11.0\" x2=\"132.8\" y2=\"19.0\" stroke=\"currentColor\" stroke-width=\"1.1\"/><text x=\"164.8\" y=\"-62.1\" text-anchor=\"middle\" class=\"fig-etq petita\">10 cm</text><text x=\"109.3\" y=\"29.4\" text-anchor=\"middle\" class=\"fig-etq\">3 cm</text><text x=\"109.3\" y=\"-137.1\" text-anchor=\"middle\" class=\"fig-etq fig-etq-nom petita\">una cara</text></g></svg>"
   },
   {
@@ -415,9 +414,9 @@ window.FULL = {
    "encapcalament": "Dues piràmides regulars.",
    "enunciat": "Una piràmide quadrangular regular té la base de costat $8$ m i l'altura (no l'apotema) fa $10$ m. Calcula la seva àrea total.",
    "opcions": [
-    "$\\approx64$ m$^2$",
+    "$64$ m$^2$",
     "$\\approx236{,}33$ m$^2$",
-    "$\\approx384$ m$^2$",
+    "$224$ m$^2$",
     "$\\approx172{,}33$ m$^2$"
    ],
    "pistes": [
@@ -440,7 +439,7 @@ window.FULL = {
    "opcions": [
     "$\\approx265{,}24$ m$^2$",
     "$\\approx93{,}53$ m$^2$",
-    "$\\approx388$ m$^2$",
+    "$\\approx237{,}53$ m$^2$",
     "$\\approx171{,}71$ m$^2$"
    ],
    "pistes": [
@@ -471,7 +470,7 @@ window.FULL = {
     "Aïlla $L$: $L^2=4:6$."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDAsICJkaWFnIjogWyIiLCAiTCfDoHJlYSB0b3RhbCBkZWwgY3ViIG5vIMOpcyBkaXJlY3RhbWVudCBsJ2FyZXN0YTogY2FsIGHDr2xsYXIgJEwkIGRlICQ2TF4yPTQkLCBubyBmZXIgc2VydmlyICQ0JCBkaXJlY3RhbWVudCBjb20gYSBhcmVzdGEuIiwgIk5vIGNvaW5jaWRlaXggYW1iICRcXHNxcnR7NDo2fSQ6IGNvbXByb3ZhIHF1ZSBkaXZpZGVpeGVzIGwnw6ByZWEgZW50cmUgJDYkIGNhcmVzIGFiYW5zIGRlIGZlciBsJ2FycmVsIHF1YWRyYWRhLiIsICJTZW1ibGEgcXVlIGhhcyBtdWx0aXBsaWNhdCAkNFxcY2RvdDYkIGVuIGxsb2MgZGUgZGl2aWRpciAkNDo2JDogbGEgcmVsYWNpw7Mgw6lzICQ2TF4yPTQkLCBwZXIgdGFudCAkTF4yPTQ6NiQuIl0sICJlcnIiOiBbIiIsICJBUlJFTF9PQkxJREFEQSIsICJBUlJFTF9NQUxfQVBMSUNBREEiLCAiT1JEUkVfTVVMVElQTElDQUNJT19ESVZJU0lPIl0sICJyZXMiOiBbIiQ2TF4yPTQgXFxSaWdodGFycm93IExeMj00OjZcXGFwcHJveDB7LH02NyQiLCAiJEw9XFxzcXJ0ezB7LH02N31cXGFwcHJveDB7LH04MiQgY20iXX0="
+   "clau": "eyJvayI6IDAsICJkaWFnIjogWyIiLCAiTCfDoHJlYSB0b3RhbCBkZWwgY3ViIG5vIMOpcyBkaXJlY3RhbWVudCBsJ2FyZXN0YTogY2FsIGHDr2xsYXIgJEwkIGRlICQ2TF4yPTQkLCBubyBmZXIgc2VydmlyICQ0JCBkaXJlY3RhbWVudCBjb20gYSBhcmVzdGEuIiwgIkhhcyBjYWxjdWxhdCAkNDo2JCwgcXVlIMOpcyBsJ8OgcmVhIGQndW5hIGNhcmEuIEZhbHRhIGZlciBsJ2FycmVsLiIsICJTZW1ibGEgcXVlIGhhcyBtdWx0aXBsaWNhdCAkNFxcY2RvdDYkIGVuIGxsb2MgZGUgZGl2aWRpciAkNDo2JDogbGEgcmVsYWNpw7Mgw6lzICQ2TF4yPTQkLCBwZXIgdGFudCAkTF4yPTQ6NiQuIl0sICJlcnIiOiBbIiIsICJBUlJFTF9PQkxJREFEQSIsICJBUlJFTF9PQkxJREFEQSIsICJPUkRSRV9NVUxUSVBMSUNBQ0lPX0RJVklTSU8iXSwgInJlcyI6IFsiJDZMXjI9NCBcXFJpZ2h0YXJyb3cgTF4yPTQ6NlxcYXBwcm94MHssfTY3JCIsICIkTD1cXHNxcnR7MHssfTY3fVxcYXBwcm94MHssfTgyJCBjbSJdfQ=="
   }
  ]
 };

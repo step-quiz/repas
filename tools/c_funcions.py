@@ -265,11 +265,9 @@ Q("200c", 200, "c", B1, tipus="B",
   correcta=r"SÍ és una funció: cada radi determina una única longitud de "
   r"perímetre, mitjançant la fórmula $L=2\pi r$.",
   distractors=[D("NO és una funció: circumferències de radis diferents poden tenir "
-     "perímetres semblants, així que no es pot saber amb certesa.",
-     "VEREDICTE_INVERTIT",
-     r"Que dos perímetres siguin \emph{semblants} no és el mateix que "
-     r"iguals: la fórmula $L=2\pi r$ dona, per a cada radi concret, un "
-     r"únic valor exacte de perímetre, sense ambigüitat."),
+     "perímetres semblants, així que no es pot saber amb certesa.", "VEREDICTE_INVERTIT",
+     "Que dos perímetres s'assemblin no vol dir que siguin iguals. La fórmula "
+     "$L=2\\pi r$ dona un únic perímetre per a cada radi."),
    D("NO és una funció: el perímetre depèn també del diàmetre, no "
      "només del radi.", "VEREDICTE_INVERTIT",
      r"El diàmetre és sempre el doble del radi ($d=2r$), així que no "
@@ -307,8 +305,7 @@ Q("201a", 201, "a", B1, tipus="A",
   enunciat=r"$f(x)=5x^2-1$",
   correcta=_im201(lambda x: 5 * x * x - 1),
   distractors=[D(_im201_dist(lambda x: 5 * (2 * x) - 1), "POTENCIA_COM_PRODUCTE",
-     r"$x^2$ no és $2x$: per exemple, per $x=2$, $x^2=4$ (no $2\cdot 2=4$"
-     r"... prova-ho amb $x=3$: $x^2=9\neq 6$)."),
+     "$x^2$ no és $2x$. Prova-ho amb $x=3$: $3^2=9$, i no $6$."),
    D(_im201_dist(lambda x: 5 * x * x), "TERME_OBLIDAT_OPERACIO",
      r"Falta restar l'$1$ final a cada imatge."),
    D(_im201_dist(lambda x: (-5 * x * x - 1) if x < 0 else (5 * x * x - 1)),
@@ -430,10 +427,9 @@ Q("202b", 202, "b", B1, tipus="A",
   distractors=[D(_im202([F(x ** 2 + 2, 1) for x in _E202_ENTR]), "INVERTIDA",
      r"La fracció ha quedat invertida: la $f(x)$ correcta és "
      r"$\dfrac{1}{x^2+2}$, no $x^2+2$."),
-   D(_im202([F(x ** 2, 1) for x in _E202_ENTR]),
-     "TERME_OBLIDAT_OPERACIO",
-     r"Falta sumar el $2$ del denominador i, sobretot, invertir la "
-     r"fracció: el resultat és $\dfrac{1}{x^2+2}$, no $x^2$."),
+   D(_im202([F(x ** 2, 1) for x in _E202_ENTR]), "TERME_OBLIDAT_OPERACIO",
+     "Has calculat només $x^2$. Falta sumar-hi $2$ i dividir $1$ entre el "
+     "resultat."),
    D(_im202([F(1, -x ** 2 + 2) if -x ** 2 + 2 != 0 else F(0)
               for x in _E202_ENTR]), "SIGNE_FINAL",
      r"El $x^2$ del denominador és sempre positiu i se suma (no es "
@@ -454,10 +450,8 @@ Q("202c", 202, "c", B1, tipus="A",
      "TERME_OBLIDAT_OPERACIO",
      r"Falta dividir la $x$ entre $2$ abans de sumar $5$: dins de "
      r"l'arrel hi ha $\dfrac{x}{2}+5$, no $x+5$."),
-   D(_im202([dec_tex((x / 2 + 5) ** 2) for x in _E202_ENTR]),
-     "OPERACIO_INVERSA",
-     r"S'ha elevat al quadrat en lloc de fer l'arrel: per desfer una "
-     r"arrel es calcula l'arrel, no el quadrat."),
+   D(_im202([dec_tex((x / 2 + 5) ** 2) for x in _E202_ENTR]), "OPERACIO_INVERSA",
+     "Has elevat al quadrat en comptes de fer l'arrel."),
    D(_im202([dec_tex(-((x / 2 + 5) ** 0.5)) for x in _E202_ENTR]),
      "SIGNE_FINAL",
      r"L'arrel quadrada d'un nombre positiu és sempre positiva.")],
@@ -764,11 +758,9 @@ Q("206c", 206, "c", B1, tipus="B",
    D(r"És creixent a $(-\infty,0)$, decreixent a $(0,3)$ i creixent a "
      r"$(3,+\infty)$. Té un màxim absolut al punt $(0,2)$ i un mínim "
      r"absolut al punt $(3,-1)$.", "RELATIU_COM_ABSOLUT",
-     r"Com que la gràfica torna a pujar sense límit després de "
-     r"$(3,+\infty)$, hi ha valors de $y$ més grans que $2$ més "
-     r"endavant: $(0,2)$ no és el punt més alt de TOTA la gràfica "
-     r"(no és absolut), només ho és comparat amb els punts del "
-     r"voltant (és relatiu). El mateix passa amb el mínim."),
+     "Després de $x=3$ la gràfica puja sense límit i passa de $2$. El punt "
+     "$(0,2)$ només és el més alt del seu voltant: és un màxim relatiu. Amb el "
+     "mínim passa el mateix."),
    D(r"És creixent a $(-\infty,0)$, decreixent a $(0,3)$ i creixent a "
      r"$(3,+\infty)$. Té un màxim relatiu al punt $(2,0)$ i un mínim "
      r"relatiu al punt $(-1,3)$.", "COORDENADES_INTERCANVIADES",
@@ -988,14 +980,17 @@ for _ap, (_expr, _a) in _212.items():
          r"amunt, negatiu cap avall. Aquí $a=%s$." % frac_tex(_a)),
        D("Oberta cap %s i més %s que $y=x^2$." % (_obert, _ampla_c),
          "AMPLADA_INVERTIDA",
-         r"Com més gran és $|a|$, més ESTRETA és la paràbola (no més "
-         r"ampla): aquí $|a|=%s$, que és %s que $1$."
+         r"Com més gran és $|a|$, més estreta és la paràbola. Aquí "
+         r"$|a|=%s$, %s que $1$: és més %s que $y=x^2$."
          % (frac_tex(abs(_a)),
-            "més gran" if abs(_a) > 1 else "més petit")),
+            "més gran" if abs(_a) > 1 else "més petit", _ampla)),
        D("Oberta %s i més %s que $y=x^2$." % (_obert_c, _ampla_c),
          "OBERTURA_I_AMPLADA_INVERTIDES",
-         r"Tant l'obertura com l'amplada estan invertides respecte a "
-         r"$a=%s$." % frac_tex(_a))],
+         r"Són les dues coses al revés. Aquí $a=%s$: és %s i $%s$ és %s "
+         r"que $1$."
+         % (frac_tex(_a), "positiu" if _a > 0 else "negatiu",
+            "a" if _a > 0 else "|a|",
+            "més gran" if abs(_a) > 1 else "més petit"))],
       pistes=[r"El signe de $a$ (a $y=ax^2$) determina l'obertura; el valor "
        r"absolut de $a$ comparat amb $1$ determina l'amplada.",
        r"Aquí $a=%s$. Per l'amplada, compara-la amb $y=x^2$ a $x=1$: "
@@ -1264,8 +1259,8 @@ Q("366b", 366, "b", B1, tipus="A",
   distractors=[DT("$f(3)=5$", "POTENCIA_COM_PRODUCTE",
       extra="Has fet $2\\cdot3-1$."),
    DT("$f(3)=9$", "TERME_INDEPENDENT_IGNORAT"),
-   DT("$f(3)=10$", "SIGNE_TERME_INDEPENDENT",
-      extra="El terme independent és $-1$: es resta.")],
+   D("$f(3)=10$", "SIGNE_TERME_INDEPENDENT",
+     "El terme independent és $-1$: es resta.")],
   pistes=["Substitueix la $x$ per $3$.",
    "$f(3)=3^2-1$."],
   resolucio=[r"$f(3)=3^2-1=9-1=8$"],
@@ -1310,9 +1305,11 @@ Q("368a", 368, "a", B3, tipus="A",
   distractors=[D(r"Cap amunt, perquè $3>0$", "VALOR_C_CONFOS",
      "El $3$ és el terme independent: diu on talla l'eix $Y$, no cap on "
      "s'obre. Mana el coeficient de $x^2$, que és $-2$."),
-   DT(r"Cap amunt, perquè $a=2>0$", "SIGNE_COEFICIENT_PRINCIPAL",
-      extra="El coeficient de $x^2$ és $-2$, amb el signe menys."),
-   DT("No es pot saber sense dibuixar-la", "REPRESENTACIO_INNECESSARIA")],
+   D(r"Cap amunt, perquè $a=2>0$", "SIGNE_COEFICIENT_PRINCIPAL",
+     "El coeficient de $x^2$ és $-2$, amb el signe menys. Si $a<0$, la "
+     "paràbola s'obre cap avall."),
+   D("No es pot saber sense dibuixar-la", "REPRESENTACIO_INNECESSARIA",
+     "No cal dibuixar-la. El signe de $a$ ho diu: aquí $a=-2$, negatiu.")],
   pistes=["Quin nombre multiplica la $x^2$?",
    "Si és negatiu, la paràbola s'obre cap avall."],
   resolucio=[r"$a=-2<0$: la paràbola s'obre cap avall."],
@@ -1327,7 +1324,8 @@ Q("368b", 368, "b", B3, tipus="A",
    D("No és una paràbola, perquè no té terme independent", "PARABOLA_AMB_A_ZERO",
      "Una paràbola només necessita que hi hagi terme en $x^2$ ($a\\ne0$). "
      "Que $c$ valgui $0$ vol dir que passa per l'origen."),
-   DT("No es pot saber sense dibuixar-la", "REPRESENTACIO_INNECESSARIA")],
+   D("No es pot saber sense dibuixar-la", "REPRESENTACIO_INNECESSARIA",
+     "No cal dibuixar-la. El signe de $a$ ho diu: aquí $a=1$, positiu.")],
   pistes=["Quin nombre multiplica la $x^2$? Si no n'hi ha cap d'escrit, és "
    "un $1$.",
    "Si és positiu, la paràbola s'obre cap amunt."],

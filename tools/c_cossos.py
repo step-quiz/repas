@@ -174,17 +174,16 @@ Q("170a", 170, "a", B1, tipus="A",
   enunciat=f"{E170} un ortoedre (prisma recte de base rectangular) d'arestes "
   "$7$ cm, $2$ cm i $4$ cm.",
   correcta="$100$ cm$^2$",
-  distractors=[D("$56$ cm$^2$", "FACTOR_OBLIDAT",
-     "T'has deixat una parella de cares pel camí: un ortoedre en té "
-     "TRES parelles diferents ($7\\times2$, $7\\times4$ i $2\\times4$), "
-     "no només dues."),
+  distractors=[D("$56$ cm$^2$", "DIMENSIO_EXPONENT_MAL",
+     "Aquest és el volum, $7\\cdot2\\cdot4$. L'àrea total és la suma de les "
+     "sis cares."),
    D("$50$ cm$^2$", "POTENCIA_PRODUCTE_UN_FACTOR",
      "Aquest és el resultat de $7\\cdot2+7\\cdot4+2\\cdot4$ sense "
      "multiplicar per $2$: cada cara d'un ortoedre és igual a la "
      "seva oposada, així que cal comptar-les totes dues."),
-   D("$112$ cm$^2$", "PRODUCTE_MAL",
-     "No coincideix amb $2(7\\cdot2+7\\cdot4+2\\cdot4)$: revisa el "
-     "producte de cada parella de cares per separat abans de sumar-les.")],
+   D("$84$ cm$^2$", "FACTOR_OBLIDAT",
+     "T'has deixat la parella de cares de $2\\times4$. Un ortoedre té tres "
+     "parelles de cares.")],
   pistes=["L'àrea total d'un ortoedre és la suma de les seves $6$ cares: "
    "$3$ parelles de rectangles iguals.",
    "$A=2(a\\cdot b+a\\cdot c+b\\cdot c)$, amb $a=7$, $b=2$, $c=4$."],
@@ -201,13 +200,11 @@ Q("170b", 170, "b", B1, tipus="A",
   distractors=[D(apx(146.25, 2, "cm$^2$"), "TERME_OBLIDAT_OPERACIO",
      "Falta comptar les DUES bases triangulars, no només una: "
      "l'àrea total inclou $2\\cdot A_{\\text{base}}$, no $1$ sola."),
-   D(apx(67.5, 2, "cm$^2$"), "DIVISIO_REPETIDA",
-     "Aquest valor només és l'àrea lateral ($15\\cdot9:2$, a més amb "
-     "una divisió de més); l'àrea lateral d'un prisma no es divideix "
-     "entre $2$, i encara cal sumar-hi les dues bases."),
-   D(apx(175.95, 2, "cm$^2$"), "PRODUCTE_MAL",
-     "No coincideix amb $2\\cdot A_{\\text{base}}+15\\cdot9$: revisa "
-     "per separat l'àrea del triangle equilàter i l'àrea lateral.")],
+   D("$135$ cm$^2$", "TERME_OBLIDAT_OPERACIO",
+     "Això és només l'àrea lateral, $15\\cdot9$. Falten les dues bases."),
+   D("$\\approx178{,}30$ cm$^2$", "MEITAT_OBLIDADA",
+     "Has fet la base sense dividir per $2$. El triangle fa "
+     "$\\dfrac{5\\cdot4{,}33}{2}\\approx10{,}83$ cm$^2$.")],
   pistes=[P1_PRISMA + "La base és un triangle equilàter: "
    "$A_{\\text{base}}=\\dfrac{c^2\\sqrt3}{4}$.",
    "$A_{\\text{base}}=\\dfrac{5^2\\sqrt3}{4}$ i "
@@ -239,9 +236,9 @@ Q("170c", 170, "c", B1, tipus="A",
    D(val(381.6, 2, "cm$^2$"), "FACTOR_OBLIDAT",
      "Sembla que només has comptat UNA base hexagonal en lloc de "
      "dues: un prisma sempre en té dues, una a cada extrem."),
-   D(val(662.4, 2, "cm$^2$"), "PRODUCTE_MAL",
-     "No coincideix amb $2\\cdot93{,}6+36\\cdot8$: revisa per "
-     "separat l'àrea de la base hexagonal i l'àrea lateral.")],
+   D(val(662.4, 2, "cm$^2$"), "MEITAT_OBLIDADA",
+     "Has fet les bases sense dividir per $2$. Cada hexàgon fa "
+     "$\\dfrac{36\\cdot5{,}2}{2}=93{,}6$ cm$^2$.")],
   pistes=[P1_PRISMA + P1_REGULAR % "hexàgon",
    "Perímetre de la base: $6\\cdot6=36$ cm. Llavors "
    "$A_{\\text{base}}=\\dfrac{36\\cdot5{,}2}{2}$ i "
@@ -263,9 +260,9 @@ Q("170d", 170, "d", B1, tipus="A",
    D(val(343, 2, "cm$^2$"), "FACTOR_OBLIDAT",
      "Sembla que només has comptat UNA base pentagonal en lloc de "
      "dues."),
-   D(val(472, 2, "cm$^2$"), "PRODUCTE_MAL",
-     "No coincideix amb $2\\cdot43+25\\cdot12$: revisa per separat "
-     "l'àrea de la base i l'àrea lateral.")],
+   D(val(472, 2, "cm$^2$"), "MEITAT_OBLIDADA",
+     "Has fet les bases sense dividir per $2$. Cada pentàgon fa "
+     "$\\dfrac{25\\cdot3{,}44}{2}=43$ cm$^2$.")],
   pistes=[P1_PRISMA + P1_REGULAR % "pentàgon",
    "Perímetre de la base: $5\\cdot5=25$ cm. Llavors "
    "$A_{\\text{base}}=\\dfrac{25\\cdot3{,}44}{2}$ i "
@@ -284,13 +281,13 @@ Q("170e", 170, "e", B1, tipus="A",
   distractors=[D(val(120, 2, "cm$^2$"), "TERME_OBLIDAT_OPERACIO",
      "Aquest valor és només l'àrea lateral ($24\\cdot5$): encara "
      "falta sumar-hi les dues bases triangulars."),
-   D(val(158, 2, "cm$^2$"), "SIGNE_TERME_INDEPENDENT",
+   D("$118$ cm$^2$", "SIGNE_TERME_INDEPENDENT",
      "No has fet servir la hipotenusa ($10$ cm, per Pitàgores) en "
      "el perímetre de la base: el perímetre del triangle rectangle "
      "és $6+8+10=24$ cm, no $6+8=14$ cm."),
-   D(val(216, 2, "cm$^2$"), "PRODUCTE_MAL",
-     "No coincideix amb $2\\cdot24+24\\cdot5$: revisa per separat "
-     "l'àrea de la base i l'àrea lateral.")],
+   D(val(216, 2, "cm$^2$"), "MEITAT_OBLIDADA",
+     "Has fet les bases sense dividir per $2$. Cada triangle fa "
+     "$\\dfrac{6\\cdot8}{2}=24$ cm$^2$.")],
   pistes=[P1_PRISMA + "La base és un triangle rectangle: per al perímetre et "
    "cal també la hipotenusa.",
    "Hipotenusa: $\\sqrt{6^2+8^2}$. Llavors "
@@ -414,9 +411,9 @@ Q("171", 171, "", B1, tipus="A",
    D(apx(19.73, 2, "cm$^2$"), "FACTOR_OBLIDAT",
      "Sembla que només has comptat UNA base triangular en lloc de "
      "dues: un prisma sempre en té dues."),
-   D(apx(24.93, 2, "cm$^2$"), "PRODUCTE_MAL",
-     "No coincideix amb $2\\cdot1{,}73+6\\cdot3$: revisa per "
-     "separat l'àrea de la base i l'àrea lateral.")],
+   D(apx(24.93, 2, "cm$^2$"), "MEITAT_OBLIDADA",
+     "Has fet la base sense dividir per $2$. El triangle fa "
+     "$\\dfrac{2\\cdot1{,}73}{2}\\approx1{,}73$ cm$^2$.")],
   pistes=[P1_PRISMA + "La base és un triangle equilàter: "
    "$A_{\\text{base}}=\\dfrac{c^2\\sqrt3}{4}$.",
    "$A_{\\text{base}}=\\dfrac{2^2\\sqrt3}{4}$ i "
@@ -438,10 +435,9 @@ Q("172", 172, "", B1, tipus="A",
    D(apx(646.28, 2, "cm$^2$"), "FACTOR_OBLIDAT",
      "Sembla que només has comptat UNA base hexagonal en lloc de "
      "dues."),
-   D(apx(1042.11, 2, "cm$^2$"), "SIGNE_TERME_INDEPENDENT",
-     "L'apotema d'un hexàgon regular de costat $8$ cm és "
-     "$4\\sqrt3\\approx6{,}93$ cm, no $8$ cm: apotema i costat "
-     "només coincideixen en el cas del quadrat.")],
+   D("$864$ cm$^2$", "APOTEMA_COSTAT_CONFOS",
+     "Has fet servir el costat com si fos l'apotema. L'apotema és "
+     "$4\\sqrt3\\approx6{,}93$ cm, no $8$ cm.")],
   pistes=[P1_PRISMA + "Per a l'àrea de l'hexàgon et cal l'apotema, que no et "
    "donen: en un hexàgon regular de costat $c$, "
    "$a=\\dfrac{c\\sqrt3}{2}$.",
@@ -466,7 +462,7 @@ Q("173", 173, "", B1, tipus="A",
    D(apx(453.53, 2, "cm$^2$"), "FACTOR_OBLIDAT",
      "Sembla que només has comptat UNA base hexagonal en lloc de "
      "dues."),
-   D(apx(576, 2, "cm$^2$"), "SIGNE_TERME_INDEPENDENT",
+   D("$576$ cm$^2$", "APOTEMA_COSTAT_CONFOS",
      "L'apotema d'un hexàgon regular de costat $6$ cm és "
      "$3\\sqrt3\\approx5{,}2$ cm, no $6$ cm.")],
   pistes=[P1_PRISMA + "Per a l'àrea de l'hexàgon et cal l'apotema, que no et "
@@ -487,10 +483,9 @@ Q("174", 174, "", B1, tipus="A",
   enunciat="L'àrea total d'un cub és $24$ cm$^2$. Calcula la longitud de la "
   "seva diagonal.",
   correcta=apx(3.46, 2, "cm"),
-  distractors=[D(val(4, 2, "cm"), "ARREL_MAL_APLICADA",
-     "Sembla que has confós la diagonal del cub amb l'aresta de "
-     "cara al quadrat, o has fet una arrel malament: comprova primer "
-     "$L=\\sqrt{24:6}=2$ cm i després aplica $d=L\\sqrt3$."),
+  distractors=[D(val(4, 2, "cm"), "ARREL_OBLIDADA",
+     "Has calculat $24:6=4$, que és l'àrea d'una cara. L'aresta és $\\sqrt4=2$ "
+     "cm, i la diagonal, $2\\sqrt3$."),
    D(apx(2.83, 2, "cm"), "TERME_OBLIDAT_OPERACIO",
      "Aquesta és la diagonal d'una CARA del cub ($L\\sqrt2$), no la "
      "diagonal del cub sencer, que travessa l'interior i és més "
@@ -550,10 +545,9 @@ Q("176a", 176, "a", B1, tipus="A",
    D(apx(391.18, 2, "m$^2$"), "TERME_OBLIDAT_OPERACIO",
      "Aquest valor ja inclou les dues bases triangulars: aquí "
      "només es demana l'àrea LATERAL, sense les bases."),
-   D(val(240, 2, "m$^2$"), "FACTOR_OBLIDAT",
-     "No coincideix amb $18\\cdot20$: comprova que el perímetre "
-     "de la base ($3\\cdot6=18$ m) és correcte abans de "
-     "multiplicar-lo per l'altura.")],
+   D(val(240, 2, "m$^2$"), "N_MAL_COMPTAT",
+     "Has comptat només dos costats de la base, $12\\cdot20$. El perímetre és "
+     "$3\\cdot6=18$ m.")],
   pistes=["El perímetre de la base triangular és $3\\cdot6=18$ m.",
    "Àrea lateral d'un prisma: perímetre de la base per l'altura."],
   resolucio=[r"$A_{\text{lateral}}=18\cdot20$",
@@ -571,10 +565,9 @@ Q("176b", 176, "b", B1, tipus="A",
    D(apx(375.59, 2, "m$^2$"), "FACTOR_OBLIDAT",
      "Sembla que només has comptat UNA base triangular en lloc de "
      "dues."),
-   D(apx(406.59, 2, "m$^2$"), "PRODUCTE_MAL",
-     "No coincideix amb $360+2\\cdot15{,}59$: revisa el producte "
-     "de l'àrea del triangle equilàter abans de sumar-la dues "
-     "vegades.")],
+   D("$\\approx422{,}35$ m$^2$", "MEITAT_OBLIDADA",
+     "Has fet la base sense dividir per $2$. El triangle fa "
+     "$\\dfrac{6\\cdot5{,}2}{2}\\approx15{,}59$ m$^2$.")],
   pistes=["Àrea de la base: $A_{\\text{base}}=\\dfrac{6^2\\sqrt3}{4}"
    "\\approx15{,}59$ m$^2$.",
    "Àrea total $=$ àrea lateral (calculada abans, $360$ m$^2$) "
@@ -597,10 +590,10 @@ Q("177", 177, "", B2, tipus="A",
    D(val(27.5, 2, "cm$^2$"), "SUMA_DE_PARTS_INCOMPLETA",
      "Aquesta és només l'àrea de la base: encara falta sumar-hi "
      "l'àrea lateral."),
-   D(val(236.6, 2, "cm$^2$"), "SIGNE_TERME_INDEPENDENT",
+   D("$264{,}1$ cm$^2$", "MEITAT_OBLIDADA",
      "Sembla que no has dividit per $2$ l'àrea lateral: "
-     "$A_{\\text{lateral}}=\\dfrac{\\text{perímetre}\\cdot"
-     "\\text{apotema piràmide}}{2}$, no sense dividir.")],
+     "$A_{\\text{lateral}}=\\dfrac{\\text{perímetre}\\cdot\\text{apotema "
+     "piràmide}}{2}$, no sense dividir.")],
   pistes=[P1_PIRAMIDE,
    "Perímetre de la base: $5\\cdot4=20$ cm. Llavors "
    "$A_{\\text{base}}=\\dfrac{20\\cdot2{,}75}{2}$ i "
@@ -622,7 +615,7 @@ Q("179a", 179, "a", B2, tipus="A",
    D(val(625, 2, "m$^2$"), "TERME_OBLIDAT_OPERACIO",
      "Aquesta és només l'àrea de la base: encara falta sumar-hi "
      "l'àrea lateral."),
-   D(val(3400, 2, "m$^2$"), "SIGNE_TERME_INDEPENDENT",
+   D("$4025$ m$^2$", "MEITAT_OBLIDADA",
      "Sembla que no has dividit per $2$ l'àrea lateral.")],
   pistes=[P1_PIRAMIDE,
    "Perímetre de la base: $4\\cdot25=100$ m. Llavors "
@@ -647,7 +640,7 @@ Q("179b", 179, "b", B2, tipus="A",
    D(apx(93.53, 2, "m$^2$"), "SUMA_DE_PARTS_INCOMPLETA",
      "Aquesta és només l'àrea de la base: encara falta sumar-hi "
      "l'àrea lateral."),
-   D(apx(254.53, 2, "m$^2$"), "ARREL_MAL_APLICADA",
+   D("$\\approx255{,}53$ m$^2$", "ARREL_MAL_APLICADA",
      "Sembla que has fet servir directament l'altura de la piràmide "
      "($9$ m) com si fos l'apotema de la piràmide en comptes de "
      "calcular-la amb Pitàgores a partir de l'altura i l'apotema "
@@ -673,10 +666,10 @@ for qid, letra, L, area in [
     Q(qid, 180, letra, B2, tipus="A",
       enunciat=f"{E180} ${dz(L)}$ cm.",
       correcta=apx(area, 2, "cm$^2$"),
-      distractors=[D(apx(area / 4, 2, "cm$^2$"), "FACTOR_OBLIDAT",
+      distractors=[D(apx(L ** 2 * SQRT3 / 4, 2, "cm$^2$"), "FACTOR_OBLIDAT",
          "Un tetraedre regular té $4$ cares triangulars iguals, "
          "no $1$: aquest valor només és l'àrea d'UNA cara."),
-       D(apx(L ** 2, 2, "cm$^2$"), "ARREL_MAL_APLICADA",
+       D(f"${dz(round(L ** 2, 2))}$ cm$^2$", "ARREL_MAL_APLICADA",
          "T'has deixat el factor $\\sqrt3$ de l'àrea del triangle "
          "equilàter: l'àrea total és $L^2\\sqrt3$, no $L^2$."),
        D(apx(2 * L ** 2 * SQRT3, 2, "cm$^2$"), "PRODUCTE_MAL",
@@ -700,10 +693,10 @@ Q("181a", 181, "a", B2, tipus="A",
   distractors=[D(apx(172.33, 2, "m$^2$"), "TERME_OBLIDAT_OPERACIO",
      "Aquest valor és només l'àrea lateral: encara falta sumar-hi "
      "l'àrea de la base quadrada."),
-   D(apx(64, 2, "m$^2$"), "SUMA_DE_PARTS_INCOMPLETA",
+   D("$64$ m$^2$", "SUMA_DE_PARTS_INCOMPLETA",
      "Aquesta és només l'àrea de la base: encara falta sumar-hi "
      "l'àrea lateral."),
-   D(apx(384, 2, "m$^2$"), "ARREL_MAL_APLICADA",
+   D("$224$ m$^2$", "ARREL_MAL_APLICADA",
      "Sembla que has fet servir directament l'altura de la "
      "piràmide ($10$ m) com a apotema de la piràmide, sense "
      "aplicar Pitàgores amb l'apotema de la base.")],
@@ -729,7 +722,7 @@ Q("181b", 181, "b", B2, tipus="A",
    D(apx(93.53, 2, "m$^2$"), "SUMA_DE_PARTS_INCOMPLETA",
      "Aquesta és només l'àrea de la base: encara falta sumar-hi "
      "l'àrea lateral."),
-   D(apx(388, 2, "m$^2$"), "ARREL_MAL_APLICADA",
+   D("$\\approx237{,}53$ m$^2$", "ARREL_MAL_APLICADA",
      "Sembla que has fet servir directament l'altura de la "
      "piràmide ($8$ m) com a apotema de la piràmide, sense aplicar "
      "Pitàgores amb l'apotema de la base.")],
@@ -753,9 +746,8 @@ Q("182", 182, "", B2, tipus="A",
   distractors=[D(val(4, 2, "cm"), "ARREL_OBLIDADA",
      "L'àrea total del cub no és directament l'aresta: cal aïllar "
      "$L$ de $6L^2=4$, no fer servir $4$ directament com a aresta."),
-   D(apx(0.67, 2, "cm"), "ARREL_MAL_APLICADA",
-     "No coincideix amb $\\sqrt{4:6}$: comprova que divideixes "
-     "l'àrea entre $6$ cares abans de fer l'arrel quadrada."),
+   D(apx(0.67, 2, "cm"), "ARREL_OBLIDADA",
+     "Has calculat $4:6$, que és l'àrea d'una cara. Falta fer l'arrel."),
    D(val(24, 2, "cm"), "ORDRE_MULTIPLICACIO_DIVISIO",
      "Sembla que has multiplicat $4\\cdot6$ en lloc de dividir "
      "$4:6$: la relació és $6L^2=4$, per tant $L^2=4:6$.")],
@@ -778,9 +770,8 @@ Q("183", 183, "", B2, tipus="A",
    D(apx(65.46, 2, "cm"), "ARREL_MAL_APLICADA",
      "Aquest és el valor de $L^2$ ($113{,}38:\\sqrt3$), no de $L$: "
      "encara falta fer l'arrel quadrada."),
-   D(apx(6.53, 2, "cm"), "ORDRE_MULTIPLICACIO_DIVISIO",
-     "No coincideix amb $\\sqrt{113{,}38:\\sqrt3}$: comprova que "
-     "divideixes per $\\sqrt3$ (no per $3$) abans de fer l'arrel.")],
+   D("$\\approx6{,}15$ cm", "ORDRE_MULTIPLICACIO_DIVISIO",
+     "Has dividit per $3$ en comptes de per $\\sqrt3$.")],
   pistes=["Primer calcula l'àrea total de la piràmide (base més lateral); "
    "després busca l'aresta $L$ del tetraedre que té aquesta mateixa "
    "àrea.",
@@ -816,13 +807,12 @@ Q("184", 184, "", B3, tipus="A",
      "Has fet servir el radi ($3$ cm) en lloc del diàmetre a la "
      "fórmula: la longitud és $L=2\\pi r=\\pi d$, comprova que "
      "multipliques per $2$ el radi, o directament pel diàmetre."),
-   D(apx(28.26, 2, "cm"), "PRODUCTE_MAL",
-     "No coincideix amb $2\\pi\\cdot3$: revisa el producte pas a "
-     "pas amb $\\pi\\approx3{,}14$."),
+   D(apx(28.26, 2, "cm"), "DADES_MAL_TRIADES",
+     "Has fet servir l'altura, $9$ cm. La longitud surt del diàmetre: "
+     "$\\pi\\cdot6$."),
    D(val(54, 2, "cm"), "PI_OBLIDAT",
-     "Aquest valor no fa servir $\\pi$: la longitud d'una "
-     "circumferència sempre és $2\\pi r$, no un simple producte "
-     "de nombres enters.")],
+     "Has multiplicat l'altura pel diàmetre, $9\\cdot6$. La longitud de la "
+     "circumferència és $\\pi\\cdot6$.")],
   pistes=["El diàmetre és $6$ cm, així que el radi és $3$ cm.",
    "La longitud de la circumferència és $L=2\\pi r$."],
   resolucio=[r"$L=2\pi r=2\cdot3{,}14\cdot3$",
@@ -841,10 +831,9 @@ Q("185a", 185, "a", B3, tipus="A",
    D(apx(593.46, 2, "m$^2$"), "FACTOR_OBLIDAT",
      "Sembla que només has comptat UNA base circular en lloc de "
      "dues."),
-   D(apx(373.66, 2, "m$^2$"), "ORDRE_MULTIPLICACIO_DIVISIO",
-     "No coincideix amb $2\\pi\\cdot7^2+2\\pi\\cdot7\\cdot10$: "
-     "sembla que t'has deixat un factor $2$ en algun dels dos "
-     "termes.")],
+   D(apx(373.66, 2, "m$^2$"), "FACTOR_OBLIDAT",
+     "T'has deixat els dos $2$ de la fórmula. Són dues bases, i la "
+     "circumferència fa $2\\pi r$.")],
   pistes=["Àrea de la base: $A_{\\text{base}}=\\pi r^2\\approx153{,}86$ m$^2$.",
    "Àrea lateral: $A_{\\text{lateral}}=2\\pi rh\\approx439{,}6$ m$^2$."],
   resolucio=[r"$A_{\text{base}}=\pi\cdot7^2\approx153{,}86$ m$^2$",
@@ -863,9 +852,9 @@ Q("185b", 185, "b", B3, tipus="A",
    D(apx(301.44, 2, "m$^2$"), "FACTOR_OBLIDAT",
      "Sembla que només has comptat UNA base circular en lloc de "
      "dues."),
-   D(apx(583.36, 2, "m$^2$"), "SIGNE_TERME_INDEPENDENT",
-     "Sembla que has fet servir el diàmetre ($12$ m) directament "
-     "com a radi: el radi és la meitat del diàmetre, $6$ m.")],
+   D("$\\approx1281{,}12$ m$^2$", "MEITAT_OBLIDADA",
+     "Sembla que has fet servir el diàmetre ($12$ m) directament com a radi: "
+     "el radi és la meitat del diàmetre, $6$ m.")],
   pistes=["El radi és la meitat del diàmetre: $12:2=6$ m.",
    "Àrea de la base: $A_{\\text{base}}=\\pi r^2\\approx113{,}04$ m$^2$.",
    "Àrea lateral: $A_{\\text{lateral}}=2\\pi rh\\approx188{,}4$ m$^2$."],
@@ -883,13 +872,12 @@ Q("186", 186, "", B3, tipus="A",
   distractors=[D(val(75.66, 2, "cm"), "ORDRE_MULTIPLICACIO_DIVISIO",
      "No has dividit pel producte complet $2\\pi r$: cal dividir "
      "$756{,}6$ entre $2\\cdot3{,}14\\cdot10$, no només entre $10$."),
-   D(apx(24.09, 2, "cm"), "FACTOR_OBLIDAT",
+   D("$\\approx24{,}10$ cm", "FACTOR_OBLIDAT",
      "Aquest valor surt de dividir només entre $\\pi r$ en lloc de "
      "$2\\pi r$: recorda el factor $2$ de l'àrea lateral del "
      "cilindre."),
-   D(apx(240.95, 2, "cm"), "ARREL_MAL_APLICADA",
-     "No coincideix amb $756{,}6:(2\\pi\\cdot10)$: revisa el "
-     "denominador complet abans de dividir.")],
+   D("$\\approx240{,}96$ cm", "TERME_OBLIDAT_OPERACIO",
+     "Has dividit només entre $\\pi$. Falta dividir entre $2r=20$.")],
   pistes=["L'àrea lateral d'un cilindre és $A_{\\text{lateral}}=2\\pi rh$.",
    "Aïlla $h$: $h=\\dfrac{A_{\\text{lateral}}}{2\\pi r}$."],
   resolucio=[r"$h=\dfrac{756{,}6}{2\cdot3{,}14\cdot10}$",
@@ -904,14 +892,11 @@ Q("187", 187, "", B3, tipus="A",
   distractors=[D(r"$r=10$ cm, $h=5$ cm", "PAPERS_INTERCANVIATS",
      "Has intercanviat els papers del radi i l'altura: l'enunciat "
      "diu que l'altura és el DOBLE del radi, no al revés."),
-   D(r"$r=2{,}5$ cm, $h=5$ cm", "ARREL_MAL_APLICADA",
-     "Sembla que t'has deixat algun factor en substituir "
-     "$h=2r$ dins $A_{\\text{total}}=2\\pi r^2+2\\pi rh$: revisa "
-     "que quedi $A_{\\text{total}}=6\\pi r^2$."),
-   D(r"$r=15{,}7$ cm, $h=31{,}4$ cm", "ORDRE_MULTIPLICACIO_DIVISIO",
-     "No coincideix amb aïllar $r$ de $6\\pi r^2=471$: comprova "
-     "que divideixes per $6\\pi$ (no per un altre factor) abans "
-     "de fer l'arrel quadrada.")],
+   D("$r=25$ cm, $h=50$ cm", "ARREL_OBLIDADA",
+     "Has trobat $r^2=25$. Encara falta fer l'arrel."),
+   D("$r\\approx6{,}12$ cm, $h\\approx12{,}25$ cm", "TERME_OBLIDAT_OPERACIO",
+     "T'has deixat les dues bases i has fet $4\\pi r^2=471$. L'àrea total és "
+     "$2\\pi r^2+4\\pi r^2=6\\pi r^2$.")],
   pistes=["Amb $h=2r$: $A_{\\text{total}}=2\\pi r^2+2\\pi r\\cdot2r"
    "=6\\pi r^2$.",
    "Aïlla $r^2=\\dfrac{471}{6\\pi}$ i fes l'arrel quadrada."],
@@ -930,12 +915,11 @@ Q("188", 188, "", B3, tipus="A",
      "Aquest valor fa servir la generatriu ($15$ cm) com a radi: "
      "la longitud de la circumferència de la base depèn del radi "
      "de la base ($4$ cm), no de la generatriu."),
-   D(apx(12.56, 2, "cm"), "PRODUCTE_MAL",
-     "No coincideix amb $2\\pi\\cdot4$: revisa el producte amb "
-     "$\\pi\\approx3{,}14$."),
-   D(val(19, 2, "cm"), "PI_OBLIDAT",
-     "Aquest valor no fa servir $\\pi$: la longitud d'una "
-     "circumferència sempre és $2\\pi r$.")],
+   D(apx(12.56, 2, "cm"), "FACTOR_OBLIDAT",
+     "T'has deixat el $2$: la longitud és $2\\pi r$, no $\\pi r$."),
+   D(val(19, 2, "cm"), "PRODUCTE_PER_SUMA",
+     "Has sumat el radi i la generatriu, $4+15$. La longitud de la "
+     "circumferència és $2\\pi r$.")],
   pistes=["La circumferència de la base d'un con té radi igual al radi "
    "del con, $4$ cm (la generatriu no hi intervé).",
    "Longitud: $L=2\\pi r$."],
@@ -954,7 +938,7 @@ Q("189", 189, "", B3, tipus="A",
    D(apx(50.24, 2, "cm$^2$"), "SUMA_DE_PARTS_INCOMPLETA",
      "Aquesta és només l'àrea de la base: encara falta sumar-hi "
      "l'àrea lateral."),
-   D(apx(552.64, 2, "cm$^2$"), "FACTOR_OBLIDAT",
+   D("$\\approx502{,}4$ cm$^2$", "FACTOR_OBLIDAT",
      "Sembla que has fet servir el diàmetre ($8$ cm) directament "
      "com a radi: el radi de la base és la meitat del diàmetre, "
      "$4$ cm.")],
@@ -980,9 +964,9 @@ Q("190", 190, "", B3, tipus="A",
      "Aquest valor surt de $13-5$: la relació correcta entre "
      "altura, radi i generatriu és pitagòrica, "
      "$g^2=r^2+h^2$, no una simple resta."),
-   D(apx(13.93, 2, "cm"), "ARREL_MAL_APLICADA",
-     "No coincideix amb $\\sqrt{13^2-5^2}$: comprova que restes "
-     "$r^2$ de $g^2$ (no que els sumis) abans de fer l'arrel.")],
+   D(apx(13.93, 2, "cm"), "SIGNE_PITAGORES",
+     "Has sumat els quadrats. La generatriu és la hipotenusa: els quadrats es "
+     "resten.")],
   pistes=["En un con, la generatriu $g$, el radi $r$ i l'altura $h$ "
    "compleixen $g^2=r^2+h^2$ (Pitàgores).",
    "Aïlla $h$: $h=\\sqrt{g^2-r^2}$."],
@@ -997,13 +981,10 @@ Q("191", 191, "", B3, tipus="A",
   distractors=[D(val(64, 2, "cm"), "ARREL_OBLIDADA",
      "Aquest és el valor de $r^2$ ($803{,}84:4\\pi$), no de $r$: "
      "encara falta fer l'arrel quadrada."),
-   D(apx(15.98, 2, "cm"), "FACTOR_OBLIDAT",
-     "No coincideix amb dividir entre $4\\pi$: sembla que només "
-     "has dividit entre $\\pi$, sense el factor $4$ de la "
-     "fórmula de l'àrea de l'esfera."),
-   D(apx(200.96, 2, "cm"), "ORDRE_MULTIPLICACIO_DIVISIO",
-     "No coincideix amb aïllar $r$ de $4\\pi r^2=803{,}84$: "
-     "comprova que divideixes (no multipliques) per $4\\pi$.")],
+   D("$16$ cm", "FACTOR_OBLIDAT",
+     "Has dividit només entre $\\pi$. Falta dividir entre $4$."),
+   D(apx(200.96, 2, "cm"), "PAS_INTERMEDI_PER_RESPOSTA",
+     "Has dividit només entre $4$. Falta dividir entre $\\pi$ i fer l'arrel.")],
   pistes=["L'àrea d'una esfera és $A=4\\pi r^2$.",
    "Aïlla $r^2=\\dfrac{A}{4\\pi}$ i fes l'arrel quadrada."],
   resolucio=[r"$r^2=\dfrac{803{,}84}{4\cdot3{,}14}=64$",
@@ -1032,13 +1013,11 @@ Q("193a", 193, "a", B3, tipus="A",
      "coincideixin les àrees laterals: cal igualar "
      "$2\\pi rh_{\\text{cil}}=\\pi rg$ i aïllar $g$."),
    D(val(40, 2, "cm"), "PRODUCTE_MAL",
-     "Duplica el resultat correcte: revisa que, en igualar "
-     "$2\\pi\\cdot10\\cdot10=\\pi\\cdot10\\cdot g$, el factor $2$ "
-     "d'un costat es cancel·la correctament amb l'altre."),
-   D(apx(31.85, 2, "cm"), "ARREL_MAL_APLICADA",
-     "Aquest exercici no necessita cap arrel quadrada: l'àrea "
-     "lateral del con és lineal en $g$, no hi intervé cap "
-     "Pitàgores en aquest apartat.")],
+     "Has pres l'àrea lateral del con com $\\dfrac{\\pi rg}{2}$. És $\\pi rg$, "
+     "sense dividir."),
+   D("$62{,}8$ cm", "PI_OBLIDAT",
+     "T'has deixat $\\pi$ en un dels costats: $628=10g$. L'equació és "
+     "$628=\\pi\\cdot10\\cdot g$.")],
   pistes=["Àrea lateral del cilindre: $A_{\\text{lateral,cil}}=2\\pi rh"
    "\\approx628$ cm$^2$.",
    "Iguala-la a l'àrea lateral del con, $\\pi rg$, i aïlla $g$."],
@@ -1056,13 +1035,12 @@ Q("193b", 193, "b", B3, tipus="A",
      "Aquest és el valor de l'apartat anterior (igualant només les "
      "àrees laterals): aquí cal igualar les àrees TOTALS, que "
      "també inclouen les bases circulars."),
-   D(apx(9.55, 2, "cm"), "SIGNE_TERME_INDEPENDENT",
-     "Comprova el signe en aïllar $g$ de "
-     "$\\pi r^2+\\pi rg=2\\pi r^2+2\\pi rh$: la base del con "
-     "($\\pi r^2$) resta a banda i banda, no se suma dues vegades."),
+   D("$40$ cm", "TERME_OBLIDAT_OPERACIO",
+     "T'has deixat la base del con: $1256=\\pi\\cdot10\\cdot g$. L'àrea total "
+     "del con és $\\pi r^2+\\pi rg$."),
    D(val(60, 2, "cm"), "PRODUCTE_MAL",
-     "Duplica el resultat correcte: revisa el pas d'aïllar $g$ "
-     "després de simplificar $r$ a banda i banda de l'equació.")],
+     "Has pres l'àrea lateral del con com $\\dfrac{\\pi rg}{2}$. És $\\pi rg$, "
+     "sense dividir.")],
   pistes=["Àrea total del cilindre: $A_{\\text{total,cil}}=2\\pi r^2+2\\pi rh"
    "\\approx1256$ cm$^2$.",
    "Iguala-la a l'àrea total del con, $\\pi r^2+\\pi rg$, i aïlla $g$: "
@@ -1086,13 +1064,11 @@ Q("195a", 195, "a", B4, tipus="A",
      "No has dividit entre $3$: el volum d'una piràmide és "
      "$V=\\dfrac{A_{\\text{base}}\\cdot h}{3}$, no "
      "$A_{\\text{base}}\\cdot h$ sense dividir."),
-   D(apx(21.33, 2, "cm$^3$"), "ORDRE_MULTIPLICACIO_DIVISIO",
-     "No coincideix amb $\\dfrac{16\\cdot2}{3}$: sembla que has "
-     "dividit per $1{,}5$ en lloc de per $3$."),
-   D(val(8, 2, "cm$^3$"), "FACTOR_OBLIDAT",
-     "L'àrea de la base d'un quadrat de costat $4$ cm és "
-     "$16$ cm$^2$, no $4$ cm$^2$: comprova que has elevat el "
-     "costat al quadrat.")],
+   D("$\\approx5{,}33$ cm$^3$", "POTENCIA_COM_PRODUCTE",
+     "Has fet $4\\cdot2$ en comptes de $4^2$. La base fa $16$ cm$^2$."),
+   D("$\\approx2{,}67$ cm$^3$", "FACTOR_OBLIDAT",
+     "Has pres el costat, $4$, com si fos l'àrea de la base. La base fa "
+     "$4^2=16$ cm$^2$.")],
   pistes=["Àrea de la base: $A_{\\text{base}}=4^2=16$ cm$^2$.",
    "Volum d'una piràmide: $V=\\dfrac{A_{\\text{base}}\\cdot h}{3}$."],
   resolucio=[r"$V=\dfrac{16\cdot2}{3}$",
@@ -1112,9 +1088,9 @@ Q("195c", 195, "c", B4, tipus="A",
    D(apx(66.99, 2, "cm$^3$"), "FACTOR_TRES_VOLUM",
      "Has dividit entre $3$: el volum d'un CILINDRE no es "
      "divideix entre $3$ (això només passa amb piràmides i cons)."),
-   D(apx(401.92, 2, "cm$^3$"), "PRODUCTE_MAL",
-     "Duplica el resultat correcte: revisa el producte "
-     "$\\pi\\cdot4^2\\cdot4$ pas a pas.")],
+   D("$\\approx100{,}48$ cm$^3$", "DIMENSIO_EXPONENT_MAL",
+     "Aquesta és l'àrea lateral, $2\\pi\\cdot4\\cdot4$. El volum és "
+     "$\\pi\\cdot4^2\\cdot4$.")],
   pistes=["Àrea de la base: $A_{\\text{base}}=\\pi r^2\\approx50{,}24$ cm$^2$.",
    "Volum d'un cilindre: $V=A_{\\text{base}}\\cdot h$."],
   resolucio=[r"$V=\pi\cdot4^2\cdot4$",
@@ -1130,10 +1106,8 @@ Q("195e", 195, "e", B4, tipus="A",
      "No has dividit entre $3$: el volum d'un con és "
      "$V=\\dfrac{A_{\\text{base}}\\cdot h}{3}$, no "
      "$A_{\\text{base}}\\cdot h$ sense dividir."),
-   D(apx(23.55, 2, "cm$^3$"), "ORDRE_MULTIPLICACIO_DIVISIO",
-     "No coincideix amb $\\dfrac{\\pi\\cdot1{,}5^2\\cdot5}{3}$: "
-     "sembla que t'has deixat el factor $3$ del denominador a "
-     "mitges."),
+   D("$\\approx17{,}66$ cm$^3$", "ORDRE_MULTIPLICACIO_DIVISIO",
+     "Has dividit per $2$. En un con es divideix per $3$."),
    D(apx(7.85, 2, "cm$^3$"), "FACTOR_OBLIDAT",
      "L'àrea de la base és $\\pi\\cdot1{,}5^2\\approx7{,}07$ "
      "cm$^2$, no $\\pi\\cdot1{,}5\\approx4{,}71$ cm$^2$: comprova "
@@ -1152,12 +1126,10 @@ Q("195f", 195, "f", B4, tipus="A",
   distractors=[D(val(16, 2, "cm$^3$"), "DIMENSIO_EXPONENT_MAL",
      "Aquest valor és $4^2$, no $4^3$: el volum d'un cub és "
      "$V=L^3$, no $L^2$."),
-   D(val(48, 2, "cm$^3$"), "ORDRE_MULTIPLICACIO_DIVISIO",
-     "No coincideix amb $4\\cdot4\\cdot4$: revisa el producte "
-     "dels tres factors."),
-   D(val(96, 2, "cm$^3$"), "PRODUCTE_MAL",
-     "No coincideix amb $4^3$: comprova el càlcul de la potència "
-     "pas a pas.")],
+   D(val(48, 2, "cm$^3$"), "POTENCIA_COM_PRODUCTE",
+     "Has fet $4^2\\cdot3$. El cub és $4\\cdot4\\cdot4$."),
+   D(val(96, 2, "cm$^3$"), "DIMENSIO_EXPONENT_MAL",
+     "Aquesta és l'àrea total, $6\\cdot4^2$. El volum és $4^3$.")],
   pistes=["El volum d'un cub d'aresta $L$ és $V=L^3$.",
    r"$4^3$ vol dir $4\cdot4\cdot4$. Compte: $4^2$ seria l'àrea d'una cara, "
    r"i $6\cdot4^2$, l'àrea de tot el cub."],
@@ -1175,10 +1147,9 @@ E196 = ("Es vol pintar una habitació de $4$ m per $6$ m i $3$ m "
 Q("196a", 196, "a", B4, tipus="A",
   enunciat=f"{E196} Quants pots de pintura calen com a mínim?",
   correcta="$3$ pots",
-  distractors=[D("$2$ pots", "ARREL_MAL_APLICADA",
-     "Amb $2$ pots només es cobreixen $60$ m$^2$, i la superfície "
-     "a pintar és més gran que això: torna a calcular l'àrea "
-     "total abans de dividir entre $30$."),
+  distractors=[D("$2$ pots", "TERME_OBLIDAT_OPERACIO",
+     "Amb $2$ pots es pinten $60$ m$^2$, que són només les parets. Falta el "
+     "sostre, $24$ m$^2$."),
    D(r"$2{,}8$ pots", "ARRODONIMENT_CONTEXT",
      "El nombre de pots ha de ser un nombre enter: com que "
      "$2{,}8$ pots no basten per cobrir tota la superfície, cal "
@@ -1207,12 +1178,11 @@ Q("196b", 196, "b", B4, tipus="A",
   distractors=[D(val(30, 2, "m$^2$"), "PAS_INTERMEDI_PER_RESPOSTA",
      "Aquesta és la cobertura estàndard d'un pot ($30$ m$^2$), no "
      "el resultat de repartir els $84$ m$^2$ totals entre $4$ pots."),
-   D(apx(28, 2, "m$^2$"), "FACTOR_OBLIDAT",
-     "No coincideix amb $84:4$: comprova que fas servir la "
-     "superfície total ($84$ m$^2$), no només la de les parets "
-     "($60$ m$^2$)."),
-   D(val(6, 2, "m$^2$"), "ORDRE_MULTIPLICACIO_DIVISIO",
-     "No coincideix amb $84:4$: revisa la divisió pas a pas.")],
+   D("$28$ m$^2$", "DADES_MAL_TRIADES",
+     "Has repartit entre $3$ pots, i ara en són $4$."),
+   D(val(6, 2, "m$^2$"), "TERME_OBLIDAT_OPERACIO",
+     "Has repartit només el sostre, $24$ m$^2$. La superfície total és $84$ "
+     "m$^2$.")],
   pistes=["La superfície total a pintar és $84$ m$^2$ (calculada a "
    "l'apartat anterior).",
    "Reparteix-la entre els $4$ pots: $84:4$."],
@@ -1226,19 +1196,15 @@ Q("197", 197, "", B4, tipus="A",
   "$215{,}25$ m i una apotema (de la piràmide) de $179{,}37$ m. "
   "Calcula la seva altura.",
   correcta=apx(143.49, 2, "m"),
-  distractors=[D(apx(210.32, 2, "m"), "SIGNE_TERME_INDEPENDENT",
-     "Has sumat en lloc de restar dins l'arrel: la relació "
-     "pitagòrica entre l'altura, l'apotema de la base i l'apotema "
-     "de la piràmide és $a_{\\text{piràmide}}^2=a_{\\text{base}}^2"
-     "+h^2$, així que cal RESTAR $a_{\\text{base}}^2$, no sumar-lo."),
-   D(val(71.75, 2, "m"), "FACTOR_OBLIDAT",
-     "No has fet servir l'apotema de la piràmide ($179{,}37$ m) "
-     "en el càlcul: aquest valor és només la meitat de l'aresta "
-     "de la base."),
-   D(apx(122.85, 2, "m"), "ARREL_MAL_APLICADA",
-     "No coincideix amb $\\sqrt{179{,}37^2-107{,}625^2}$: revisa "
-     "que l'apotema de la BASE (la meitat de l'aresta, "
-     "$107{,}625$ m) és el catet que falta, no un altre valor.")],
+  distractors=[D("$\\approx209{,}18$ m", "SIGNE_PITAGORES",
+     "Has sumat els quadrats. L'apotema de la piràmide és la hipotenusa: els "
+     "quadrats es resten."),
+   D(val(71.75, 2, "m"), "SUMA_CATETS_SENSE_QUADRAT",
+     "Has restat les longituds, $179{,}37-107{,}63$. Primer cal fer els "
+     "quadrats, i al final l'arrel."),
+   D("$\\approx107{,}63$ m", "PAS_INTERMEDI_PER_RESPOSTA",
+     "Aquesta és la meitat de l'aresta de la base. Falta fer Pitàgores amb "
+     "l'apotema de la piràmide.")],
   pistes=["L'apotema de la base és la meitat de l'aresta: "
    "$215{,}25:2=107{,}625$ m.",
    "L'altura, l'apotema de la base i l'apotema de la piràmide "
@@ -1259,19 +1225,14 @@ Q("198", 198, "", B4, tipus="A",
   "compartida entre cub i teulada).",
   correcta=val(760, 2, "m$^2$"),
   distractors=[D(val(500, 2, "m$^2$"), "TERME_OBLIDAT_OPERACIO",
-     "Falta sumar-hi l'àrea lateral del cub ($400$ m$^2$) o la "
-     "de la teulada ($260$ m$^2$): revisa que hi siguin les tres "
-     "peces (parets, terra i teulada)."),
-   D(val(1160, 2, "m$^2$"), "FACTOR_OBLIDAT",
+     "Falta la teulada: quatre triangles, $260$ m$^2$ en total."),
+   D("$860$ m$^2$", "FACTOR_OBLIDAT",
      "Sembla que has comptat també la cara de dalt del cub (que "
      "queda tapada per la teulada i no forma part de la "
      "superfície exterior): l'enunciat diu explícitament que no "
      "s'ha de comptar."),
-   D(apx(660, 2, "m$^2$"), "ARREL_MAL_APLICADA",
-     "No coincideix amb l'àrea lateral de la teulada calculada "
-     "amb Pitàgores: revisa que l'apotema de la piràmide surt de "
-     "$\\sqrt{12^2+5^2}$, amb l'apotema de la base $5$ m (la "
-     "meitat de l'aresta $10$ m).")],
+   D("$660$ m$^2$", "TERME_OBLIDAT_OPERACIO",
+     "T'has deixat el terra del cub, $100$ m$^2$.")],
   pistes=["Parets del cub (4 cares laterals): $4\\cdot10^2=400$ m$^2$; "
    "terra del cub: $10^2=100$ m$^2$.",
    "Apotema de la teulada (Pitàgores, amb altura $12$ m i "
@@ -1297,9 +1258,8 @@ Q("199", 199, "", B4, tipus="A",
    D(val(25, 2, "cm$^2$"), "FACTOR_OBLIDAT",
      "Aquesta és l'àrea d'UNA sola cara ($5^2$), no de les $6$ "
      "cares del cub."),
-   D(val(75, 2, "cm$^2$"), "PRODUCTE_MAL",
-     "No coincideix amb $6\\cdot5^2$: revisa el producte pas a "
-     "pas.")],
+   D(val(75, 2, "cm$^2$"), "FACTOR_OBLIDAT",
+     "Has comptat tres cares, i el cub en té sis.")],
   pistes=["Aresta del cub: $V=L^3=125 \\Rightarrow L=\\sqrt[3]{125}=5$ cm.",
    "Àrea total del cub: $A=6L^2$."],
   resolucio=[r"$L=\sqrt[3]{125}=5$ cm",
@@ -1333,9 +1293,9 @@ E334 = ("Calcula el volum d'aquesta piràmide, a partir de les dades "
 Q("334a", 334, "a", B2, tipus="A",
   enunciat=r"Àrea de la base $=12$ cm$^2$; altura $=5$ cm.",
   correcta=r"$20$ cm$^3$",
-  distractors=[DT(r"$60$ cm$^3$", "FACTOR_TRES_VOLUM",
-      extra="$12\\cdot 5=60$ és el volum del PRISMA de la mateixa base i "
-            "altura. La piràmide n'és la tercera part."),
+  distractors=[D(r"$60$ cm$^3$", "FACTOR_TRES_VOLUM",
+     "$12\\cdot 5=60$ és el volum del PRISMA de la mateixa base i altura. La "
+     "piràmide n'és la tercera part."),
    D(r"$180$ cm$^3$", "FACTOR_TRES_VOLUM",
      "Has multiplicat per $3$ en lloc de dividir. La piràmide és MÉS PETITA "
      "que el prisma, no tres vegades més gran."),
@@ -1353,8 +1313,8 @@ Q("334a", 334, "a", B2, tipus="A",
 Q("334b", 334, "b", B2, tipus="A",
   enunciat=r"Àrea de la base $=30$ m$^2$; altura $=4$ m.",
   correcta=r"$40$ m$^3$",
-  distractors=[DT(r"$120$ m$^3$", "FACTOR_TRES_VOLUM",
-      extra="Falta dividir per $3$."),
+  distractors=[D(r"$120$ m$^3$", "FACTOR_TRES_VOLUM",
+     "Falta dividir per $3$."),
    D(r"$360$ m$^3$", "FACTOR_TRES_VOLUM",
      "Has multiplicat per $3$ en lloc de dividir."),
    D("$34$ m$^3$", "PRODUCTE_PER_SUMA",
@@ -1370,8 +1330,8 @@ Q("334b", 334, "b", B2, tipus="A",
 Q("334c", 334, "c", B2, tipus="A",
   enunciat=r"Àrea de la base $=9$ cm$^2$; altura $=7$ cm.",
   correcta=r"$21$ cm$^3$",
-  distractors=[DT(r"$63$ cm$^3$", "FACTOR_TRES_VOLUM",
-      extra="Falta dividir per $3$."),
+  distractors=[D(r"$63$ cm$^3$", "FACTOR_TRES_VOLUM",
+     "Falta dividir per $3$."),
    D(r"$189$ cm$^3$", "FACTOR_TRES_VOLUM",
      "Has multiplicat per $3$ en lloc de dividir."),
    D("$16$ cm$^3$", "PRODUCTE_PER_SUMA",
@@ -1456,8 +1416,8 @@ Q("363a", 363, "a", B1, tipus="A",
   distractors=[D("$12$ cm$^2$", "POTENCIA_COM_PRODUCTE",
      "Has fet $6\\cdot2$: cal elevar l'aresta al quadrat, $2^2=4$, "
      "abans de multiplicar per $6$."),
-   DT("$4$ cm$^2$", "SUMA_DE_PARTS_INCOMPLETA",
-      extra="$4$ cm$^2$ és UNA cara. El cub en té $6$."),
+   D("$4$ cm$^2$", "SUMA_DE_PARTS_INCOMPLETA",
+     "$4$ cm$^2$ és UNA cara. El cub en té $6$."),
    D("$8$ cm$^3$", "DIMENSIO_EXPONENT_MAL",
      "Has calculat el volum, $a^3$. L'àrea és la superfície de les $6$ "
      "cares, i va en cm$^2$.")],
@@ -1473,8 +1433,8 @@ Q("363b", 363, "b", B1, tipus="A",
   distractors=[D("$30$ cm$^2$", "POTENCIA_COM_PRODUCTE",
      "Has fet $6\\cdot5$: cal elevar l'aresta al quadrat, $5^2=25$, "
      "abans de multiplicar per $6$."),
-   DT("$25$ cm$^2$", "SUMA_DE_PARTS_INCOMPLETA",
-      extra="$25$ cm$^2$ és UNA cara. El cub en té $6$."),
+   D("$25$ cm$^2$", "SUMA_DE_PARTS_INCOMPLETA",
+     "$25$ cm$^2$ és UNA cara. El cub en té $6$."),
    D("$125$ cm$^3$", "DIMENSIO_EXPONENT_MAL",
      "Has calculat el volum, $a^3$. L'àrea és la superfície de les $6$ "
      "cares, i va en cm$^2$.")],
@@ -1491,8 +1451,8 @@ E364 = ("Calcula l'àrea lateral d'aquest cilindre. Recorda: "
 Q("364a", 364, "a", B3, tipus="A",
   enunciat=r"Radi $r=5$ cm; altura $h=10$ cm.",
   correcta="$314$ cm$^2$",
-  distractors=[DT("$157$ cm$^2$", "MEITAT_OBLIDADA",
-      extra="Has fet $\\pi r h$: la fórmula porta un $2$ al davant."),
+  distractors=[D("$157$ cm$^2$", "MEITAT_OBLIDADA",
+     "Has fet $\\pi r h$: la fórmula porta un $2$ al davant."),
    DT("$100$ cm$^2$", "PI_OBLIDAT",
       extra="Has fet $2\\cdot5\\cdot10$."),
    D("$785$ cm$^3$", "DIMENSIO_EXPONENT_MAL",
@@ -1507,8 +1467,8 @@ Q("364a", 364, "a", B3, tipus="A",
 Q("364b", 364, "b", B3, tipus="A",
   enunciat=r"Radi $r=3$ cm; altura $h=10$ cm.",
   correcta="$188{,}4$ cm$^2$",
-  distractors=[DT("$94{,}2$ cm$^2$", "MEITAT_OBLIDADA",
-      extra="Has fet $\\pi r h$: la fórmula porta un $2$ al davant."),
+  distractors=[D("$94{,}2$ cm$^2$", "MEITAT_OBLIDADA",
+     "Has fet $\\pi r h$: la fórmula porta un $2$ al davant."),
    DT("$60$ cm$^2$", "PI_OBLIDAT",
       extra="Has fet $2\\cdot3\\cdot10$."),
    D("$282{,}6$ cm$^3$", "DIMENSIO_EXPONENT_MAL",

@@ -172,10 +172,12 @@ for _ap, _txt, _m, _n, _pistes in _297:
          "PENDENT_ORDENADA_INTERCANVIATS",
          "Has intercanviat el pendent i l'ordenada a l'origen. El pendent és "
          "el que multiplica la $x$; l'ordenada, el terme que va sol."),
-       D("$%s$" % recta_tex(-_m if _m != 0 else F(1), _n), "SIGNE_PENDENT_INVERTIT",
-         "El pendent té el signe canviat: %s"
-         % ("una recta horitzontal té pendent $0$, no $1$." if _m == 0
-            else "si la recta puja, el pendent és positiu; si baixa, negatiu.")),
+       D("$%s$" % recta_tex(-_m if _m != 0 else F(1), _n),
+         "PENDENT_MAL_TRIAT" if _m == 0 else "SIGNE_PENDENT_INVERTIT",
+         "Una recta horitzontal no puja ni baixa: el pendent és $0$, no $1$."
+         if _m == 0 else
+         "El pendent té el signe canviat: si la recta puja, el pendent és "
+         "positiu; si baixa, negatiu."),
        D("$x=%s$" % tex(_n) if _m == 0 else "$%s$" % recta_tex(_m, -_n),
          "RECTA_VERTICAL_CONFOSA" if _m == 0 else "SIGNE_FINAL",
          "Una recta HORITZONTAL és $y=$ constant. La forma $x=$ constant és "
@@ -399,9 +401,9 @@ Q("302a", 302, "a", B2, tipus="A",
   distractors=[D("$y=x^2+4x+3$", "SIGNE_VERTEX",
      "Amb aquest signe el vèrtex quedaria a $x=-2$, no a $x=2$. Comprova-ho "
      "amb $x_v=\\dfrac{-b}{2a}$."),
-   D("$y=(x-2)^2-1$ però amb $a=4$: $y=4x^2-16x+15$", "COEFICIENT_MAL_TRIAT",
-     "El coeficient $a$ no és $4$: se'l troba imposant que la paràbola passi "
-     "per $(0,3)$, i surt $a=1$."),
+   D("$y=4x^2-16x+15$", "COEFICIENT_MAL_TRIAT",
+     "El coeficient $a$ no és $4$. Surt de fer que la paràbola passi per "
+     "$(0,3)$, i dona $a=1$."),
    D("$y=x^2-2x-1$", "VERTEX_COM_COEFICIENTS",
      "Sembla que has col·locat el $2$ i el $-1$ del vèrtex directament com a "
      "coeficients. El vèrtex no són els coeficients: cal fer servir la forma "
@@ -427,8 +429,8 @@ Q("302b", 302, "b", B2, tipus="A",
    D("$y=-x^2+2x+3$", "SIGNE_VERTEX",
      "Amb aquest signe el vèrtex quedaria a $x=1$, no a $x=-1$."),
    D("$y=-4x^2-8x$", "COEFICIENT_MAL_TRIAT",
-     "El coeficient $a$ surt d'imposar el punt: $0=a(1+1)^2+4=4a+4$, o sigui "
-     "$a=-1$.")],
+     "El coeficient $a$ surt de fer que passi per $(1,0)$: $0=a(1+1)^2+4$, i "
+     "dona $a=-1$.")],
   pistes=["Forma de vèrtex: $y=a(x+1)^2+4$.",
    "Substitueix-hi $(1,0)$ i troba $a$."],
   resolucio=["$y=a(x+1)^2+4$",
@@ -467,7 +469,7 @@ Q("303b", 303, "b", B2, tipus="A",
   distractors=[D("$17$ €", "TERME_OBLIDAT_OPERACIO",
      "Has calculat només la part variable ($340\\cdot0{,}05$). Falta sumar-hi "
      "els $12$ € fixos."),
-   D("$4\\,092$ €", "PENDENT_ORDENADA_INTERCANVIATS",
+   D("$4\\,080{,}05$ €", "PENDENT_ORDENADA_INTERCANVIATS",
      "Sembla que has multiplicat els minuts per $12$. El $12$ és fix; el que "
      "es multiplica pels minuts és $0{,}05$."),
    D("$352$ €", "PRODUCTE_PER_SUMA",
@@ -484,9 +486,9 @@ Q("303c", 303, "c", B2, tipus="A",
   distractors=[D("$600$ minuts", "TERME_OBLIDAT_OPERACIO",
      "Has fet $\\dfrac{30}{0{,}05}$ sense restar abans els $12$ € fixos, que "
      "es paguen igualment."),
-   D("$1{,}5$ minuts", "INVERTIDA",
-     "Has dividit al revés en algun pas: comprova que $0{,}05\\cdot1{,}5+12$ "
-     "no arriba a $30$."),
+   D("$1{,}5$ minuts", "DADES_MAL_TRIADES",
+     "Has dividit els $18$ € entre $12$. Cada minut val $0{,}05$ €: es "
+     "divideix entre $0{,}05$."),
    D("$18$ minuts", "PAS_INTERMEDI_PER_RESPOSTA",
      "El $18$ és el que queda després de restar la quota ($30-12$), en "
      "EUROS. Encara falta dividir-lo entre el preu per minut.")],
@@ -684,8 +686,8 @@ Q("338b", 338, "b", B2, tipus="A",
    D("Depèn de $c$", "COEFICIENT_MAL_TRIAT",
      "La $c$ no hi és (val $0$), i de totes maneres no decidiria la forma."),
    D("No és una paràbola", "PARABOLA_AMB_A_ZERO",
-     "Que hi falti el terme independent no la deixa de fer paràbola: el que "
-     "la definiria és que $a$ fos $0$, i aquí $a=-2$.")],
+     "Pot faltar-hi el terme independent. És una paràbola perquè $a=-2$, que "
+     "no és $0$.")],
   pistes=["Mira només el coeficient de $x^2$.",
    "$a=-2$, que és negatiu."],
   resolucio=[r"$a=-2<0\Rightarrow$ obre cap avall"],

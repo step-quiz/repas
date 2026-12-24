@@ -406,7 +406,12 @@ its right option and every «≈» recomputed (one-off script, 1,491 options): n
 on purpose (`340`, `5`, `20a`). Also: «Aquest valor no coincideix…» texts that never named the error (perimeters, trapezia), areas
 of polygons whose option did not match the named slip, `POTENCIA_10` of the `286` generator a thousand times off (now «forgot one
 zero»), options in km or m that the calculation gives in cm (`160a`, `286`), and `$1:4{,}00$` (`288`).
-**Next:** sheets 9 and 10, then in order (11–12; sheet 12's options are already clean, its messages are not read in full).
+**Round 5 (2026-12-24): sheets 9 and 10 read in full**: 67 items changed, almost all in sheet 9 (`c_cossos.py`). Main cause: options
+that were a round number near the answer with the text «No coincideix amb …: revisa…», which names no slip; each one now is the
+result of one named slip (base area not halved, one face pair forgotten, height taken as apothem, slant height as hypotenuse).
+Totals whose option was only the unhalved lateral area, without the base (`177`, `179a`). A false statement: «apotema i costat
+coincideixen en el quadrat» (`172`). Sheet 10 was mostly right: `303b`, the generic texts of `212` and `368`, a raw `\emph` (`200c`).
+**Next:** sheets 11 and 12, the last ones (sheet 12's options are already clean, its messages are not read in full).
 
 ## Invariants — do not break these
 
