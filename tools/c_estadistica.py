@@ -291,10 +291,9 @@ E219 = "De les variables següents, quines són discretes?"
 Q("219a", 219, "a", B1, tipus="A",
   enunciat="Nombre de mascotes.",
   correcta="Discreta (només pot prendre valors aïllats: $0,1,2,3,\\ldots$)",
-  distractors=[DT("Contínua (pot prendre qualsevol valor decimal)",
-      "DISCRETA_CONTINUA_CONFOSES",
-      "El nombre de mascotes és un recompte: no té sentit tenir "
-      "\"$2{,}5$ mascotes\"."),
+  distractors=[D("Contínua (pot prendre qualsevol valor decimal)", "DISCRETA_CONTINUA_CONFOSES",
+     "El nombre de mascotes és un recompte: no té sentit tenir «$2{,}5$ "
+     "mascotes»."),
    D("Contínua, perquè el nombre de mascotes pot variar molt d'una "
      "persona a una altra", "DISCRETA_CONTINUA_CONFOSES",
      "El fet que el valor variï molt no la fa contínua: el que "
@@ -315,11 +314,11 @@ Q("219b", 219, "b", B1, tipus="A",
   enunciat="Talla de calçat.",
   correcta="Discreta (pren un conjunt finit i aïllat de valors possibles, "
   "encara que hi hagi mitges talles)",
-  distractors=[DT("Contínua (pot prendre qualsevol valor decimal, com el pes o "
+  distractors=[D("Contínua (pot prendre qualsevol valor decimal, com el pes o "
       "l'alçada)", "DISCRETA_CONTINUA_CONFOSES",
-      "Encara que sembli una mesura com el pes o l'alçada, la talla "
-      "de calçat només pot prendre un conjunt finit de valors aïllats "
-      "(les talles que fabriquen les marques), no qualsevol decimal."),
+     "Encara que sembli una mesura com el pes o l'alçada, la talla de calçat "
+     "només pot prendre un conjunt finit de valors aïllats (les talles que "
+     "fabriquen les marques), no qualsevol decimal."),
    D("Contínua, perquè existeixen mitges talles (com el $38{,}5$)",
      "DISCRETA_CONTINUA_CONFOSES",
      "Que hi hagi mitges talles no la converteix en contínua: continua "
@@ -342,11 +341,9 @@ Q("219b", 219, "b", B1, tipus="A",
 Q("219c", 219, "c", B1, tipus="A",
   enunciat="Perímetre cranial.",
   correcta="Contínua (es pot mesurar amb qualsevol precisió decimal)",
-  distractors=[DT("Discreta (només pren valors enters, en centímetres)",
-      "DISCRETA_CONTINUA_CONFOSES",
-      "Un perímetre és una longitud: es pot mesurar amb qualsevol "
-      "precisió decimal (mil·límetres, dècimes...), no només amb "
-      "nombres enters."),
+  distractors=[D("Discreta (només pren valors enters, en centímetres)", "DISCRETA_CONTINUA_CONFOSES",
+     "Un perímetre és una longitud: es pot mesurar amb qualsevol precisió "
+     "decimal (mil·límetres, dècimes...), no només amb nombres enters."),
    D("Discreta, perquè el perímetre cranial d'una persona no canvia",
      "DISCRETA_CONTINUA_CONFOSES",
      "Que el valor d'una persona concreta sigui fix no la fa discreta: "
@@ -368,9 +365,9 @@ Q("219d", 219, "d", B1, tipus="A",
   enunciat="Ingressos diaris en una fruiteria.",
   correcta="Contínua (es poden mesurar amb qualsevol precisió decimal: euros i "
   "cèntims)",
-  distractors=[DT("Discreta (es compten en euros sencers)", "DISCRETA_CONTINUA_CONFOSES",
-      "Els ingressos inclouen cèntims: es poden mesurar amb qualsevol "
-      "precisió decimal, no només en euros sencers."),
+  distractors=[D("Discreta (es compten en euros sencers)", "DISCRETA_CONTINUA_CONFOSES",
+     "Els ingressos inclouen cèntims: es poden mesurar amb qualsevol precisió "
+     "decimal, no només en euros sencers."),
    D("Discreta, perquè cada dia els ingressos són un únic valor "
      "concret", "DISCRETA_CONTINUA_CONFOSES",
      "Que cada dia doni un únic resultat no la fa discreta: el que "
@@ -392,10 +389,9 @@ Q("219e", 219, "e", B1, tipus="A",
   enunciat="Quilograms de carn consumits al menjador d'un institut durant una "
   "setmana.",
   correcta="Contínua (es poden mesurar amb qualsevol precisió decimal)",
-  distractors=[DT("Discreta (es mesuren en quilograms sencers)",
-      "DISCRETA_CONTINUA_CONFOSES",
-      "Un pes es pot mesurar amb qualsevol precisió decimal (grams, "
-      "centèsimes de quilogram...), no només en quilograms sencers."),
+  distractors=[D("Discreta (es mesuren en quilograms sencers)", "DISCRETA_CONTINUA_CONFOSES",
+     "Un pes es pot mesurar amb qualsevol precisió decimal (grams, centèsimes "
+     "de quilogram...), no només en quilograms sencers."),
    D("Discreta, perquè es tracta d'un total setmanal, un únic valor",
      "DISCRETA_CONTINUA_CONFOSES",
      "Que sigui un únic total no la fa discreta: el que compta és si "
@@ -652,9 +648,8 @@ Q("223b", 223, "b", B2, tipus="A",
      "dues, no més de dues."),
    D("$0$ alumnes, perquè els percentatges ja sumen $100\\,\\%$ "
      "sense aquest grup", "TOTAL_DADES_MAL_CALCULAT",
-     "$10\\,\\%+20\\,\\%+50\\,\\%=80\\,\\%$, no $100\\,\\%$: encara "
-     "queda un $20\\,\\%$ (that is, $6$ alumnes) per al grup que en "
-     "va suspendre més de dues."),
+     "$10\\,\\%+20\\,\\%+50\\,\\%=80\\,\\%$, no $100\\,\\%$. Encara queda un "
+     "$20\\,\\%$."),
    D("$3$ alumnes", "PERCENTATGE_MAL_CALCULAT",
      "$3$ és el nombre d'alumnes que ho van aprovar tot, no els que "
      "en van suspendre més de dues.")],
@@ -675,20 +670,18 @@ Q("223c", 223, "c", B2, tipus="A",
   "suspendre $0$ i $1$",
   distractors=[D("No, cap freqüència respon directament a aquesta pregunta: cal "
      "tornar a comptar les dades des de zero", "ES_POT_DETERMINAR",
-     "Sí que n'hi ha una: la freqüència absoluta ACUMULADA d'un valor "
-     "suma totes les que el precedeixen, que és exactament el que "
-     "demana \"menys de dues\"."),
+     "Sí que n'hi ha una: la freqüència absoluta ACUMULADA d'un valor suma "
+     "totes les que el precedeixen, que és exactament el que demana «menys de "
+     "dues»."),
    D("Sí: la freqüència relativa del valor \"$2$ assignatures "
      "suspeses\"", "FREQ_ABSOLUTA_ACUMULADA_CONFOSES",
-     "La freqüència relativa de \"$2$\" només parla dels alumnes que "
-     "en van suspendre exactament $2$, no dels que en van suspendre "
-     "menys de $2$."),
+     "La freqüència relativa de «$2$» només parla dels alumnes que en van "
+     "suspendre exactament $2$, no dels que en van suspendre menys de $2$."),
    D("Sí: la freqüència absoluta acumulada del valor \"$2$ "
      "assignatures suspeses\"", "FREQ_ABSOLUTA_ACUMULADA_CONFOSES",
-     "La freqüència acumulada de \"$2$\" ($F_2$) inclou també els que "
-     "en van suspendre exactament $2$, i la pregunta demana MENYS de "
-     "dues, és a dir, només $0$ o $1$: cal l'acumulada de \"$1$\", "
-     "no la de \"$2$\".")],
+     "La freqüència acumulada de «$2$» ($F_2$) inclou també els que en van "
+     "suspendre exactament $2$, i la pregunta demana MENYS de dues, és a dir, "
+     "només $0$ o $1$: cal l'acumulada de «$1$», no la de «$2$».")],
   pistes=["\"Menys de dues\" vol dir $0$ o $1$ assignatures suspeses: quina "
    "freqüència ho suma tot d'un cop?",
    "La freqüència absoluta ACUMULADA d'un valor inclou tots els "
@@ -720,10 +713,9 @@ Q("224a", 224, "a", B2, tipus="A",
      "Un recompte de vegades només admet valors enters aïllats "
      "($0,1,2,\\ldots$), no qualsevol decimal: és discreta, no "
      "contínua."),
-   D("El «jovent enquestat»; és una variable qualitativa",
-     "QUALITATIVA_QUANTITATIVA_CONFOSES",
-     "La variable no és \"qui és enquestat\", sinó la dada numèrica "
-     "que se'ls demana: el nombre de vegades que van al cinema."),
+   D("El «jovent enquestat»; és una variable qualitativa", "QUALITATIVA_QUANTITATIVA_CONFOSES",
+     "La variable no és «qui és enquestat», sinó la dada numèrica que se'ls "
+     "demana: el nombre de vegades que van al cinema."),
    D("El «barri on viuen»; és una variable qualitativa",
      "QUALITATIVA_QUANTITATIVA_CONFOSES",
      "L'enunciat no pregunta pel barri de cadascú, sinó pel nombre de "
@@ -810,9 +802,8 @@ Q("225a", 225, "a", B2, tipus="A",
      "DISCRETA_CONTINUA_CONFOSES",
      "Un nombre de treballadors és un recompte de persones: només pot "
      "prendre valors enters, no qualsevol decimal. És discreta."),
-   D("La «cadena de botigues»; és una variable qualitativa",
-     "QUALITATIVA_QUANTITATIVA_CONFOSES",
-     "La variable estudiada no és \"quina cadena\", sinó el nombre de "
+   D("La «cadena de botigues»; és una variable qualitativa", "QUALITATIVA_QUANTITATIVA_CONFOSES",
+     "La variable estudiada no és «quina cadena», sinó el nombre de "
      "treballadors que té cada botiga."),
    D("El «nombre de botigues»; és quantitativa discreta",
      "QUALITATIVA_QUANTITATIVA_CONFOSES",
@@ -882,8 +873,7 @@ Q("226b", 226, "b", B2, tipus="A",
      "$16$ correspon al futbol, l'esport més triat, no al $20\\,\\%$ "
      "exacte que et demanen calcular."),
    D("$2{,}5$ alumnes", "ORDRE_MULTIPLICACIO_DIVISIO",
-     "Aquest valor surt de dividir en comptes de multiplicar: cal "
-     "$50\\cdot0{,}20$, no $20\\cdot0{,}05$ o similar.")],
+     "Has dividit $50$ entre $20$. El $20\\,\\%$ de $50$ és $50\\cdot0{,}20$.")],
   pistes=["El $20\\,\\%$ de $50$ alumnes és $50\\cdot0{,}20$.",
    "Calcula aquest producte i compara'l amb les freqüències donades: "
    "coincideix amb un dels esports."],
@@ -902,10 +892,9 @@ Q("226c", 226, "c", B2, tipus="A",
      "El denominador ha de ser el total de dades, $50$ (el nombre "
      "total d'alumnes enquestats), no la freqüència del futbol, "
      "$16$."),
-   D("$12\\,\\%$", "PERCENTATGE_MAL_CALCULAT",
-     "Aquest és el percentatge del bàsquet, no la freqüència relativa "
-     "de l'handbol. La freqüència relativa de l'handbol s'obté "
-     "dividint la seva freqüència absoluta, $6$, pel total.")],
+   D("$\\dfrac{50}{6}\\approx8{,}33$", "INVERTIDA",
+     "Has dividit al revés. La freqüència relativa és $6:50$, i no pot passar "
+     "d'$1$.")],
   pistes=["La freqüència relativa s'obté dividint la freqüència absoluta "
    "d'un valor pel total de dades.",
    "Divideix $6$ (handbol) entre $50$ (el total d'alumnes)."],
@@ -979,12 +968,9 @@ Q("235b", 235, "b", B2, tipus="A",
      "freqüències: l'objectiu és resumir. Amb valors tan dispersos i "
      "poc repetits, una taula sense agrupar seria gairebé tan llarga "
      "com la llista original i no aportaria cap resum útil."),
-   D("Amb intervals, però només perquè hi ha poques dades ($22$)",
-     "CRITERI_AGRUPACIO_MAL",
-     "El motiu no és el nombre de dades en si, sinó que estan molt "
-     "disperses i gairebé no es repeteixen: si els $22$ valors "
-     "haguessin estat molt semblants entre ells, no calidria agrupar "
-     "en intervals."),
+   D("Amb intervals, però només perquè hi ha poques dades ($22$)", "CRITERI_AGRUPACIO_MAL",
+     "El motiu no és que hi hagi poques dades. És que gairebé no es "
+     "repeteixen: si fossin molt semblants, no caldrien intervals."),
    D("És indiferent: les dues maneres donen exactament la mateixa "
      "informació", "VEREDICTE_INVERTIT",
      "No és indiferent: agrupar en intervals sí que aporta un resum "
@@ -1056,14 +1042,10 @@ Q("228a", 228, "a", B3, tipus="A",
   enunciat="Quants joves tenen una estatura dins de l'interval $[160,165)$ "
   "cm?",
   correcta="$6$ joves",
-  distractors=[D("$4$ joves", "INTERVAL_LIMIT_MAL_ASSIGNAT",
-     "Revisa amb cura els límits de l'interval: recorda que el $160$ "
-     "hi pertany, però el $165$ ja pertanyeria al següent interval; "
-     "torna a comptar les dades una per una."),
-   D("$5$ joves", "RECOMPTE_MAL_FET",
-     "T'has deixat una dada pel camí en aquest interval: torna a "
-     "comptar quantes estatures cauen entre $160$ (inclòs) i $165$ "
-     "(exclòs)."),
+  distractors=[D("$7$ joves", "INTERVAL_LIMIT_MAL_ASSIGNAT",
+     "Has comptat també el $165$, que ja és de l'interval següent."),
+   D("$5$ joves", "INTERVAL_LIMIT_MAL_ASSIGNAT",
+     "T'has deixat el $160$, que sí que és d'aquest interval."),
    D("$27$ joves", "TOTAL_DADES_MAL_CALCULAT",
      "$27$ és el total de joves del grup sencer, no els que cauen "
      "dins d'aquest interval en concret.")],
@@ -1141,8 +1123,8 @@ Q("229", 229, "", B3, tipus="A",
      "multiplicar la freqüència relativa ($0{,}40$) pels $360^\\circ$ "
      "totals de la circumferència."),
    D("$120^\\circ$", "SECTOR_ANGLE_MAL_CALCULAT",
-     "Aquest valor no surt de $0{,}40\\cdot360^\\circ$: torna a fer "
-     "el càlcul amb cura."),
+     "Has dividit el cercle en tres parts iguals, i els grups no són iguals. "
+     "El xai és el $40\\,\\%$: $0{,}40\\cdot360^\\circ$."),
    D("$12^\\circ$", "PERCENTATGE_MAL_CALCULAT",
      "Això és el nombre de persones que van menjar xai "
      "($30\\cdot0{,}40$), no l'angle del seu sector al gràfic.")],
@@ -1168,11 +1150,10 @@ Q("230a", 230, "a", B3, tipus="B",
      "El punt $(5,2)$ dona la freqüència ABSOLUTA, que és $2$ (un "
      "recompte enter), no $0{,}3$: la freqüència absoluta mai és un "
      "número entre $0$ i $1$."),
-   D("Fals: la freqüència absoluta de $5$ és $10$, no $0{,}3$",
-     "RECOMPTE_MAL_FET",
-     "El veredicte (\"fals\") és correcte, però la freqüència "
-     "absoluta de $5$ no és $10$: el propi punt del polígon, "
-     "$(5,2)$, ja diu directament que és $2$."),
+   D("Fals: la freqüència absoluta de $5$ és $10$, no $0{,}3$", "RECOMPTE_MAL_FET",
+     "El veredicte («fals») és correcte, però la freqüència absoluta de $5$ no "
+     "és $10$: el propi punt del polígon, $(5,2)$, ja diu directament que és "
+     "$2$."),
    D("Cert, perquè la freqüència relativa de $5$ i la seva absoluta "
      "són sempre el mateix valor", "FREQ_ABSOLUTA_ACUMULADA_CONFOSES",
      "La freqüència absoluta i la relativa d'un mateix valor gairebé "
@@ -1197,11 +1178,10 @@ Q("230b", 230, "b", B3, tipus="B",
      "El punt $(4,4)$ dona la freqüència absoluta SIMPLE, $f(4)=4$, "
      "no l'acumulada: $F(4)$ s'obté sumant també les freqüències dels "
      "valors anteriors ($1$, $2$ i $3$)."),
-   D("Fals: la freqüència absoluta acumulada de $4$ és $2$",
-     "F_ACUMULADA_NO_CREIXENT",
-     "El veredicte (\"fals\") és correcte, però $F(4)$ no pot ser "
-     "$2$: l'acumulada creix (o es queda igual) a mesura que $x_i$ "
-     "creix, i ja només amb $f(1)=3$ superaria aquest valor."),
+   D("Fals: la freqüència absoluta acumulada de $4$ és $2$", "F_ACUMULADA_NO_CREIXENT",
+     "El veredicte («fals») és correcte, però $F(4)$ no pot ser $2$: "
+     "l'acumulada creix (o es queda igual) a mesura que $x_i$ creix, i ja "
+     "només amb $f(1)=3$ superaria aquest valor."),
    D("Cert, perquè totes les freqüències acumulades d'aquest polígon "
      "valen $4$", "F_ACUMULADA_NO_CREIXENT",
      "Les freqüències acumulades no poden ser totes iguals: van "
@@ -1226,9 +1206,9 @@ Q("230c", 230, "c", B3, tipus="B",
      "relativa és aquest recompte dividit pel total de dades "
      "($\\frac{2}{20}=0{,}10$)."),
    D("Fals: la freqüència relativa de $5$ és $20$", "FREQ_RELATIVA_MAL_CALCULADA",
-     "El veredicte (\"fals\") és correcte, però la freqüència "
-     "relativa mai és més gran que $1$: cal dividir $f(5)$ entre el "
-     "total $N=20$, no multiplicar-lo."),
+     "El veredicte («fals») és correcte, però la freqüència relativa mai és "
+     "més gran que $1$: cal dividir $f(5)$ entre el total $N=20$, no "
+     "multiplicar-lo."),
    D("Cert, perquè $N=20$ i $\\frac{20}{20}\\cdot2=2$",
      "FREQ_RELATIVA_MAL_CALCULADA",
      "Aquest càlcul no correspon a la definició de freqüència "
@@ -1247,18 +1227,16 @@ Q("230d", 230, "d", B3, tipus="B",
   correcta="Cert: amb $N=20$ dades, el percentatge de $4$ és "
   "$\\dfrac{f(4)}{N}\\cdot100=\\dfrac{4}{20}\\cdot100=20\\,\\%$.",
   distractors=[D("Fals: el percentatge de $4$ és $4\\,\\%$", "PERCENTATGE_MAL_CALCULAT",
-     "El veredicte (\"fals\") no és correcte: fent el càlcul complet, "
-     "$\\frac{4}{20}\\cdot100=20$, no $4$ (que seria el resultat "
-     "d'oblidar-se de dividir per $N$ abans de multiplicar per "
-     "$100$)."),
+     "El $4$ és la freqüència absoluta. El percentatge és "
+     "$\\dfrac{4}{20}\\cdot100=20\\,\\%$."),
    D("Fals: el percentatge de $4$ és $80\\,\\%$", "PERCENTATGE_MAL_CALCULAT",
-     "El veredicte no és correcte: $80\\,\\%$ no surt de "
-     "$\\frac{4}{20}\\cdot100$; torna a fer el càlcul pas a pas."),
+     "El $80\\,\\%$ és el percentatge de totes les altres dades. El de $4$ és "
+     "$\\dfrac{4}{20}\\cdot100=20\\,\\%$."),
    D("Cert, però només perquè la suma de tots els percentatges dona "
      "$100\\,\\%$", "VEREDICTE_INVERTIT",
-     "El veredicte (\"cert\") és correcte, però no per aquest motiu "
-     "general: el percentatge de $4$ és $20\\,\\%$ perquè, "
-     "concretament, $\\frac{4}{20}\\cdot100=20$.")],
+     "El veredicte («cert») és correcte, però no per aquest motiu general: el "
+     "percentatge de $4$ és $20\\,\\%$ perquè, concretament, "
+     "$\\frac{4}{20}\\cdot100=20$.")],
   pistes=["Calcula el total $N=20$ i la freqüència de $4$, que és $f(4)=4$.",
    "Percentatge $=\\dfrac{f(4)}{N}\\cdot100$."],
   resolucio=["$N=20$, $f(4)=4$",
@@ -1337,11 +1315,9 @@ Q("232b", 232, "b", B3, tipus="A",
   "barres com el d'aquest dau?",
   correcta="Unint amb segments els punts que marquen el capdamunt de cada "
   "barra, en l'ordre de les cares",
-  distractors=[DT("Unint amb una corba suau tots els punts, evitant cantonades",
-      "POLIGON_MAL_CONSTRUIT",
-      "El polígon de freqüències s'obté unint amb segments RECTES "
-      "els punts que marquen l'alçada de cada barra, en l'ordre dels "
-      "valors de la variable."),
+  distractors=[D("Unint amb una corba suau tots els punts, evitant cantonades", "POLIGON_MAL_CONSTRUIT",
+     "El polígon de freqüències s'obté unint amb segments RECTES els punts que "
+     "marquen l'alçada de cada barra, en l'ordre dels valors de la variable."),
    D("Unint només els punts de les cares amb freqüència més alta i "
      "més baixa", "POLIGON_MAL_CONSTRUIT",
      "Cal unir TOTS els punts, en l'ordre dels valors de la "
@@ -1375,12 +1351,10 @@ Q("232c", 232, "c", B3, tipus="B",
      "El nombre de valors diferents no determina si es pot fer un "
      "histograma: el que ho determina és si la variable és contínua "
      "i les dades estan agrupades en intervals, i aquí no és el cas."),
-   D("No, perquè amb un dau només es poden fer gràfics de sectors",
-     "DIAGRAMA_HISTOGRAMA_CONFOSOS",
-     "El veredicte (\"no\") a l'histograma és correcte, però no és "
-     "l'únic gràfic possible: el diagrama de barres i el polígon de "
-     "freqüències també són adequats per a aquesta variable "
-     "discreta.")],
+   D("No, perquè amb un dau només es poden fer gràfics de sectors", "DIAGRAMA_HISTOGRAMA_CONFOSOS",
+     "El veredicte («no») a l'histograma és correcte, però no és l'únic gràfic "
+     "possible: el diagrama de barres i el polígon de freqüències també són "
+     "adequats per a aquesta variable discreta.")],
   pistes=["Pensa si la variable \"resultat d'un dau\" és discreta o "
    "contínua.",
    "L'histograma és propi de variables contínues agrupades en "
@@ -1431,9 +1405,8 @@ Q("234b", 234, "b", B2, tipus="A",
      "percentatge de mesos que el superen: no confonguis el valor "
      "llindar amb el resultat del càlcul."),
    D("$41{,}7\\,\\%$", "RECOMPTE_MAL_FET",
-     "Aquest percentatge no surt de comptar bé els mesos amb més de "
-     "$80$ lloguers: revisa la llista mes a mes (gener, març, juny, "
-     "juliol, octubre i desembre en tenen més de $80$).")],
+     "Has comptat cinc mesos, i en són sis: gener, març, juny, juliol, octubre "
+     "i desembre.")],
   pistes=["Compta quants mesos tenen més de $80$ lloguers: gener ($100$), "
    "març ($97$), juny ($120$), juliol ($100$), octubre ($126$) i "
    "desembre ($90$).",
@@ -1540,7 +1513,8 @@ Q("370a", 370, "a", B2, tipus="A",
      "recompte, sense dividir."),
    D("$6$", "TOTAL_DADES_MAL_CALCULAT",
      "$6$ és el nombre total de dades. Es demana quantes vegades surt el $2$."),
-   DT("$4$", "RECOMPTE_MAL_FET")],
+   D("$4$", "RECOMPTE_MAL_FET",
+     "Has comptat una dada de més. Mira només els $2$.")],
   pistes=["Ratlla cada $2$ que trobis a la llista.",
    "Quants n'has ratllat?"],
   resolucio=[r"$\underline{2},\;3,\;\underline{2},\;5,\;\underline{2},\;3$: el $2$ surt $3$ vegades."],
@@ -1554,7 +1528,8 @@ Q("370b", 370, "b", B2, tipus="A",
      "dividir pel total."),
    D("$7$", "TOTAL_DADES_MAL_CALCULAT",
      "$7$ és el nombre total de dades. Es demana quantes vegades surt el $4$."),
-   DT("$3$", "RECOMPTE_MAL_FET")],
+   D("$3$", "RECOMPTE_MAL_FET",
+     "T'has deixat un $4$. Mira també l'última dada de la llista.")],
   pistes=["Ratlla cada $4$ que trobis a la llista.",
    "Quants n'has ratllat?"],
   resolucio=[r"$1,\;\underline{4},\;\underline{4},\;1,\;\underline{4},\;0,\;\underline{4}$: el $4$ surt $4$ vegades."],

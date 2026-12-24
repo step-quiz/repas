@@ -142,7 +142,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="it"><div class="cap"><span class="cod">219a</span><span class="tip">tipus A · dificultat 2 (directa)</span></div>
 <div class="enun">Nombre de mascotes.</div>
 <ol class="op"><li><span class="ok">Discreta (només pot prendre valors aïllats: $0,1,2,3,\ldots$)</span> — resposta correcta</li>
-<li>Contínua (pot prendre qualsevol valor decimal)<br><span class="err">DISCRETA_CONTINUA_CONFOSES</span><span class="fb">El nombre de mascotes és un recompte: no té sentit tenir "$2{,}5$ mascotes". Una variable quantitativa és discreta quan només pot prendre valors aïllats (típicament un recompte), i contínua quan pot prendre qualsevol valor decimal dins d'un interval.</span></li>
+<li>Contínua (pot prendre qualsevol valor decimal)<br><span class="err">DISCRETA_CONTINUA_CONFOSES</span><span class="fb">El nombre de mascotes és un recompte: no té sentit tenir «$2{,}5$ mascotes».</span></li>
 <li>Contínua, perquè el nombre de mascotes pot variar molt d'una persona a una altra<br><span class="err">DISCRETA_CONTINUA_CONFOSES</span><span class="fb">El fet que el valor variï molt no la fa contínua: el que importa és si pot prendre valors intermedis. Un recompte de mascotes només admet nombres enters.</span></li>
 <li>No és una variable estadística, perquè no es pot mesurar amb una unitat<br><span class="err">QUALITATIVA_QUANTITATIVA_CONFOSES</span><span class="fb">Sí que és una variable estadística quantitativa: es pot comptar i expressar amb un nombre (encara que no porti unitats com metres o quilos).</span></li>
 </ol>
@@ -152,7 +152,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="it"><div class="cap"><span class="cod">219b</span><span class="tip">tipus A · dificultat 2 (directa)</span></div>
 <div class="enun">Talla de calçat.</div>
 <ol class="op"><li><span class="ok">Discreta (pren un conjunt finit i aïllat de valors possibles, encara que hi hagi mitges talles)</span> — resposta correcta</li>
-<li>Contínua (pot prendre qualsevol valor decimal, com el pes o l'alçada)<br><span class="err">DISCRETA_CONTINUA_CONFOSES</span><span class="fb">Encara que sembli una mesura com el pes o l'alçada, la talla de calçat només pot prendre un conjunt finit de valors aïllats (les talles que fabriquen les marques), no qualsevol decimal. Una variable quantitativa és discreta quan només pot prendre valors aïllats (típicament un recompte), i contínua quan pot prendre qualsevol valor decimal dins d'un interval.</span></li>
+<li>Contínua (pot prendre qualsevol valor decimal, com el pes o l'alçada)<br><span class="err">DISCRETA_CONTINUA_CONFOSES</span><span class="fb">Encara que sembli una mesura com el pes o l'alçada, la talla de calçat només pot prendre un conjunt finit de valors aïllats (les talles que fabriquen les marques), no qualsevol decimal.</span></li>
 <li>Contínua, perquè existeixen mitges talles (com el $38{,}5$)<br><span class="err">DISCRETA_CONTINUA_CONFOSES</span><span class="fb">Que hi hagi mitges talles no la converteix en contínua: continua sent un conjunt finit de valors aïllats ($37, 37{,}5, 38, 38{,}5,\ldots$), no qualsevol valor possible entre ells.</span></li>
 <li>No es pot classificar sense saber la marca de sabates<br><span class="err">ES_POT_DETERMINAR</span><span class="fb">El tipus de variable (discreta) no depèn de la marca: totes les escales de talles funcionen amb un conjunt finit de valors aïllats.</span></li>
 </ol>
@@ -162,7 +162,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="it"><div class="cap"><span class="cod">219c</span><span class="tip">tipus A · dificultat 2 (directa)</span></div>
 <div class="enun">Perímetre cranial.</div>
 <ol class="op"><li><span class="ok">Contínua (es pot mesurar amb qualsevol precisió decimal)</span> — resposta correcta</li>
-<li>Discreta (només pren valors enters, en centímetres)<br><span class="err">DISCRETA_CONTINUA_CONFOSES</span><span class="fb">Un perímetre és una longitud: es pot mesurar amb qualsevol precisió decimal (mil·límetres, dècimes...), no només amb nombres enters. Una variable quantitativa és discreta quan només pot prendre valors aïllats (típicament un recompte), i contínua quan pot prendre qualsevol valor decimal dins d'un interval.</span></li>
+<li>Discreta (només pren valors enters, en centímetres)<br><span class="err">DISCRETA_CONTINUA_CONFOSES</span><span class="fb">Un perímetre és una longitud: es pot mesurar amb qualsevol precisió decimal (mil·límetres, dècimes...), no només amb nombres enters.</span></li>
 <li>Discreta, perquè el perímetre cranial d'una persona no canvia<br><span class="err">DISCRETA_CONTINUA_CONFOSES</span><span class="fb">Que el valor d'una persona concreta sigui fix no la fa discreta: el que compta és si, en principi, pot prendre qualsevol valor decimal dins d'un interval, i una longitud sí que pot.</span></li>
 <li>Qualitativa, perquè depèn de la forma del cap de cada persona<br><span class="err">QUALITATIVA_QUANTITATIVA_CONFOSES</span><span class="fb">El perímetre cranial és una longitud mesurable amb un nombre: és quantitativa, no qualitativa.</span></li>
 </ol>
@@ -172,7 +172,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="it"><div class="cap"><span class="cod">219d</span><span class="tip">tipus A · dificultat 2 (directa)</span></div>
 <div class="enun">Ingressos diaris en una fruiteria.</div>
 <ol class="op"><li><span class="ok">Contínua (es poden mesurar amb qualsevol precisió decimal: euros i cèntims)</span> — resposta correcta</li>
-<li>Discreta (es compten en euros sencers)<br><span class="err">DISCRETA_CONTINUA_CONFOSES</span><span class="fb">Els ingressos inclouen cèntims: es poden mesurar amb qualsevol precisió decimal, no només en euros sencers. Una variable quantitativa és discreta quan només pot prendre valors aïllats (típicament un recompte), i contínua quan pot prendre qualsevol valor decimal dins d'un interval.</span></li>
+<li>Discreta (es compten en euros sencers)<br><span class="err">DISCRETA_CONTINUA_CONFOSES</span><span class="fb">Els ingressos inclouen cèntims: es poden mesurar amb qualsevol precisió decimal, no només en euros sencers.</span></li>
 <li>Discreta, perquè cada dia els ingressos són un únic valor concret<br><span class="err">DISCRETA_CONTINUA_CONFOSES</span><span class="fb">Que cada dia doni un únic resultat no la fa discreta: el que compta és si aquell resultat pot ser qualsevol valor decimal (com $147{,}35$ €), i els diners sí que ho admeten.</span></li>
 <li>Qualitativa, perquè depèn del tipus de producte venut<br><span class="err">QUALITATIVA_QUANTITATIVA_CONFOSES</span><span class="fb">Els ingressos s'expressen amb un nombre (euros): és una variable quantitativa, no qualitativa.</span></li>
 </ol>
@@ -182,7 +182,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="it"><div class="cap"><span class="cod">219e</span><span class="tip">tipus A · dificultat 2 (directa)</span></div>
 <div class="enun">Quilograms de carn consumits al menjador d'un institut durant una setmana.</div>
 <ol class="op"><li><span class="ok">Contínua (es poden mesurar amb qualsevol precisió decimal)</span> — resposta correcta</li>
-<li>Discreta (es mesuren en quilograms sencers)<br><span class="err">DISCRETA_CONTINUA_CONFOSES</span><span class="fb">Un pes es pot mesurar amb qualsevol precisió decimal (grams, centèsimes de quilogram...), no només en quilograms sencers. Una variable quantitativa és discreta quan només pot prendre valors aïllats (típicament un recompte), i contínua quan pot prendre qualsevol valor decimal dins d'un interval.</span></li>
+<li>Discreta (es mesuren en quilograms sencers)<br><span class="err">DISCRETA_CONTINUA_CONFOSES</span><span class="fb">Un pes es pot mesurar amb qualsevol precisió decimal (grams, centèsimes de quilogram...), no només en quilograms sencers.</span></li>
 <li>Discreta, perquè es tracta d'un total setmanal, un únic valor<br><span class="err">DISCRETA_CONTINUA_CONFOSES</span><span class="fb">Que sigui un únic total no la fa discreta: el que compta és si aquell total pot prendre qualsevol valor decimal, i un pes sempre ho admet.</span></li>
 <li>Qualitativa, perquè depèn del tipus de carn consumida<br><span class="err">QUALITATIVA_QUANTITATIVA_CONFOSES</span><span class="fb">Els quilograms consumits s'expressen amb un nombre: és una variable quantitativa, no qualitativa.</span></li>
 </ol>
@@ -196,7 +196,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <ol class="op"><li><span class="ok">$3$</span> — resposta correcta</li>
 <li>$\dfrac{1}{2}$<br><span class="err">FREQ_RELATIVA_MAL_CALCULADA</span><span class="fb">Això és la freqüència RELATIVA, $\dfrac{3}{6}$. L'absoluta és el recompte, sense dividir.</span></li>
 <li>$6$<br><span class="err">TOTAL_DADES_MAL_CALCULAT</span><span class="fb">$6$ és el nombre total de dades. Es demana quantes vegades surt el $2$.</span></li>
-<li>$4$<br><span class="err">RECOMPTE_MAL_FET</span><span class="fb">Torna a comptar les dades una per una: és fàcil saltar-se'n alguna o comptar-ne alguna dues vegades en un recompte llarg.</span></li>
+<li>$4$<br><span class="err">RECOMPTE_MAL_FET</span><span class="fb">Has comptat una dada de més. Mira només els $2$.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Ratlla cada $2$ que trobis a la llista.</li><li>Quants n'has ratllat?</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>$\underline{2},\;3,\;\underline{2},\;5,\;\underline{2},\;3$: el $2$ surt $3$ vegades.</li></ol>
@@ -206,7 +206,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <ol class="op"><li><span class="ok">$4$</span> — resposta correcta</li>
 <li>$\dfrac{4}{7}$<br><span class="err">FREQ_RELATIVA_MAL_CALCULADA</span><span class="fb">Això és la freqüència RELATIVA. L'absoluta és el recompte, sense dividir pel total.</span></li>
 <li>$7$<br><span class="err">TOTAL_DADES_MAL_CALCULAT</span><span class="fb">$7$ és el nombre total de dades. Es demana quantes vegades surt el $4$.</span></li>
-<li>$3$<br><span class="err">RECOMPTE_MAL_FET</span><span class="fb">Torna a comptar les dades una per una: és fàcil saltar-se'n alguna o comptar-ne alguna dues vegades en un recompte llarg.</span></li>
+<li>$3$<br><span class="err">RECOMPTE_MAL_FET</span><span class="fb">T'has deixat un $4$. Mira també l'última dada de la llista.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Ratlla cada $4$ que trobis a la llista.</li><li>Quants n'has ratllat?</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>$1,\;\underline{4},\;\underline{4},\;1,\;\underline{4},\;0,\;\underline{4}$: el $4$ surt $4$ vegades.</li></ol>
@@ -258,7 +258,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <ol class="op"><li><span class="ok">$10$ alumnes</span> — resposta correcta</li>
 <li>$20$ alumnes<br><span class="err">PERCENTATGE_MAL_CALCULAT</span><span class="fb">$20$ és el percentatge donat ($20\,\%$), no el nombre d'alumnes: cal aplicar-lo sobre el total, $50\cdot0{,}20$.</span></li>
 <li>$16$ alumnes<br><span class="err">PERCENTATGE_MAL_CALCULAT</span><span class="fb">$16$ correspon al futbol, l'esport més triat, no al $20\,\%$ exacte que et demanen calcular.</span></li>
-<li>$2{,}5$ alumnes<br><span class="err">ORDRE_MULTIPLICACIO_DIVISIO</span><span class="fb">Aquest valor surt de dividir en comptes de multiplicar: cal $50\cdot0{,}20$, no $20\cdot0{,}05$ o similar.</span></li>
+<li>$2{,}5$ alumnes<br><span class="err">ORDRE_MULTIPLICACIO_DIVISIO</span><span class="fb">Has dividit $50$ entre $20$. El $20\,\%$ de $50$ és $50\cdot0{,}20$.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>El $20\,\%$ de $50$ alumnes és $50\cdot0{,}20$.</li><li>Calcula aquest producte i compara'l amb les freqüències donades: coincideix amb un dels esports.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>$20\,\%$ de $50=50\cdot0{,}20=10$ alumnes</li><li>Coincideix exactament amb els $10$ alumnes que han triat equitació</li></ol>
@@ -268,7 +268,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <ol class="op"><li><span class="ok">$\dfrac{6}{50}=0{,}12$</span> — resposta correcta</li>
 <li>$6$<br><span class="err">FREQ_RELATIVA_MAL_CALCULADA</span><span class="fb">Això és la freqüència ABSOLUTA de l'handbol, no la relativa: cal dividir-la pel total de $50$ alumnes.</span></li>
 <li>$\dfrac{6}{16}=0{,}375$<br><span class="err">FREQ_RELATIVA_MAL_CALCULADA</span><span class="fb">El denominador ha de ser el total de dades, $50$ (el nombre total d'alumnes enquestats), no la freqüència del futbol, $16$.</span></li>
-<li>$12\,\%$<br><span class="err">PERCENTATGE_MAL_CALCULAT</span><span class="fb">Aquest és el percentatge del bàsquet, no la freqüència relativa de l'handbol. La freqüència relativa de l'handbol s'obté dividint la seva freqüència absoluta, $6$, pel total.</span></li>
+<li>$\dfrac{50}{6}\approx8{,}33$<br><span class="err">INVERTIDA</span><span class="fb">Has dividit al revés. La freqüència relativa és $6:50$, i no pot passar d'$1$.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>La freqüència relativa s'obté dividint la freqüència absoluta d'un valor pel total de dades.</li><li>Divideix $6$ (handbol) entre $50$ (el total d'alumnes).</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>$f_{\text{rel}}(\text{handbol})=\dfrac{6}{50}=0{,}12$</li></ol>
@@ -350,7 +350,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="enun">Quina i de quin tipus és la variable estadística que estem estudiant?</div>
 <ol class="op"><li><span class="ok">El «nombre de vegades que es va al cinema per setmana»; és quantitativa discreta (només pren valors enters: $0,1,2,\ldots$)</span> — resposta correcta</li>
 <li>El «nombre de vegades que es va al cinema»; és quantitativa contínua<br><span class="err">DISCRETA_CONTINUA_CONFOSES</span><span class="fb">Un recompte de vegades només admet valors enters aïllats ($0,1,2,\ldots$), no qualsevol decimal: és discreta, no contínua.</span></li>
-<li>El «jovent enquestat»; és una variable qualitativa<br><span class="err">QUALITATIVA_QUANTITATIVA_CONFOSES</span><span class="fb">La variable no és "qui és enquestat", sinó la dada numèrica que se'ls demana: el nombre de vegades que van al cinema.</span></li>
+<li>El «jovent enquestat»; és una variable qualitativa<br><span class="err">QUALITATIVA_QUANTITATIVA_CONFOSES</span><span class="fb">La variable no és «qui és enquestat», sinó la dada numèrica que se'ls demana: el nombre de vegades que van al cinema.</span></li>
 <li>El «barri on viuen»; és una variable qualitativa<br><span class="err">QUALITATIVA_QUANTITATIVA_CONFOSES</span><span class="fb">L'enunciat no pregunta pel barri de cadascú, sinó pel nombre de vegades que van al cinema: aquesta és la variable estudiada.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Fixa't en què es demana a cada persona enquestada: un recompte de vegades.</li><li>Un recompte només pot ser $0,1,2,\ldots$: discret o continu?</li></ol>
@@ -391,7 +391,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="enun">Indica quina és la variable i de quin tipus és.</div>
 <ol class="op"><li><span class="ok">El «nombre de treballadors de cada botiga»; és quantitativa discreta</span> — resposta correcta</li>
 <li>El «nombre de treballadors»; és quantitativa contínua<br><span class="err">DISCRETA_CONTINUA_CONFOSES</span><span class="fb">Un nombre de treballadors és un recompte de persones: només pot prendre valors enters, no qualsevol decimal. És discreta.</span></li>
-<li>La «cadena de botigues»; és una variable qualitativa<br><span class="err">QUALITATIVA_QUANTITATIVA_CONFOSES</span><span class="fb">La variable estudiada no és "quina cadena", sinó el nombre de treballadors que té cada botiga.</span></li>
+<li>La «cadena de botigues»; és una variable qualitativa<br><span class="err">QUALITATIVA_QUANTITATIVA_CONFOSES</span><span class="fb">La variable estudiada no és «quina cadena», sinó el nombre de treballadors que té cada botiga.</span></li>
 <li>El «nombre de botigues»; és quantitativa discreta<br><span class="err">QUALITATIVA_QUANTITATIVA_CONFOSES</span><span class="fb">El nombre de botigues ($35$) és una dada fixa de l'enunciat, no la variable que es mesura a cadascuna: el que varia d'una botiga a una altra és el seu nombre de treballadors.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Cada dada de la llista correspon a UNA botiga: què representa aquest nombre?</li><li>Un recompte de persones només admet valors enters: discreta o contínua?</li></ol>
@@ -422,7 +422,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="enun">Amb aquestes $22$ dades disperses (de $25$ a $76$ mg, sense gaires valors repetits), convé fer una taula de freqüències amb cada valor per separat o agrupar-les en intervals? Per què?</div>
 <ol class="op"><li><span class="ok">Convé agrupar-les en intervals, perquè amb tants valors diferents i poc repetits una taula sense agrupar (la majoria de freqüències serien $1$) no resumeix la informació</span> — resposta correcta</li>
 <li>Amb cada valor per separat, perquè així no es perd cap detall de les dades originals<br><span class="err">CRITERI_AGRUPACIO_MAL</span><span class="fb">No perdre cap detall no és l'objectiu d'una taula de freqüències: l'objectiu és resumir. Amb valors tan dispersos i poc repetits, una taula sense agrupar seria gairebé tan llarga com la llista original i no aportaria cap resum útil.</span></li>
-<li>Amb intervals, però només perquè hi ha poques dades ($22$)<br><span class="err">CRITERI_AGRUPACIO_MAL</span><span class="fb">El motiu no és el nombre de dades en si, sinó que estan molt disperses i gairebé no es repeteixen: si els $22$ valors haguessin estat molt semblants entre ells, no calidria agrupar en intervals.</span></li>
+<li>Amb intervals, però només perquè hi ha poques dades ($22$)<br><span class="err">CRITERI_AGRUPACIO_MAL</span><span class="fb">El motiu no és que hi hagi poques dades. És que gairebé no es repeteixen: si fossin molt semblants, no caldrien intervals.</span></li>
 <li>És indiferent: les dues maneres donen exactament la mateixa informació<br><span class="err">VEREDICTE_INVERTIT</span><span class="fb">No és indiferent: agrupar en intervals sí que aporta un resum útil (quants valors cauen en cada franja), mentre que una taula sense agrupar amb dades tan disperses seria gairebé una còpia de la llista original.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Compara quantes vegades es repeteix cada valor a la llista de $22$ dades.</li><li>Si gairebé cap valor es repeteix, una taula sense agrupar no aporta cap resum: pensa en l'alternativa (agrupar en intervals).</li></ol>
@@ -444,7 +444,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <ol class="op"><li><span class="ok">$50\,\%$</span> — resposta correcta</li>
 <li>$6\,\%$<br><span class="err">PERCENTATGE_MAL_CALCULAT</span><span class="fb">$6$ és el NOMBRE de mesos amb més de $80$ lloguers, no el percentatge: cal dividir aquest $6$ entre el total de $12$ mesos i multiplicar per $100$.</span></li>
 <li>$80\,\%$<br><span class="err">PERCENTATGE_MAL_CALCULAT</span><span class="fb">$80$ és el llindar de lloguers de l'enunciat, no el percentatge de mesos que el superen: no confonguis el valor llindar amb el resultat del càlcul.</span></li>
-<li>$41{,}7\,\%$<br><span class="err">RECOMPTE_MAL_FET</span><span class="fb">Aquest percentatge no surt de comptar bé els mesos amb més de $80$ lloguers: revisa la llista mes a mes (gener, març, juny, juliol, octubre i desembre en tenen més de $80$).</span></li>
+<li>$41{,}7\,\%$<br><span class="err">RECOMPTE_MAL_FET</span><span class="fb">Has comptat cinc mesos, i en són sis: gener, març, juny, juliol, octubre i desembre.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Compta quants mesos tenen més de $80$ lloguers: gener ($100$), març ($97$), juny ($120$), juliol ($100$), octubre ($126$) i desembre ($90$).</li><li>Divideix aquest recompte entre els $12$ mesos totals i multiplica per $100$.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>Mesos amb més de $80$ lloguers: gener, març, juny, juliol, octubre i desembre — $6$ mesos de $12$</li><li>Percentatge: $\dfrac{6}{12}\cdot100=50\,\%$</li></ol>
@@ -464,7 +464,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="enun">Quants alumnes van suspendre MÉS de dues assignatures?</div>
 <ol class="op"><li><span class="ok">$6$ alumnes</span> — resposta correcta</li>
 <li>$15$ alumnes<br><span class="err">PERCENTATGE_MAL_CALCULAT</span><span class="fb">$15$ és el nombre d'alumnes que en van suspendre exactament dues, no més de dues.</span></li>
-<li>$0$ alumnes, perquè els percentatges ja sumen $100\,\%$ sense aquest grup<br><span class="err">TOTAL_DADES_MAL_CALCULAT</span><span class="fb">$10\,\%+20\,\%+50\,\%=80\,\%$, no $100\,\%$: encara queda un $20\,\%$ (that is, $6$ alumnes) per al grup que en va suspendre més de dues.</span></li>
+<li>$0$ alumnes, perquè els percentatges ja sumen $100\,\%$ sense aquest grup<br><span class="err">TOTAL_DADES_MAL_CALCULAT</span><span class="fb">$10\,\%+20\,\%+50\,\%=80\,\%$, no $100\,\%$. Encara queda un $20\,\%$.</span></li>
 <li>$3$ alumnes<br><span class="err">PERCENTATGE_MAL_CALCULAT</span><span class="fb">$3$ és el nombre d'alumnes que ho van aprovar tot, no els que en van suspendre més de dues.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Suma els tres percentatges donats i resta'ls de $100\,\%$: $100-10-20-50$.</li><li>Aplica aquest percentatge (o directament resta els alumnes ja comptats) sobre el total de $30$.</li></ol>
@@ -473,9 +473,9 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="it"><div class="cap"><span class="cod">223c</span><span class="tip">tipus A · dificultat 4 (completa)</span></div>
 <div class="enun">Hi ha algun tipus de freqüència que respongui directament a la pregunta de quants alumnes van suspendre MENYS de dues assignatures?</div>
 <ol class="op"><li><span class="ok">Sí: la freqüència absoluta acumulada del valor "$1$ assignatura suspesa" ($F_1=9$ alumnes), perquè acumula els que en van suspendre $0$ i $1$</span> — resposta correcta</li>
-<li>No, cap freqüència respon directament a aquesta pregunta: cal tornar a comptar les dades des de zero<br><span class="err">ES_POT_DETERMINAR</span><span class="fb">Sí que n'hi ha una: la freqüència absoluta ACUMULADA d'un valor suma totes les que el precedeixen, que és exactament el que demana "menys de dues".</span></li>
-<li>Sí: la freqüència relativa del valor "$2$ assignatures suspeses"<br><span class="err">FREQ_ABSOLUTA_ACUMULADA_CONFOSES</span><span class="fb">La freqüència relativa de "$2$" només parla dels alumnes que en van suspendre exactament $2$, no dels que en van suspendre menys de $2$.</span></li>
-<li>Sí: la freqüència absoluta acumulada del valor "$2$ assignatures suspeses"<br><span class="err">FREQ_ABSOLUTA_ACUMULADA_CONFOSES</span><span class="fb">La freqüència acumulada de "$2$" ($F_2$) inclou també els que en van suspendre exactament $2$, i la pregunta demana MENYS de dues, és a dir, només $0$ o $1$: cal l'acumulada de "$1$", no la de "$2$".</span></li>
+<li>No, cap freqüència respon directament a aquesta pregunta: cal tornar a comptar les dades des de zero<br><span class="err">ES_POT_DETERMINAR</span><span class="fb">Sí que n'hi ha una: la freqüència absoluta ACUMULADA d'un valor suma totes les que el precedeixen, que és exactament el que demana «menys de dues».</span></li>
+<li>Sí: la freqüència relativa del valor "$2$ assignatures suspeses"<br><span class="err">FREQ_ABSOLUTA_ACUMULADA_CONFOSES</span><span class="fb">La freqüència relativa de «$2$» només parla dels alumnes que en van suspendre exactament $2$, no dels que en van suspendre menys de $2$.</span></li>
+<li>Sí: la freqüència absoluta acumulada del valor "$2$ assignatures suspeses"<br><span class="err">FREQ_ABSOLUTA_ACUMULADA_CONFOSES</span><span class="fb">La freqüència acumulada de «$2$» ($F_2$) inclou també els que en van suspendre exactament $2$, i la pregunta demana MENYS de dues, és a dir, només $0$ o $1$: cal l'acumulada de «$1$», no la de «$2$».</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>"Menys de dues" vol dir $0$ o $1$ assignatures suspeses: quina freqüència ho suma tot d'un cop?</li><li>La freqüència absoluta ACUMULADA d'un valor inclou tots els valors anteriors, fins aquell inclòs.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>$F_1=f_0+f_1=3+6=9$: la freqüència absoluta acumulada del valor "$1$" respon exactament a la pregunta</li><li>Per tant, sí, $9$ alumnes van suspendre menys de dues assignatures</li></ol>
@@ -518,7 +518,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="enun">Quin angle ocupa el sector corresponent al xai en el gràfic de sectors?</div>
 <ol class="op"><li><span class="ok">$144^\circ$</span> — resposta correcta</li>
 <li>$40^\circ$<br><span class="err">SECTOR_ANGLE_MAL_CALCULAT</span><span class="fb">$40$ és el percentatge del xai, no l'angle del sector: cal multiplicar la freqüència relativa ($0{,}40$) pels $360^\circ$ totals de la circumferència.</span></li>
-<li>$120^\circ$<br><span class="err">SECTOR_ANGLE_MAL_CALCULAT</span><span class="fb">Aquest valor no surt de $0{,}40\cdot360^\circ$: torna a fer el càlcul amb cura.</span></li>
+<li>$120^\circ$<br><span class="err">SECTOR_ANGLE_MAL_CALCULAT</span><span class="fb">Has dividit el cercle en tres parts iguals, i els grups no són iguals. El xai és el $40\,\%$: $0{,}40\cdot360^\circ$.</span></li>
 <li>$12^\circ$<br><span class="err">PERCENTATGE_MAL_CALCULAT</span><span class="fb">Això és el nombre de persones que van menjar xai ($30\cdot0{,}40$), no l'angle del seu sector al gràfic.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>L'angle d'un sector s'obté multiplicant la seva freqüència relativa (el percentatge en tant per u) pels $360^\circ$ totals.</li><li>Calcula $0{,}40\cdot360^\circ$.</li></ol>
@@ -529,7 +529,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="enun">La freqüència absoluta de $5$ és $0{,}3$.</div>
 <ol class="op"><li><span class="ok">Fals: la freqüència absoluta de $x_i=5$ és el punt $(5,2)$, és a dir, $f(5)=2$ (un nombre enter, un recompte); $0{,}3$ seria, si de cas, una freqüència relativa aproximada, no l'absoluta.</span> — resposta correcta</li>
 <li>Cert: el punt $(5,2)$ del polígon dona directament la freqüència $0{,}3$<br><span class="err">FREQ_RELATIVA_MAL_CALCULADA</span><span class="fb">El punt $(5,2)$ dona la freqüència ABSOLUTA, que és $2$ (un recompte enter), no $0{,}3$: la freqüència absoluta mai és un número entre $0$ i $1$.</span></li>
-<li>Fals: la freqüència absoluta de $5$ és $10$, no $0{,}3$<br><span class="err">RECOMPTE_MAL_FET</span><span class="fb">El veredicte ("fals") és correcte, però la freqüència absoluta de $5$ no és $10$: el propi punt del polígon, $(5,2)$, ja diu directament que és $2$.</span></li>
+<li>Fals: la freqüència absoluta de $5$ és $10$, no $0{,}3$<br><span class="err">RECOMPTE_MAL_FET</span><span class="fb">El veredicte («fals») és correcte, però la freqüència absoluta de $5$ no és $10$: el propi punt del polígon, $(5,2)$, ja diu directament que és $2$.</span></li>
 <li>Cert, perquè la freqüència relativa de $5$ i la seva absoluta són sempre el mateix valor<br><span class="err">FREQ_ABSOLUTA_ACUMULADA_CONFOSES</span><span class="fb">La freqüència absoluta i la relativa d'un mateix valor gairebé mai coincideixen: l'absoluta és un recompte enter ($f(5)=2$), la relativa és aquest recompte dividit pel total ($\frac{2}{20}=0{,}10$).</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>El polígon dona directament $f(5)$ amb el seu punt $(5,2)$: llegeix-lo tal qual.</li><li>La freqüència absoluta és sempre un nombre enter (un recompte), mai un decimal com $0{,}3$.</li></ol>
@@ -539,7 +539,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="enun">La freqüència absoluta acumulada de $4$ és $4$.</div>
 <ol class="op"><li><span class="ok">Fals: la freqüència absoluta acumulada de $4$ és $F(4)=3+5+6+4=18$, no $4$ (que és, de fet, la seva freqüència absoluta SIMPLE, $f(4)$, no l'acumulada).</span> — resposta correcta</li>
 <li>Cert: el punt $(4,4)$ del polígon dona directament $F(4)=4$<br><span class="err">FREQ_ABSOLUTA_ACUMULADA_CONFOSES</span><span class="fb">El punt $(4,4)$ dona la freqüència absoluta SIMPLE, $f(4)=4$, no l'acumulada: $F(4)$ s'obté sumant també les freqüències dels valors anteriors ($1$, $2$ i $3$).</span></li>
-<li>Fals: la freqüència absoluta acumulada de $4$ és $2$<br><span class="err">F_ACUMULADA_NO_CREIXENT</span><span class="fb">El veredicte ("fals") és correcte, però $F(4)$ no pot ser $2$: l'acumulada creix (o es queda igual) a mesura que $x_i$ creix, i ja només amb $f(1)=3$ superaria aquest valor.</span></li>
+<li>Fals: la freqüència absoluta acumulada de $4$ és $2$<br><span class="err">F_ACUMULADA_NO_CREIXENT</span><span class="fb">El veredicte («fals») és correcte, però $F(4)$ no pot ser $2$: l'acumulada creix (o es queda igual) a mesura que $x_i$ creix, i ja només amb $f(1)=3$ superaria aquest valor.</span></li>
 <li>Cert, perquè totes les freqüències acumulades d'aquest polígon valen $4$<br><span class="err">F_ACUMULADA_NO_CREIXENT</span><span class="fb">Les freqüències acumulades no poden ser totes iguals: van creixent progressivament a mesura que $x_i$ augmenta, des de $F(1)=3$ fins a $F(5)=20$.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Calcula $F(4)$ sumant les freqüències absolutes de $1$, $2$, $3$ i $4$: $3+5+6+4$.</li><li>No confonguis això amb el punt $(4,4)$, que dona $f(4)$, no $F(4)$.</li></ol>
@@ -549,7 +549,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="enun">La freqüència relativa de $5$ és $2$.</div>
 <ol class="op"><li><span class="ok">Fals: la freqüència relativa de $5$ és $\dfrac{f(5)}{N}=\dfrac{2}{20}=0{,}10$, no $2$ (que és, de fet, la seva freqüència absoluta, no la relativa).</span> — resposta correcta</li>
 <li>Cert: la freqüència relativa i l'absoluta d'un valor són sempre iguals<br><span class="err">FREQ_ABSOLUTA_ACUMULADA_CONFOSES</span><span class="fb">No són iguals: l'absoluta és un recompte enter ($f(5)=2$), la relativa és aquest recompte dividit pel total de dades ($\frac{2}{20}=0{,}10$).</span></li>
-<li>Fals: la freqüència relativa de $5$ és $20$<br><span class="err">FREQ_RELATIVA_MAL_CALCULADA</span><span class="fb">El veredicte ("fals") és correcte, però la freqüència relativa mai és més gran que $1$: cal dividir $f(5)$ entre el total $N=20$, no multiplicar-lo.</span></li>
+<li>Fals: la freqüència relativa de $5$ és $20$<br><span class="err">FREQ_RELATIVA_MAL_CALCULADA</span><span class="fb">El veredicte («fals») és correcte, però la freqüència relativa mai és més gran que $1$: cal dividir $f(5)$ entre el total $N=20$, no multiplicar-lo.</span></li>
 <li>Cert, perquè $N=20$ i $\frac{20}{20}\cdot2=2$<br><span class="err">FREQ_RELATIVA_MAL_CALCULADA</span><span class="fb">Aquest càlcul no correspon a la definició de freqüència relativa: la freqüència relativa és $\frac{f(5)}{N}$, no cap altra combinació dels nombres de l'enunciat.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Calcula el total $N$ sumant totes les freqüències: $3+5+6+4+2$.</li><li>La freqüència relativa de $5$ és $\frac{f(5)}{N}$.</li></ol>
@@ -558,9 +558,9 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="it"><div class="cap"><span class="cod">230d</span><span class="tip">tipus B · dificultat 3 (encadenada)</span></div>
 <div class="enun">El percentatge de $4$ és $20\,\%$.</div>
 <ol class="op"><li><span class="ok">Cert: amb $N=20$ dades, el percentatge de $4$ és $\dfrac{f(4)}{N}\cdot100=\dfrac{4}{20}\cdot100=20\,\%$.</span> — resposta correcta</li>
-<li>Fals: el percentatge de $4$ és $4\,\%$<br><span class="err">PERCENTATGE_MAL_CALCULAT</span><span class="fb">El veredicte ("fals") no és correcte: fent el càlcul complet, $\frac{4}{20}\cdot100=20$, no $4$ (que seria el resultat d'oblidar-se de dividir per $N$ abans de multiplicar per $100$).</span></li>
-<li>Fals: el percentatge de $4$ és $80\,\%$<br><span class="err">PERCENTATGE_MAL_CALCULAT</span><span class="fb">El veredicte no és correcte: $80\,\%$ no surt de $\frac{4}{20}\cdot100$; torna a fer el càlcul pas a pas.</span></li>
-<li>Cert, però només perquè la suma de tots els percentatges dona $100\,\%$<br><span class="err">VEREDICTE_INVERTIT</span><span class="fb">El veredicte ("cert") és correcte, però no per aquest motiu general: el percentatge de $4$ és $20\,\%$ perquè, concretament, $\frac{4}{20}\cdot100=20$.</span></li>
+<li>Fals: el percentatge de $4$ és $4\,\%$<br><span class="err">PERCENTATGE_MAL_CALCULAT</span><span class="fb">El $4$ és la freqüència absoluta. El percentatge és $\dfrac{4}{20}\cdot100=20\,\%$.</span></li>
+<li>Fals: el percentatge de $4$ és $80\,\%$<br><span class="err">PERCENTATGE_MAL_CALCULAT</span><span class="fb">El $80\,\%$ és el percentatge de totes les altres dades. El de $4$ és $\dfrac{4}{20}\cdot100=20\,\%$.</span></li>
+<li>Cert, però només perquè la suma de tots els percentatges dona $100\,\%$<br><span class="err">VEREDICTE_INVERTIT</span><span class="fb">El veredicte («cert») és correcte, però no per aquest motiu general: el percentatge de $4$ és $20\,\%$ perquè, concretament, $\frac{4}{20}\cdot100=20$.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Calcula el total $N=20$ i la freqüència de $4$, que és $f(4)=4$.</li><li>Percentatge $=\dfrac{f(4)}{N}\cdot100$.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>$N=20$, $f(4)=4$</li><li>Percentatge de $4$: $\dfrac{4}{20}\cdot100=20\,\%$: l'afirmació és CERTA</li></ol>
@@ -591,8 +591,8 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="it"><div class="cap"><span class="cod">228a</span><span class="tip">tipus A · dificultat 4 (completa)</span></div>
 <div class="enun">Quants joves tenen una estatura dins de l'interval $[160,165)$ cm?</div>
 <ol class="op"><li><span class="ok">$6$ joves</span> — resposta correcta</li>
-<li>$4$ joves<br><span class="err">INTERVAL_LIMIT_MAL_ASSIGNAT</span><span class="fb">Revisa amb cura els límits de l'interval: recorda que el $160$ hi pertany, però el $165$ ja pertanyeria al següent interval; torna a comptar les dades una per una.</span></li>
-<li>$5$ joves<br><span class="err">RECOMPTE_MAL_FET</span><span class="fb">T'has deixat una dada pel camí en aquest interval: torna a comptar quantes estatures cauen entre $160$ (inclòs) i $165$ (exclòs).</span></li>
+<li>$7$ joves<br><span class="err">INTERVAL_LIMIT_MAL_ASSIGNAT</span><span class="fb">Has comptat també el $165$, que ja és de l'interval següent.</span></li>
+<li>$5$ joves<br><span class="err">INTERVAL_LIMIT_MAL_ASSIGNAT</span><span class="fb">T'has deixat el $160$, que sí que és d'aquest interval.</span></li>
 <li>$27$ joves<br><span class="err">TOTAL_DADES_MAL_CALCULAT</span><span class="fb">$27$ és el total de joves del grup sencer, no els que cauen dins d'aquest interval en concret.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Amb intervals $[a,b)$, el límit inferior $a$ hi pertany, el superior $b$ no.</li><li>Recorre la llista i marca les estatures que compleixin $160\leq x<165$.</li></ol>
@@ -632,7 +632,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="it"><div class="cap"><span class="cod">232b</span><span class="tip">tipus A · dificultat 4 (completa)</span></div>
 <div class="enun">Com s'obté el polígon de freqüències a partir d'un diagrama de barres com el d'aquest dau?</div>
 <ol class="op"><li><span class="ok">Unint amb segments els punts que marquen el capdamunt de cada barra, en l'ordre de les cares</span> — resposta correcta</li>
-<li>Unint amb una corba suau tots els punts, evitant cantonades<br><span class="err">POLIGON_MAL_CONSTRUIT</span><span class="fb">El polígon de freqüències s'obté unint amb segments RECTES els punts que marquen l'alçada de cada barra, en l'ordre dels valors de la variable. El polígon de freqüències s'obté unint amb segments els punts que marquen l'alçada de cada barra, en l'ordre dels valors de la variable.</span></li>
+<li>Unint amb una corba suau tots els punts, evitant cantonades<br><span class="err">POLIGON_MAL_CONSTRUIT</span><span class="fb">El polígon de freqüències s'obté unint amb segments RECTES els punts que marquen l'alçada de cada barra, en l'ordre dels valors de la variable.</span></li>
 <li>Unint només els punts de les cares amb freqüència més alta i més baixa<br><span class="err">POLIGON_MAL_CONSTRUIT</span><span class="fb">Cal unir TOTS els punts, en l'ordre dels valors de la variable, no només els extrems.</span></li>
 <li>Dibuixant un cercle que passi pel capdamunt de totes les barres<br><span class="err">POLIGON_MAL_CONSTRUIT</span><span class="fb">El polígon de freqüències no és una circumferència: és una línia trencada (segments rectes) que uneix els punts corresponents a cada valor.</span></li>
 </ol>
@@ -644,7 +644,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <ol class="op"><li><span class="ok">No: el resultat d'un dau és una variable discreta, i li correspon un diagrama de barres</span> — resposta correcta</li>
 <li>Sí, un histograma sempre es pot fer servir en lloc d'un diagrama de barres<br><span class="err">DIAGRAMA_HISTOGRAMA_CONFOSOS</span><span class="fb">No sempre: l'histograma és propi de variables contínues agrupades en intervals. Una variable discreta com el resultat d'un dau es representa amb un diagrama de barres, no amb un histograma.</span></li>
 <li>Sí, perquè hi ha $6$ cares diferents i això ja és prou dades per fer un histograma<br><span class="err">DIAGRAMA_HISTOGRAMA_CONFOSOS</span><span class="fb">El nombre de valors diferents no determina si es pot fer un histograma: el que ho determina és si la variable és contínua i les dades estan agrupades en intervals, i aquí no és el cas.</span></li>
-<li>No, perquè amb un dau només es poden fer gràfics de sectors<br><span class="err">DIAGRAMA_HISTOGRAMA_CONFOSOS</span><span class="fb">El veredicte ("no") a l'histograma és correcte, però no és l'únic gràfic possible: el diagrama de barres i el polígon de freqüències també són adequats per a aquesta variable discreta.</span></li>
+<li>No, perquè amb un dau només es poden fer gràfics de sectors<br><span class="err">DIAGRAMA_HISTOGRAMA_CONFOSOS</span><span class="fb">El veredicte («no») a l'histograma és correcte, però no és l'únic gràfic possible: el diagrama de barres i el polígon de freqüències també són adequats per a aquesta variable discreta.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Pensa si la variable "resultat d'un dau" és discreta o contínua.</li><li>L'histograma és propi de variables contínues agrupades en intervals; per a una variable discreta com aquesta, el gràfic propi és un altre.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>El resultat d'un dau és una variable discreta (valors $1$ a $6$, separats), no contínua: no correspon fer-hi un histograma, sinó un diagrama de barres</li></ol>
@@ -832,7 +832,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="enun">proves $6$ (pes $50\,\%$), feina $8$ (pes $30\,\%$), actitud $9$ (pes $20\,\%$).</div>
 <ol class="op"><li><span class="ok">$7{,}20$</span> — resposta correcta</li>
 <li>$7{,}67$<br><span class="err">PES_IGNORAT</span><span class="fb">Has fet la mitjana de les tres notes com si totes valguessin el mateix. Cada part té el seu pes: la de $50\,\%$ compta molt més que la de $20\,\%$.</span></li>
-<li>$21{,}60$<br><span class="err">DIVISIO_SOBRERA</span><span class="fb">Amb pesos que sumen $100\,\%%$, la suma ponderada JA és la nota: no s'ha de tornar a dividir ni multiplicar per res.</span></li>
+<li>$21{,}60$<br><span class="err">DIVISIO_SOBRERA</span><span class="fb">La suma amb els pesos ja és la nota. Has tornat a multiplicar per $3$, i no cal.</span></li>
 <li>$11{,}50$<br><span class="err">PES_MAL_APLICAT</span><span class="fb">Sembla que has aplicat el mateix pes a totes les notes. Cada nota va amb el seu.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Passa cada pes a decimal ($50\,\%\to0{,}5$) i multiplica'l per la seva nota.</li><li>Suma els tres productes. Com que els pesos sumen $100\,\%$, el resultat ja és la nota final.</li></ol>
@@ -842,7 +842,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="enun">proves $4$ (pes $60\,\%$), feina $7$ (pes $25\,\%$), actitud $8$ (pes $15\,\%$).</div>
 <ol class="op"><li><span class="ok">$5{,}35$</span> — resposta correcta</li>
 <li>$6{,}33$<br><span class="err">PES_IGNORAT</span><span class="fb">Has fet la mitjana de les tres notes com si totes valguessin el mateix. Cada part té el seu pes: la de $60\,\%$ compta molt més que la de $15\,\%$.</span></li>
-<li>$16{,}05$<br><span class="err">DIVISIO_SOBRERA</span><span class="fb">Amb pesos que sumen $100\,\%%$, la suma ponderada JA és la nota: no s'ha de tornar a dividir ni multiplicar per res.</span></li>
+<li>$16{,}05$<br><span class="err">DIVISIO_SOBRERA</span><span class="fb">La suma amb els pesos ja és la nota. Has tornat a multiplicar per $3$, i no cal.</span></li>
 <li>$11{,}40$<br><span class="err">PES_MAL_APLICAT</span><span class="fb">Sembla que has aplicat el mateix pes a totes les notes. Cada nota va amb el seu.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Passa cada pes a decimal ($50\,\%\to0{,}5$) i multiplica'l per la seva nota.</li><li>Suma els tres productes. Com que els pesos sumen $100\,\%$, el resultat ja és la nota final.</li></ol>
@@ -854,7 +854,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <ol class="op"><li><span class="ok">La MODA: la talla $38$, que és la que ha venut més vegades ($8$ parells).</span> — resposta correcta</li>
 <li>La MITJANA: la talla $38{,}7$.<br><span class="err">MESURA_MAL_TRIADA</span><span class="fb">La mitjana val $38{,}7$, i les talles són nombres sencers: no existeix aquesta talla i no en pot encarregar cap parell. Quan les dades són categories o valors sencers que no admeten mitges, la mesura que respon és la moda.</span></li>
 <li>La MEDIANA: la talla $38$.<br><span class="err">MESURA_MAL_TRIADA</span><span class="fb">La mediana parteix les vendes en dues meitats, però no diu quina talla s'ha venut més. Aquí coincideix que val $38$, però hi arriba per un motiu que no és el que es pregunta.</span></li>
-<li>El RECORREGUT: $6$ talles.<br><span class="err">MESURA_MAL_TRIADA</span><span class="fb">El recorregut diu quantes talles diferents abasta la venda, no quina s'ha de reposar.</span></li>
+<li>El RECORREGUT: $6$ talles.<br><span class="err">MESURA_MAL_TRIADA</span><span class="fb">El recorregut diu quant va de la talla més petita a la més gran. No diu quina s'ha venut més.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Pensa què vol saber el botiguer: no quin és el valor central, sinó quin és el que es repeteix més.</li><li>Compta quantes vegades apareix cada talla.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>Recompte: $37\to5$, $38\to8$, $39\to1$, $40\to3$, $41\to1$, $42\to1$, $43\to1$</li><li>La talla més venuda és la $38$, amb $8$ parells: aquesta és la moda</li><li>La mitjana ($38{,}7$) no serveix aquí perquè no hi ha talles decimals</li></ol>
@@ -941,7 +941,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <ol class="op"><li><span class="ok">$0$</span> — resposta correcta</li>
 <li>$6$<br><span class="err">SIGNE_FINAL</span><span class="fb">El recorregut és una RESTA: el més gran menys el més petit.</span></li>
 <li>$3$<br><span class="err">PAS_INTERMEDI_PER_RESPOSTA</span><span class="fb">Aquest és el valor més gran. El recorregut és la distància entre l'extrem de dalt i el de baix: $3-3$.</span></li>
-<li>No es pot calcular: totes les dades són iguals.<br><span class="err">ES_POT_DETERMINAR</span><span class="fb">Sí que es pot: si totes les dades valen el mateix, el més gran i el més petit coincideixen i el recorregut val $0$. Zero no vol dir "impossible", vol dir que no hi ha gens de dispersió.</span></li>
+<li>No es pot calcular: totes les dades són iguals.<br><span class="err">ES_POT_DETERMINAR</span><span class="fb">Sí que es pot: si totes les dades valen el mateix, el més gran i el més petit coincideixen i el recorregut val $0$. Zero no vol dir «impossible», vol dir que no hi ha gens de dispersió.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Busca la dada més gran i la més petita.</li><li>Aquí són $3$ i $3$.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>$R=x_{\max}-x_{\min}=3-3=0$</li></ol>
@@ -1114,10 +1114,10 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <h2>Catàleg d'errors utilitzats</h2><table><tr><th>Etiqueta</th><th>Vegades</th><th>Preguntes</th></tr>
 <tr><td><code>QUALITATIVA_QUANTITATIVA_CONFOSES</code></td><td>24</td><td>369a, 369a, 369a, 369b, 369b, 369b, 218a, 218b, 218c, 218d, 218d, 218e, 218f, 218g…</td></tr>
 <tr><td><code>TOTAL_DADES_MAL_CALCULAT</code></td><td>19</td><td>370a, 370b, 220a, 220b, 226a, 221a, 221a, 221d, 222a, 222b, 224b, 224d, 225b, 234a…</td></tr>
-<tr><td><code>PERCENTATGE_MAL_CALCULAT</code></td><td>19</td><td>220c, 226a, 226b, 226b, 226c, 226d, 221a, 221d, 234a, 234b, 234b, 223a, 223a, 223a…</td></tr>
 <tr><td><code>DISCRETA_CONTINUA_CONFOSES</code></td><td>18</td><td>218a, 218b, 218c, 218e, 219a, 219a, 219b, 219b, 219c, 219c, 219d, 219d, 219e, 219e…</td></tr>
-<tr><td><code>RECOMPTE_MAL_FET</code></td><td>17</td><td>370a, 370b, 220a, 221b, 221c, 222a, 222a, 224b, 224b, 234a, 234b, 227, 227, 227…</td></tr>
+<tr><td><code>PERCENTATGE_MAL_CALCULAT</code></td><td>18</td><td>220c, 226a, 226b, 226b, 226d, 221a, 221d, 234a, 234b, 234b, 223a, 223a, 223a, 223b…</td></tr>
 <tr><td><code>FREQ_ABSOLUTA_ACUMULADA_CONFOSES</code></td><td>17</td><td>220a, 220b, 220c, 220c, 221b, 221c, 222b, 224c, 224d, 225b, 223c, 223c, 230a, 230b…</td></tr>
+<tr><td><code>RECOMPTE_MAL_FET</code></td><td>16</td><td>370a, 370b, 220a, 221b, 221c, 222a, 222a, 224b, 224b, 234a, 234b, 227, 227, 227…</td></tr>
 <tr><td><code>PAS_INTERMEDI_PER_RESPOSTA</code></td><td>15</td><td>260a, 260b, 260c, 260d, 263a, 266a, 267a, 267a, 267b, 267b, 268a, 268b, 268c, 269a…</td></tr>
 <tr><td><code>F_ACUMULADA_NO_CREIXENT</code></td><td>14</td><td>220b, 221b, 221c, 221d, 222b, 224c, 224c, 224d, 225b, 230b, 230b, 234c, 234c, 228b</td></tr>
 <tr><td><code>MEDIANA_PER_MITJANA</code></td><td>12</td><td>372a, 372b, 260a, 260b, 260c, 260d, 261a, 261b, 261c, 261d, 263a, 263b</td></tr>
@@ -1142,7 +1142,9 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <tr><td><code>SIGNE_FINAL</code></td><td>3</td><td>268a, 268b, 268c</td></tr>
 <tr><td><code>ARREL_OBLIDADA</code></td><td>3</td><td>270a, 270b, 270c</td></tr>
 <tr><td><code>VARIANCIA_PER_DESVIACIO</code></td><td>3</td><td>271a, 271b, 274b</td></tr>
+<tr><td><code>INVERTIDA</code></td><td>2</td><td>226c, 273b</td></tr>
 <tr><td><code>CRITERI_AGRUPACIO_MAL</code></td><td>2</td><td>235b, 235b</td></tr>
+<tr><td><code>INTERVAL_LIMIT_MAL_ASSIGNAT</code></td><td>2</td><td>228a, 228a</td></tr>
 <tr><td><code>FREQUENCIA_NO_PONDERADA</code></td><td>2</td><td>263a, 271a</td></tr>
 <tr><td><code>PES_IGNORAT</code></td><td>2</td><td>265a, 265b</td></tr>
 <tr><td><code>DIVISIO_SOBRERA</code></td><td>2</td><td>265a, 265b</td></tr>
@@ -1152,12 +1154,10 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <tr><td><code>CV_SENSE_DIVIDIR</code></td><td>2</td><td>273a, 273b</td></tr>
 <tr><td><code>CONSTANT_AFECTA_DISPERSIO</code></td><td>2</td><td>274a, 274b</td></tr>
 <tr><td><code>ORDRE_MULTIPLICACIO_DIVISIO</code></td><td>1</td><td>226b</td></tr>
-<tr><td><code>INTERVAL_LIMIT_MAL_ASSIGNAT</code></td><td>1</td><td>228a</td></tr>
 <tr><td><code>ESCALA_ALTERA_DADES</code></td><td>1</td><td>232a</td></tr>
 <tr><td><code>ACUMULADA_MAL_LLEGIDA</code></td><td>1</td><td>263b</td></tr>
 <tr><td><code>DESVIACIONS_AL_QUADRAT</code></td><td>1</td><td>269a</td></tr>
 <tr><td><code>MITJANA_NO_DIU_DISPERSIO</code></td><td>1</td><td>272b</td></tr>
 <tr><td><code>ARREL_MAL_APLICADA</code></td><td>1</td><td>271b</td></tr>
-<tr><td><code>INVERTIDA</code></td><td>1</td><td>273b</td></tr>
 <tr><td><code>PERCENTATGE_DECIMAL_MAL</code></td><td>1</td><td>273b</td></tr>
 </table></html>

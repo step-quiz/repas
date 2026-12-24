@@ -319,10 +319,9 @@ Q("264", 264, "", B1, tipus="B",
      "La mediana parteix les vendes en dues meitats, però no diu quina talla "
      "s'ha venut més. Aquí coincideix que val $%s$, però hi arriba per un "
      "motiu que no és el que es pregunta." % tex(_mdc)),
-   D("El RECORREGUT: $%d$ talles." % (max(CALCAT) - min(CALCAT)),
-     "MESURA_MAL_TRIADA",
-     "El recorregut diu quantes talles diferents abasta la venda, no quina "
-     "s'ha de reposar.")],
+   D("El RECORREGUT: $%d$ talles." % (max(CALCAT) - min(CALCAT)), "MESURA_MAL_TRIADA",
+     "El recorregut diu quant va de la talla més petita a la més gran. No diu "
+     "quina s'ha venut més.")],
   pistes=["Pensa què vol saber el botiguer: no quin és el valor central, sinó quin "
    "és el que es repeteix més.",
    "Compta quantes vegades apareix cada talla."],
@@ -360,8 +359,8 @@ for _ap, _parts in _265:
                                      min(p for _, _n, p in _parts))),
        D("$%s$" % texd(sum(F(n * p, 100) for _, n, p in _parts) * 3, 2),
          "DIVISIO_SOBRERA",
-         "Amb pesos que sumen $100\\,\\%%$, la suma ponderada JA és la nota: "
-         "no s'ha de tornar a dividir ni multiplicar per res."),
+         "La suma amb els pesos ja és la nota. Has tornat a multiplicar per "
+         "$3$, i no cal."),
        D("$%s$" % texd(F(sum(n * p for _, n, p in _parts),
                          sum(p for _, _n, p in _parts)) * 0 +
                        F(sum(n for _, n, _p in _parts) *
@@ -496,7 +495,7 @@ for _ap, _v in _268.items():
        (D("No es pot calcular: totes les dades són iguals.", "ES_POT_DETERMINAR",
           "Sí que es pot: si totes les dades valen el mateix, el més gran i el "
           "més petit coincideixen i el recorregut val $0$. Zero no vol dir "
-          "\"impossible\", vol dir que no hi ha gens de dispersió.")
+          "«impossible», vol dir que no hi ha gens de dispersió.")
         if len(set(_v)) == 1 else
         D("$%s$" % tex(mitjana(_v)), "MESURA_MAL_TRIADA",
           "Això és la mitjana, que diu on és el centre. El recorregut diu com "

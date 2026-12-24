@@ -373,7 +373,7 @@ transcription error that is internally consistent.
 
 ---
 
-## 12. Read every feedback message of the bank — OPEN, two sheets at a time
+## 12. Read every feedback message of the bank — DONE 2026-12-24
 
 **Decision (owner, 2026-12-24, review «Revisió a cegues», point C3):** the 3,087 `diag` messages are read in full, two
 sheets per round, each round with its own sentence-by-sentence review artifact before the ZIP.
@@ -411,7 +411,12 @@ that were a round number near the answer with the text «No coincideix amb …: 
 result of one named slip (base area not halved, one face pair forgotten, height taken as apothem, slant height as hypotenuse).
 Totals whose option was only the unhalved lateral area, without the base (`177`, `179a`). A false statement: «apotema i costat
 coincideixen en el quadrat» (`172`). Sheet 10 was mostly right: `303b`, the generic texts of `212` and `368`, a raw `\emph` (`200c`).
-**Next:** sheets 11 and 12, the last ones (sheet 12's options are already clean, its messages are not read in full).
+**Round 6 (2026-12-24): sheets 11 and 12 read in full, the last ones**: 82 items changed, 58 of them only straight quotes turned into
+«» or generic tails cut. All counts recomputed from the data lists. Worst finds: `226c` offered `12 %` as wrong next to the right
+`6/50=0,12` and called it the percentage of another sport; `316a` closed with the conditional-probability tail, which says the
+opposite of what that item needs; leftovers of a translation (`223b` «that is», `235b` «calidria»).
+**Finished.** The 3,087 messages have been read once. Messages of new items must name the slip that gives exactly that value: compute
+the wrong calculation before writing it, and compare every wrong option with the right one as an answer, not as text.
 
 ## Invariants — do not break these
 
