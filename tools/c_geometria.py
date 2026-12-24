@@ -278,11 +278,9 @@ Q("120c", 120, "c", B1, tipus="A",
      "Comprova-ho: els costats més curts sumen $12+6=18$, que SÍ és "
      "més gran que $14$. La desigualtat triangular es compleix en "
      "aquest cas."),
-   D("Només es pot saber comparant $12$ amb $14$, no cal mirar el $6$",
-     "COSTATS_MAL_TRIATS",
-     "Cal comprovar la desigualtat amb els DOS costats més curts "
-     "sumats ($12+6$) contra el més llarg ($14$), no comparar dos "
-     "costats qualssevol entre si."),
+   D("No, perquè $14$ és més gran que $12$ i que $6$", "COSTATS_MAL_TRIATS",
+     "Que $14$ sigui el costat més llarg no ho impedeix. Cal comparar-lo amb "
+     "la suma dels altres dos: $12+6=18$, més gran que $14$."),
    D("No es pot saber sense conèixer els angles", "ES_POT_DETERMINAR",
      "La desigualtat triangular es comprova només amb les tres "
      "longituds donades, sense cap angle.")],
@@ -743,11 +741,10 @@ Q("128b", 128, "b", B1, tipus="A",
   distractors=[D("$AB=12$ cm, $AC=16$ cm, $BC=28$ cm", "SUMA_CATETS_SENSE_QUADRAT",
      "$28$ surt de sumar $12+16$ directament: la hipotenusa s'obté "
      "aplicant Pitàgores ($\\sqrt{12^2+16^2}$), no sumant els catets."),
-   D("$AB=12$ cm, $AC=16$ cm, $BC=\\sqrt{400}$ cm sense simplificar",
-     "SIMPLIFICACIO_INCOMPLETA",
-     r"$\sqrt{400}$ SÍ és correcte com a pas intermedi, però es "
-     "simplifica exactament a $20$ cm (és un quadrat perfecte): cal "
-     "acabar de simplificar l'arrel."),
+   D("$AB=12$ cm, $AC=16$ cm, $BC\\approx10{,}58$ cm", "CATET_HIPOTENUSA_CONFOSOS",
+     "Has restat els quadrats, $\\sqrt{16^2-12^2}$, com si $AC$ fos la "
+     "hipotenusa. L'angle recte és entre $AB$ i $AC$: tots dos són catets, i "
+     "els quadrats se sumen."),
    D("$AB=16$ cm, $AC=12$ cm, $BC=20$ cm", "CATET_MAL_IDENTIFICAT",
      "Has intercanviat quin costat és $AB$ i quin és $AC$: l'enunciat "
      "diu explícitament que la base $AB$ és $12$ cm i l'altura $AC$ "
@@ -1455,8 +1452,8 @@ Q("147", 147, "", B4, tipus="A",
                             etq_hip="10 m"))
 
 Q("148a", 148, "a", B4, tipus="A",
-  enunciat="Als costats d'un camp quadrangular s'han plantat 32 arbres, "
-  "separats 5 m entre ells. Quant mesura el costat del camp?",
+  enunciat="Als costats d'un camp quadrat s'han plantat 32 arbres, separats 5 "
+  "m entre ells. Quant mesura el costat del camp?",
   correcta="$40$ m",
   distractors=[D("$32$ m", "CATET_MAL_IDENTIFICAT",
      "Aquest és el nombre d'arbres, no el costat: primer cal trobar "
@@ -1470,8 +1467,7 @@ Q("148a", 148, "a", B4, tipus="A",
      "encara falta dividir-lo entre els $4$ costats.")],
   pistes=["Cada arbre marca una separació de $5$ m al voltant de tot el "
    "perímetre: perímetre $=32\\times5$.",
-   "El camp és quadrangular (quadrat): costat "
-   "$=\\dfrac{\\text{perímetre}}{4}$."],
+   "El camp és quadrat: costat $=\\dfrac{\\text{perímetre}}{4}$."],
   resolucio=["Perímetre: $32\\times5=160$ m",
    "Costat: $\\dfrac{160}{4}=40$ m"],
   ex_text="",
@@ -1479,7 +1475,7 @@ Q("148a", 148, "a", B4, tipus="A",
 
 Q("148b", 148, "b", B4, tipus="A",
   enunciat="Amb les mateixes dades de l'apartat anterior (32 arbres, separats "
-  "5 m, camp quadrangular): quina és l'àrea del camp?",
+  "5 m, camp quadrat): quina és l'àrea del camp?",
   correcta="$1\\,600$ m$^2$",
   distractors=[D("$160$ m$^2$", "PAS_INTERMEDI_PER_RESPOSTA",
      "Aquest és el perímetre del camp, no l'àrea: encara falta "
@@ -1487,10 +1483,9 @@ Q("148b", 148, "b", B4, tipus="A",
    D("$80$ m$^2$", "ARREL_FACTOR_OBLIDAT",
      "Aquest valor no eleva el costat al quadrat: l'àrea d'un "
      "quadrat de costat $L$ és $L^2$, no $2L$."),
-   D("$6\\,400$ m$^2$", "CATET_MAL_IDENTIFICAT",
-     "Aquest valor eleva el perímetre al quadrat ($160^2$) en lloc "
-     "del costat: primer cal trobar el costat ($160:4=40$) i després "
-     "elevar-lo al quadrat.")],
+   D("$6\\,400$ m$^2$", "DADES_MAL_TRIADES",
+     "Has multiplicat el perímetre pel costat, $160\\cdot40$. L'àrea d'un "
+     "quadrat és costat per costat.")],
   pistes=["El costat del camp és $40$ m (perímetre $160$ m entre $4$).",
    "L'àrea d'un quadrat és costat al quadrat: $40^2$."],
   resolucio=["Costat: $\\dfrac{160}{4}=40$ m",
@@ -1561,29 +1556,24 @@ Q("151", 151, "", B4, tipus="A",
   "de diàmetre 5 cm. Si ha fet servir 5 kg de sucre, quants grams de "
   "sucre fan falta per cobrir cada centímetre quadrat de rosquilla?",
   correcta="$\\approx2{,}89$ g/cm$^2$",
-  distractors=[D("$\\approx0{,}91$ g/cm$^2$", "FACTOR_OBLIDAT",
-     "Aquest valor sembla dividir els $5\\,000$ g entre l'àrea d'UNA "
-     "sola rosquilla, no entre l'àrea total de les $200$ rosquilles."),
-   D("$\\approx28{,}94$ g/cm$^2$", "TERME_OBLIDAT_OPERACIO",
-     "Aquest valor no multiplica l'àrea d'una rosquilla per les "
-     "$200$ unitats abans de dividir el sucre: revisa que has "
-     "calculat l'àrea TOTAL, no la d'una sola rosquilla."),
-   D("$\\approx1{,}45$ g/cm$^2$", "CATET_MAL_IDENTIFICAT",
-     "Aquest valor sembla fet servir els diàmetres directament com a "
-     "radis en calcular l'àrea de la corona circular: el radi és la "
-     "MEITAT del diàmetre ($3$ cm i $2{,}5$ cm), no el diàmetre "
-     "sencer ($6$ cm i $5$ cm).")],
+  distractors=[D("$\\approx0{,}88$ g/cm$^2$", "TERME_OBLIDAT_OPERACIO",
+     "T'has oblidat del forat. L'àrea d'una rosquilla és la del cercle gran "
+     "menys la del cercle petit."),
+   D("$\\approx0{,}72$ g/cm$^2$", "MEITAT_OBLIDADA",
+     "Has fet servir els diàmetres com si fossin radis. El radi n'és la "
+     "meitat: $3$ cm i $2{,}5$ cm."),
+   D("$\\approx1{,}45$ g/cm$^2$", "PART_PEL_TOT",
+     "Has comptat les dues cares de la rosquilla. El sucre només cobreix la "
+     "part de dalt.")],
   pistes=["L'àrea de la part superior d'una rosquilla és una corona "
    "circular: àrea del cercle exterior (radi $3$ cm) menys la del "
    "forat (radi $2{,}5$ cm).",
    "Multiplica l'àrea d'una rosquilla per les $200$ unitats, i "
    "divideix els $5\\,000$ g de sucre entre aquesta àrea total."],
-  resolucio=["Àrea d'una rosquilla: $\\pi\\cdot3^2-\\pi\\cdot2{,}5^2"
-   "=8{,}64$ cm$^2$",
-   "Àrea total ($200$ rosquilles): $8{,}64\\times200"
-   "=1\\,727{,}88$ cm$^2$",
-   "Sucre per cm$^2$: $\\dfrac{5\\,000}{1\\,727{,}88}"
-   "\\approx2{,}89$ g/cm$^2$"],
+  resolucio=["Àrea d'una rosquilla: "
+   "$\\pi\\cdot3^2-\\pi\\cdot2{,}5^2\\approx8{,}64$ cm$^2$",
+   "Àrea total ($200$ rosquilles): $8{,}64\\cdot200=1\\,728$ cm$^2$",
+   "Sucre per cm$^2$: $\\dfrac{5\\,000}{1\\,728}\\approx2{,}89$ g/cm$^2$"],
   ex_text="",
   # Correcció post-lliurament: la crida original passava etiquetes
   # personalitzades ("diàm. ext. 6 cm") que xocaven amb el prefix
@@ -1626,10 +1616,11 @@ E332 = ("Calcula l'àrea d'aquest triangle rectangle, amb les dades "
 Q("332a", 332, "a", B2, tipus="A",
   enunciat=r"Els catets fan $3$ cm i $4$ cm.",
   correcta=r"$6$ cm$^2$",
-  distractors=[DT(r"$12$ cm$^2$", "MEITAT_OBLIDADA",
-      extra="Has multiplicat els catets i prou: $3\\cdot 4=12$."),
-   DT(r"$7$ cm$^2$", "SUMA_CATETS_SENSE_QUADRAT",
-      extra="Has sumat $3+4$."),
+  distractors=[D("$12$ cm$^2$", "MEITAT_OBLIDADA",
+     "$3\\cdot4=12$ és l'àrea del rectangle. El triangle n'és la meitat."),
+   D("$7$ cm$^2$", "PRODUCTE_PER_SUMA",
+     "Has sumat els catets, $3+4$. Per calcular l'àrea, els catets es "
+     "multipliquen i després es divideix per $2$."),
    DT(r"$5$ cm$^2$", "HIPOTENUSA_PER_AREA")],
   pistes=["En un triangle rectangle, els dos catets ja fan de base i d'altura.",
    "$A=\\dfrac{3\\cdot 4}{2}$."],
@@ -1640,11 +1631,12 @@ Q("332a", 332, "a", B2, tipus="A",
 Q("332b", 332, "b", B2, tipus="A",
   enunciat=r"Els catets fan $6$ m i $8$ m.",
   correcta=r"$24$ m$^2$",
-  distractors=[DT(r"$48$ m$^2$", "MEITAT_OBLIDADA",
-      extra="$6\\cdot 8=48$, i encara falta dividir per $2$."),
+  distractors=[D("$48$ m$^2$", "MEITAT_OBLIDADA",
+     "$6\\cdot8=48$ és l'àrea del rectangle. El triangle n'és la meitat."),
    DT(r"$10$ m$^2$", "HIPOTENUSA_PER_AREA"),
-   DT(r"$14$ m$^2$", "SUMA_CATETS_SENSE_QUADRAT",
-      extra="Has sumat $6+8$.")],
+   D("$14$ m$^2$", "PRODUCTE_PER_SUMA",
+     "Has sumat els catets, $6+8$. Per calcular l'àrea, els catets es "
+     "multipliquen i després es divideix per $2$.")],
   pistes=["Els catets són la base i l'altura.",
    "$A=\\dfrac{6\\cdot 8}{2}$."],
   resolucio=[r"$A=\dfrac{6\cdot 8}{2}=\dfrac{48}{2}=24$ m$^2$"],
@@ -1654,11 +1646,12 @@ Q("332b", 332, "b", B2, tipus="A",
 Q("332c", 332, "c", B2, tipus="A",
   enunciat=r"Els catets fan $5$ cm i $12$ cm.",
   correcta=r"$30$ cm$^2$",
-  distractors=[DT(r"$60$ cm$^2$", "MEITAT_OBLIDADA",
-      extra="$5\\cdot 12=60$; falta la meitat."),
+  distractors=[D("$60$ cm$^2$", "MEITAT_OBLIDADA",
+     "$5\\cdot12=60$ és l'àrea del rectangle. El triangle n'és la meitat."),
    DT(r"$13$ cm$^2$", "HIPOTENUSA_PER_AREA"),
-   DT(r"$17$ cm$^2$", "SUMA_CATETS_SENSE_QUADRAT",
-      extra="Has sumat $5+12$.")],
+   D("$17$ cm$^2$", "PRODUCTE_PER_SUMA",
+     "Has sumat els catets, $5+12$. Per calcular l'àrea, els catets es "
+     "multipliquen i després es divideix per $2$.")],
   pistes=["Els catets fan de base i d'altura.",
    "$A=\\dfrac{5\\cdot 12}{2}$."],
   resolucio=[r"$A=\dfrac{5\cdot 12}{2}=\dfrac{60}{2}=30$ cm$^2$"],
@@ -1673,11 +1666,12 @@ Q("333a", 333, "a", B3, tipus="A",
   correcta=r"$28$ cm$^2$",
   distractors=[DT(r"$22$ cm$^2$", "PERIMETRE_PER_AREA",
       extra="$7+4+7+4=22$ és la vora, no la superfície."),
-   DT(r"$14$ cm$^2$", "FORMULA_INVERTIDA",
-      extra="Has dividit per $2$. El mig és de la fórmula del triangle; el "
-            "rectangle no en porta."),
-   DT(r"$11$ cm$^2$", "SUMA_CATETS_SENSE_QUADRAT",
-      extra="Has sumat $7+4$ en lloc de multiplicar.")],
+   D("$14$ cm$^2$", "FORMULA_INVERTIDA",
+     "Has dividit per $2$. El mig és de la fórmula del triangle; la del "
+     "rectangle no en porta."),
+   D("$11$ cm$^2$", "PRODUCTE_PER_SUMA",
+     "Has sumat $7+4$. L'àrea del rectangle és base per altura: cal "
+     "multiplicar.")],
   pistes=["L'àrea del rectangle és base per altura.",
    "$A=7\\cdot 4$."],
   resolucio=[r"$A=b\cdot h=7\cdot 4=28$ cm$^2$"],
@@ -1703,14 +1697,15 @@ Q("333b", 333, "b", B3, tipus="A",
 Q("333c", 333, "c", B3, tipus="A",
   enunciat=r"Romboide de $10$ cm de base i $3$ cm d'altura.",
   correcta=r"$30$ cm$^2$",
-  distractors=[DT(r"$15$ cm$^2$", "MEITAT_OBLIDADA",
-      extra="Aquí passa al contrari del que és habitual: has dividit per "
-            "$2$ quan NO tocava. El mig és de la fórmula del triangle; el "
-            "romboide, com el rectangle, és base per altura."),
-   DT(r"$26$ cm$^2$", "PERIMETRE_PER_AREA",
-      extra="Has sumat costats."),
-   DT(r"$13$ cm$^2$", "SUMA_CATETS_SENSE_QUADRAT",
-      extra="Has sumat $10+3$ en lloc de multiplicar.")],
+  distractors=[D("$15$ cm$^2$", "FORMULA_INVERTIDA",
+     "Has dividit per $2$, i aquí no toca. El mig és de la fórmula del "
+     "triangle; el romboide, com el rectangle, és base per altura."),
+   D("$26$ cm$^2$", "PERIMETRE_PER_AREA",
+     "Has sumat $10+3+10+3$, com si fos el perímetre d'un rectangle. L'àrea és "
+     "la superfície de dins: base per altura."),
+   D("$13$ cm$^2$", "PRODUCTE_PER_SUMA",
+     "Has sumat $10+3$. L'àrea del romboide és base per altura: cal "
+     "multiplicar.")],
   pistes=["El romboide es converteix en un rectangle movent el triangle d'un "
    "costat a l'altre: l'àrea és base per altura.",
    "L'altura és el segment perpendicular de puntets, no el costat inclinat. "
@@ -1724,12 +1719,15 @@ Q("333c", 333, "c", B3, tipus="A",
 Q("333d", 333, "d", B3, tipus="A",
   enunciat=r"Rombe de diagonals $8$ cm i $6$ cm.",
   correcta=r"$24$ cm$^2$",
-  distractors=[DT(r"$48$ cm$^2$", "MEITAT_OBLIDADA",
-      extra="$8\\cdot 6=48$; la fórmula del rombe sí que porta el mig."),
-   DT(r"$14$ cm$^2$", "SUMA_CATETS_SENSE_QUADRAT",
-      extra="Has sumat les diagonals."),
-   DT(r"$28$ cm$^2$", "PERIMETRE_PER_AREA",
-      extra="Has confós les diagonals amb els costats.")],
+  distractors=[D("$48$ cm$^2$", "MEITAT_OBLIDADA",
+     "$8\\cdot6=48$ és l'àrea del rectangle que envolta el rombe. El rombe "
+     "n'és la meitat."),
+   D("$14$ cm$^2$", "PRODUCTE_PER_SUMA",
+     "Has sumat les diagonals, $8+6$. Per calcular l'àrea, es multipliquen i "
+     "després es divideix per $2$."),
+   D("$28$ cm$^2$", "PERIMETRE_PER_AREA",
+     "Has sumat $8+6+8+6$, com si les diagonals fossin costats. Això seria un "
+     "perímetre, no una àrea.")],
   pistes=["L'àrea del rombe és el producte de les diagonals partit per dos.",
    "$A=\\dfrac{8\\cdot 6}{2}$."],
   resolucio=[r"$A=\dfrac{D\cdot d}{2}=\dfrac{8\cdot 6}{2}=\dfrac{48}{2}=24$ cm$^2$"],

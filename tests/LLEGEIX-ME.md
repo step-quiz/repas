@@ -36,9 +36,10 @@ SymPy (`pip install sympy`).
 | `docs_vs_codi.py` | — | Que la documentació diu el mateix que el codi: les rutes que citen els documents principals existeixen i la taula de fulls del README (blocs i preguntes) i el total quadren amb `data/fullN.js`. L'executa `executa.sh` |
 | `test_lib.py` | 38 | Els ajudants de `tools/lib.py` i que `_valida()` aturi de veritat el que diu que atura |
 | `test_banc.py` | 21 | El banc compilat: estructura, presentació, catàleg d'errors, coherència de les taules, i que cap nota visible doni la resposta |
-| `test_matematiques.py` | 14 | Recàlcul independent de les respostes, i que cap distractor algebraic sigui una resposta correcta |
+| `test_matematiques.py` | 18 | Recàlcul independent de les respostes, i que cap distractor algebraic sigui una resposta correcta |
 | `test_enunciats.py` | 3 | El text dels enunciats: tres errors trobats en revisió humana |
-| `test_opcions_distintes.py` | 2 | Cap distractor numèric no val el mateix que la resposta correcta |
+| `test_opcions_distintes.py` | 2 | Cap distractor numèric no val el mateix que la resposta correcta, i dos de dolents tampoc no valen igual |
+| `test_missatges.py` | 5 | El que diuen opcions i missatges: cap opció dolenta no explica el seu error, les igualtats escrites són certes i cap text no és d'un altre tema |
 | `test_figures.py` | 10 | Les figures i la coherència geomètrica dels enunciats |
 | `test_figures_planes.py` | 15 | Les figures del Full 7 |
 | `test_figures_semblanca.py` | 45 | Les figures del Full 8 |

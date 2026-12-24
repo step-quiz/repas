@@ -710,7 +710,7 @@ Q("41b", 41, "b", B3, tipus="B",
      "Aquest pas és correcte: en multiplicar potències de la mateixa base, els "
      "exponents se sumen. L'error és més endavant."),
    D("No hi ha cap error: el resultat és $1$.", "CAP_ERROR",
-     "Sí que hi ha un error: restar una potència d'ella mateixa dóna $0$, no "
+     "Sí que hi ha un error: restar una potència d'ella mateixa dona $0$, no "
      "$3^0=1$. La regla de restar exponents és per a divisions, no per a restes."),
    D("L'error és que $3^0$ val $0$, no $1$.", "EXPONENT_ZERO",
      "$3^0$ sí que val $1$: aquesta part és certa. L'error és haver arribat fins "
@@ -725,10 +725,10 @@ Q("41c", 41, "c", B3, tipus="B",
   correcta="L'error és el segon pas: la divisió i la multiplicació tenen la mateixa "
   "prioritat i es fan d'esquerra a dreta. $4^9:4^2\\cdot 4^4$ és "
   "$(4^9:4^2)\\cdot 4^4$, no $4^9:(4^2\\cdot 4^4)$.",
-  distractors=[D("L'error és el primer pas: no es poden combinar $4^9$, $4^2$ i $4^4$ perquè "
-     "hi ha una divisió pel mig.", "REGLA_NOMES_PRODUCTE",
-     "Sí que es poden combinar: la divisió i la multiplicació de potències de la "
-     "mateixa base també es couen amb exponents, sumant o restant. El problema és "
+  distractors=[D("L'error és el primer pas: no es poden combinar $4^9$, $4^2$ "
+     "i $4^4$ perquè hi ha una divisió pel mig.", "REGLA_NOMES_PRODUCTE",
+     "Sí que es poden combinar: en dividir potències de la mateixa base es "
+     "resten els exponents, i en multiplicar-les se sumen. El problema és "
      "l'ordre en què s'han agrupat."),
    D("No hi ha cap error: el resultat és $4^3=64$.", "CAP_ERROR",
      "Sí que hi ha un error: s'ha agrupat $4^2\\cdot 4^4$ com si anessin junts, "
@@ -855,7 +855,7 @@ Q("42a", 42, "a", B3, tipus="B",
      "EXPONENT_NEGATIU_SIGNE",
      "Un exponent negatiu no fa que el resultat sigui negatiu, sinó que en fa "
      "l'invers: $9^{-1}=\\dfrac19$, un nombre positiu."),
-   D("Fals: $9^{-1}=0$, perquè un exponent negatiu sempre dóna $0$.",
+   D("Fals: $9^{-1}=0$, perquè un exponent negatiu sempre dona $0$.",
      "VEREDICTE_INVERTIT",
      "El veredicte (\"fals\") és correcte, però no per aquest motiu: "
      "$9^{-1}=\\dfrac19$, no $0$."),
@@ -870,8 +870,8 @@ Q("42a", 42, "a", B3, tipus="B",
 
 Q("42b", 42, "b", B3, tipus="B",
   enunciat=r"$(-2)^{-4}=2^4$",
-  correcta="Fals: $(-2)^{-4}=\\dfrac{1}{(-2)^4}=\\dfrac1{16}$, i $2^4=16$: ni el valor ni "
-  "si és invers o no coincideixen.",
+  correcta="Fals: $(-2)^{-4}=\\dfrac{1}{(-2)^4}=\\dfrac1{16}$, i $2^4=16$: un "
+  "és l'invers de l'altre.",
   distractors=[D("Cert: com que l'exponent $-4$ és parell, els dos costats donen el mateix.",
      "VEREDICTE_INVERTIT",
      "Que l'exponent sigui parell fa que $(-2)^{-4}$ sigui positiu, però continua "
@@ -938,10 +938,10 @@ Q("42e", 42, "e", B3, tipus="B",
   enunciat=r"$4^{-3}=(-4)^{-1}\cdot(-4)^4$",
   correcta="Fals: $4^{-3}=\\dfrac1{64}$, però $(-4)^{-1}\\cdot(-4)^4=(-4)^{-1+4}=(-4)^3"
   "=-64$: ni el signe ni el valor coincideixen.",
-  distractors=[D("Cert: com que $-1+4=3$ i l'enunciat també té exponent $-3$, els dos "
-     "costats es couen igual.", "VEREDICTE_INVERTIT",
-     "$3$ i $-3$ no són el mateix exponent: la dreta dóna $(-4)^3=-64$, i "
-     "l'esquerra dóna $4^{-3}=\\dfrac1{64}$."),
+  distractors=[D("Cert: com que $-1+4=3$, els dos costats tenen el mateix "
+     "exponent.", "VEREDICTE_INVERTIT",
+     "$3$ i $-3$ no són el mateix exponent: la dreta dona $(-4)^3=-64$, i "
+     "l'esquerra dona $4^{-3}=\\dfrac1{64}$."),
    D("Fals: perquè les bases $4$ i $-4$ no es poden combinar entre elles amb la "
      "regla de les potències.", "BASES_DIFERENTS_COMBINADES",
      "El veredicte (\"fals\") és correcte, però els dos factors de la dreta "
@@ -968,12 +968,12 @@ Q("42f", 42, "f", B3, tipus="B",
    D("Fals: perquè cap potència amb exponent negatiu es pot elevar a un altre "
      "exponent negatiu.", "VEREDICTE_INVERTIT",
      "El veredicte (\"fals\") és correcte, però sí que es pot elevar una "
-     "potència d'exponent negatiu a un altre exponent negatiu: dóna "
+     "potència d'exponent negatiu a un altre exponent negatiu: dona "
      "$(2^{-5})^{-1}=2^5=32$."),
-   D("Cert: els dos exponents negatius es couen i el resultat es queda "
-     "negatiu.", "VEREDICTE_INVERTIT",
-     "El resultat no es queda negatiu: $(2^{-5})^{-1}=2^5=32$, un nombre "
-     "positiu.")],
+   D("Cert: els dos exponents són negatius, i per això el resultat també té "
+     "l'exponent negatiu.", "VEREDICTE_INVERTIT",
+     "L'exponent del resultat és positiu: $(-5)\\cdot(-1)=5$, i "
+     "$(2^{-5})^{-1}=2^5=32$.")],
   pistes=["En una potència d'una potència, què es fa amb els exponents: sumar-los o "
    "multiplicar-los?",
    "$(2^{-5})^{-1}=2^{(-5)\\cdot(-1)}=2^5$."],
@@ -1001,9 +1001,9 @@ Q("43b", 43, "b", B3, tipus="A",
   distractors=[DT(pot("(-3)", 3 + 2), "POTENCIA_POTENCIA_SUMADA"),
    DT(pot("(-3)", 3), "FACTOR_OBLIDAT",
       extra="Has ignorat l'exponent exterior, $2$."),
-   D(r"(-3)^{9}", "POTENCIA_POTENCIA_SUMADA",
-     "Has calculat l'exponent nou com $3^2=9$ en lloc de $3\\cdot 2=6$: als "
-     "exponents es couen com un producte normal, $3\\cdot 2$, no com una altra potència.")],
+   D("$(-3)^{9}$", "POTENCIA_POTENCIA_SUMADA",
+     "Has calculat l'exponent com $3^2=9$. En una potència d'una potència, els "
+     "exponents es multipliquen: $3\\cdot2$.")],
   pistes=["Potència d'una potència: multiplica els exponents, no els sumis.",
    "Compte: no sumis els exponents ni elevis l'un a l'altre. La base es "
    "queda tal com és, amb el seu signe."],
@@ -1069,7 +1069,7 @@ Q("43f", 43, "f", B3, tipus="A",
    DT(r"-5^{6}", "POTENCIA_POTENCIA_SUMADA")],
   pistes=["$-5^2$ vol dir $-(5^2)$, un nombre negatiu. L'exponent exterior, $4$, és "
    "parell.",
-   "Un nombre negatiu elevat a un exponent parell dóna positiu: el signe "
+   "Un nombre negatiu elevat a un exponent parell dona positiu: el signe "
    "desapareix."],
   resolucio=[r"$-5^2=-(5^2)$, negatiu; $\left[-(5^2)\right]^4$ té exponent exterior parell, "
    r"així que el resultat és positiu: $5^{2\cdot 4}=5^{8}$"],

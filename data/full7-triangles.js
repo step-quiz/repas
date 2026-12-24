@@ -108,12 +108,11 @@ window.FULL = {
   "HIPOTENUSA_MAL_IDENTIFICADA": "La hipotenusa és sempre el costat MÉS LLARG del triangle rectangle, i és la que va sola a un costat de la igualtat.",
   "INVERTIDA": "Has invertit la fracció. Simplificar no canvia quin terme és a dalt i quin a baix.",
   "MEITAT_OBLIDADA": "Hi ha un factor $2$ pel mig que t'has deixat: radi i diàmetre, semibase i base, semidiagonal i diagonal. Comprova quina de les dues et demanen.",
-  "PARITAT_EXPONENT": "Revisa la paritat de l'exponent: amb exponent parell, una base negativa dóna resultat positiu; amb exponent senar, el resultat es queda negatiu.",
+  "PARITAT_EXPONENT": "Revisa la paritat de l'exponent: amb exponent parell, una base negativa dona resultat positiu; amb exponent senar, el resultat es queda negatiu.",
   "PART_PEL_TOT": "Has donat el tot on et demanaven una part, o al revés. Compta quantes peces iguals hi ha a la figura i mira quantes n'entren a la resposta.",
   "PAS_INTERMEDI_PER_RESPOSTA": "El valor que has triat és correcte, però és un pas intermedi, no el que et demanen. Torna a llegir la pregunta i mira quina magnitud has d'acabar donant: sovint només falta una operació més.",
   "POTENCIA_DE_SUMA": "Aquí els dos nombres es MULTIPLIQUEN dins del parèntesi, no se sumen: la potència és d'un producte, $(a\\cdot b)^n$, no d'una suma, $(a+b)^n$.",
   "PROGRESSIO_INVENTADA": "El terme s'ha de calcular seguint estrictament la regla que defineix la successió (el terme general o la relació de recurrència), no un patró aproximat o inventat.",
-  "SIMPLIFICACIO_INCOMPLETA": "Encara es pot simplificar més: busca el m.c.d. del numerador i el denominador i divideix-los pel m.c.d. d'un sol cop.",
   "SUMA_CATETS_SENSE_QUADRAT": "Has sumat els costats directament. Pitàgores diu que es sumen els seus QUADRATS, i al final es fa l'arrel del resultat.",
   "SUMA_EN_LLOC_RESTA": "Sumar un nombre negatiu és restar-lo.",
   "TERME_OBLIDAT_OPERACIO": "T'has deixat algun terme pel camí en combinar els polinomis: revisa'ls tots un per un, grau a grau.",
@@ -244,7 +243,7 @@ window.FULL = {
    "enunciat": "$a=12$ cm, $b=14$ cm, $c=6$ cm",
    "opcions": [
     "No es pot saber sense conèixer els angles",
-    "Només es pot saber comparant $12$ amb $14$, no cal mirar el $6$",
+    "No, perquè $14$ és més gran que $12$ i que $6$",
     "No es pot formar cap triangle",
     "Sí que es pot formar un triangle"
    ],
@@ -253,7 +252,7 @@ window.FULL = {
     "Compara $12+6$ amb $14$."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDMsICJkaWFnIjogWyJMYSBkZXNpZ3VhbHRhdCB0cmlhbmd1bGFyIGVzIGNvbXByb3ZhIG5vbcOpcyBhbWIgbGVzIHRyZXMgbG9uZ2l0dWRzIGRvbmFkZXMsIHNlbnNlIGNhcCBhbmdsZS4iLCAiQ2FsIGNvbXByb3ZhciBsYSBkZXNpZ3VhbHRhdCBhbWIgZWxzIERPUyBjb3N0YXRzIG3DqXMgY3VydHMgc3VtYXRzICgkMTIrNiQpIGNvbnRyYSBlbCBtw6lzIGxsYXJnICgkMTQkKSwgbm8gY29tcGFyYXIgZG9zIGNvc3RhdHMgcXVhbHNzZXZvbCBlbnRyZSBzaS4iLCAiQ29tcHJvdmEtaG86IGVscyBjb3N0YXRzIG3DqXMgY3VydHMgc3VtZW4gJDEyKzY9MTgkLCBxdWUgU8ONIMOpcyBtw6lzIGdyYW4gcXVlICQxNCQuIExhIGRlc2lndWFsdGF0IHRyaWFuZ3VsYXIgZXMgY29tcGxlaXggZW4gYXF1ZXN0IGNhcy4iLCAiIl0sICJlcnIiOiBbIkVTX1BPVF9ERVRFUk1JTkFSIiwgIkNPU1RBVFNfTUFMX1RSSUFUUyIsICJWRVJFRElDVEVfSU5WRVJUSVQiLCAiIl0sICJyZXMiOiBbIkNvc3RhdHMgbcOpcyBjdXJ0czogJDEyJCBpICQ2JC4gJDEyKzY9MTg+MTQkOiBlcyBjb21wbGVpeCBsYSBkZXNpZ3VhbHRhdCB0cmlhbmd1bGFyLCBlcyBwb3QgZm9ybWFyIHVuIHRyaWFuZ2xlIl19"
+   "clau": "eyJvayI6IDMsICJkaWFnIjogWyJMYSBkZXNpZ3VhbHRhdCB0cmlhbmd1bGFyIGVzIGNvbXByb3ZhIG5vbcOpcyBhbWIgbGVzIHRyZXMgbG9uZ2l0dWRzIGRvbmFkZXMsIHNlbnNlIGNhcCBhbmdsZS4iLCAiUXVlICQxNCQgc2lndWkgZWwgY29zdGF0IG3DqXMgbGxhcmcgbm8gaG8gaW1wZWRlaXguIENhbCBjb21wYXJhci1sbyBhbWIgbGEgc3VtYSBkZWxzIGFsdHJlcyBkb3M6ICQxMis2PTE4JCwgbcOpcyBncmFuIHF1ZSAkMTQkLiIsICJDb21wcm92YS1obzogZWxzIGNvc3RhdHMgbcOpcyBjdXJ0cyBzdW1lbiAkMTIrNj0xOCQsIHF1ZSBTw40gw6lzIG3DqXMgZ3JhbiBxdWUgJDE0JC4gTGEgZGVzaWd1YWx0YXQgdHJpYW5ndWxhciBlcyBjb21wbGVpeCBlbiBhcXVlc3QgY2FzLiIsICIiXSwgImVyciI6IFsiRVNfUE9UX0RFVEVSTUlOQVIiLCAiQ09TVEFUU19NQUxfVFJJQVRTIiwgIlZFUkVESUNURV9JTlZFUlRJVCIsICIiXSwgInJlcyI6IFsiQ29zdGF0cyBtw6lzIGN1cnRzOiAkMTIkIGkgJDYkLiAkMTIrNj0xOD4xNCQ6IGVzIGNvbXBsZWl4IGxhIGRlc2lndWFsdGF0IHRyaWFuZ3VsYXIsIGVzIHBvdCBmb3JtYXIgdW4gdHJpYW5nbGUiXX0="
   },
   {
    "id": "123a",
@@ -697,7 +696,7 @@ window.FULL = {
    "opcions": [
     "$AB=16$ cm, $AC=12$ cm, $BC=20$ cm",
     "$AB=12$ cm, $AC=16$ cm, $BC=28$ cm",
-    "$AB=12$ cm, $AC=16$ cm, $BC=\\sqrt{400}$ cm sense simplificar",
+    "$AB=12$ cm, $AC=16$ cm, $BC\\approx10{,}58$ cm",
     "$AB=12$ cm, $AC=16$ cm, $BC=20$ cm"
    ],
    "pistes": [
@@ -705,7 +704,7 @@ window.FULL = {
     "La hipotenusa $BC$ s'obté amb Pitàgores: $BC=\\sqrt{AB^2+AC^2}$."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDMsICJkaWFnIjogWyJIYXMgaW50ZXJjYW52aWF0IHF1aW4gY29zdGF0IMOpcyAkQUIkIGkgcXVpbiDDqXMgJEFDJDogbCdlbnVuY2lhdCBkaXUgZXhwbMOtY2l0YW1lbnQgcXVlIGxhIGJhc2UgJEFCJCDDqXMgJDEyJCBjbSBpIGwnYWx0dXJhICRBQyQgw6lzICQxNiQgY20uIiwgIiQyOCQgc3VydCBkZSBzdW1hciAkMTIrMTYkIGRpcmVjdGFtZW50OiBsYSBoaXBvdGVudXNhIHMnb2J0w6kgYXBsaWNhbnQgUGl0w6Bnb3JlcyAoJFxcc3FydHsxMl4yKzE2XjJ9JCksIG5vIHN1bWFudCBlbHMgY2F0ZXRzLiIsICIkXFxzcXJ0ezQwMH0kIFPDjSDDqXMgY29ycmVjdGUgY29tIGEgcGFzIGludGVybWVkaSwgcGVyw7IgZXMgc2ltcGxpZmljYSBleGFjdGFtZW50IGEgJDIwJCBjbSAow6lzIHVuIHF1YWRyYXQgcGVyZmVjdGUpOiBjYWwgYWNhYmFyIGRlIHNpbXBsaWZpY2FyIGwnYXJyZWwuIiwgIiJdLCAiZXJyIjogWyJDQVRFVF9NQUxfSURFTlRJRklDQVQiLCAiU1VNQV9DQVRFVFNfU0VOU0VfUVVBRFJBVCIsICJTSU1QTElGSUNBQ0lPX0lOQ09NUExFVEEiLCAiIl0sICJyZXMiOiBbIiRCQz1cXHNxcnR7MTJeMisxNl4yfT1cXHNxcnR7NDAwfT0yMCQiXX0=",
+   "clau": "eyJvayI6IDMsICJkaWFnIjogWyJIYXMgaW50ZXJjYW52aWF0IHF1aW4gY29zdGF0IMOpcyAkQUIkIGkgcXVpbiDDqXMgJEFDJDogbCdlbnVuY2lhdCBkaXUgZXhwbMOtY2l0YW1lbnQgcXVlIGxhIGJhc2UgJEFCJCDDqXMgJDEyJCBjbSBpIGwnYWx0dXJhICRBQyQgw6lzICQxNiQgY20uIiwgIiQyOCQgc3VydCBkZSBzdW1hciAkMTIrMTYkIGRpcmVjdGFtZW50OiBsYSBoaXBvdGVudXNhIHMnb2J0w6kgYXBsaWNhbnQgUGl0w6Bnb3JlcyAoJFxcc3FydHsxMl4yKzE2XjJ9JCksIG5vIHN1bWFudCBlbHMgY2F0ZXRzLiIsICJIYXMgcmVzdGF0IGVscyBxdWFkcmF0cywgJFxcc3FydHsxNl4yLTEyXjJ9JCwgY29tIHNpICRBQyQgZm9zIGxhIGhpcG90ZW51c2EuIEwnYW5nbGUgcmVjdGUgw6lzIGVudHJlICRBQiQgaSAkQUMkOiB0b3RzIGRvcyBzw7NuIGNhdGV0cywgaSBlbHMgcXVhZHJhdHMgc2Ugc3VtZW4uIiwgIiJdLCAiZXJyIjogWyJDQVRFVF9NQUxfSURFTlRJRklDQVQiLCAiU1VNQV9DQVRFVFNfU0VOU0VfUVVBRFJBVCIsICJDQVRFVF9ISVBPVEVOVVNBX0NPTkZPU09TIiwgIiJdLCAicmVzIjogWyIkQkM9XFxzcXJ0ezEyXjIrMTZeMn09XFxzcXJ0ezQwMH09MjAkIl19",
    "figura": "<svg class=\"figura\" viewBox=\"0 0 257 241\" role=\"img\" xmlns=\"http://www.w3.org/2000/svg\"><title>Rectangle de AB = 12 cm per AC = 16 cm amb la diagonal marcada.</title><g transform=\"translate(107.6,14.0)\"><polygon points=\"0.0,0.0 135.0,0.0 135.0,180.0 0.0,180.0\" fill=\"var(--fig-plena, #E9F0F6)\" stroke=\"currentColor\" stroke-width=\"2\"/><line class=\"fig-cota\" x1=\"0.0\" y1=\"182.5\" x2=\"0.0\" y2=\"199.5\" stroke=\"currentColor\" stroke-width=\"0.9\" stroke-opacity=\"0.65\"/><line class=\"fig-cota\" x1=\"135.0\" y1=\"182.5\" x2=\"135.0\" y2=\"199.5\" stroke=\"currentColor\" stroke-width=\"0.9\" stroke-opacity=\"0.65\"/><line class=\"fig-cota\" x1=\"0.0\" y1=\"196.0\" x2=\"135.0\" y2=\"196.0\" stroke=\"currentColor\" stroke-width=\"1.1\"/><line class=\"fig-cota\" x1=\"-4.0\" y1=\"192.0\" x2=\"4.0\" y2=\"200.0\" stroke=\"currentColor\" stroke-width=\"1.1\"/><line class=\"fig-cota\" x1=\"131.0\" y1=\"192.0\" x2=\"139.0\" y2=\"200.0\" stroke=\"currentColor\" stroke-width=\"1.1\"/><line class=\"fig-cota\" x1=\"-2.5\" y1=\"0.0\" x2=\"-19.5\" y2=\"0.0\" stroke=\"currentColor\" stroke-width=\"0.9\" stroke-opacity=\"0.65\"/><line class=\"fig-cota\" x1=\"-2.5\" y1=\"180.0\" x2=\"-19.5\" y2=\"180.0\" stroke=\"currentColor\" stroke-width=\"0.9\" stroke-opacity=\"0.65\"/><line class=\"fig-cota\" x1=\"-16.0\" y1=\"0.0\" x2=\"-16.0\" y2=\"180.0\" stroke=\"currentColor\" stroke-width=\"1.1\"/><line class=\"fig-cota\" x1=\"-12.0\" y1=\"-4.0\" x2=\"-20.0\" y2=\"4.0\" stroke=\"currentColor\" stroke-width=\"1.1\"/><line class=\"fig-cota\" x1=\"-12.0\" y1=\"176.0\" x2=\"-20.0\" y2=\"184.0\" stroke=\"currentColor\" stroke-width=\"1.1\"/><line x1=\"0.0\" y1=\"180.0\" x2=\"135.0\" y2=\"0.0\" stroke=\"var(--fig-marca, #B3453C)\" stroke-width=\"2\"/><text x=\"67.5\" y=\"210.4\" text-anchor=\"middle\" class=\"fig-etq\">AB = 12 cm</text><text x=\"-57\" y=\"93.4\" text-anchor=\"middle\" class=\"fig-etq\">AC = 16 cm</text><text x=\"60.1\" y=\"121.6\" text-anchor=\"middle\" class=\"fig-etq\">BC</text></g></svg>"
   },
   {

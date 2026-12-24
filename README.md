@@ -551,6 +551,8 @@ per les dues bandes. Vegeu `tests/LLEGEIX-ME.md`.
 
 ## Abans de publicar
 
+- **L'opció, només el valor.** Què ha fallat ho diu el missatge, no l'opció
+  (`docs/AUTHORING-GUIDE.md` §4.2 bis; ho comprova `tests/test_missatges.py`).
 - **Repassa els `revisio/REVISIO-fullN.html`.** És la clau de respostes completa:
   enunciat, opcions, quina és correcta, el diagnòstic de cada distractor i la
   resolució. Un build net només garanteix que les regles de validació es

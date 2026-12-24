@@ -220,9 +220,9 @@ window.FULL = {
    "enunciat": "Segons l'enunciat, si la persona és malalta el test dona positiu $9$ de cada $10$ vegades. Quina és la probabilitat que el test doni positiu SABENT que la persona és malalta? (és a dir, $P(\\text{positiu}|\\text{malalt})$)",
    "opcions": [
     "$P(\\text{positiu}|\\text{malalt})=\\dfrac{9}{10}$",
-    "$P(\\text{positiu}|\\text{malalt})=\\dfrac{9}{108}$, dividint pel total de positius en lloc del total de malalts",
-    "$P(\\text{positiu}|\\text{malalt})=\\dfrac{1}{10}$, agafant la probabilitat de fals positiu per error",
-    "$P(\\text{positiu}|\\text{malalt})=\\dfrac{9}{1000}$, dividint pel total de la població en lloc del total de malalts"
+    "$P(\\text{positiu}|\\text{malalt})=\\dfrac{9}{108}$",
+    "$P(\\text{positiu}|\\text{malalt})=\\dfrac{1}{10}$",
+    "$P(\\text{positiu}|\\text{malalt})=\\dfrac{9}{1000}$"
    ],
    "pistes": [
     "Aquesta dada la dona directament l'enunciat: la probabilitat de positiu entre els malalts.",
@@ -243,9 +243,9 @@ window.FULL = {
    "enunciat": "D'entre els $28$ HOMES només, quina és la probabilitat que hagi menjat peix? (és a dir, $P(\\text{peix}|\\text{home})$)",
    "opcions": [
     "$P(\\text{peix}|\\text{home})=\\dfrac{12}{28}=\\dfrac{3}{7}$",
-    "$P(\\text{peix}|\\text{home})=\\dfrac{12}{60}=\\dfrac{1}{5}$, dividint pel total de persones en lloc del total d'homes",
-    "$P(\\text{peix}|\\text{home})=\\dfrac{12}{32}$, dividint pel total de dones en lloc del total d'homes",
-    "$P(\\text{peix}|\\text{home})=\\dfrac{20}{28}$, agafant els homes que han menjat carn en lloc de peix"
+    "$P(\\text{peix}|\\text{home})=\\dfrac{12}{60}=\\dfrac{1}{5}$",
+    "$P(\\text{peix}|\\text{home})=\\dfrac{12}{32}$",
+    "$P(\\text{peix}|\\text{home})=\\dfrac{20}{28}$"
    ],
    "pistes": [
     "\"D'entre els homes\" vol dir que el denominador és el total d'homes, $28$, no el total del dinar.",
@@ -265,10 +265,10 @@ window.FULL = {
    "encapcalament": "En el mateix dinar de l'exercici 254 (28 homes i 32 dones; 16 homes i 20 dones han menjat carn, i la resta, peix), ara ens fixem només en un grup cada vegada.",
    "enunciat": "D'entre les $24$ persones que han menjat PEIX, quina és la probabilitat que sigui home? (és a dir, $P(\\text{home}|\\text{peix})$)",
    "opcions": [
-    "$P(\\text{home}|\\text{peix})=\\dfrac{12}{60}=\\dfrac{1}{5}$, dividint pel total de persones en lloc del total que ha menjat peix",
+    "$P(\\text{home}|\\text{peix})=\\dfrac{12}{60}=\\dfrac{1}{5}$",
     "$P(\\text{home}|\\text{peix})=\\dfrac{12}{24}=\\dfrac{1}{2}$",
-    "$P(\\text{home}|\\text{peix})=\\dfrac{12}{28}$, fent servir el denominador de l'apartat anterior per error",
-    "$P(\\text{home}|\\text{peix})=\\dfrac{24}{60}$, calculant en realitat $P(\\text{peix})$"
+    "$P(\\text{home}|\\text{peix})=\\dfrac{12}{28}$",
+    "$P(\\text{home}|\\text{peix})=\\dfrac{24}{60}$"
    ],
    "pistes": [
     "El total de persones que han menjat peix és $24$ ($12$ homes + $12$ dones): aquest és el denominador.",
@@ -311,17 +311,17 @@ window.FULL = {
    "encapcalament": "En una revisió mèdica a 50 persones, 20 són fumadores. Tenen tos 14 de les fumadores i 9 de les no fumadores.",
    "enunciat": "D'entre les $50$ persones enquestades, quina és la probabilitat que una triada a l'atzar sigui fumadora I tingui tos?",
    "opcions": [
-    "$P(\\text{F i T})=\\dfrac{9}{50}$, agafant les no fumadores amb tos per error",
+    "$P(\\text{F i T})=\\dfrac{9}{50}$",
     "$P(\\text{F i T})=\\dfrac{14}{50}=\\dfrac{7}{25}$",
-    "$P(\\text{F i T})=\\dfrac{20}{50}+\\dfrac{23}{50}=\\dfrac{43}{50}$, sumant la probabilitat de fumar amb la de tenir tos",
-    "$P(\\text{F i T})=\\dfrac{14}{20}=\\dfrac{7}{10}$, dividint pel total de fumadores en lloc del total de persones"
+    "$P(\\text{F i T})=\\dfrac{20}{50}+\\dfrac{23}{50}=\\dfrac{43}{50}$",
+    "$P(\\text{F i T})=\\dfrac{14}{20}=\\dfrac{7}{10}$"
    ],
    "pistes": [
     "\"Fumadora i tos\" alhora: quantes persones compleixen totes dues coses?",
     "El denominador és el total de persones enquestades, $50$."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDEsICJkaWFnIjogWyIkOSQgc8OzbiBsZXMgcGVyc29uZXMgTk8gZnVtYWRvcmVzIGFtYiB0b3M6IGxlcyBmdW1hZG9yZXMgYW1iIHRvcyBzw7NuICQxNCQuIiwgIiIsICJcIkZ1bWFkb3JhIEkgdG9zXCIgKGFtYiBsYSBJKSDDqXMgdW5hIGludGVyc2VjY2nDsywgbm8gdW5hIHVuacOzOiBubyBlcyBjb3VlbiBzdW1hbnQgbGVzIHByb2JhYmlsaXRhdHMgaW5kaXZpZHVhbHMsIGNhbCBjb21wdGFyIGRpcmVjdGFtZW50IHF1YW50ZXMgcGVyc29uZXMgY29tcGxlaXhlbiB0b3RlcyBkdWVzIGNvbmRpY2lvbnMgYWxob3JhLiIsICJcIlRyaWFkYSBhIGwnYXR6YXJcIiBzZW5zZSBjYXAgY29uZGljacOzIHByw6h2aWEgdm9sIGRpciBxdWUgZWwgZGVub21pbmFkb3Igw6lzIGVsIHRvdGFsIGRlIHBlcnNvbmVzIGVucXVlc3RhZGVzICgkNTAkKSwgbm8gbm9tw6lzIGVsIGRlIGZ1bWFkb3Jlcy4gUXVhbiBlcyBkZW1hbmEgbGEgcHJvYmFiaWxpdGF0IERJTlMgZCd1biBncnVwIGNvbmNyZXQgKG5vIGRlIHRvdGEgbGEgcG9ibGFjacOzKSwgZWwgZGVub21pbmFkb3IgaGEgZGUgc2VyIGxhIG1pZGEgZCdhcXVlbGwgZ3J1cCwgbm8gZWwgdG90YWwgZGUgdG90cyBlbHMgY2Fzb3MuIl0sICJlcnIiOiBbIkNBU09TX0ZBVk9SQUJMRVNfTUFMX0NPTVBUQVRTIiwgIiIsICJVTklPX0lOVEVSU0VDQ0lPX0NPTkZPU0VTIiwgIlBST0JBQklMSVRBVF9DT05ESUNJT05BREFfTUFMIl0sICJyZXMiOiBbIiQxNCQgZGUgbGVzICQ1MCQgcGVyc29uZXMgc8OzbiBmdW1hZG9yZXMgaSB0ZW5lbiB0b3M6ICRQKFxcdGV4dHtGIGkgVH0pPVxcZGZyYWN7MTR9ezUwfT1cXGRmcmFjezd9ezI1fSQiXX0=",
+   "clau": "eyJvayI6IDEsICJkaWFnIjogWyIkOSQgc8OzbiBsZXMgcGVyc29uZXMgTk8gZnVtYWRvcmVzIGFtYiB0b3M6IGxlcyBmdW1hZG9yZXMgYW1iIHRvcyBzw7NuICQxNCQuIiwgIiIsICLCq0Z1bWFkb3JhIGkgYW1iIHRvc8K7IMOpcyB1bmEgaW50ZXJzZWNjacOzLCBubyB1bmEgdW5pw7M6IGxlcyBkdWVzIHByb2JhYmlsaXRhdHMgbm8gc2Ugc3VtZW4uIENhbCBjb21wdGFyIHF1YW50ZXMgcGVyc29uZXMgY29tcGxlaXhlbiBsZXMgZHVlcyBjb25kaWNpb25zIGFsaG9yYS4iLCAiXCJUcmlhZGEgYSBsJ2F0emFyXCIgc2Vuc2UgY2FwIGNvbmRpY2nDsyBwcsOodmlhIHZvbCBkaXIgcXVlIGVsIGRlbm9taW5hZG9yIMOpcyBlbCB0b3RhbCBkZSBwZXJzb25lcyBlbnF1ZXN0YWRlcyAoJDUwJCksIG5vIG5vbcOpcyBlbCBkZSBmdW1hZG9yZXMuIFF1YW4gZXMgZGVtYW5hIGxhIHByb2JhYmlsaXRhdCBESU5TIGQndW4gZ3J1cCBjb25jcmV0IChubyBkZSB0b3RhIGxhIHBvYmxhY2nDsyksIGVsIGRlbm9taW5hZG9yIGhhIGRlIHNlciBsYSBtaWRhIGQnYXF1ZWxsIGdydXAsIG5vIGVsIHRvdGFsIGRlIHRvdHMgZWxzIGNhc29zLiJdLCAiZXJyIjogWyJDQVNPU19GQVZPUkFCTEVTX01BTF9DT01QVEFUUyIsICIiLCAiVU5JT19JTlRFUlNFQ0NJT19DT05GT1NFUyIsICJQUk9CQUJJTElUQVRfQ09ORElDSU9OQURBX01BTCJdLCAicmVzIjogWyIkMTQkIGRlIGxlcyAkNTAkIHBlcnNvbmVzIHPDs24gZnVtYWRvcmVzIGkgdGVuZW4gdG9zOiAkUChcXHRleHR7RiBpIFR9KT1cXGRmcmFjezE0fXs1MH09XFxkZnJhY3s3fXsyNX0kIl19",
    "figura": "<svg class=\"figura\" viewBox=\"0 0 274 156\" role=\"img\" xmlns=\"http://www.w3.org/2000/svg\"><title>Taula de doble entrada: files Fumador, No fumador, columnes Tos, No tos, amb els totals de cada fila, cada columna i el total general.</title><rect x=\"14.0\" y=\"14.0\" width=\"78.0\" height=\"32.0\" fill=\"var(--fig-plena, #E9F0F6)\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"53.0\" y=\"34.0\" text-anchor=\"middle\" class=\"fig-etq fig-etq-nom\"></text><rect x=\"92.0\" y=\"14.0\" width=\"56.0\" height=\"32.0\" fill=\"var(--fig-plena, #E9F0F6)\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"120.0\" y=\"34.0\" text-anchor=\"middle\" class=\"fig-etq fig-etq-nom\">Tos</text><rect x=\"148.0\" y=\"14.0\" width=\"56.0\" height=\"32.0\" fill=\"var(--fig-plena, #E9F0F6)\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"176.0\" y=\"34.0\" text-anchor=\"middle\" class=\"fig-etq fig-etq-nom\">No tos</text><rect x=\"204.0\" y=\"14.0\" width=\"56.0\" height=\"32.0\" fill=\"var(--fig-plena, #E9F0F6)\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"232.0\" y=\"34.0\" text-anchor=\"middle\" class=\"fig-etq fig-etq-nom\">Total</text><rect x=\"14.0\" y=\"46.0\" width=\"78.0\" height=\"32.0\" fill=\"var(--fig-plena, #E9F0F6)\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"53.0\" y=\"66.0\" text-anchor=\"middle\" class=\"fig-etq fig-etq-nom\">Fumador</text><rect x=\"92.0\" y=\"46.0\" width=\"56.0\" height=\"32.0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"120.0\" y=\"66.0\" text-anchor=\"middle\" class=\"fig-etq fig-etq-nom petita\">14</text><rect x=\"148.0\" y=\"46.0\" width=\"56.0\" height=\"32.0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"176.0\" y=\"66.0\" text-anchor=\"middle\" class=\"fig-etq fig-etq-nom petita\">6</text><rect x=\"204.0\" y=\"46.0\" width=\"56.0\" height=\"32.0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"232.0\" y=\"66.0\" text-anchor=\"middle\" class=\"fig-etq fig-etq-nom petita\">20</text><rect x=\"14.0\" y=\"78.0\" width=\"78.0\" height=\"32.0\" fill=\"var(--fig-plena, #E9F0F6)\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"53.0\" y=\"98.0\" text-anchor=\"middle\" class=\"fig-etq fig-etq-nom\">No fumador</text><rect x=\"92.0\" y=\"78.0\" width=\"56.0\" height=\"32.0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"120.0\" y=\"98.0\" text-anchor=\"middle\" class=\"fig-etq fig-etq-nom petita\">9</text><rect x=\"148.0\" y=\"78.0\" width=\"56.0\" height=\"32.0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"176.0\" y=\"98.0\" text-anchor=\"middle\" class=\"fig-etq fig-etq-nom petita\">21</text><rect x=\"204.0\" y=\"78.0\" width=\"56.0\" height=\"32.0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"232.0\" y=\"98.0\" text-anchor=\"middle\" class=\"fig-etq fig-etq-nom petita\">30</text><rect x=\"14.0\" y=\"110.0\" width=\"78.0\" height=\"32.0\" fill=\"var(--fig-plena, #E9F0F6)\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"53.0\" y=\"130.0\" text-anchor=\"middle\" class=\"fig-etq fig-etq-nom\">Total</text><rect x=\"92.0\" y=\"110.0\" width=\"56.0\" height=\"32.0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"120.0\" y=\"130.0\" text-anchor=\"middle\" class=\"fig-etq fig-etq-nom petita\">23</text><rect x=\"148.0\" y=\"110.0\" width=\"56.0\" height=\"32.0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"176.0\" y=\"130.0\" text-anchor=\"middle\" class=\"fig-etq fig-etq-nom petita\">27</text><rect x=\"204.0\" y=\"110.0\" width=\"56.0\" height=\"32.0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"232.0\" y=\"130.0\" text-anchor=\"middle\" class=\"fig-etq fig-etq-nom petita\">50</text></svg>"
   },
   {
@@ -334,10 +334,10 @@ window.FULL = {
    "encapcalament": "En una revisió mèdica a 50 persones, 20 són fumadores. Tenen tos 14 de les fumadores i 9 de les no fumadores.",
    "enunciat": "D'entre les $20$ persones FUMADORES, quina és la probabilitat que tinguin tos?",
    "opcions": [
-    "$P(\\text{T}|\\text{F})=\\dfrac{14}{23}$, dividint pel total de persones amb tos en lloc del total de fumadores",
+    "$P(\\text{T}|\\text{F})=\\dfrac{14}{23}$",
     "$P(\\text{T}|\\text{F})=\\dfrac{14}{20}=\\dfrac{7}{10}$",
-    "$P(\\text{T}|\\text{F})=\\dfrac{14}{50}=\\dfrac{7}{25}$, dividint pel total de persones en lloc del total de fumadores",
-    "$P(\\text{T}|\\text{F})=\\dfrac{23}{50}$, calculant en realitat la probabilitat general de tenir tos"
+    "$P(\\text{T}|\\text{F})=\\dfrac{14}{50}=\\dfrac{7}{25}$",
+    "$P(\\text{T}|\\text{F})=\\dfrac{23}{50}$"
    ],
    "pistes": [
     "El grup de referència són les $20$ fumadores: aquest és el denominador.",
@@ -357,10 +357,10 @@ window.FULL = {
    "encapcalament": "Hi ha dues caixes. La caixa A té 2 boles vermelles i 1 blava; la caixa B té 1 bola vermella i 3 de blaves. Triem una caixa a l'atzar (mateixa probabilitat per a totes dues) i, sense mirar quina és, en traiem una bola.",
    "enunciat": "La caixa A té $2$ boles vermelles i $1$ de blava. Quina és la probabilitat de triar la caixa A i treure'n una bola vermella?",
    "opcions": [
-    "$P(A,V)=\\dfrac{2}{3}$, agafant només la probabilitat de la caixa A",
+    "$P(A,V)=\\dfrac{2}{3}$",
     "$P(A,V)=\\dfrac{1}{2}\\cdot\\dfrac{2}{3}=\\dfrac{1}{3}$",
     "$P(A,V)=\\dfrac{1}{2}+\\dfrac{2}{3}=\\dfrac{7}{6}$",
-    "$P(A,V)=\\dfrac{1}{2}\\cdot\\dfrac{1}{4}=\\dfrac{1}{8}$, fent servir la proporció de vermelles de la caixa B per error"
+    "$P(A,V)=\\dfrac{1}{2}\\cdot\\dfrac{1}{4}=\\dfrac{1}{8}$"
    ],
    "pistes": [
     "Segueix el camí: primer la branca «Caixa A» ($1/2$), després la branca «V» que en penja ($2/3$).",
@@ -381,9 +381,9 @@ window.FULL = {
    "enunciat": "Amb $P(A,V)=1/3$ ja calculat, i sabent que la caixa B dona una vermella amb probabilitat $1/4$, quina és la probabilitat, en total, de treure una bola vermella (sigui de la caixa que sigui)?",
    "opcions": [
     "$P(V)=\\dfrac{1}{3}+\\dfrac{1}{8}=\\dfrac{11}{24}$",
-    "$P(V)=\\dfrac{1}{3}\\cdot\\dfrac{1}{8}=\\dfrac{1}{24}$, multiplicant els dos camins en lloc de sumar-los",
-    "$P(V)=\\dfrac{2}{3}+\\dfrac{1}{4}=\\dfrac{11}{12}$, sumant les dues branques «V» directament, sense multiplicar-les abans per la probabilitat de triar cada caixa",
-    "$P(V)=\\dfrac{1}{3}$, oblidant el camí que passa per la caixa B"
+    "$P(V)=\\dfrac{1}{3}\\cdot\\dfrac{1}{8}=\\dfrac{1}{24}$",
+    "$P(V)=\\dfrac{2}{3}+\\dfrac{1}{4}=\\dfrac{11}{12}$",
+    "$P(V)=\\dfrac{1}{3}$"
    ],
    "pistes": [
     "Hi ha dos camins que acaben en «vermella»: per la caixa A ($1/3$, calculat a l'apartat anterior) i per la caixa B.",
@@ -391,7 +391,7 @@ window.FULL = {
     "Suma els dos camins."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDAsICJkaWFnIjogWyIiLCAiSGkgaGEgZHVlcyBtYW5lcmVzIERJRkVSRU5UUyBpIGluY29tcGF0aWJsZXMgZCdhY2FiYXIgYW1iIHVuYSBib2xhIHZlcm1lbGxhIChwZXIgbGEgY2FpeGEgQSBvIHBlciBsYSBjYWl4YSBCKTogcXVhbiB1biByZXN1bHRhdCBlcyBwb3Qgb2J0ZW5pciBwZXIgY2FtaW5zIHF1ZSBleGNsb3VlbiBsJ2FsdHJlLCBsZXMgcHJvYmFiaWxpdGF0cyBzZSBzdW1lbi4iLCAiQWJhbnMgZGUgc3VtYXIgZWxzIGRvcyBjYW1pbnMsIGNhbCBjYWxjdWxhciBsYSBwcm9iYWJpbGl0YXQgZGUgQ0FEQSBjYW3DrSBzZW5jZXIgKHRyaWFyIGxhIGNhaXhhIEkgZGVzcHLDqXMgbGEgYm9sYSB2ZXJtZWxsYSksIG5vIG5vbcOpcyBsYSBicmFuY2EgZmluYWwgZGVsIGRhdS4iLCAiVW5hIGJvbGEgdmVybWVsbGEgdGFtYsOpIGVzIHBvdCB0cmV1cmUgdHJpYW50IGxhIGNhaXhhIEIgKGVuY2FyYSBxdWUgaGkgaGFnaSBtZW55cyBwcm9iYWJpbGl0YXQpOiBjYWwgc3VtYXItaGkgdGFtYsOpIGFxdWVzdCBjYW3DrSwgJDEvOCQuIl0sICJlcnIiOiBbIiIsICJVTklPX0lOVEVSU0VDQ0lPX0NPTkZPU0VTIiwgIkNBTUlfQVJCUkVfTUFMX01VTFRJUExJQ0FUIiwgIkNBU09TX0ZBVk9SQUJMRVNfTUFMX0NPTVBUQVRTIl0sICJyZXMiOiBbIkNhbcOtIHBlciBCOiAkUChCLFYpPVxcZGZyYWN7MX17Mn1cXGNkb3RcXGRmcmFjezF9ezR9PVxcZGZyYWN7MX17OH0kLiBTdW1hbnQtaGkgZWwgZGUgQSAoJDEvMyQpOiAkXFxkZnJhY3sxfXszfStcXGRmcmFjezF9ezh9PVxcZGZyYWN7OH17MjR9K1xcZGZyYWN7M317MjR9PVxcZGZyYWN7MTF9ezI0fSQiXX0=",
+   "clau": "eyJvayI6IDAsICJkaWFnIjogWyIiLCAiSGkgaGEgZHVlcyBtYW5lcmVzIERJRkVSRU5UUyBpIGluY29tcGF0aWJsZXMgZCdhY2FiYXIgYW1iIHVuYSBib2xhIHZlcm1lbGxhIChwZXIgbGEgY2FpeGEgQSBvIHBlciBsYSBjYWl4YSBCKTogcXVhbiB1biByZXN1bHRhdCBlcyBwb3Qgb2J0ZW5pciBwZXIgY2FtaW5zIHF1ZSBleGNsb3VlbiBsJ2FsdHJlLCBsZXMgcHJvYmFiaWxpdGF0cyBzZSBzdW1lbi4iLCAiQWJhbnMgZGUgc3VtYXIgZWxzIGRvcyBjYW1pbnMsIGNhbCBjYWxjdWxhciBsYSBwcm9iYWJpbGl0YXQgZGUgY2FkYSBjYW3DrSBzZW5jZXIgKHRyaWFyIGxhIGNhaXhhIGkgZGVzcHLDqXMgbGEgYm9sYSB2ZXJtZWxsYSksIG5vIG5vbcOpcyBsYSBicmFuY2EgZmluYWwuIiwgIlVuYSBib2xhIHZlcm1lbGxhIHRhbWLDqSBlcyBwb3QgdHJldXJlIHRyaWFudCBsYSBjYWl4YSBCIChlbmNhcmEgcXVlIGhpIGhhZ2kgbWVueXMgcHJvYmFiaWxpdGF0KTogY2FsIHN1bWFyLWhpIHRhbWLDqSBhcXVlc3QgY2Ftw60sICQxLzgkLiJdLCAiZXJyIjogWyIiLCAiVU5JT19JTlRFUlNFQ0NJT19DT05GT1NFUyIsICJDQU1JX0FSQlJFX01BTF9NVUxUSVBMSUNBVCIsICJDQVNPU19GQVZPUkFCTEVTX01BTF9DT01QVEFUUyJdLCAicmVzIjogWyJDYW3DrSBwZXIgQjogJFAoQixWKT1cXGRmcmFjezF9ezJ9XFxjZG90XFxkZnJhY3sxfXs0fT1cXGRmcmFjezF9ezh9JC4gU3VtYW50LWhpIGVsIGRlIEEgKCQxLzMkKTogJFxcZGZyYWN7MX17M30rXFxkZnJhY3sxfXs4fT1cXGRmcmFjezh9ezI0fStcXGRmcmFjezN9ezI0fT1cXGRmcmFjezExfXsyNH0kIl19",
    "figura": "<svg class=\"figura\" viewBox=\"0 0 349 172\" role=\"img\" xmlns=\"http://www.w3.org/2000/svg\"><title>Diagrama d'arbre de probabilitat de 2 nivells, amb les probabilitats donades sobre cada branca.</title><g transform=\"translate(-12.0,-32.0)\"><line x1=\"30.0\" y1=\"118.0\" x2=\"180.0\" y2=\"74.0\" stroke=\"currentColor\" stroke-width=\"1.3\"/><circle cx=\"180.0\" cy=\"74.0\" r=\"4.0\" fill=\"var(--fig-plena, #E9F0F6)\" stroke=\"currentColor\" stroke-width=\"1.3\"/><line x1=\"180.0\" y1=\"74.0\" x2=\"330.0\" y2=\"52.0\" stroke=\"currentColor\" stroke-width=\"1.3\"/><circle cx=\"330.0\" cy=\"52.0\" r=\"4.0\" fill=\"var(--fig-plena, #E9F0F6)\" stroke=\"currentColor\" stroke-width=\"1.3\"/><line x1=\"180.0\" y1=\"74.0\" x2=\"330.0\" y2=\"96.0\" stroke=\"currentColor\" stroke-width=\"1.3\"/><circle cx=\"330.0\" cy=\"96.0\" r=\"4.0\" fill=\"var(--fig-plena, #E9F0F6)\" stroke=\"currentColor\" stroke-width=\"1.3\"/><line x1=\"30.0\" y1=\"118.0\" x2=\"180.0\" y2=\"162.0\" stroke=\"currentColor\" stroke-width=\"1.3\"/><circle cx=\"180.0\" cy=\"162.0\" r=\"4.0\" fill=\"var(--fig-plena, #E9F0F6)\" stroke=\"currentColor\" stroke-width=\"1.3\"/><line x1=\"180.0\" y1=\"162.0\" x2=\"330.0\" y2=\"140.0\" stroke=\"currentColor\" stroke-width=\"1.3\"/><circle cx=\"330.0\" cy=\"140.0\" r=\"4.0\" fill=\"var(--fig-plena, #E9F0F6)\" stroke=\"currentColor\" stroke-width=\"1.3\"/><line x1=\"180.0\" y1=\"162.0\" x2=\"330.0\" y2=\"184.0\" stroke=\"currentColor\" stroke-width=\"1.3\"/><circle cx=\"330.0\" cy=\"184.0\" r=\"4.0\" fill=\"var(--fig-plena, #E9F0F6)\" stroke=\"currentColor\" stroke-width=\"1.3\"/><circle cx=\"30.0\" cy=\"118.0\" r=\"4.0\" fill=\"var(--fig-plena, #E9F0F6)\" stroke=\"currentColor\" stroke-width=\"1.3\"/><text x=\"108.1\" y=\"109.5\" text-anchor=\"middle\" class=\"fig-etq petita\">1/2</text><text x=\"253.4\" y=\"55.1\" text-anchor=\"middle\" class=\"fig-etq petita\">2/3</text><text x=\"253.4\" y=\"98.8\" text-anchor=\"middle\" class=\"fig-etq petita\">1/3</text><text x=\"101.9\" y=\"153.5\" text-anchor=\"middle\" class=\"fig-etq petita\">1/2</text><text x=\"253.4\" y=\"143.1\" text-anchor=\"middle\" class=\"fig-etq petita\">1/4</text><text x=\"253.4\" y=\"186.8\" text-anchor=\"middle\" class=\"fig-etq petita\">3/4</text><text x=\"180\" y=\"63.9\" text-anchor=\"middle\" class=\"fig-etq fig-etq-nom petita\">Caixa A</text><text x=\"343\" y=\"55.4\" text-anchor=\"middle\" class=\"fig-etq fig-etq-nom\">V</text><text x=\"343\" y=\"99.4\" text-anchor=\"middle\" class=\"fig-etq fig-etq-nom\">B</text><text x=\"180\" y=\"148.9\" text-anchor=\"middle\" class=\"fig-etq fig-etq-nom petita\">Caixa B</text><text x=\"343\" y=\"143.4\" text-anchor=\"middle\" class=\"fig-etq fig-etq-nom\">V</text><text x=\"343\" y=\"187.4\" text-anchor=\"middle\" class=\"fig-etq fig-etq-nom\">B</text></g></svg>"
   },
   {
@@ -404,9 +404,9 @@ window.FULL = {
    "encapcalament": "Hi ha dues caixes. La caixa A té 2 boles vermelles i 1 blava; la caixa B té 1 bola vermella i 3 de blaves. Triem una caixa a l'atzar (mateixa probabilitat per a totes dues) i, sense mirar quina és, en traiem una bola.",
    "enunciat": "Sabent que la bola ha sortit vermella (amb $P(V)=11/24$ en total), quina és la probabilitat que vingués de la caixa A?",
    "opcions": [
-    "$P(A|V)=\\dfrac{1}{2}$, com si un cop sabent el color, cada caixa tornés a tenir la mateixa probabilitat",
-    "$P(A|V)=P(A,V)=\\dfrac{1}{3}$, confonent la condicionada amb la conjunta",
-    "$P(A|V)=\\dfrac{2}{3}$, agafant la probabilitat de vermella dins la caixa A sense combinar-la amb res més",
+    "$P(A|V)=\\dfrac{1}{2}$",
+    "$P(A|V)=P(A,V)=\\dfrac{1}{3}$",
+    "$P(A|V)=\\dfrac{2}{3}$",
     "$P(A|V)=\\dfrac{P(A,V)}{P(V)}=\\dfrac{1/3}{11/24}=\\dfrac{8}{11}$"
    ],
    "pistes": [
@@ -427,10 +427,10 @@ window.FULL = {
    "encapcalament": "En una revisió mèdica a 50 persones, 20 són fumadores. Tenen tos 14 de les fumadores i 9 de les no fumadores.",
    "enunciat": "D'entre les $23$ persones que TENEN TOS, quina és la probabilitat que siguin fumadores? Compara el resultat amb el de l'apartat anterior.",
    "opcions": [
-    "$P(\\text{F}|\\text{T})=\\dfrac{14}{50}$, dividint pel total de persones en lloc del total amb tos",
-    "$P(\\text{F}|\\text{T})=\\dfrac{14}{23}$, diferent de $P(\\text{T}|\\text{F})=\\dfrac{7}{10}$ de l'exercici anterior",
-    "$P(\\text{F}|\\text{T})=\\dfrac{7}{10}$, el mateix resultat que $P(\\text{T}|\\text{F})$",
-    "$P(\\text{F}|\\text{T})=\\dfrac{9}{23}$, agafant les persones amb tos que NO fumen"
+    "$P(\\text{F}|\\text{T})=\\dfrac{14}{50}$",
+    "$P(\\text{F}|\\text{T})=\\dfrac{14}{23}$",
+    "$P(\\text{F}|\\text{T})=\\dfrac{7}{10}$",
+    "$P(\\text{F}|\\text{T})=\\dfrac{9}{23}$"
    ],
    "pistes": [
     "El total de persones amb tos és $14+9=23$: aquest és ara el denominador.",
@@ -451,9 +451,9 @@ window.FULL = {
    "encapcalament": "Llancem dos daus. Sigui $A$ l'esdeveniment «el primer dau surt parell» i $B$ l'esdeveniment «la suma dels dos daus és $8$».",
    "enunciat": "Sabent que el primer dau ha sortit parell, quina és la probabilitat que la suma sigui $8$? (és a dir, $P(B|A)$)",
    "opcions": [
-    "$P(B|A)=\\dfrac{1}{12}$, confonent-ho amb $P(A\\text{ i }B)$",
-    "$P(B|A)=\\dfrac{2}{18}=\\dfrac{1}{9}$, oblidant-ne una de les tres parelles que sumen $8$",
-    "$P(B|A)=\\dfrac{5}{36}$, calculant en realitat $P(B)$ sense fer servir la condició del primer dau",
+    "$P(B|A)=\\dfrac{1}{12}$",
+    "$P(B|A)=\\dfrac{2}{18}=\\dfrac{1}{9}$",
+    "$P(B|A)=\\dfrac{5}{36}$",
     "$P(B|A)=\\dfrac{3}{18}=\\dfrac{1}{6}$"
    ],
    "pistes": [
@@ -473,10 +473,10 @@ window.FULL = {
    "encapcalament": "D'una població de 1000 persones, 10 tenen una malaltia poc freqüent. Hi ha un test per detectar-la: si la persona és malalta, el test dona positiu 9 de cada 10 vegades; si la persona és sana, el test dona positiu (fals positiu) 1 de cada 10 vegades.",
    "enunciat": "Recorda que el test dona positiu $9$ de cada $10$ vegades quan la persona és malalta, i $1$ de cada $10$ quan és sana (fals positiu). Ara al revés: si el test ha donat POSITIU, quina és la probabilitat que la persona realment estigui malalta? Compara-ho amb el resultat de l'exercici anterior.",
    "opcions": [
-    "$P(\\text{malalt}|\\text{positiu})=\\dfrac{9}{108}=\\dfrac{1}{12}\\approx0{,}083$, molt més petita que $P(\\text{positiu}|\\text{malalt})=\\dfrac{9}{10}=0{,}9$ de l'exercici anterior",
-    "$P(\\text{malalt}|\\text{positiu})=\\dfrac{9}{99}=\\dfrac{1}{11}$, comparant els malalts positius només amb els sans positius",
-    "$P(\\text{malalt}|\\text{positiu})=\\dfrac{9}{10}$, el mateix resultat que $P(\\text{positiu}|\\text{malalt})$",
-    "$P(\\text{malalt}|\\text{positiu})=\\dfrac{9}{1000}$, dividint pel total de la població en lloc del total de positius"
+    "$P(\\text{malalt}|\\text{positiu})=\\dfrac{9}{108}=\\dfrac{1}{12}\\approx0{,}083$",
+    "$P(\\text{malalt}|\\text{positiu})=\\dfrac{9}{99}=\\dfrac{1}{11}$",
+    "$P(\\text{malalt}|\\text{positiu})=\\dfrac{9}{10}$",
+    "$P(\\text{malalt}|\\text{positiu})=\\dfrac{9}{1000}$"
    ],
    "pistes": [
     "Primer, quantes persones en total donen positiu? (malalts positius més sans positius, és a dir, falsos positius)",

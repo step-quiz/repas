@@ -175,11 +175,12 @@ class DosDistractorsAmbElMateixValor(unittest.TestCase):
             nn = [v for v in vals if v is not None]
             if len(nn) == 3 and len(set(nn)) < 3:
                 malgastats.append(it["id"])
-        # Trinquet: avui n'hi ha 1 (l'1/20a, documentat més amunt). El
-        # marge és per no bloquejar contingut nou, però si puja gaire vol dir
-        # que s'estan escrivint distractors que no distingeixen res.
+        # Trinquet: n'hi ha 1 (l'1/20a, documentat més amunt). Fins al
+        # 24/12/2026 el sostre era de 4, i al Full 12 n'hi havia tres més que
+        # ningú no mirava (241c, 251a i 311): si puja, vol dir que s'estan
+        # escrivint distractors que no distingeixen res.
         self.assertLessEqual(
-            len(malgastats), 4,
+            len(malgastats), 1,
             "%d ítems tenen dos distractors amb el mateix valor, i per tant "
             "només dues opcions útils: %s" % (len(malgastats), malgastats[:12]))
 

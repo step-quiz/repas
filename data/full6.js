@@ -118,6 +118,7 @@ window.FULL = {
   "PRODUCTE_MAL": "Has multiplicat els dos nombres que et donaven en comptes d'aïllar la incògnita amb els productes creuats.",
   "PRODUCTE_PER_SUMA": "Has sumat on tocava multiplicar (o al revés). Torna a llegir quina operació es fa sobre les dades.",
   "PROGRESSIO_INVENTADA": "El terme s'ha de calcular seguint estrictament la regla que defineix la successió (el terme general o la relació de recurrència), no un patró aproximat o inventat.",
+  "RAONAMENT_ADDITIU": "Has passat d'una fracció a l'altra sumant. Dues fraccions són equivalents quan es passa d'una a l'altra MULTIPLICANT els dos termes pel mateix nombre.",
   "REPARTIMENT_A_PARTS_IGUALS": "Has repartit a parts iguals. En un repartiment PROPORCIONAL, a cadascú li toca segons el que ha posat.",
   "RESTA_PER_QUOCIENT": "Has restat les dues quantitats. Un percentatge i una raó surten d'una DIVISIÓ: diuen quantes vegades, no quant més.",
   "SIMPLE_PER_COMPOST": "Has fet servir interès compost on l'enunciat diu simple. Amb interès simple els interessos es calculen sempre sobre el capital inicial i cada període dona el mateix.",
@@ -183,14 +184,14 @@ window.FULL = {
     "$180$ g",
     "$300$ g",
     "$320$ g",
-    "$\\dfrac{15}{2}$ g"
+    "$242$ g"
    ],
    "pistes": [
     "Persones i quantitat de salmó són magnituds directament proporcionals: a més persones, més salmó.",
     "Planteja la regla de tres directa $\\dfrac{6\\text{ persones}}{240\\text{ g}}=\\dfrac{8\\text{ persones}}{x}$."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJIYXMgZmV0IHNlcnZpciBsYSByZWdsYSBkZSB0cmVzIGFsIHJldsOpczogYSBNw4lTIHBlcnNvbmVzIGVscyBjb3JyZXNwb24gTcOJUyBzYWxtw7MsIG5vIG1lbnlzLiBQbGFudGVqYSAkXFxmcmFjezZ9ezI0MH09XFxmcmFjezh9e3h9JCwgbm8gbGEgZnJhY2Npw7MgaW52ZXJ0aWRhLiIsICJBcXVlc3QgdmFsb3Igbm8gc3VydCBkZSBsYSBwcm9wb3JjacOzIGRvbmFkYTogY29tcHJvdmEtaG8gYW1iIGxhIHJlZ2xhIGRlIHRyZXMgJFxcZnJhY3s2fXsyNDB9PVxcZnJhY3s4fXt4fSQgZW4gY29tcHRlcyBkJ2VzdGltYXItbG8uIiwgIiIsICJTZW1ibGEgcXVlIGhhcyBjYWxjdWxhdCAkMjQwOjhcXGNkb3Q2JCBvIHNpbWlsYXI7IGVsIHF1ZSBjYWwgw6lzICRcXGRmcmFjezI0MFxcY2RvdDh9ezZ9JDogbGEgcXVhbnRpdGF0IGRlIHNhbG3DsyBjcmVpeCBhbWIgZWwgbm9tYnJlIGRlIHBlcnNvbmVzLCBubyBlbiBlbCBzZW50aXQgY29udHJhcmkuIl0sICJlcnIiOiBbIkNSRVVBTUVOVF9JTlZFUlRJVCIsICJQUk9HUkVTU0lPX0lOVkVOVEFEQSIsICIiLCAiUFJPRFVDVEVfTUFMIl0sICJyZXMiOiBbIiRcXGRmcmFjezZ9ezI0MH09XFxkZnJhY3s4fXt4fSBcXDtcXExvbmdyaWdodGFycm93XFw7IHg9XFxkZnJhY3syNDBcXGNkb3Q4fXs2fSQiLCAiJHg9MzIwJCBnIGRlIHNhbG3DsyJdfQ=="
+   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJIYXMgZmV0IHNlcnZpciBsYSByZWdsYSBkZSB0cmVzIGFsIHJldsOpczogYSBNw4lTIHBlcnNvbmVzIGVscyBjb3JyZXNwb24gTcOJUyBzYWxtw7MsIG5vIG1lbnlzLiBQbGFudGVqYSAkXFxmcmFjezZ9ezI0MH09XFxmcmFjezh9e3h9JCwgbm8gbGEgZnJhY2Npw7MgaW52ZXJ0aWRhLiIsICJBcXVlc3QgdmFsb3Igbm8gc3VydCBkZSBsYSBwcm9wb3JjacOzIGRvbmFkYTogY29tcHJvdmEtaG8gYW1iIGxhIHJlZ2xhIGRlIHRyZXMgJFxcZnJhY3s2fXsyNDB9PVxcZnJhY3s4fXt4fSQgZW4gY29tcHRlcyBkJ2VzdGltYXItbG8uIiwgIiIsICJIYXMgc3VtYXQgJDIkIHBlcnF1w6ggaGkgaGEgJDIkIHBlcnNvbmVzIG3DqXMuIExhIHF1YW50aXRhdCBubyBjcmVpeCBzdW1hbnQ6IGNhZGEgcGVyc29uYSBuZWNlc3NpdGEgJDI0MDo2PTQwJCBnLiJdLCAiZXJyIjogWyJDUkVVQU1FTlRfSU5WRVJUSVQiLCAiUFJPR1JFU1NJT19JTlZFTlRBREEiLCAiIiwgIlJBT05BTUVOVF9BRERJVElVIl0sICJyZXMiOiBbIiRcXGRmcmFjezZ9ezI0MH09XFxkZnJhY3s4fXt4fSBcXDtcXExvbmdyaWdodGFycm93XFw7IHg9XFxkZnJhY3syNDBcXGNkb3Q4fXs2fSQiLCAiJHg9MzIwJCBnIGRlIHNhbG3DsyJdfQ=="
   },
   {
    "id": "104",
@@ -265,20 +266,20 @@ window.FULL = {
    "bloc": "directa_inversa",
    "tipus": "A",
    "dif": 3,
-   "encapcalament": "La densitat mitjana del cos humà és d'1,15 kg/ℓ.",
+   "encapcalament": "La densitat mitjana del cos humà és d'uns 0,98 kg/ℓ.",
    "enunciat": "Quin és el volum d'una persona que pesa 65 kg?",
    "opcions": [
     "$65$ ℓ",
-    "$56{,}52$ ℓ (aproximadament)",
-    "$74{,}75$ ℓ",
-    "$0{,}018$ ℓ"
+    "$66{,}33$ ℓ (aproximadament)",
+    "$63{,}7$ ℓ",
+    "$0{,}015$ ℓ"
    ],
    "pistes": [
-    "La densitat relaciona massa i volum: $d=\\dfrac{m}{V}$, amb $d=1{,}15$ kg/ℓ.",
+    "La densitat relaciona massa i volum: $d=\\dfrac{m}{V}$, amb $d=0{,}98$ kg/ℓ.",
     "Aïlla el volum: $V=\\dfrac{m}{d}$, i substitueix $m=65$ kg."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJObyBoYXMgZmV0IHNlcnZpciBsYSBkZW5zaXRhdCBwZXIgY29udmVydGlyIGxhIG1hc3NhIGVuIHZvbHVtOiAkNjUkIGtnIGkgJDY1JCDihJMgbm8gcmVwcmVzZW50ZW4gZWwgbWF0ZWl4IGEgbWVueXMgcXVlIGxhIGRlbnNpdGF0IGZvcyBleGFjdGFtZW50ICQxJCBrZy/ihJMuIiwgIiIsICJBcXVlc3QgdmFsb3Igc3VydCBkZSBtdWx0aXBsaWNhciAkNjVcXGNkb3Qxeyx9MTUkIGVuIGNvbXB0ZXMgZGUgZGl2aWRpcjogcGVyIGHDr2xsYXIgZWwgdm9sdW0gZGUgJGQ9XFxmcmFje219e1Z9JCBjYWwgZmVyICRWPVxcZnJhY3ttfXtkfSQsIG5vICRtXFxjZG90IGQkLiIsICJTZW1ibGEgcXVlIGhhcyBjYWxjdWxhdCAkMXssfTE1OjY1JCBlbiBjb21wdGVzIGRlICQ2NToxeyx9MTUkOiBsYSBtYXNzYSBlcyBkaXZpZGVpeCBlbnRyZSBsYSBkZW5zaXRhdCwgbm8gYWwgcmV2w6lzLiJdLCAiZXJyIjogWyJNQUdOSVRVRF9OT19DT05WRVJUSURBIiwgIiIsICJDUkVVQU1FTlRfSU5WRVJUSVQiLCAiRElWSVNJT19RVU9DSUVOVF9SRVNJRFVfQ0FOVklBVFMiXSwgInJlcyI6IFsiJFY9XFxkZnJhY3ttfXtkfT1cXGRmcmFjezY1fXsxeyx9MTV9JCIsICIkVlxcYXBwcm94NTZ7LH01MiQg4oSTIl19"
+   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJObyBoYXMgZmV0IHNlcnZpciBsYSBkZW5zaXRhdCBwZXIgY29udmVydGlyIGxhIG1hc3NhIGVuIHZvbHVtOiAkNjUkIGtnIGkgJDY1JCDihJMgbm8gcmVwcmVzZW50ZW4gZWwgbWF0ZWl4IGEgbWVueXMgcXVlIGxhIGRlbnNpdGF0IGZvcyBleGFjdGFtZW50ICQxJCBrZy/ihJMuIiwgIiIsICJBcXVlc3QgdmFsb3Igc3VydCBkZSBtdWx0aXBsaWNhciAkNjVcXGNkb3Qweyx9OTgkIGVuIGNvbXB0ZXMgZGUgZGl2aWRpcjogcGVyIGHDr2xsYXIgZWwgdm9sdW0gZGUgJGQ9XFxmcmFje219e1Z9JCBjYWwgZmVyICRWPVxcZnJhY3ttfXtkfSQsIG5vICRtXFxjZG90IGQkLiIsICJTZW1ibGEgcXVlIGhhcyBjYWxjdWxhdCAkMHssfTk4OjY1JCBlbiBjb21wdGVzIGRlICQ2NToweyx9OTgkOiBsYSBtYXNzYSBlcyBkaXZpZGVpeCBlbnRyZSBsYSBkZW5zaXRhdCwgbm8gYWwgcmV2w6lzLiJdLCAiZXJyIjogWyJNQUdOSVRVRF9OT19DT05WRVJUSURBIiwgIiIsICJDUkVVQU1FTlRfSU5WRVJUSVQiLCAiRElWSVNJT19RVU9DSUVOVF9SRVNJRFVfQ0FOVklBVFMiXSwgInJlcyI6IFsiJFY9XFxkZnJhY3ttfXtkfT1cXGRmcmFjezY1fXsweyx9OTh9JCIsICIkVlxcYXBwcm94NjZ7LH0zMyQg4oSTIl19"
   },
   {
    "id": "105b",
@@ -287,20 +288,20 @@ window.FULL = {
    "bloc": "directa_inversa",
    "tipus": "A",
    "dif": 3,
-   "encapcalament": "La densitat mitjana del cos humà és d'1,15 kg/ℓ.",
+   "encapcalament": "La densitat mitjana del cos humà és d'uns 0,98 kg/ℓ.",
    "enunciat": "Quant pesarà una persona que té un volum de 42 ℓ?",
    "opcions": [
-    "$43{,}15$ kg",
+    "$42{,}98$ kg",
     "$42$ kg",
-    "$36{,}52$ kg",
-    "$48{,}3$ kg"
+    "$42{,}86$ kg",
+    "$41{,}16$ kg"
    ],
    "pistes": [
     "Aïlla la massa de la mateixa fórmula: $m=d\\cdot V$.",
-    "Substitueix $d=1{,}15$ kg/ℓ i $V=42$ ℓ."
+    "Substitueix $d=0{,}98$ kg/ℓ i $V=42$ ℓ."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDMsICJkaWFnIjogWyJObyBjb2luY2lkZWl4IGFtYiAkMXssfTE1XFxjZG90NDIkOiB0b3JuYSBhIGZlciBlbCBwcm9kdWN0ZSB4aWZyYSBhIHhpZnJhLiIsICJObyBoYXMgZmV0IHNlcnZpciBsYSBkZW5zaXRhdCBwZXIgY29udmVydGlyIGVsIHZvbHVtIGVuIG1hc3NhOiAkNDIkIOKEkyBpICQ0MiQga2cgbm8gcmVwcmVzZW50ZW4gZWwgbWF0ZWl4IGEgbWVueXMgcXVlIGxhIGRlbnNpdGF0IGZvcyBleGFjdGFtZW50ICQxJCBrZy/ihJMuIiwgIkFxdWVzdCB2YWxvciBzdXJ0IGRlIGRpdmlkaXIgJDQyOjF7LH0xNSQgZW4gY29tcHRlcyBkZSBtdWx0aXBsaWNhcjogcGVyIHRyb2JhciBsYSBtYXNzYSBhIHBhcnRpciBkZWwgdm9sdW0gY2FsICRtPWRcXGNkb3QgViQsIG5vICRcXGZyYWN7Vn17ZH0kLiIsICIiXSwgImVyciI6IFsiVEVSTUVfT0JMSURBVF9PUEVSQUNJTyIsICJNQUdOSVRVRF9OT19DT05WRVJUSURBIiwgIkNSRVVBTUVOVF9JTlZFUlRJVCIsICIiXSwgInJlcyI6IFsiJG09ZFxcY2RvdCBWPTF7LH0xNVxcY2RvdDQyJCIsICIkbT00OHssfTMkIGtnIl19"
+   "clau": "eyJvayI6IDMsICJkaWFnIjogWyJIYXMgc3VtYXQgJDQyKzB7LH05OCQuIExhIG1hc3NhIMOpcyBkZW5zaXRhdCBwZXIgdm9sdW06IGNhbCBtdWx0aXBsaWNhciwgJDB7LH05OFxcY2RvdDQyJC4iLCAiTm8gaGFzIGZldCBzZXJ2aXIgbGEgZGVuc2l0YXQgcGVyIGNvbnZlcnRpciBlbCB2b2x1bSBlbiBtYXNzYTogJDQyJCDihJMgaSAkNDIkIGtnIG5vIHJlcHJlc2VudGVuIGVsIG1hdGVpeCBhIG1lbnlzIHF1ZSBsYSBkZW5zaXRhdCBmb3MgZXhhY3RhbWVudCAkMSQga2cv4oSTLiIsICJBcXVlc3QgdmFsb3Igc3VydCBkZSBkaXZpZGlyICQ0Mjoweyx9OTgkIGVuIGNvbXB0ZXMgZGUgbXVsdGlwbGljYXI6IHBlciB0cm9iYXIgbGEgbWFzc2EgYSBwYXJ0aXIgZGVsIHZvbHVtIGNhbCAkbT1kXFxjZG90IFYkLCBubyAkXFxmcmFje1Z9e2R9JC4iLCAiIl0sICJlcnIiOiBbIlBST0RVQ1RFX1BFUl9TVU1BIiwgIk1BR05JVFVEX05PX0NPTlZFUlRJREEiLCAiQ1JFVUFNRU5UX0lOVkVSVElUIiwgIiJdLCAicmVzIjogWyIkbT1kXFxjZG90IFY9MHssfTk4XFxjZG90NDIkIiwgIiRtPTQxeyx9MTYkIGtnIl19"
   },
   {
    "id": "106a",

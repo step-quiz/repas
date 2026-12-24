@@ -102,7 +102,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="enun">$(-4)^9\cdot(-4)^5\cdot(-4)$</div>
 <ol class="op"><li><span class="ok">$-1073741824$</span> — resposta correcta</li>
 <li>$268435456$<br><span class="err">FACTOR_OBLIDAT</span><span class="fb">T'has deixat pel camí el tercer factor, $(-4)^1$: sense ell l'exponent final no és correcte.</span></li>
-<li>$1073741824$<br><span class="err">PARITAT_EXPONENT</span><span class="fb">Revisa la paritat de l'exponent: amb exponent parell, una base negativa dóna resultat positiu; amb exponent senar, el resultat es queda negatiu.</span></li>
+<li>$1073741824$<br><span class="err">PARITAT_EXPONENT</span><span class="fb">Revisa la paritat de l'exponent: amb exponent parell, una base negativa dona resultat positiu; amb exponent senar, el resultat es queda negatiu.</span></li>
 <li>$\dfrac{1}{50625}$<br><span class="err">BASE_EXPONENT_INTERCANVIATS</span><span class="fb">Un cop simplificat a $(-4)^{15}$, has canviat de lloc la base i l'exponent.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>El tercer factor és $(-4)^1$, no te l'oblidis en sumar els exponents.</li><li>$(-4)^9\cdot(-4)^5\cdot(-4)^1=(-4)^{15}$. Com que l'exponent és senar, el resultat és negatiu.</li></ol>
@@ -113,7 +113,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <ol class="op"><li><span class="ok">$-64$</span> — resposta correcta</li>
 <li>$-1024$<br><span class="err">ORDRE_DIVISIONS</span><span class="fb">Has calculat $(-4)^5:(-4)^4$ primer, com si el segon i el tercer terme anessin junts. El que hi ha entre claudàtors s'ha de resoldre primer: no es poden restar tots els exponents seguits com si no hi hagués claudàtor.</span></li>
 <li>$-1073741824$<br><span class="err">EXPONENTS_SUMATS_QUOCIENT</span><span class="fb">En dividir potències de la mateixa base, els exponents es RESTEN, no se sumen: $a^m:a^n=a^{m-n}$.</span></li>
-<li>$64$<br><span class="err">PARITAT_EXPONENT</span><span class="fb">Revisa la paritat de l'exponent: amb exponent parell, una base negativa dóna resultat positiu; amb exponent senar, el resultat es queda negatiu.</span></li>
+<li>$64$<br><span class="err">PARITAT_EXPONENT</span><span class="fb">Revisa la paritat de l'exponent: amb exponent parell, una base negativa dona resultat positiu; amb exponent senar, el resultat es queda negatiu.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Divisió de potències de la mateixa base seguida: resta els exponents d'esquerra a dreta, $9-5-1$.</li><li>$(-4)^9:(-4)^5:(-4)=(-4)^{9-5-1}=(-4)^3$. Com que l'exponent és senar, el resultat és negatiu.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>$(-4)^9:(-4)^5:(-4)=(-4)^{9-5-1}=(-4)^3=-64$</li></ol>
@@ -295,7 +295,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <ol class="op"><li><span class="ok">$-\dfrac{1}{32}$</span> — resposta correcta</li>
 <li>$\dfrac{1}{64}$<br><span class="err">EXPONENTS_MULTIPLICATS</span><span class="fb">En multiplicar potències de la mateixa base, els exponents se SUMEN, no es multipliquen: $a^m\cdot a^n=a^{m+n}$.</span></li>
 <li>$-\dfrac{1}{8}$<br><span class="err">FACTOR_OBLIDAT</span><span class="fb">T'has deixat pel camí el factor $\left(-\dfrac36\right)^2$. T'has deixat pel camí un dels factors en combinar els exponents.</span></li>
-<li>$\dfrac{1}{32}$<br><span class="err">PARITAT_EXPONENT</span><span class="fb">L'exponent final, $5$, és senar: el resultat s'ha de quedar negatiu. Revisa la paritat de l'exponent: amb exponent parell, una base negativa dóna resultat positiu; amb exponent senar, el resultat es queda negatiu.</span></li>
+<li>$\dfrac{1}{32}$<br><span class="err">PARITAT_EXPONENT</span><span class="fb">L'exponent final, $5$, és senar: el resultat s'ha de quedar negatiu. Revisa la paritat de l'exponent: amb exponent parell, una base negativa dona resultat positiu; amb exponent senar, el resultat es queda negatiu.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Simplifica primer la base: $-\dfrac36=-\dfrac12$.</li><li>Suma els exponents: $3+2=5$, que és senar, de manera que el resultat és negatiu.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>$-\dfrac36=-\dfrac12$; $\left(-\dfrac12\right)^3\cdot\left(-\dfrac12\right)^2=\left(-\dfrac12\right)^{5}=-\dfrac{1}{32}$</li></ol>
@@ -614,7 +614,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <ol class="op"><li><span class="ok">$(-3)^{6}$</span> — resposta correcta</li>
 <li>$(-3)^{5}$<br><span class="err">POTENCIA_POTENCIA_SUMADA</span><span class="fb">En una potència d'una potència, els exponents es MULTIPLIQUEN, no se sumen: $(a^m)^n=a^{m\cdot n}$.</span></li>
 <li>$(-3)^{3}$<br><span class="err">FACTOR_OBLIDAT</span><span class="fb">Has ignorat l'exponent exterior, $2$. T'has deixat pel camí un dels factors en combinar els exponents.</span></li>
-<li>$(-3)^{9}$<br><span class="err">POTENCIA_POTENCIA_SUMADA</span><span class="fb">Has calculat l'exponent nou com $3^2=9$ en lloc de $3\cdot 2=6$: als exponents es couen com un producte normal, $3\cdot 2$, no com una altra potència.</span></li>
+<li>$(-3)^{9}$<br><span class="err">POTENCIA_POTENCIA_SUMADA</span><span class="fb">Has calculat l'exponent com $3^2=9$. En una potència d'una potència, els exponents es multipliquen: $3\cdot2$.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Potència d'una potència: multiplica els exponents, no els sumis.</li><li>Compte: no sumis els exponents ni elevis l'un a l'altre. La base es queda tal com és, amb el seu signe.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>$[(-3)^3]^2=(-3)^{3\cdot 2}=(-3)^{6}$</li></ol>
@@ -656,7 +656,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <li>$-5^{2}$<br><span class="err">FACTOR_OBLIDAT</span><span class="fb">Has ignorat l'exponent exterior, $4$. T'has deixat pel camí un dels factors en combinar els exponents.</span></li>
 <li>$-5^{6}$<br><span class="err">POTENCIA_POTENCIA_SUMADA</span><span class="fb">En una potència d'una potència, els exponents es MULTIPLIQUEN, no se sumen: $(a^m)^n=a^{m\cdot n}$.</span></li>
 </ol>
-<p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>$-5^2$ vol dir $-(5^2)$, un nombre negatiu. L'exponent exterior, $4$, és parell.</li><li>Un nombre negatiu elevat a un exponent parell dóna positiu: el signe desapareix.</li></ol>
+<p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>$-5^2$ vol dir $-(5^2)$, un nombre negatiu. L'exponent exterior, $4$, és parell.</li><li>Un nombre negatiu elevat a un exponent parell dona positiu: el signe desapareix.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>$-5^2=-(5^2)$, negatiu; $\left[-(5^2)\right]^4$ té exponent exterior parell, així que el resultat és positiu: $5^{2\cdot 4}=5^{8}$</li></ol>
 </div>
 <p class="sec"><strong>Exercici 42.</strong> Digues si cada igualtat és certa o falsa, i per què.</p>
@@ -664,7 +664,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="enun">$9^{-1}=-9$</div>
 <ol class="op"><li><span class="ok">Fals: $9^{-1}=\dfrac19$, l'invers de $9$, no el seu oposat $-9$.</span> — resposta correcta</li>
 <li>Cert: un exponent negatiu fa que el resultat sigui negatiu.<br><span class="err">EXPONENT_NEGATIU_SIGNE</span><span class="fb">Un exponent negatiu no fa que el resultat sigui negatiu, sinó que en fa l'invers: $9^{-1}=\dfrac19$, un nombre positiu.</span></li>
-<li>Fals: $9^{-1}=0$, perquè un exponent negatiu sempre dóna $0$.<br><span class="err">VEREDICTE_INVERTIT</span><span class="fb">El veredicte ("fals") és correcte, però no per aquest motiu: $9^{-1}=\dfrac19$, no $0$.</span></li>
+<li>Fals: $9^{-1}=0$, perquè un exponent negatiu sempre dona $0$.<br><span class="err">VEREDICTE_INVERTIT</span><span class="fb">El veredicte ("fals") és correcte, però no per aquest motiu: $9^{-1}=\dfrac19$, no $0$.</span></li>
 <li>Fals: $9^{-1}=-\dfrac19$, l'oposat de l'invers de $9$.<br><span class="err">VEREDICTE_INVERTIT</span><span class="fb">El veredicte és correcte, però $9^{-1}$ és l'invers de $9$ ($\dfrac19$), sense canviar-li el signe.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Un exponent negatiu no fa "negatiu" el resultat: en fa l'invers.</li><li>$9^{-1}=\dfrac{1}{9^1}=\dfrac19$.</li></ol>
@@ -672,7 +672,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 </div>
 <div class="it"><div class="cap"><span class="cod">42b</span><span class="tip">tipus B · dificultat 3 (encadenada)</span></div>
 <div class="enun">$(-2)^{-4}=2^4$</div>
-<ol class="op"><li><span class="ok">Fals: $(-2)^{-4}=\dfrac{1}{(-2)^4}=\dfrac1{16}$, i $2^4=16$: ni el valor ni si és invers o no coincideixen.</span> — resposta correcta</li>
+<ol class="op"><li><span class="ok">Fals: $(-2)^{-4}=\dfrac{1}{(-2)^4}=\dfrac1{16}$, i $2^4=16$: un és l'invers de l'altre.</span> — resposta correcta</li>
 <li>Cert: com que l'exponent $-4$ és parell, els dos costats donen el mateix.<br><span class="err">VEREDICTE_INVERTIT</span><span class="fb">Que l'exponent sigui parell fa que $(-2)^{-4}$ sigui positiu, però continua sent l'invers de $16$ ($\dfrac1{16}$), no $16$.</span></li>
 <li>Fals: $(-2)^{-4}=-16$, i $2^4=16$; els signes són diferents.<br><span class="err">EXPONENT_NEGATIU_SIGNE</span><span class="fb">El veredicte ("fals") és correcte, però no pel signe: $(-2)^{-4}$ és positiu, $\dfrac1{16}$, no $-16$. El problema és que un és invers i l'altre no.</span></li>
 <li>Cert: $(-2)^{-4}$ i $2^4$ tenen la mateixa base en valor absolut, i l'exponent no hi afecta.<br><span class="err">VEREDICTE_INVERTIT</span><span class="fb">L'exponent sí que hi afecta: $-4$ fa que el resultat sigui l'invers de $16$, no $16$.</span></li>
@@ -703,7 +703,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="it"><div class="cap"><span class="cod">42e</span><span class="tip">tipus B · dificultat 3 (encadenada)</span></div>
 <div class="enun">$4^{-3}=(-4)^{-1}\cdot(-4)^4$</div>
 <ol class="op"><li><span class="ok">Fals: $4^{-3}=\dfrac1{64}$, però $(-4)^{-1}\cdot(-4)^4=(-4)^{-1+4}=(-4)^3=-64$: ni el signe ni el valor coincideixen.</span> — resposta correcta</li>
-<li>Cert: com que $-1+4=3$ i l'enunciat també té exponent $-3$, els dos costats es couen igual.<br><span class="err">VEREDICTE_INVERTIT</span><span class="fb">$3$ i $-3$ no són el mateix exponent: la dreta dóna $(-4)^3=-64$, i l'esquerra dóna $4^{-3}=\dfrac1{64}$.</span></li>
+<li>Cert: com que $-1+4=3$, els dos costats tenen el mateix exponent.<br><span class="err">VEREDICTE_INVERTIT</span><span class="fb">$3$ i $-3$ no són el mateix exponent: la dreta dona $(-4)^3=-64$, i l'esquerra dona $4^{-3}=\dfrac1{64}$.</span></li>
 <li>Fals: perquè les bases $4$ i $-4$ no es poden combinar entre elles amb la regla de les potències.<br><span class="err">BASES_DIFERENTS_COMBINADES</span><span class="fb">El veredicte ("fals") és correcte, però els dos factors de la dreta comparteixen base ($-4$) i sí que es poden combinar entre ells; el problema és que el resultat no coincideix amb el de l'esquerra, que té base $4$.</span></li>
 <li>Cert: totes dues expressions donen un nombre negatiu.<br><span class="err">VEREDICTE_INVERTIT</span><span class="fb">$4^{-3}=\dfrac1{64}$ és positiu, no negatiu: les dues expressions ni tan sols tenen el mateix signe.</span></li>
 </ol>
@@ -714,8 +714,8 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="enun">$(2^{-5})^{-1}=2^{-6}$</div>
 <ol class="op"><li><span class="ok">Fals: $(2^{-5})^{-1}=2^{(-5)\cdot(-1)}=2^5=32$, no $2^{-6}$: en una potència d'una potència els exponents es multipliquen, no se sumen.</span> — resposta correcta</li>
 <li>Cert: $(-5)+(-1)=-6$, que coincideix amb l'exponent del segon membre.<br><span class="err">POTENCIA_POTENCIA_SUMADA</span><span class="fb">En una potència d'una potència els exponents es multipliquen, no se sumen: $(-5)\cdot(-1)=5$, no $-6$.</span></li>
-<li>Fals: perquè cap potència amb exponent negatiu es pot elevar a un altre exponent negatiu.<br><span class="err">VEREDICTE_INVERTIT</span><span class="fb">El veredicte ("fals") és correcte, però sí que es pot elevar una potència d'exponent negatiu a un altre exponent negatiu: dóna $(2^{-5})^{-1}=2^5=32$.</span></li>
-<li>Cert: els dos exponents negatius es couen i el resultat es queda negatiu.<br><span class="err">VEREDICTE_INVERTIT</span><span class="fb">El resultat no es queda negatiu: $(2^{-5})^{-1}=2^5=32$, un nombre positiu.</span></li>
+<li>Fals: perquè cap potència amb exponent negatiu es pot elevar a un altre exponent negatiu.<br><span class="err">VEREDICTE_INVERTIT</span><span class="fb">El veredicte ("fals") és correcte, però sí que es pot elevar una potència d'exponent negatiu a un altre exponent negatiu: dona $(2^{-5})^{-1}=2^5=32$.</span></li>
+<li>Cert: els dos exponents són negatius, i per això el resultat també té l'exponent negatiu.<br><span class="err">VEREDICTE_INVERTIT</span><span class="fb">L'exponent del resultat és positiu: $(-5)\cdot(-1)=5$, i $(2^{-5})^{-1}=2^5=32$.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>En una potència d'una potència, què es fa amb els exponents: sumar-los o multiplicar-los?</li><li>$(2^{-5})^{-1}=2^{(-5)\cdot(-1)}=2^5$.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>$(2^{-5})^{-1}=2^{(-5)\cdot(-1)}=2^5=32$, no $2^{-6}$: la igualtat és falsa</li></ol>
@@ -735,7 +735,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="enun">$3^2\cdot 3^3-3^5=3^{2+3}-3^5=3^5-3^5=3^0=1$</div>
 <ol class="op"><li><span class="ok">L'error és l'últim pas: $3^5-3^5=0$ (és la resta d'un nombre per ell mateix), no $3^{5-5}=3^0$. La regla de restar exponents és per DIVIDIR potències de la mateixa base, no per restar-les.</span> — resposta correcta</li>
 <li>L'error és el primer pas: $3^2\cdot 3^3$ hauria de ser $3^{2\cdot 3}=3^6$, no $3^{2+3}=3^5$.<br><span class="err">EXPONENTS_MULTIPLICATS</span><span class="fb">Aquest pas és correcte: en multiplicar potències de la mateixa base, els exponents se sumen. L'error és més endavant.</span></li>
-<li>No hi ha cap error: el resultat és $1$.<br><span class="err">CAP_ERROR</span><span class="fb">Sí que hi ha un error: restar una potència d'ella mateixa dóna $0$, no $3^0=1$. La regla de restar exponents és per a divisions, no per a restes.</span></li>
+<li>No hi ha cap error: el resultat és $1$.<br><span class="err">CAP_ERROR</span><span class="fb">Sí que hi ha un error: restar una potència d'ella mateixa dona $0$, no $3^0=1$. La regla de restar exponents és per a divisions, no per a restes.</span></li>
 <li>L'error és que $3^0$ val $0$, no $1$.<br><span class="err">EXPONENT_ZERO</span><span class="fb">$3^0$ sí que val $1$: aquesta part és certa. L'error és haver arribat fins aquí, perquè $3^5-3^5$ no es converteix en $3^0$.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>El primer pas ($3^2\cdot 3^3=3^5$) és correcte. Mira bé el segon.</li><li>$3^5-3^5$ és una resta d'un nombre per ell mateix: sempre val $0$.</li></ol>
@@ -744,7 +744,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="it"><div class="cap"><span class="cod">41c</span><span class="tip">tipus B · dificultat 4 (completa)</span></div>
 <div class="enun">$4^9:4^2\cdot 4^4=4^9:4^{2+4}=4^9:4^6=4^{9-6}=4^3$</div>
 <ol class="op"><li><span class="ok">L'error és el segon pas: la divisió i la multiplicació tenen la mateixa prioritat i es fan d'esquerra a dreta. $4^9:4^2\cdot 4^4$ és $(4^9:4^2)\cdot 4^4$, no $4^9:(4^2\cdot 4^4)$.</span> — resposta correcta</li>
-<li>L'error és el primer pas: no es poden combinar $4^9$, $4^2$ i $4^4$ perquè hi ha una divisió pel mig.<br><span class="err">REGLA_NOMES_PRODUCTE</span><span class="fb">Sí que es poden combinar: la divisió i la multiplicació de potències de la mateixa base també es couen amb exponents, sumant o restant. El problema és l'ordre en què s'han agrupat.</span></li>
+<li>L'error és el primer pas: no es poden combinar $4^9$, $4^2$ i $4^4$ perquè hi ha una divisió pel mig.<br><span class="err">REGLA_NOMES_PRODUCTE</span><span class="fb">Sí que es poden combinar: en dividir potències de la mateixa base es resten els exponents, i en multiplicar-les se sumen. El problema és l'ordre en què s'han agrupat.</span></li>
 <li>No hi ha cap error: el resultat és $4^3=64$.<br><span class="err">CAP_ERROR</span><span class="fb">Sí que hi ha un error: s'ha agrupat $4^2\cdot 4^4$ com si anessin junts, quan en realitat cal fer les operacions d'esquerra a dreta.</span></li>
 <li>L'error és l'últim pas: $4^{9-6}$ hauria de ser $4^{9-6}=4^{15}$, no $4^3$.<br><span class="err">EXPONENTS_SUMATS_QUOCIENT</span><span class="fb">$9-6=3$ és correcte: aquest pas no té error. L'error és més amunt, en com s'han agrupat les operacions.</span></li>
 </ol>

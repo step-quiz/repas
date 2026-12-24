@@ -1456,7 +1456,7 @@ window.FULL = {
    "encapcalament": "La taula següent mostra els resultats de llançar 50 vegades un dau: cara $1\\to8$, $2\\to12$, $3\\to5$, $4\\to9$, $5\\to6$, $6\\to10$.",
    "enunciat": "Podries representar les dades d'aquest dau en un histograma?",
    "opcions": [
-    "No, perquè un histograma es fa servir per a variables contínues agrupades en intervals, i el resultat de llançar un dau (les cares $1$ a $6$) és una variable discreta amb valors concrets i separats; el que correspon és un diagrama de barres",
+    "No: el resultat d'un dau és una variable discreta, i li correspon un diagrama de barres",
     "Sí, un histograma sempre es pot fer servir en lloc d'un diagrama de barres",
     "No, perquè amb un dau només es poden fer gràfics de sectors",
     "Sí, perquè hi ha $6$ cares diferents i això ja és prou dades per fer un histograma"

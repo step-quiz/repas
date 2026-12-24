@@ -1362,10 +1362,8 @@ Q("232b", 232, "b", B3, tipus="A",
 
 Q("232c", 232, "c", B3, tipus="B",
   enunciat="Podries representar les dades d'aquest dau en un histograma?",
-  correcta="No, perquè un histograma es fa servir per a variables contínues "
-  "agrupades en intervals, i el resultat de llançar un dau (les "
-  "cares $1$ a $6$) és una variable discreta amb valors concrets i "
-  "separats; el que correspon és un diagrama de barres",
+  correcta="No: el resultat d'un dau és una variable discreta, i li correspon "
+  "un diagrama de barres",
   distractors=[D("Sí, un histograma sempre es pot fer servir en lloc d'un "
      "diagrama de barres", "DIAGRAMA_HISTOGRAMA_CONFOSOS",
      "No sempre: l'histograma és propi de variables contínues "

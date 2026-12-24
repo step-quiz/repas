@@ -183,9 +183,9 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="it"><div class="cap"><span class="cod">49a</span><span class="tip">tipus A · dificultat 3 (encadenada)</span></div>
 <div class="enun">$10,\;7,\;4,\;1,\dots$</div>
 <ol class="op"><li><span class="ok">$d=-3,\;\;a_n=10-(n-1)\cdot3$</span> — resposta correcta</li>
-<li>$d=3,\;\;a_n=10+(n-1)\cdot3$<br><span class="err">SIGNE_FINAL</span><span class="fb">El resultat té el signe canviat. Revisa quin dels dos termes és més gran en valor absolut.</span></li>
-<li>$d=-3,\;\;a_n=10-3n$<br><span class="err">DESPLACAMENT_INDEX</span><span class="fb">El terme general d'una PA és $a_n=a_1+(n-1)d$, no $a_1+nd$: revisa l'exponent de $(n-1)$.</span></li>
-<li>$d=7,\;\;a_n=10-(n-1)\cdot7$<br><span class="err">COMPARA_TERMES</span><span class="fb">La diferència és el que se suma d'un terme AL SEGÜENT ($7-10$), no el primer terme en si.</span></li>
+<li>$d=3,\;\;a_n=10+(n-1)\cdot3$<br><span class="err">SIGNE_FINAL</span><span class="fb">La diferència és $7-10=-3$, negativa: la successió va baixant.</span></li>
+<li>$d=-3,\;\;a_n=10-3n$<br><span class="err">DESPLACAMENT_INDEX</span><span class="fb">El terme general és $a_1+(n-1)d$, no $a_1+nd$. Comprova-ho amb $n=1$: ha de donar $10$, el primer terme, i et dona $7$.</span></li>
+<li>$d=7,\;\;a_n=10-(n-1)\cdot7$<br><span class="err">COMPARA_TERMES</span><span class="fb">$7$ és el segon terme, no la diferència. La diferència és el que se suma d'un terme al següent: $7-10$.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>La diferència és qualsevol terme menys l'anterior: $7-10$.</li><li>$d=7-10=-3$. El terme general és $a_n=a_1+(n-1)d=10+(n-1)\cdot(-3)$.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>$d=7-10=-3$ (es manté igual a la resta: $4-7=-3$, $1-4=-3$)</li><li>$a_n=a_1+(n-1)d=10+(n-1)\cdot(-3)=10-3(n-1)$</li></ol>
@@ -203,9 +203,9 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="it"><div class="cap"><span class="cod">49c</span><span class="tip">tipus A · dificultat 3 (encadenada)</span></div>
 <div class="enun">$7,\;2,\;-3,\;-8,\dots$</div>
 <ol class="op"><li><span class="ok">$d=-5,\;\;a_n=7-(n-1)\cdot5$</span> — resposta correcta</li>
-<li>$d=5,\;\;a_n=7+(n-1)\cdot5$<br><span class="err">SIGNE_FINAL</span><span class="fb">El resultat té el signe canviat. Revisa quin dels dos termes és més gran en valor absolut.</span></li>
-<li>$d=-5,\;\;a_n=7-5n$<br><span class="err">DESPLACAMENT_INDEX</span><span class="fb">El terme general és $a_1+(n-1)d$, no $a_1+nd$: revisa l'exponent de $(n-1)$.</span></li>
-<li>$d=-9,\;\;a_n=7-(n-1)\cdot9$<br><span class="err">COMPARA_TERMES</span><span class="fb">Has restat $2-11$ o un altre parell no consecutiu: la diferència es calcula entre termes seguits, $2-7$.</span></li>
+<li>$d=5,\;\;a_n=7+(n-1)\cdot5$<br><span class="err">SIGNE_FINAL</span><span class="fb">La diferència és $2-7=-5$, negativa: la successió va baixant.</span></li>
+<li>$d=-5,\;\;a_n=7-5n$<br><span class="err">DESPLACAMENT_INDEX</span><span class="fb">El terme general és $a_1+(n-1)d$, no $a_1+nd$. Comprova-ho amb $n=1$: ha de donar $7$, el primer terme, i et dona $2$.</span></li>
+<li>$d=-9,\;\;a_n=7-(n-1)\cdot9$<br><span class="err">SIGNE_FINAL</span><span class="fb">Sembla que has sumat $7+2$ i has canviat el signe. La diferència és un terme menys l'anterior: $2-7$.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>La diferència és un terme menys l'anterior: $2-7$.</li><li>$d=2-7=-5$. El terme general és $a_n=7+(n-1)\cdot(-5)$.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>$d=2-7=-5$ (es manté igual: $-3-2=-5$, $-8-(-3)=-5$)</li><li>$a_n=a_1+(n-1)d=7+(n-1)\cdot(-5)=7-5(n-1)$</li></ol>
@@ -213,9 +213,9 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="it"><div class="cap"><span class="cod">49d</span><span class="tip">tipus A · dificultat 3 (encadenada)</span></div>
 <div class="enun">$16,\;8,\;0,\;-8,\dots$</div>
 <ol class="op"><li><span class="ok">$d=-8,\;\;a_n=16-(n-1)\cdot8$</span> — resposta correcta</li>
-<li>$d=\dfrac12,\;\;a_n=16\cdot\left(\dfrac12\right)^{n-1}$<br><span class="err">PROGRESSIO_INVENTADA</span><span class="fb">Encara que els primers termes es dividien per $2$, la successió completa no ho compleix: $0:8$ no dona $-8$. Comprova-ho restant termes consecutius, no dividint-los.</span></li>
-<li>$d=8,\;\;a_n=16+(n-1)\cdot8$<br><span class="err">SIGNE_FINAL</span><span class="fb">El resultat té el signe canviat. Revisa quin dels dos termes és més gran en valor absolut.</span></li>
-<li>$d=-8,\;\;a_n=16-8n$<br><span class="err">DESPLACAMENT_INDEX</span><span class="fb">El terme general és $a_1+(n-1)d$, no $a_1+nd$: revisa l'exponent de $(n-1)$.</span></li>
+<li>$d=\dfrac12,\;\;a_n=16\cdot\left(\dfrac12\right)^{n-1}$<br><span class="err">PROGRESSIO_INVENTADA</span><span class="fb">De $16$ a $8$ es divideix per $2$, però de $8$ a $0$ ja no. El que es repeteix sempre és la resta: $8-16=-8$, $0-8=-8$.</span></li>
+<li>$d=8,\;\;a_n=16+(n-1)\cdot8$<br><span class="err">SIGNE_FINAL</span><span class="fb">La diferència és $8-16=-8$, negativa: la successió va baixant.</span></li>
+<li>$d=-8,\;\;a_n=16-8n$<br><span class="err">DESPLACAMENT_INDEX</span><span class="fb">El terme general és $a_1+(n-1)d$, no $a_1+nd$. Comprova-ho amb $n=1$: ha de donar $16$, el primer terme, i et dona $8$.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>La diferència és un terme menys l'anterior: $8-16$.</li><li>$d=8-16=-8$. El terme general és $a_n=16+(n-1)\cdot(-8)$.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>$d=8-16=-8$ (es manté igual: $0-8=-8$, $-8-0=-8$)</li><li>$a_n=a_1+(n-1)d=16+(n-1)\cdot(-8)=16-8(n-1)$</li></ol>
@@ -265,8 +265,8 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="it"><div class="cap"><span class="cod">51b</span><span class="tip">tipus A · dificultat 3 (encadenada)</span></div>
 <div class="enun">Terme general de $\dfrac53,\;\dfrac43,\;1,\;\dfrac23,\;\dfrac13,\dots$</div>
 <ol class="op"><li><span class="ok">$a_n=\dfrac53-(n-1)\cdot\dfrac13$</span> — resposta correcta</li>
-<li>$a_n=\dfrac53+(n-1)\cdot\dfrac13$<br><span class="err">SIGNE_FINAL</span><span class="fb">El resultat té el signe canviat. Revisa quin dels dos termes és més gran en valor absolut.</span></li>
-<li>$a_n=\dfrac53-\dfrac{n}{3}$<br><span class="err">DESPLACAMENT_INDEX</span><span class="fb">El terme general és $a_1+(n-1)d$, no $a_1+nd$: revisa l'exponent de $(n-1)$.</span></li>
+<li>$a_n=\dfrac53+(n-1)\cdot\dfrac13$<br><span class="err">SIGNE_FINAL</span><span class="fb">La diferència és $\dfrac43-\dfrac53=-\dfrac13$, negativa: la successió va baixant.</span></li>
+<li>$a_n=\dfrac53-\dfrac{n}{3}$<br><span class="err">DESPLACAMENT_INDEX</span><span class="fb">El terme general és $a_1+(n-1)d$, no $a_1+nd$. Comprova-ho amb $n=1$: ha de donar $\dfrac53$, el primer terme, i et dona $\dfrac43$.</span></li>
 <li>$a_n=\dfrac53-(n-1)\cdot3$<br><span class="err">INVERTIDA</span><span class="fb">La diferència és $-\dfrac13$, no $-3$: has invertit la fracció en calcular $d$.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>El primer terme és $a_1=\dfrac53$ i la diferència és $d=-\dfrac13$ (apartat anterior).</li><li>$a_n=a_1+(n-1)d=\dfrac53+(n-1)\cdot\left(-\dfrac13\right)$.</li></ol>
@@ -339,8 +339,8 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="it"><div class="cap"><span class="cod">52a</span><span class="tip">tipus A · dificultat 3 (encadenada)</span></div>
 <div class="enun">$1{,}73;\;1{,}77;\;1{,}81;\;1{,}85;\dots$</div>
 <ol class="op"><li><span class="ok">$a_n=1{,}73+(n-1)\cdot0{,}04$</span> — resposta correcta</li>
-<li>$a_n=1{,}73+(n-1)\cdot0{,}4$<br><span class="err">DESPLACAMENT_INDEX</span><span class="fb">En realitat l'error és de posició decimal, no d'índex: Revisa a partir de quin valor de $n$ comences a substituir, o quin exponent li correspon: t'has desplaçat una posició.</span></li>
-<li>$a_n=1{,}73+n\cdot0{,}04$<br><span class="err">DESPLACAMENT_INDEX</span><span class="fb">El terme general és $a_1+(n-1)d$, no $a_1+nd$: revisa l'exponent de $(n-1)$.</span></li>
+<li>$a_n=1{,}73+(n-1)\cdot0{,}4$<br><span class="err">ARITMETICA_PAS_INTERMEDI</span><span class="fb">La diferència és $1{,}77-1{,}73=0{,}04$, no $0{,}4$: has mogut la coma un lloc.</span></li>
+<li>$a_n=1{,}73+n\cdot0{,}04$<br><span class="err">DESPLACAMENT_INDEX</span><span class="fb">El terme general és $a_1+(n-1)d$, no $a_1+nd$. Comprova-ho amb $n=1$: ha de donar $1{,}73$, el primer terme, i et dona $1{,}77$.</span></li>
 <li>$a_n=1{,}77+(n-1)\cdot0{,}04$<br><span class="err">COMPARA_TERMES</span><span class="fb">El primer terme de la successió és $1{,}73$, no $1{,}77$ (aquest és el segon terme).</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>La diferència és un terme menys l'anterior: $1{,}77-1{,}73$.</li><li>$d=1{,}77-1{,}73=0{,}04$. El primer terme és $a_1=1{,}73$.</li></ol>
@@ -349,8 +349,8 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="it"><div class="cap"><span class="cod">52b</span><span class="tip">tipus A · dificultat 3 (encadenada)</span></div>
 <div class="enun">$5,\;2,\;-1,\;-4,\;-7,\dots$</div>
 <ol class="op"><li><span class="ok">$a_n=5-(n-1)\cdot3$</span> — resposta correcta</li>
-<li>$a_n=5+(n-1)\cdot3$<br><span class="err">SIGNE_FINAL</span><span class="fb">El resultat té el signe canviat. Revisa quin dels dos termes és més gran en valor absolut.</span></li>
-<li>$a_n=5-3n$<br><span class="err">DESPLACAMENT_INDEX</span><span class="fb">El terme general és $a_1+(n-1)d$, no $a_1+nd$: revisa l'exponent de $(n-1)$.</span></li>
+<li>$a_n=5+(n-1)\cdot3$<br><span class="err">SIGNE_FINAL</span><span class="fb">La diferència és $2-5=-3$, negativa: la successió va baixant.</span></li>
+<li>$a_n=5-3n$<br><span class="err">DESPLACAMENT_INDEX</span><span class="fb">El terme general és $a_1+(n-1)d$, no $a_1+nd$. Comprova-ho amb $n=1$: ha de donar $5$, el primer terme, i et dona $2$.</span></li>
 <li>$a_n=2-(n-1)\cdot3$<br><span class="err">COMPARA_TERMES</span><span class="fb">El primer terme de la successió és $5$, no $2$ (aquest és el segon terme).</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>La diferència és un terme menys l'anterior: $2-5$.</li><li>$d=2-5=-3$. El primer terme és $a_1=5$.</li></ol>
@@ -373,7 +373,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <ol class="op"><li><span class="ok">$a_n=\dfrac1a+(n-1)\cdot\dfrac2a$</span> — resposta correcta</li>
 <li>$a_n=\dfrac1a+(n-1)\cdot2a$<br><span class="err">ENTER_MULTIPLICA_DENOMINADOR</span><span class="fb">La diferència és $\dfrac2a$ (una fracció), no $2a$: revisa la resta $\dfrac3a-\dfrac1a$.</span></li>
 <li>$a_n=\dfrac3a+(n-1)\cdot\dfrac2a$<br><span class="err">COMPARA_TERMES</span><span class="fb">El primer terme de la successió és $\dfrac1a$, no $\dfrac3a$ (aquest és el segon terme).</span></li>
-<li>$a_n=\dfrac{1}{a}+n\cdot\dfrac2a$<br><span class="err">DESPLACAMENT_INDEX</span><span class="fb">El terme general és $a_1+(n-1)d$, no $a_1+nd$: revisa l'exponent de $(n-1)$.</span></li>
+<li>$a_n=\dfrac{1}{a}+n\cdot\dfrac2a$<br><span class="err">DESPLACAMENT_INDEX</span><span class="fb">El terme general és $a_1+(n-1)d$, no $a_1+nd$. Comprova-ho amb $n=1$: ha de donar $\dfrac1a$, el primer terme, i et dona $\dfrac3a$.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>La diferència és un terme menys l'anterior: $\dfrac3a-\dfrac1a$.</li><li>$d=\dfrac3a-\dfrac1a=\dfrac2a$. El primer terme és $a_1=\dfrac1a$.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>$d=\dfrac3a-\dfrac1a=\dfrac2a$ (es manté igual a la resta)</li><li>$a_n=a_1+(n-1)d=\dfrac1a+(n-1)\cdot\dfrac2a$</li></ol>
@@ -393,8 +393,8 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="enun">$10,\;7,\;4,\;1,\dots$</div>
 <ol class="op"><li><span class="ok">$d=-3,\;\;a_n=10-(n-1)\cdot3$</span> — resposta correcta</li>
 <li>$r=\dfrac7{10},\;\;a_n=10\cdot\left(\dfrac7{10}\right)^{n-1}$<br><span class="err">PROGRESSIO_INVENTADA</span><span class="fb">El quocient entre termes consecutius no és constant ($4:7\ne7:10$): no és una progressió GEOMÈTRICA. Ho és aritmètica, perquè la diferència sí que és constant.</span></li>
-<li>$d=3,\;\;a_n=10+(n-1)\cdot3$<br><span class="err">SIGNE_FINAL</span><span class="fb">El resultat té el signe canviat. Revisa quin dels dos termes és més gran en valor absolut.</span></li>
-<li>$d=-3,\;\;a_n=10-3n$<br><span class="err">DESPLACAMENT_INDEX</span><span class="fb">El terme general és $a_1+(n-1)d$, no $a_1+nd$: revisa l'exponent de $(n-1)$.</span></li>
+<li>$d=3,\;\;a_n=10+(n-1)\cdot3$<br><span class="err">SIGNE_FINAL</span><span class="fb">La diferència és $7-10=-3$, negativa: la successió va baixant.</span></li>
+<li>$d=-3,\;\;a_n=10-3n$<br><span class="err">DESPLACAMENT_INDEX</span><span class="fb">El terme general és $a_1+(n-1)d$, no $a_1+nd$. Comprova-ho amb $n=1$: ha de donar $10$, el primer terme, i et dona $7$.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Comprova primer si la diferència entre termes consecutius és constant.</li><li>$7-10=-3$, $4-7=-3$, $1-4=-3$: diferència constant, $d=-3$, és una progressió ARITMÈTICA.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>$7-10=-3$, $4-7=-3$, $1-4=-3$: diferència constant, $d=-3$</li><li>$a_n=a_1+(n-1)d=10+(n-1)\cdot(-3)=10-3(n-1)$</li></ol>
@@ -423,8 +423,8 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="enun">$16,\;8,\;0,\;-8,\dots$</div>
 <ol class="op"><li><span class="ok">$d=-8,\;\;a_n=16-(n-1)\cdot8$</span> — resposta correcta</li>
 <li>$r=\dfrac12,\;\;a_n=16\cdot\left(\dfrac12\right)^{n-1}$<br><span class="err">PROGRESSIO_INVENTADA</span><span class="fb">El quocient entre termes consecutius no és constant ($0:8=0$, però $8:16=\dfrac12$): no és una progressió GEOMÈTRICA. Ho és aritmètica, perquè la diferència sí que és constant.</span></li>
-<li>$d=8,\;\;a_n=16+(n-1)\cdot8$<br><span class="err">SIGNE_FINAL</span><span class="fb">El resultat té el signe canviat. Revisa quin dels dos termes és més gran en valor absolut.</span></li>
-<li>$d=-8,\;\;a_n=16-8n$<br><span class="err">DESPLACAMENT_INDEX</span><span class="fb">El terme general és $a_1+(n-1)d$, no $a_1+nd$: revisa l'exponent de $(n-1)$.</span></li>
+<li>$d=8,\;\;a_n=16+(n-1)\cdot8$<br><span class="err">SIGNE_FINAL</span><span class="fb">La diferència és $8-16=-8$, negativa: la successió va baixant.</span></li>
+<li>$d=-8,\;\;a_n=16-8n$<br><span class="err">DESPLACAMENT_INDEX</span><span class="fb">El terme general és $a_1+(n-1)d$, no $a_1+nd$. Comprova-ho amb $n=1$: ha de donar $16$, el primer terme, i et dona $8$.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Comprova primer si la diferència entre termes consecutius és constant.</li><li>$8-16=-8$, $0-8=-8$, $-8-0=-8$: diferència constant, $d=-8$, és una progressió ARITMÈTICA.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>$8-16=-8$, $0-8=-8$, $-8-0=-8$: diferència constant, $d=-8$</li><li>$a_n=a_1+(n-1)d=16+(n-1)\cdot(-8)=16-8(n-1)$</li></ol>
@@ -433,8 +433,8 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="enun">$3,\;9,\;15,\;21,\dots$</div>
 <ol class="op"><li><span class="ok">$d=6,\;\;a_n=3+(n-1)\cdot6$</span> — resposta correcta</li>
 <li>$r=3,\;\;a_n=3\cdot3^{\,n-1}$<br><span class="err">PROGRESSIO_INVENTADA</span><span class="fb">El primer quocient sí que dona $3$, però $15:9\ne3$: el quocient no és constant, així que no és una progressió GEOMÈTRICA. Ho és aritmètica, perquè la diferència sí que és constant.</span></li>
-<li>$d=-6,\;\;a_n=3-(n-1)\cdot6$<br><span class="err">SIGNE_FINAL</span><span class="fb">El resultat té el signe canviat. Revisa quin dels dos termes és més gran en valor absolut.</span></li>
-<li>$d=6,\;\;a_n=3+6n$<br><span class="err">DESPLACAMENT_INDEX</span><span class="fb">El terme general és $a_1+(n-1)d$, no $a_1+nd$: revisa l'exponent de $(n-1)$.</span></li>
+<li>$d=-6,\;\;a_n=3-(n-1)\cdot6$<br><span class="err">SIGNE_FINAL</span><span class="fb">La diferència és $9-3=6$, positiva: la successió va pujant.</span></li>
+<li>$d=6,\;\;a_n=3+6n$<br><span class="err">DESPLACAMENT_INDEX</span><span class="fb">El terme general és $a_1+(n-1)d$, no $a_1+nd$. Comprova-ho amb $n=1$: ha de donar $3$, el primer terme, i et dona $9$.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Comprova primer si la diferència entre termes consecutius és constant.</li><li>$9-3=6$, $15-9=6$, $21-15=6$: diferència constant, $d=6$, és una progressió ARITMÈTICA.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>$9-3=6$, $15-9=6$, $21-15=6$: diferència constant, $d=6$</li><li>$a_n=a_1+(n-1)d=3+(n-1)\cdot6$</li></ol>
@@ -557,10 +557,10 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <p class="sec"><strong>Exercici 55.</strong> En una progressió geomètrica, $a_1=4$ i $a_2=3$. Busca&#x27;n el terme general i $a_{20}$.</p>
 <div class="it"><div class="cap"><span class="cod">55</span><span class="tip">tipus A · dificultat 4 (completa)</span></div>
 <div class="enun">Terme general i $a_{20}$ d'una progressió geomètrica amb $a_1=4$ i $a_2=3$</div>
-<ol class="op"><li><span class="ok">$a_n=4\cdot\left(\dfrac34\right)^{n-1}\;\;\;\;\dfrac{1162261467}{68719476736}$</span> — resposta correcta</li>
-<li>$a_n=4\cdot\left(\dfrac43\right)^{n-1}\;\;\;\;\dfrac{1099511627776}{1162261467}$<br><span class="err">INVERTIDA</span><span class="fb">La raó és $r=\dfrac{a_2}{a_1}=\dfrac34$, no $\dfrac43$: has invertit el quocient en els dos càlculs.</span></li>
-<li>$a_n=4\cdot\left(\dfrac34\right)^{n}\;\;\;\;\dfrac{3486784401}{274877906944}$<br><span class="err">DESPLACAMENT_INDEX</span><span class="fb">L'exponent del terme general és $n-1$, no $n$: per $n=1$ l'exponent ha de ser $0$, i per a $a_{20}$ l'exponent ha de ser $19$, no $20$.</span></li>
-<li>$a_n=3\cdot\left(\dfrac34\right)^{n-1}\;\;\;\;\dfrac{3486784401}{274877906944}$<br><span class="err">COMPARA_TERMES</span><span class="fb">El primer terme de la progressió és $a_1=4$, no $3$ (aquest és $a_2$): el factor que va davant de la potència ha de ser $4$.</span></li>
+<ol class="op"><li><span class="ok">$a_n=4\cdot\left(\dfrac34\right)^{n-1}\;\;\;\;a_{20}=\dfrac{1162261467}{68719476736}$</span> — resposta correcta</li>
+<li>$a_n=4\cdot\left(\dfrac43\right)^{n-1}\;\;\;\;a_{20}=\dfrac{1099511627776}{1162261467}$<br><span class="err">INVERTIDA</span><span class="fb">La raó és $r=\dfrac{a_2}{a_1}=\dfrac34$, no $\dfrac43$: has invertit el quocient en els dos càlculs.</span></li>
+<li>$a_n=4\cdot\left(\dfrac34\right)^{n}\;\;\;\;a_{20}=\dfrac{3486784401}{274877906944}$<br><span class="err">DESPLACAMENT_INDEX</span><span class="fb">L'exponent del terme general és $n-1$, no $n$: per $n=1$ l'exponent ha de ser $0$, i per a $a_{20}$ l'exponent ha de ser $19$, no $20$.</span></li>
+<li>$a_n=3\cdot\left(\dfrac34\right)^{n-1}\;\;\;\;a_{20}=\dfrac{3486784401}{274877906944}$<br><span class="err">COMPARA_TERMES</span><span class="fb">El primer terme de la progressió és $a_1=4$, no $3$ (aquest és $a_2$): el factor que va davant de la potència ha de ser $4$.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>La raó és el segon terme entre el primer: $r=\dfrac{a_2}{a_1}$.</li><li>$r=\dfrac34$. El terme general és $a_n=a_1\cdot r^{\,n-1}=4\cdot\left(\dfrac34\right)^{n-1}$.</li><li>Per a $a_{20}$, fes servir $n=20$: l'exponent és $19$.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>$r=\dfrac{a_2}{a_1}=\dfrac34$</li><li>$a_n=a_1\cdot r^{\,n-1}=4\cdot\left(\dfrac34\right)^{n-1}$</li><li>$a_{20}=4\cdot\left(\dfrac34\right)^{19}=\dfrac{1\,162\,261\,467}{68\,719\,476\,736}$</li><li>És un nombre molt petit, més a prop de $0$ que de $1$: té sentit, perquè la raó $\dfrac34$ és menor que $1$ i la successió va disminuint.</li></ol>
@@ -642,7 +642,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="it"><div class="cap"><span class="cod">59d</span><span class="tip">tipus B · dificultat 4 (completa)</span></div>
 <div class="enun">Algú afirma: «d'aquesta successió no se'n pot calcular el terme general». És cert?</div>
 <ol class="op"><li><span class="ok">Fals: sí que es pot calcular, perquè la successió té raó constant $r=2$; és una progressió geomètrica amb terme general $a_n=3\cdot2^{\,n-1}$.</span> — resposta correcta</li>
-<li>Cert: com que $3,6,12,24$ no és ni una progressió aritmètica ni geomètrica, no té terme general.<br><span class="err">VEREDICTE_INVERTIT</span><span class="fb">Sí que és una progressió geomètrica: el quocient entre termes consecutius és constant, $r=2$ ($6:3=2$, $12:6=2$, $12:24=2$).</span></li>
+<li>Cert: com que $3,6,12,24$ no és ni una progressió aritmètica ni geomètrica, no té terme general.<br><span class="err">VEREDICTE_INVERTIT</span><span class="fb">Sí que és una progressió geomètrica: el quocient entre termes consecutius és constant, $r=2$ ($6:3=2$, $12:6=2$, $24:12=2$).</span></li>
 <li>Cert: calen més de quatre termes per determinar el terme general amb seguretat.<br><span class="err">VEREDICTE_INVERTIT</span><span class="fb">Amb quatre termes ja n'hi ha prou per comprovar que la raó és constant les tres vegades possibles: no calen més dades.</span></li>
 <li>Fals: es pot calcular, però només aproximadament.<br><span class="err">VEREDICTE_INVERTIT</span><span class="fb">Es pot calcular de manera EXACTA, no aproximada: el terme general $a_n=3\cdot2^{\,n-1}$ reprodueix tots els termes amb precisió.</span></li>
 </ol>
@@ -678,11 +678,11 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <tr><td>Aplicacions <span class="tip">nivell avançat</span></td><td>0</td><td>0</td><td>0</td><td>6</td><td>avançat a posta</td></tr>
 </table>
 <h2>Catàleg d'errors utilitzats</h2><table><tr><th>Etiqueta</th><th>Vegades</th><th>Preguntes</th></tr>
-<tr><td><code>DESPLACAMENT_INDEX</code></td><td>38</td><td>346a, 346a, 346b, 47a, 47d, 47e, 47f, 48d, 49a, 49b, 49c, 49d, 50b, 50c…</td></tr>
-<tr><td><code>COMPARA_TERMES</code></td><td>20</td><td>49a, 49b, 49c, 51a, 325a, 325b, 325c, 52a, 52b, 52c, 52d, 54c, 53b, 347b…</td></tr>
+<tr><td><code>DESPLACAMENT_INDEX</code></td><td>37</td><td>346a, 346a, 346b, 47a, 47d, 47e, 47f, 48d, 49a, 49b, 49c, 49d, 50b, 50c…</td></tr>
+<tr><td><code>COMPARA_TERMES</code></td><td>19</td><td>49a, 49b, 51a, 325a, 325b, 325c, 52a, 52b, 52c, 52d, 54c, 53b, 347b, 55…</td></tr>
 <tr><td><code>PROGRESSIO_INVENTADA</code></td><td>14</td><td>47c, 48a, 48b, 48d, 49d, 50b, 54a, 54b, 54c, 54d, 54e, 54f, 58a, 59a</td></tr>
 <tr><td><code>VEREDICTE_INVERTIT</code></td><td>14</td><td>50a, 50a, 51a, 57a, 57a, 58d, 59a, 59b, 59b, 59c, 59c, 59d, 59d, 59d</td></tr>
-<tr><td><code>SIGNE_FINAL</code></td><td>12</td><td>47c, 47g, 49a, 49c, 49d, 51b, 52b, 54b, 54e, 54f, 53b, 53c</td></tr>
+<tr><td><code>SIGNE_FINAL</code></td><td>13</td><td>47c, 47g, 49a, 49c, 49c, 49d, 51b, 52b, 54b, 54e, 54f, 53b, 53c</td></tr>
 <tr><td><code>INVERTIDA</code></td><td>9</td><td>51b, 52c, 54d, 347a, 347b, 57b, 57c, 55, 58b</td></tr>
 <tr><td><code>ORDRE_RESTA</code></td><td>8</td><td>48a, 48b, 48c, 325a, 325b, 325c, 56a, 60</td></tr>
 <tr><td><code>RAO_MAL_APLICADA</code></td><td>7</td><td>326c, 347a, 347b, 58a, 58b, 58c, 58d</td></tr>
@@ -709,6 +709,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <tr><td><code>SIMPLIFICACIO_INVENTADA</code></td><td>1</td><td>47g</td></tr>
 <tr><td><code>SIGNE_SUMA</code></td><td>1</td><td>48c</td></tr>
 <tr><td><code>RESTA_NEGATIU</code></td><td>1</td><td>325c</td></tr>
+<tr><td><code>ARITMETICA_PAS_INTERMEDI</code></td><td>1</td><td>52a</td></tr>
 <tr><td><code>POTENCIA_PRODUCTE_UN_FACTOR</code></td><td>1</td><td>56b</td></tr>
 <tr><td><code>EXPONENTS_MULTIPLICATS</code></td><td>1</td><td>56c</td></tr>
 <tr><td><code>CONDICIO_ENUNCIAT_IGNORADA</code></td><td>1</td><td>58c</td></tr>

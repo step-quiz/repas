@@ -141,7 +141,7 @@ window.FULL = {
   "FACTOR_OBLIDAT": "T'has deixat pel camí un dels factors en combinar els exponents.",
   "MENYS_SENSE_PARENTESI": "Sense parèntesi, el signe $-$ no forma part de la base: $-a^n$ és $-(a^n)$, no $(-a)^n$.",
   "ORDRE_RESTA": "Has restat en l'ordre equivocat: revisa quin terme ha d'anar primer.",
-  "PARITAT_EXPONENT": "Revisa la paritat de l'exponent: amb exponent parell, una base negativa dóna resultat positiu; amb exponent senar, el resultat es queda negatiu.",
+  "PARITAT_EXPONENT": "Revisa la paritat de l'exponent: amb exponent parell, una base negativa dona resultat positiu; amb exponent senar, el resultat es queda negatiu.",
   "POTENCIA_APLICADA_MALAMENT": "La potència no s'ha aplicat a tot el que havia d'afectar: mira bé què queda dins del parèntesi.",
   "POTENCIA_POTENCIA_SUMADA": "En una potència d'una potència, els exponents es MULTIPLIQUEN, no se sumen: $(a^m)^n=a^{m\\cdot n}$."
  },

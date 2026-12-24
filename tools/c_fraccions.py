@@ -271,7 +271,7 @@ FQ("21f", 21, "f",
     ("(1+2)/(3+5) - 1/4 - (5/6-7/6)", "SUMA_NUMERADORS", ""),
     ("(1/3+2/5) - 1/4 + (5/6-7/6)", "SIGNE_FINAL",
      r"L'últim parèntesi val $-\dfrac{1}{3}$ i es resta: $-\left(-\dfrac{1}{3}\right) = +\dfrac{1}{3}$.")],
-   ["L'últim parèntesi dóna un nombre negatiu: vigila el doble signe.",
+   ["L'últim parèntesi dona un nombre negatiu: vigila el doble signe.",
     r"$\dfrac{5}{6}-\dfrac{7}{6} = -\dfrac{1}{3}$, i restar-lo és sumar $\dfrac{1}{3}$."],
    E21)
 
@@ -480,7 +480,7 @@ FQ("25f", 25, "f",
    [("-3*4/15 - 7/8*5 - 9", "MENYS_PARENTESI", ""),
     ("-3*4/15 - (7/40*5 - 9)", "ENTER_MULTIPLICA_DENOMINADOR", ""),
     ("-(-3*4/15 - (7/8*5 - 9))", "SIGNE_FINAL", "")],
-   ["El parèntesi dóna un nombre negatiu: restar-lo és sumar-lo.",
+   ["El parèntesi dona un nombre negatiu: restar-lo és sumar-lo.",
     r"$\dfrac{7}{8}\cdot 5 - 9 = \dfrac{35}{8} - \dfrac{72}{8} = -\dfrac{37}{8}$."],
    E25)
 

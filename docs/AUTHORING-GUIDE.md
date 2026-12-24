@@ -234,6 +234,25 @@ esmenta els números concrets de l'exercici. Afegir l'etiqueta a `TAX` val la
 pena igualment, encara que cap ús acabi sent `DT()`: documenta la taxonomia
 del malentès i permet agregar-lo entre fulls.
 
+`DT(valor, etiqueta, extra)` escriu `extra` i, al darrere, el text genèric de
+l'etiqueta. Llegiu el missatge **sencer** abans de donar-lo per bo: en una àrea
+hi va arribar a dir «Has sumat $3+4$. (…) Pitàgores diu que es sumen els seus
+QUADRATS», i en una progressió aritmètica, «revisa l'exponent de $(n-1)$». Si el
+genèric no parla d'aquell exercici, feu servir `D()`.
+
+### 4.2 bis Què diu una opció i què diu el seu missatge
+
+- **L'opció porta només el valor** (o l'afirmació). El perquè de l'error va al
+  missatge. «$\dfrac{17}{81}$, confonent-la amb la d'aprovar» diu a l'alumne que
+  no la triï: al Full 12 n'hi havia 69 exercicis així, i es podien encertar sense
+  saber probabilitat. La bona tampoc no porta explicació: ja és a la resolució.
+- **El valor ha de sortir de l'error que diu el missatge.** Refeu el càlcul
+  equivocat: «sumant totes les peces» eren 13, i l'opció deia 10.
+- **Cap valor repetit**, ni amb la bona ni entre dues de dolentes, encara que
+  s'escriguin diferent ($\sqrt{400}$ i $20$; $\tfrac{192}{243}$ i $\tfrac{64}{81}$).
+
+Ho comproven `tests/test_missatges.py` i `tests/test_opcions_distintes.py`.
+
 ### 4.3 Etiquetes noves al catàleg
 
 El catàleg viu a `tools/tax/`, repartit en mòduls per tema. **Creeu el vostre

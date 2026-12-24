@@ -364,7 +364,7 @@ vídeo ni el número d'exercici de l'entrega en paper s'han pogut contrastar.
 | `336a`–`336d`, `337a`–`337b` | Pendent i ordenada de $y=mx+n$ | ex. 20 «Representar una recta» (ja el té `207`, que demana el mateix) |
 | `339a`–`339c` | Vèrtex de $y=ax^2+c$ | ex. 21 «Representar una paràbola: vèrtex i talls» (ja el té `300`) |
 | `83c`–`83f` | Producte igualat a zero | ex. 6 «Equacions de segon grau incompletes» (ja el tenen `83a`, `83b`) — si el vídeo fa el pas «producte = 0» |
-| `123a`–`123d`, `121`, `128`, `129`, `162` | Pitàgores directe | ex. 17 «Resoldre triangles rectangles» (ja el tenen `146`, `147`) — amb l'`avis` de la trigonometria |
+| `123a`–`123d`, `121`, `128`, `129`, `162` (des del 24/12/2026, també l'altura sobre la hipotenusa) | Pitàgores directe | ex. 17 «Resoldre triangles rectangles» (ja el tenen `146`, `147`) — amb l'`avis` de la trigonometria |
 | `132`, `124b`, `124c` | Altura d'un triangle equilàter / isòsceles | ex. 18 (ja el tenen `124a`, `125`) |
 
 ### 4.4 Llista de comprovació manual (22 vídeos)

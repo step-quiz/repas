@@ -506,10 +506,10 @@ window.FULL = {
    "encapcalament": "En llançar un dau, ordena, de grau més petit a més gran de probabilitat, els esdeveniments següents.",
    "enunciat": "«Nombre imparell»",
    "opcions": [
-    "$P=\\dfrac{3}{6}=\\dfrac12$ ($1$, $3$ i $5$ són $3$ casos favorables d'entre $6$ possibles)",
+    "$P=\\dfrac{3}{6}=\\dfrac12$",
     "$P=\\dfrac{4}{6}=\\dfrac23$",
-    "$P=1$, perquè sempre surt un nombre imparell o parell",
-    "$P=\\dfrac{1}{6}$, perquè només compta un nombre imparell concret"
+    "$P=1$",
+    "$P=\\dfrac{1}{6}$"
    ],
    "pistes": [
     "Els casos possibles en un dau són sempre $6$.",
@@ -528,10 +528,10 @@ window.FULL = {
    "encapcalament": "En llançar un dau, ordena, de grau més petit a més gran de probabilitat, els esdeveniments següents.",
    "enunciat": "«Nombre igual o més gran que $5$»",
    "opcions": [
-    "$P=\\dfrac{5}{6}$, comptant tots els valors fins al $5$",
-    "$P=\\dfrac{2}{6}=\\dfrac13$ ($5$ i $6$ són $2$ casos favorables d'entre $6$ possibles)",
-    "$P=\\dfrac{3}{6}=\\dfrac12$, comptant $4$, $5$ i $6$",
-    "$P=\\dfrac{1}{6}$, comptant només el $6$"
+    "$P=\\dfrac{5}{6}$",
+    "$P=\\dfrac{2}{6}=\\dfrac13$",
+    "$P=\\dfrac{3}{6}=\\dfrac12$",
+    "$P=\\dfrac{1}{6}$"
    ],
    "pistes": [
     "\"Igual o més gran que $5$\" inclou el mateix $5$: quins valors del $1$ al $6$ ho compleixen?",
@@ -550,10 +550,10 @@ window.FULL = {
    "encapcalament": "En llançar un dau, ordena, de grau més petit a més gran de probabilitat, els esdeveniments següents.",
    "enunciat": "«Nombre més petit que $7$»",
    "opcions": [
-    "$P=\\dfrac{6}{6}=1$ (tots els resultats $1,2,3,4,5,6$ ho compleixen: és un esdeveniment segur)",
-    "$P=\\dfrac{5}{6}$, perquè el $6$ no compta",
-    "Aquest esdeveniment és impossible, $P=0$, perquè el dau no arriba a $7$",
-    "$P=\\dfrac{1}{6}$, comptant només el valor $6$ com a límit"
+    "$P=\\dfrac{6}{6}=1$",
+    "$P=\\dfrac{5}{6}$",
+    "$P=0$",
+    "$P=\\dfrac{1}{6}$"
    ],
    "pistes": [
     "Quins valors del $1$ al $6$ són més petits que $7$?",
@@ -572,17 +572,17 @@ window.FULL = {
    "encapcalament": "En llançar un dau, ordena, de grau més petit a més gran de probabilitat, els esdeveniments següents.",
    "enunciat": "«Nombre més gran que $7$»",
    "opcions": [
-    "$P=\\dfrac{1}{6}$, comptant el $6$ com a cas favorable",
-    "$P=\\dfrac{0}{6}=0$ (cap resultat del dau, de l'$1$ al $6$, supera el $7$: és un esdeveniment impossible)",
-    "$P=\\dfrac{1}{6}$, considerant el $7$ com un resultat possible del dau",
-    "$P=\\dfrac{6}{6}=1$, perquè cap resultat compleix la condició i per tant és un esdeveniment segur"
+    "$P=\\dfrac{1}{6}$",
+    "$P=\\dfrac{0}{6}=0$",
+    "$P=\\dfrac17$",
+    "$P=\\dfrac{6}{6}=1$"
    ],
    "pistes": [
     "Quins valors del $1$ al $6$ són més grans que $7$?",
     "Si no hi ha cap cas favorable, quant val el numerador de la regla de Laplace?"
    ],
    "nota": "",
-   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJFbCAkNiQgTk8gw6lzIG3DqXMgZ3JhbiBxdWUgJDckOiBjYXAgcmVzdWx0YXQgZGVsIGRhdSBobyBjb21wbGVpeCwgc8OzbiAkMCQgY2Fzb3MgZmF2b3JhYmxlcywgbm8gJDEkLiIsICIiLCAiVW4gZGF1IG5vbcOpcyB0w6kgJDYkIGNhcmVzLCBudW1lcmFkZXMgZGUgbCckMSQgYWwgJDYkOiBlbCAkNyQgbm8gw6lzIGNhcCByZXN1bHRhdCBwb3NzaWJsZSwgbmkgY29tcHRhIGNvbSBhIGNhcyBmYXZvcmFibGUgbmkgY29tIGEgcG9zc2libGUuIiwgIlF1ZSBjYXAgcmVzdWx0YXQgZGVsIGRhdSBjb21wbGVpeGkgbGEgY29uZGljacOzIMOpcyBleGFjdGFtZW50IGVsIG1vdGl1IHBlbCBxdWFsIGFxdWVzdCBlc2RldmVuaW1lbnQgw6lzIElNUE9TU0lCTEUgKCRQPTAkKSwgbm8gc2VndXI6IHNpIGNhcCBjYXMgw6lzIGZhdm9yYWJsZSwgbGEgcHJvYmFiaWxpdGF0IMOpcyAkMCQsIG5vICQxJC4iXSwgImVyciI6IFsiQ0FTT1NfRkFWT1JBQkxFU19NQUxfQ09NUFRBVFMiLCAiIiwgIkNBU09TX1BPU1NJQkxFU19NQUxfQ09NUFRBVFMiLCAiVkVSRURJQ1RFX0lOVkVSVElUIl0sICJyZXMiOiBbIsKrTm9tYnJlIG3DqXMgZ3JhbiBxdWUgJDckwrs6IGNhcCByZXN1bHRhdCBkZWwgZGF1ICgkMSQgYSAkNiQpIGhvIGNvbXBsZWl4LCAkMCQgY2Fzb3MgZmF2b3JhYmxlcy4gJFA9XFxkZnJhY3swfXs2fT0wJCAoZXNkZXZlbmltZW50IGltcG9zc2libGUpIl19"
+   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJFbCAkNiQgTk8gw6lzIG3DqXMgZ3JhbiBxdWUgJDckOiBjYXAgcmVzdWx0YXQgZGVsIGRhdSBobyBjb21wbGVpeCwgc8OzbiAkMCQgY2Fzb3MgZmF2b3JhYmxlcywgbm8gJDEkLiIsICIiLCAiRWwgZGVub21pbmFkb3Igc8OzbiBlbHMgcmVzdWx0YXRzIHBvc3NpYmxlcyBkZWwgZGF1LCBxdWUgc8OzbiAkNiQuIEkgY2FwIGQnZWxscyBubyDDqXMgbcOpcyBncmFuIHF1ZSAkNyQuIiwgIlF1ZSBjYXAgcmVzdWx0YXQgZGVsIGRhdSBjb21wbGVpeGkgbGEgY29uZGljacOzIMOpcyBleGFjdGFtZW50IGVsIG1vdGl1IHBlbCBxdWFsIGFxdWVzdCBlc2RldmVuaW1lbnQgw6lzIElNUE9TU0lCTEUgKCRQPTAkKSwgbm8gc2VndXI6IHNpIGNhcCBjYXMgw6lzIGZhdm9yYWJsZSwgbGEgcHJvYmFiaWxpdGF0IMOpcyAkMCQsIG5vICQxJC4iXSwgImVyciI6IFsiQ0FTT1NfRkFWT1JBQkxFU19NQUxfQ09NUFRBVFMiLCAiIiwgIkNBU09TX1BPU1NJQkxFU19NQUxfQ09NUFRBVFMiLCAiVkVSRURJQ1RFX0lOVkVSVElUIl0sICJyZXMiOiBbIsKrTm9tYnJlIG3DqXMgZ3JhbiBxdWUgJDckwrs6IGNhcCByZXN1bHRhdCBkZWwgZGF1ICgkMSQgYSAkNiQpIGhvIGNvbXBsZWl4LCAkMCQgY2Fzb3MgZmF2b3JhYmxlcy4gJFA9XFxkZnJhY3swfXs2fT0wJCAoZXNkZXZlbmltZW50IGltcG9zc2libGUpIl19"
   },
   {
    "id": "240e",
@@ -594,10 +594,10 @@ window.FULL = {
    "encapcalament": "En llançar un dau, ordena, de grau més petit a més gran de probabilitat, els esdeveniments següents.",
    "enunciat": "«Nombre més gran o igual que $2$»",
    "opcions": [
-    "$P=\\dfrac{5}{6}$ ($2,3,4,5,6$ són $5$ casos favorables d'entre $6$ possibles)",
-    "$P=\\dfrac{6}{6}=1$, perquè gairebé tots els valors ho compleixen",
-    "$P=\\dfrac{4}{6}=\\dfrac23$, sense comptar el propi $2$",
-    "$P=\\dfrac{1}{6}$, comptant només el $2$"
+    "$P=\\dfrac{5}{6}$",
+    "$P=\\dfrac{6}{6}=1$",
+    "$P=\\dfrac{4}{6}=\\dfrac23$",
+    "$P=\\dfrac{1}{6}$"
    ],
    "pistes": [
     "\"Més gran o igual que $2$\" inclou el propi $2$: quins valors del $1$ al $6$ ho compleixen?",

@@ -150,6 +150,46 @@ class MatematiquesFull8(unittest.TestCase):
             self.assertEqual(vol * k ** 3, num(clau(self._it("292" + a))))
 
 
+class ExercicisDeLaRevisioACegues(unittest.TestCase):
+    """Els que tenien la clau o les dades malament (revisió externa del
+    24/12/2026), recalculats de zero."""
+
+    def _val(self, n, i):
+        return float(num(clau(per_id(n, i))))
+
+    def test_162_l_altura_no_es_la_hipotenusa(self):
+        """Dos cables de 8 m i 5 m en angle recte: la clau deia 9,43 m, que
+        és la distància a terra. L'altura és el doble de l'àrea entre la
+        hipotenusa, i mai no passa del cable més curt."""
+        h = 8 * 5 / (8 ** 2 + 5 ** 2) ** 0.5
+        self.assertAlmostEqual(self._val(8, "162"), h, delta=0.005)
+        self.assertLess(self._val(8, "162"), 5)
+
+    def test_105_la_densitat_del_cos_huma(self):
+        """Un cos humà sura: la seva densitat no pot passar gaire d'1."""
+        for i, esp in (("105a", 65 / 0.98), ("105b", 0.98 * 42)):
+            it = per_id(6, i)
+            self.assertIn("0,98", it["encapcalament"])
+            self.assertAlmostEqual(self._val(6, i), esp, delta=0.005)
+
+    def test_259_coincidir_dos_dies(self):
+        """Tots els parells de dies de la Paula i els quatre d'en Robert, d'entre cinc."""
+        from itertools import combinations
+        casos = [(set(p), set(r)) for p in combinations(range(5), 2) for r in combinations(range(5), 4)]
+        bons = [c for c in casos if len(c[0] & c[1]) == 2]
+        k = [t for t in clau(per_id(12, "259")).strip("$").split("=")]
+        self.assertEqual(num("$" + k[-1].replace("\\dfrac35", "\\dfrac{3}{5}") + "$"), F(len(bons), len(casos)))
+
+    def test_252_aprovar_i_suspendre(self):
+        """Els 243 exàmens possibles: 5 preguntes, 1 resposta bona de 3."""
+        from itertools import product
+        encerts = [e.count(0) for e in product(range(3), repeat=5)]
+        aprova = F(sum(e >= 3 for e in encerts), len(encerts))
+        self.assertEqual(aprova, F(17, 81))
+        self.assertTrue(clau(per_id(12, "252b")).endswith("\\dfrac{17}{81}$"))
+        self.assertTrue(clau(per_id(12, "252c")).endswith("\\dfrac{64}{81}$"))
+
+
 class RespostesCorrectesNoSonErrors(unittest.TestCase):
     """Cap distractor no pot ser una resposta correcta a l'enunciat tal com
     està escrit. El 74h donava per dolenta $(x^2-5)(x^2+5)$, que és igual a

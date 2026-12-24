@@ -226,7 +226,7 @@ window.FULL = {
     "$P(V,V)=\\dfrac{4}{10}\\cdot\\dfrac{3}{9}=\\dfrac{2}{15}$",
     "$P(V,V)=\\dfrac{4}{10}+\\dfrac{4}{10}=\\dfrac{8}{10}$",
     "$P(V,V)=\\dfrac{4}{10}\\cdot\\dfrac{4}{10}=\\dfrac{4}{25}$",
-    "$P(V,V)=\\dfrac{4}{10}$, com si la segona extracció no comptés"
+    "$P(V,V)=\\dfrac{4}{10}$"
    ],
    "pistes": [
     "Com que la bola es reposa, les dues extraccions tenen exactament la mateixa probabilitat: $\\dfrac{4}{10}$ de vermella cada vegada.",
@@ -245,8 +245,8 @@ window.FULL = {
    "encapcalament": "Una bossa té 4 boles vermelles i 6 de blaves. En traiem una bola, apuntem el color, la TORNEM a la bossa, remenem, i en traiem una altra.",
    "enunciat": "Quina és la probabilitat que la primera sigui vermella i la segona blava?",
    "opcions": [
-    "$P(V,B)=2\\cdot\\dfrac{4}{10}\\cdot\\dfrac{6}{10}=\\dfrac{12}{25}$, comptant els dos ordres",
-    "$P(V,B)=\\dfrac{4}{10}\\cdot\\dfrac{4}{10}=\\dfrac{4}{25}$, repetint la probabilitat de vermella",
+    "$P(V,B)=2\\cdot\\dfrac{4}{10}\\cdot\\dfrac{6}{10}=\\dfrac{12}{25}$",
+    "$P(V,B)=\\dfrac{4}{10}\\cdot\\dfrac{4}{10}=\\dfrac{4}{25}$",
     "$P(V,B)=\\dfrac{4}{10}\\cdot\\dfrac{6}{10}=\\dfrac{6}{25}$",
     "$P(V,B)=\\dfrac{4}{10}\\cdot\\dfrac{5}{9}=\\dfrac{2}{9}$"
    ],
@@ -267,9 +267,9 @@ window.FULL = {
    "encapcalament": "Una bossa té 4 boles vermelles i 6 de blaves. En traiem una bola, apuntem el color, la TORNEM a la bossa, remenem, i en traiem una altra.",
    "enunciat": "Quina és la probabilitat que les dues boles siguin blaves?",
    "opcions": [
-    "$P(B,B)=\\dfrac{6}{10}=0{,}6$, calculant només una extracció",
+    "$P(B,B)=\\dfrac{6}{10}=0{,}6$",
     "$P(B,B)=\\dfrac{6}{10}\\cdot\\dfrac{5}{9}=\\dfrac{1}{3}$",
-    "$P(B,B)=1-\\dfrac{4}{25}=\\dfrac{21}{25}$, com si fos el contrari de l'apartat a)",
+    "$P(B,B)=1-\\dfrac{4}{25}=\\dfrac{21}{25}$",
     "$P(B,B)=\\dfrac{6}{10}\\cdot\\dfrac{6}{10}=\\dfrac{9}{25}$"
    ],
    "pistes": [
@@ -289,10 +289,10 @@ window.FULL = {
    "encapcalament": "Llancem una moneda. Si surt cara, tirem un dau i mirem si surt el $6$. Si surt creu, tirem el dau i mirem si el resultat és parell. L'arbre mostra totes les probabilitats.",
    "enunciat": "Quina és la probabilitat de treure cara i després un $6$?",
    "opcions": [
-    "$P(\\text{Cara},6)=\\dfrac16$, agafant només la branca del dau",
+    "$P(\\text{Cara},6)=\\dfrac16$",
     "$P(\\text{Cara},6)=\\dfrac12+\\dfrac16=\\dfrac23$",
     "$P(\\text{Cara},6)=\\dfrac{1}{2}\\cdot\\dfrac{1}{6}=\\dfrac{1}{12}$",
-    "$P(\\text{Cara},6)=\\dfrac12\\cdot\\dfrac56=\\dfrac{5}{12}$, agafant la branca de \"no surt 6\""
+    "$P(\\text{Cara},6)=\\dfrac12\\cdot\\dfrac56=\\dfrac{5}{12}$"
    ],
    "pistes": [
     "Segueix el camí de l'arbre: primer la branca \"Cara\", després la branca \"surt 6\".",
@@ -312,10 +312,10 @@ window.FULL = {
    "encapcalament": "Llancem una moneda. Si surt cara, tirem un dau i mirem si surt el $6$. Si surt creu, tirem el dau i mirem si el resultat és parell. L'arbre mostra totes les probabilitats.",
    "enunciat": "Quina és la probabilitat de treure creu i després un número parell (de l'$1$ al $6$)?",
    "opcions": [
-    "$P(\\text{Creu},\\text{parell})=\\dfrac{1}{2}\\cdot\\dfrac{1}{6}=\\dfrac{1}{12}$, seguint la branca del $6$ per error",
+    "$P(\\text{Creu},\\text{parell})=\\dfrac{1}{2}\\cdot\\dfrac{1}{6}=\\dfrac{1}{12}$",
     "$P(\\text{Creu},\\text{parell})=\\dfrac12+\\dfrac12=1$",
     "$P(\\text{Creu},\\text{parell})=\\dfrac{1}{2}\\cdot\\dfrac{1}{2}=\\dfrac{1}{4}$",
-    "$P(\\text{Creu},\\text{parell})=\\dfrac12$, agafant només la probabilitat de creu"
+    "$P(\\text{Creu},\\text{parell})=\\dfrac12$"
    ],
    "pistes": [
     "Un cop surt creu, la branca del dau que segueix és la de \"parell\".",
@@ -335,10 +335,10 @@ window.FULL = {
    "encapcalament": "La mateixa bossa, 4 boles vermelles i 6 de blaves. Ara en traiem una, apuntem el color, i SENSE tornar-la a la bossa, en traiem una altra.",
    "enunciat": "Quina és la probabilitat que la primera sigui vermella?",
    "opcions": [
-    "$P(V_1)=\\dfrac{4}{9}$, ja descomptant la bola que encara no s'ha tret",
-    "$P(V_1)=\\dfrac{4}{6}$, comparant-la amb les blaves",
+    "$P(V_1)=\\dfrac{4}{9}$",
+    "$P(V_1)=\\dfrac{4}{6}$",
     "$P(V_1)=\\dfrac{4}{10}=\\dfrac{2}{5}$",
-    "$P(V_1)=\\dfrac{6}{10}$, calculant la de blava"
+    "$P(V_1)=\\dfrac{6}{10}$"
    ],
    "pistes": [
     "A la primera extracció encara hi ha totes les boles: $10$ en total, $4$ de vermelles.",
@@ -358,9 +358,9 @@ window.FULL = {
    "enunciat": "Si la primera ha sortit vermella, quina és ara la probabilitat que la segona també ho sigui?",
    "opcions": [
     "$P(V_2|V_1)=\\dfrac{3}{9}=\\dfrac{1}{3}$",
-    "$P(V_2|V_1)=\\dfrac{3}{10}$, descomptant només el numerador",
-    "$P(V_2|V_1)=\\dfrac{4}{10}$, com si res no hagués canviat",
-    "$P(V_2|V_1)=\\dfrac{4}{9}$, sense descomptar la vermella ja treta"
+    "$P(V_2|V_1)=\\dfrac{3}{10}$",
+    "$P(V_2|V_1)=\\dfrac{4}{10}$",
+    "$P(V_2|V_1)=\\dfrac{4}{9}$"
    ],
    "pistes": [
     "Un cop treta la vermella, a la bossa ja no en queden $10$ boles, sinó $9$.",
@@ -379,8 +379,8 @@ window.FULL = {
    "encapcalament": "La mateixa bossa, 4 boles vermelles i 6 de blaves. Ara en traiem una, apuntem el color, i SENSE tornar-la a la bossa, en traiem una altra.",
    "enunciat": "Quina és la probabilitat que les dues boles siguin vermelles?",
    "opcions": [
-    "$P(V,V)=\\dfrac{4}{10}+\\dfrac{3}{9}=\\dfrac{29}{30}$",
-    "$P(V,V)=\\dfrac{3}{9}=\\dfrac13$, agafant només la segona probabilitat",
+    "$P(V,V)=\\dfrac{4}{10}+\\dfrac{3}{9}=\\dfrac{11}{15}$",
+    "$P(V,V)=\\dfrac{3}{9}=\\dfrac13$",
     "$P(V,V)=\\dfrac{4}{10}\\cdot\\dfrac{4}{10}=\\dfrac{4}{25}$",
     "$P(V,V)=\\dfrac{4}{10}\\cdot\\dfrac{3}{9}=\\dfrac{2}{15}$"
    ],
@@ -402,9 +402,9 @@ window.FULL = {
    "encapcalament": "Una urna té 2 boles vermelles i 3 de blaves. En traiem una SENSE reposar-la i després una altra. A l'arbre falta una probabilitat, marcada amb un interrogant.",
    "enunciat": "Quina probabilitat falta a la branca marcada amb «?», sabent que la seva branca veïna (la de «B») val $3/4$?",
    "opcions": [
-    "$P(V_2|V_1)=\\dfrac{2}{5}$, repetint la probabilitat de la primera extracció",
-    "$P(V_2|V_1)=\\dfrac{3}{4}$, copiant la branca veïna «B» del mateix node",
-    "$P(V_2|V_1)=\\dfrac{1}{5}$, com si només quedés 1 bola de cada 5",
+    "$P(V_2|V_1)=\\dfrac{2}{5}$",
+    "$P(V_2|V_1)=\\dfrac{3}{4}$",
+    "$P(V_2|V_1)=\\dfrac{1}{5}$",
     "$P(V_2|V_1)=\\dfrac{1}{4}$"
    ],
    "pistes": [
@@ -426,9 +426,9 @@ window.FULL = {
    "enunciat": "Sabent que $P(V_1)=2/5$ i que la branca que acabes de calcular val $1/4$, quina és la probabilitat de treure dues boles vermelles?",
    "opcions": [
     "$P(V,V)=\\dfrac{2}{5}+\\dfrac{1}{4}=\\dfrac{13}{20}$",
-    "$P(V,V)=\\dfrac{2}{5}\\cdot\\dfrac{2}{5}=\\dfrac{4}{25}$, repetint la probabilitat inicial a la segona branca",
+    "$P(V,V)=\\dfrac{2}{5}\\cdot\\dfrac{2}{5}=\\dfrac{4}{25}$",
     "$P(V,V)=\\dfrac{2}{5}\\cdot\\dfrac{1}{4}=\\dfrac{1}{10}$",
-    "$P(V,V)=\\dfrac{1}{4}$, agafant només la segona branca"
+    "$P(V,V)=\\dfrac{1}{4}$"
    ],
    "pistes": [
     "Segueix el camí sencer: la branca «V» inicial ($2/5$) i la branca «V» que acabes de calcular ($1/4$).",
@@ -448,9 +448,9 @@ window.FULL = {
    "encapcalament": "Llancem 3 monedes a l'aire.",
    "enunciat": "Quina és la probabilitat de treure almenys una cara?",
    "opcions": [
-    "$P(\\text{almenys 1 cara})=3\\cdot\\dfrac12=\\dfrac32$, multiplicant la probabilitat d'una moneda pel nombre d'intents",
-    "$P(\\text{almenys 1 cara})=P(\\text{cap cara})=\\dfrac18$, confonent l'esdeveniment amb el seu contrari",
-    "$P(\\text{almenys 1 cara})=\\dfrac12+\\dfrac12+\\dfrac12=\\dfrac32$, sumant la probabilitat de cada moneda",
+    "$P(\\text{almenys 1 cara})=3\\cdot\\dfrac12=\\dfrac32$",
+    "$P(\\text{almenys 1 cara})=P(\\text{cap cara})=\\dfrac18$",
+    "$P(\\text{almenys 1 cara})=\\dfrac38$",
     "$P(\\text{almenys 1 cara})=1-P(\\text{cap cara})=1-\\dfrac{1}{8}=\\dfrac{7}{8}$"
    ],
    "pistes": [
@@ -459,7 +459,7 @@ window.FULL = {
     "$P(\\text{almenys 1 cara})=1-\\dfrac18$."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDMsICJkaWFnIjogWyJBcXVlc3QgY8OgbGN1bCBkb25hIG3DqXMgZCckMSQsIGNvc2EgaW1wb3NzaWJsZSBwZXIgYSB1bmEgcHJvYmFiaWxpdGF0OiBcImFsbWVueXMgdW5cIiBubyBlcyBjYWxjdWxhIG11bHRpcGxpY2FudCBsYSBwcm9iYWJpbGl0YXQgZCd1biBzb2wgaW50ZW50IHBlbCBub21icmUgZCdpbnRlbnRzLiIsICIkMS84JCDDqXMgbGEgcHJvYmFiaWxpdGF0IHF1ZSBOTyBzdXJ0aSBjYXAgY2FyYSAobGVzIDMgY3JldXMpOiBsYSBxdWUgZXMgZGVtYW5hLCBcImFsbWVueXMgdW5hIGNhcmFcIiwgw6lzIHRvdCBlbCBjb250cmFyaSwgJDEkIG1lbnlzIGFxdWVzdGEgeGlmcmEuIiwgIlN1bWFyIGxlcyBwcm9iYWJpbGl0YXRzIGRlIGNhZGEgbW9uZWRhIHBlciBzZXBhcmF0IHRhbXBvYyBmdW5jaW9uYSAoaSB0b3JuYXJpYSBhIGRvbmFyIG3DqXMgZCckMSQpOiBjYWwgZmVyIHNlcnZpciBlbCBjb250cmFyaSwgXCJjYXAgY2FyYVwiLCBpIHJlc3Rhci1sbyBkJyQxJC4iLCAiIl0sICJlcnIiOiBbIkNPTVBMRU1FTlRfQUxNRU5ZU19VTl9NQUwiLCAiRVNERVZFTklNRU5UX0NPTlRSQVJJX01BTF9DQUxDVUxBVCIsICJDT01QTEVNRU5UX0FMTUVOWVNfVU5fTUFMIiwgIiJdLCAicmVzIjogWyJFbCBjb250cmFyaSBkZSBcImFsbWVueXMgdW5hIGNhcmFcIiDDqXMgcXVlIHN1cnRpbiBsZXMgdHJlcyBjcmV1czogJFAoXFx0ZXh0ezMgY3JldXN9KT1cXGxlZnQoXFxkZnJhYzEyXFxyaWdodCleMz1cXGRmcmFjMTgkLiAkUChcXHRleHR7YWxtZW55cyAxIGNhcmF9KT0xLVxcZGZyYWMxOD1cXGRmcmFjNzgkIl19"
+   "clau": "eyJvayI6IDMsICJkaWFnIjogWyJBcXVlc3QgY8OgbGN1bCBkb25hIG3DqXMgZCckMSQsIGNvc2EgaW1wb3NzaWJsZSBwZXIgYSB1bmEgcHJvYmFiaWxpdGF0OiBcImFsbWVueXMgdW5cIiBubyBlcyBjYWxjdWxhIG11bHRpcGxpY2FudCBsYSBwcm9iYWJpbGl0YXQgZCd1biBzb2wgaW50ZW50IHBlbCBub21icmUgZCdpbnRlbnRzLiIsICIkMS84JCDDqXMgbGEgcHJvYmFiaWxpdGF0IHF1ZSBOTyBzdXJ0aSBjYXAgY2FyYSAobGVzIDMgY3JldXMpOiBsYSBxdWUgZXMgZGVtYW5hLCBcImFsbWVueXMgdW5hIGNhcmFcIiwgw6lzIHRvdCBlbCBjb250cmFyaSwgJDEkIG1lbnlzIGFxdWVzdGEgeGlmcmEuIiwgIiRcXGZyYWMzOCQgw6lzIGxhIHByb2JhYmlsaXRhdCBkZSB0cmV1cmUgZXhhY3RhbWVudCB1bmEgY2FyYS4gwqtBbG1lbnlzIHVuYcK7IHRhbWLDqSBpbmNsb3UgdHJldXJlJ24gZHVlcyBvIHRyZXMuIiwgIiJdLCAiZXJyIjogWyJDT01QTEVNRU5UX0FMTUVOWVNfVU5fTUFMIiwgIkVTREVWRU5JTUVOVF9DT05UUkFSSV9NQUxfQ0FMQ1VMQVQiLCAiQ0FTT1NfRkFWT1JBQkxFU19NQUxfQ09NUFRBVFMiLCAiIl0sICJyZXMiOiBbIkVsIGNvbnRyYXJpIGRlIFwiYWxtZW55cyB1bmEgY2FyYVwiIMOpcyBxdWUgc3VydGluIGxlcyB0cmVzIGNyZXVzOiAkUChcXHRleHR7MyBjcmV1c30pPVxcbGVmdChcXGRmcmFjMTJcXHJpZ2h0KV4zPVxcZGZyYWMxOCQuICRQKFxcdGV4dHthbG1lbnlzIDEgY2FyYX0pPTEtXFxkZnJhYzE4PVxcZGZyYWM3OCQiXX0="
   },
   {
    "id": "312",
@@ -471,9 +471,9 @@ window.FULL = {
    "encapcalament": "Llancem un dau 2 vegades.",
    "enunciat": "Quina és la probabilitat de treure almenys un $6$?",
    "opcions": [
-    "$P(\\text{almenys un }6)=\\dfrac56$, calculant només la probabilitat de NO treure un $6$ en una tirada",
-    "$P(\\text{almenys un }6)=\\left(\\dfrac{1}{6}\\right)^2=\\dfrac{1}{36}$, calculant la probabilitat de treure DOS sisos",
-    "$P(\\text{almenys un }6)=2\\cdot\\dfrac16=\\dfrac13$, multiplicant la probabilitat d'un $6$ pel nombre de tirades",
+    "$P(\\text{almenys un }6)=\\dfrac56$",
+    "$P(\\text{almenys un }6)=\\left(\\dfrac{1}{6}\\right)^2=\\dfrac{1}{36}$",
+    "$P(\\text{almenys un }6)=2\\cdot\\dfrac16=\\dfrac13$",
     "$P(\\text{almenys un }6)=1-\\left(\\dfrac{5}{6}\\right)^2=1-\\dfrac{25}{36}=\\dfrac{11}{36}$"
    ],
    "pistes": [
@@ -519,7 +519,7 @@ window.FULL = {
     "$P(N,N)=\\dfrac58+\\dfrac47=\\dfrac{67}{56}$",
     "$P(N,N)=\\dfrac58\\cdot\\dfrac58=\\dfrac{25}{64}$",
     "$P(N,N)=\\dfrac{5}{8}\\cdot\\dfrac{4}{7}=\\dfrac{5}{14}$",
-    "$P(N,N)=\\dfrac58\\cdot\\dfrac48=\\dfrac{5}{16}$, sense descomptar el total del calaix a la segona extracció"
+    "$P(N,N)=\\dfrac58\\cdot\\dfrac48=\\dfrac{5}{16}$"
    ],
    "pistes": [
     "Comença per la probabilitat de treure un mitjó negre d'entre $8$: $5/8$.",
@@ -540,9 +540,9 @@ window.FULL = {
    "enunciat": "Quina és la probabilitat que els dos mitjons siguin del mateix color?",
    "opcions": [
     "$P(N,N)+P(B,B)=\\dfrac{5}{14}+\\dfrac{3}{28}=\\dfrac{13}{28}$",
-    "$P(B,B)=\\dfrac38\\cdot\\dfrac38=\\dfrac{9}{64}$, calculant-la com si es reposessin els mitjons",
-    "$P(N,N)\\cdot P(B,B)=\\dfrac{5}{14}\\cdot\\dfrac{3}{28}=\\dfrac{15}{392}$, multiplicant els dos casos en lloc de sumar-los",
-    "$P(N,N)=\\dfrac{5}{14}$ només, oblidant el cas dels dos blancs"
+    "$P(B,B)=\\dfrac38\\cdot\\dfrac38=\\dfrac{9}{64}$",
+    "$P(N,N)\\cdot P(B,B)=\\dfrac{5}{14}\\cdot\\dfrac{3}{28}=\\dfrac{15}{392}$",
+    "$P(N,N)=\\dfrac{5}{14}$"
    ],
    "pistes": [
     "\"Del mateix color\" és «dos negres» o «dos blancs»: calcula les dues probabilitats per separat.",
@@ -563,9 +563,9 @@ window.FULL = {
    "enunciat": "Quina és la probabilitat que almenys una de les 2 bombetes sigui defectuosa?",
    "opcions": [
     "$P(\\text{almenys 1 defectuosa})=1-\\dfrac{9}{12}\\cdot\\dfrac{8}{11}=1-\\dfrac{6}{11}=\\dfrac{5}{11}$",
-    "$P(\\text{almenys 1 defectuosa})=\\dfrac{3}{12}+\\dfrac{3}{12}=\\dfrac12$, sumant la probabilitat de cada extracció",
+    "$P(\\text{almenys 1 defectuosa})=\\dfrac{3}{12}+\\dfrac{3}{12}=\\dfrac12$",
     "$P(\\text{almenys 1 defectuosa})=1-\\dfrac{9}{12}\\cdot\\dfrac{9}{12}=1-\\dfrac{9}{16}=\\dfrac{7}{16}$",
-    "$P(\\text{almenys 1 defectuosa})=\\dfrac{9}{12}\\cdot\\dfrac{8}{11}=\\dfrac{6}{11}$, oblidant restar-ho d'$1$ al final"
+    "$P(\\text{almenys 1 defectuosa})=\\dfrac{9}{12}\\cdot\\dfrac{8}{11}=\\dfrac{6}{11}$"
    ],
    "pistes": [
     "El contrari de \"almenys una defectuosa\" és \"cap de les dues defectuosa\" (les dues bones).",

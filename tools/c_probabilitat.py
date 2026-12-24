@@ -535,17 +535,15 @@ E240 = ("En llançar un dau, ordena, de grau més petit a més gran de "
 
 Q("240a", 240, "a", B1, tipus="A",
   enunciat="«Nombre imparell»",
-  correcta="$P=\\dfrac{3}{6}=\\dfrac12$ ($1$, $3$ i $5$ són $3$ casos "
-  "favorables d'entre $6$ possibles)",
-  distractors=[D("$P=\\dfrac{1}{6}$, perquè només compta un nombre imparell "
-     "concret", "CASOS_FAVORABLES_MAL_COMPTATS",
+  correcta="$P=\\dfrac{3}{6}=\\dfrac12$",
+  distractors=[D("$P=\\dfrac{1}{6}$", "CASOS_FAVORABLES_MAL_COMPTATS",
      "L'esdeveniment \"nombre imparell\" agrupa TOTS els resultats "
      "imparells del dau ($1$, $3$ i $5$), no un de sol: són $3$ "
      "casos favorables, no $1$."),
    D("$P=\\dfrac{4}{6}=\\dfrac23$", "CASOS_FAVORABLES_MAL_COMPTATS",
      "Un dau numerat de l'$1$ al $6$ té exactament $3$ resultats "
      "imparells ($1,3,5$), no $4$: revisa el recompte."),
-   D("$P=1$, perquè sempre surt un nombre imparell o parell",
+   D("$P=1$",
      "VEREDICTE_INVERTIT",
      "Aquest raonament confondria l'esdeveniment \"imparell o "
      "parell\" (que sí és segur) amb \"imparell\" tot sol, que "
@@ -559,19 +557,18 @@ Q("240a", 240, "a", B1, tipus="A",
 
 Q("240b", 240, "b", B1, tipus="A",
   enunciat="«Nombre igual o més gran que $5$»",
-  correcta="$P=\\dfrac{2}{6}=\\dfrac13$ ($5$ i $6$ són $2$ casos favorables "
-  "d'entre $6$ possibles)",
-  distractors=[D("$P=\\dfrac{1}{6}$, comptant només el $6$", "CASOS_FAVORABLES_MAL_COMPTATS",
+  correcta="$P=\\dfrac{2}{6}=\\dfrac13$",
+  distractors=[D("$P=\\dfrac{1}{6}$", "CASOS_FAVORABLES_MAL_COMPTATS",
      "\"Igual o més gran que $5$\" inclou el propi $5$, no només els "
      "valors estrictament més grans: cal comptar tant el $5$ com el "
      "$6$."),
-   D("$P=\\dfrac{5}{6}$, comptant tots els valors fins al $5$",
+   D("$P=\\dfrac{5}{6}$",
      "CASOS_FAVORABLES_MAL_COMPTATS",
      "Aquest recompte respon a \"més petit o igual que $5$\", "
      "l'esdeveniment contrari (aproximadament) del que es demana: "
      "aquí cal \"igual o més gran que $5$\", és a dir, només $5$ i "
      "$6$."),
-   D("$P=\\dfrac{3}{6}=\\dfrac12$, comptant $4$, $5$ i $6$",
+   D("$P=\\dfrac{3}{6}=\\dfrac12$",
      "CASOS_FAVORABLES_MAL_COMPTATS",
      "El $4$ no compleix \"igual o més gran que $5$\": només el $5$ "
      "i el $6$ ho compleixen, $2$ casos, no $3$.")],
@@ -584,20 +581,18 @@ Q("240b", 240, "b", B1, tipus="A",
 
 Q("240c", 240, "c", B1, tipus="A",
   enunciat="«Nombre més petit que $7$»",
-  correcta="$P=\\dfrac{6}{6}=1$ (tots els resultats $1,2,3,4,5,6$ ho "
-  "compleixen: és un esdeveniment segur)",
-  distractors=[D("$P=\\dfrac{5}{6}$, perquè el $6$ no compta",
+  correcta="$P=\\dfrac{6}{6}=1$",
+  distractors=[D("$P=\\dfrac{5}{6}$",
      "CASOS_FAVORABLES_MAL_COMPTATS",
      "El $6$ SÍ és més petit que $7$: també compta com a cas "
      "favorable. Tots els resultats del dau ($1$ a $6$) compleixen "
      "aquesta condició."),
-   D("$P=\\dfrac{1}{6}$, comptant només el valor $6$ com a límit",
+   D("$P=\\dfrac{1}{6}$",
      "CASOS_FAVORABLES_MAL_COMPTATS",
      "L'esdeveniment no demana \"ser exactament $6$\": demana \"ser "
      "més petit que $7$\", que compleixen tots els $6$ resultats "
      "possibles del dau."),
-   D("Aquest esdeveniment és impossible, $P=0$, perquè el dau no "
-     "arriba a $7$", "VEREDICTE_INVERTIT",
+   D("$P=0$", "VEREDICTE_INVERTIT",
      "Que el dau no arribi a $7$ és exactament el motiu pel qual "
      "TOTS els seus resultats són més petits que $7$: aquest "
      "esdeveniment és segur ($P=1$), no impossible.")],
@@ -616,22 +611,18 @@ Q("240c", 240, "c", B1, tipus="A",
 
 Q("240d", 240, "d", B1, tipus="A",
   enunciat="«Nombre més gran que $7$»",
-  correcta="$P=\\dfrac{0}{6}=0$ (cap resultat del dau, de l'$1$ al $6$, supera "
-  "el $7$: és un esdeveniment impossible)",
-  distractors=[D("$P=\\dfrac{6}{6}=1$, perquè cap resultat compleix la condició i "
-     "per tant és un esdeveniment segur", "VEREDICTE_INVERTIT",
+  correcta="$P=\\dfrac{0}{6}=0$",
+  distractors=[D("$P=\\dfrac{6}{6}=1$", "VEREDICTE_INVERTIT",
      "Que cap resultat del dau compleixi la condició és exactament el "
      "motiu pel qual aquest esdeveniment és IMPOSSIBLE ($P=0$), no "
      "segur: si cap cas és favorable, la probabilitat és $0$, no $1$."),
-   D("$P=\\dfrac{1}{6}$, comptant el $6$ com a cas favorable",
+   D("$P=\\dfrac{1}{6}$",
      "CASOS_FAVORABLES_MAL_COMPTATS",
      "El $6$ NO és més gran que $7$: cap resultat del dau ho "
      "compleix, són $0$ casos favorables, no $1$."),
-   D("$P=\\dfrac{1}{6}$, considerant el $7$ com un resultat possible "
-     "del dau", "CASOS_POSSIBLES_MAL_COMPTATS",
-     "Un dau només té $6$ cares, numerades de l'$1$ al $6$: el $7$ "
-     "no és cap resultat possible, ni compta com a cas favorable ni "
-     "com a possible.")],
+   D("$P=\\dfrac17$", "CASOS_POSSIBLES_MAL_COMPTATS",
+     "El denominador són els resultats possibles del dau, que són $6$. I cap "
+     "d'ells no és més gran que $7$.")],
   pistes=["Quins valors del $1$ al $6$ són més grans que $7$?",
    "Si no hi ha cap cas favorable, quant val el numerador de la regla de "
    "Laplace?"],
@@ -642,19 +633,17 @@ Q("240d", 240, "d", B1, tipus="A",
 
 Q("240e", 240, "e", B1, tipus="A",
   enunciat="«Nombre més gran o igual que $2$»",
-  correcta="$P=\\dfrac{5}{6}$ ($2,3,4,5,6$ són $5$ casos favorables d'entre "
-  "$6$ possibles)",
-  distractors=[D("$P=\\dfrac{4}{6}=\\dfrac23$, sense comptar el propi $2$",
+  correcta="$P=\\dfrac{5}{6}$",
+  distractors=[D("$P=\\dfrac{4}{6}=\\dfrac23$",
      "CASOS_FAVORABLES_MAL_COMPTATS",
      "\"Més gran o igual que $2$\" inclou el propi $2$, no només els "
      "valors estrictament més grans: cal comptar-lo com a cas "
      "favorable."),
-   D("$P=\\dfrac{1}{6}$, comptant només el $2$", "CASOS_FAVORABLES_MAL_COMPTATS",
+   D("$P=\\dfrac{1}{6}$", "CASOS_FAVORABLES_MAL_COMPTATS",
      "L'esdeveniment no es limita al valor $2$ exacte: inclou "
      "també el $3$, el $4$, el $5$ i el $6$, tots ells més grans que "
      "$2$."),
-   D("$P=\\dfrac{6}{6}=1$, perquè gairebé tots els valors ho "
-     "compleixen", "CASOS_FAVORABLES_MAL_COMPTATS",
+   D("$P=\\dfrac{6}{6}=1$", "CASOS_FAVORABLES_MAL_COMPTATS",
      "El $1$ NO compleix \"més gran o igual que $2$\": no tots els "
      "$6$ resultats del dau ho fan, només $5$ d'ells.")],
   pistes=["\"Més gran o igual que $2$\" inclou el propi $2$: quins valors "
@@ -674,17 +663,16 @@ Q("242", 242, "", B2, tipus="A",
   enunciat="Llancem un dau a l'aire i sumem els punts de totes les cares "
   "MENYS la de dalt. Calcula la probabilitat d'obtenir un nombre "
   "múltiple de $3$.",
-  correcta="$P=\\dfrac13$ ($18$ i $15$ són $2$ casos favorables d'entre $6$)",
-  distractors=[D("$P=\\dfrac16$, comptant només un cas favorable",
+  correcta="$P=\\dfrac13$",
+  distractors=[D("$P=\\dfrac16$",
      "CASOS_FAVORABLES_MAL_COMPTATS",
      "Hi ha DOS valors múltiples de $3$ entre les sis sumes "
      "possibles ($15$ i $18$), no només un: revisa la taula de "
      "sumes per a cada cara de dalt."),
-   D("$P=\\dfrac12$, comptant $3$ casos favorables", "CASOS_FAVORABLES_MAL_COMPTATS",
+   D("$P=\\dfrac12$", "CASOS_FAVORABLES_MAL_COMPTATS",
      "De les sis sumes possibles ($15,16,17,18,19,20$), només $15$ "
      "i $18$ són múltiples de $3$: $2$ casos, no $3$."),
-   D("$P=\\dfrac{3}{21}=\\dfrac17$, dividint pels punts totals del "
-     "dau", "CASOS_POSSIBLES_MAL_COMPTATS",
+   D("$P=\\dfrac{3}{21}=\\dfrac17$", "CASOS_POSSIBLES_MAL_COMPTATS",
      "El denominador de la probabilitat ha de ser el nombre de "
      "resultats POSSIBLES de l'experiment (les $6$ cares que poden "
      "quedar de dalt), no la suma total de punts del dau "
@@ -708,22 +696,18 @@ Q("243", 243, "", B2, tipus="A",
   "combinacions diferents pot fer (una peça de la part de baix, una "
   "de la part de dalt i un barret)?",
   correcta="$75$ combinacions",
-  distractors=[D("$10$ combinacions, sumant totes les peces ($2+3+2+3+3$)",
+  distractors=[D("$13$ combinacions",
      "PRINCIPI_MULTIPLICATIU_MAL_APLICAT",
      "Quan es combinen diverses eleccions independents (part de "
      "baix, part de dalt, barret), el nombre de combinacions es "
      "MULTIPLICA, no se suma."),
-   D("$45$ combinacions, multiplicant $5\\cdot3\\cdot3$ sense "
-     "agrupar bé la part de baix i la de dalt", "PRINCIPI_MULTIPLICATIU_MAL_APLICAT",
-     "Revisa quantes opcions hi ha a cada nivell de l'arbre: la "
-     "part de baix ($2+3=5$ opcions) i la part de dalt ($2+3=5$ "
-     "opcions) no tenen el mateix nombre d'opcions per casualitat, "
-     "cal calcular-les per separat."),
-   D("$18$ combinacions, comptant només faldilles, bruses i "
-     "barrets (sense pantalons ni samarretes)", "PRINCIPI_MULTIPLICATIU_MAL_APLICAT",
-     "L'armari també inclou pantalons (part de baix) i samarretes "
-     "(part de dalt) com a alternatives: cal sumar-los a les seves "
-     "categories respectives, no ignorar-los.")],
+   D("$45$ combinacions", "PRINCIPI_MULTIPLICATIU_MAL_APLICAT",
+     "$45=5\\cdot3\\cdot3$. A la part de dalt hi ha $2$ bruses i $3$ "
+     "samarretes: són $5$ opcions, no $3$."),
+   D("$12$ combinacions", "PRINCIPI_MULTIPLICATIU_MAL_APLICAT",
+     "$12=2\\cdot2\\cdot3$ només compta faldilles, bruses i barrets. Els "
+     "pantalons també són una opció de la part de baix, i les samarretes, de "
+     "la part de dalt.")],
   pistes=["Agrupa la roba en tres nivells: peça de baix (faldilla o "
    "pantalons), peça de dalt (brusa o samarreta) i barret.",
    "Compta les opcions de cada nivell per separat: "
@@ -779,15 +763,14 @@ Q("245", 245, "", B2, tipus="A",
   "segons i $4$ postres. Quants menús diferents es poden "
   "confeccionar, triant un primer, un segon i unes postres?",
   correcta="$36$ menús diferents",
-  distractors=[D("$10$ menús diferents, sumant $3+3+4$", "PRINCIPI_MULTIPLICATIU_MAL_APLICAT",
+  distractors=[D("$10$ menús diferents", "PRINCIPI_MULTIPLICATIU_MAL_APLICAT",
      "Quan cada client tria un plat de cada categoria de manera "
      "independent, el nombre de combinacions es MULTIPLICA, no se "
      "suma: $3\\cdot3\\cdot4$, no $3+3+4$."),
-   D("$9$ menús diferents, multiplicant només primers i segons "
-     "($3\\cdot3$)", "PRINCIPI_MULTIPLICATIU_MAL_APLICAT",
+   D("$9$ menús diferents", "PRINCIPI_MULTIPLICATIU_MAL_APLICAT",
      "T'has deixat les postres pel camí: cada menú també inclou una "
      "elecció de postres (4 opcions), que cal multiplicar també."),
-   D("$4$ menús diferents, un per cada opció de postres",
+   D("$4$ menús diferents",
      "PRINCIPI_MULTIPLICATIU_MAL_APLICAT",
      "Cada opció de postres es pot combinar amb qualsevol primer i "
      "qualsevol segon: no n'hi ha prou en comptar només les "
@@ -842,13 +825,11 @@ Q("247", 247, "", B2, tipus="A",
      "(dígits del $0$ al $9$), el nombre de codis es multiplica $4$ "
      "vegades seguides ($10^4$), no es multiplica només un cop pel "
      "nombre de posicions."),
-   D("$10\\cdot9\\cdot8\\cdot7$ codis diferents, sense poder repetir "
-     "cap dígit", "VARIACIONS_SENSE_REPETICIO_MAL",
+   D("$10\\cdot9\\cdot8\\cdot7=5\\,040$ codis diferents", "VARIACIONS_SENSE_REPETICIO_MAL",
      "L'enunciat no prohibeix repetir dígits dins del PIN: a cada "
      "posició hi ha sempre $10$ opcions disponibles, encara que ja "
      "s'hagi fet servir aquell dígit en una posició anterior."),
-   D("$4!=24$ codis diferents, com si es tractés d'ordenar $4$ "
-     "dígits fixos", "FACTORIAL_MAL_APLICAT",
+   D("$4!=24$ codis diferents", "FACTORIAL_MAL_APLICAT",
      "No es tracta d'ordenar $4$ dígits ja triats: a cada una de "
      "les $4$ posicions es pot triar QUALSEVOL dels $10$ dígits "
      "possibles, independentment de les altres posicions.")],
@@ -868,23 +849,18 @@ E248 = ("Escriu totes les paraules de 3 lletres, amb o sense sentit, "
 Q("248a", 248, "a", B2, tipus="A",
   enunciat="Quantes paraules de $3$ lletres es poden formar en total?",
   correcta="$24$ paraules",
-  distractors=[D("$12$ paraules, la meitat per error de comptar només la meitat "
-     "dels ordres", "VARIACIONS_SENSE_REPETICIO_MAL",
-     "Per a cada tria de $3$ lletres de les $4$, cal comptar TOTS "
-     "els ordres possibles en què es poden col·locar, no només la "
-     "meitat."),
-   D("$4^3=64$ paraules, permetent repetir lletres",
+  distractors=[D("$12$ paraules", "VARIACIONS_SENSE_REPETICIO_MAL",
+     "$12=4\\cdot3$ només compta les dues primeres lletres. Per a la tercera "
+     "encara queden $2$ opcions."),
+   D("$4^3=64$ paraules",
      "VARIACIONS_SENSE_REPETICIO_MAL",
      "Cada lletra de HOLA només apareix una vegada a la paraula "
      "original: no es pot repetir cap lletra dins de la mateixa "
      "paraula de 3 lletres, així que les opcions disminueixen a "
      "cada posició en comptes de mantenir-se sempre en $4$."),
-   D("$4!=24$... però calculat com $4\\cdot4\\cdot4$ per error",
-     "PRINCIPI_MULTIPLICATIU_MAL_APLICAT",
-     "El resultat final, $24$, és correcte, però no s'obté "
-     "multiplicant $4$ tres vegades seguides ($4^3=64$): cal anar "
-     "reduint les opcions disponibles a cada posició, "
-     "$4\\cdot3\\cdot2$.")],
+   D("$9$ paraules", "PRINCIPI_MULTIPLICATIU_MAL_APLICAT",
+     "Has sumat $4+3+2$. Cada lletra es pot combinar amb totes les altres: les "
+     "opcions es multipliquen.")],
   pistes=["HOLA té $4$ lletres totes diferents. Per a la primera posició "
    "hi ha $4$ opcions; per a la segona, com que ja se n'ha fet "
    "servir una, en queden $3$; per a la tercera, $2$.",
@@ -897,17 +873,16 @@ Q("248a", 248, "a", B2, tipus="A",
 Q("248b", 248, "b", B2, tipus="A",
   enunciat="Quantes d'aquestes paraules comencen amb la lletra H?",
   correcta="$6$ paraules",
-  distractors=[D("$24$ paraules, totes, perquè qualsevol ordre és vàlid",
+  distractors=[D("$24$ paraules",
      "PRINCIPI_MULTIPLICATIU_MAL_APLICAT",
      "No totes les $24$ paraules comencen per H: fixar la primera "
      "lletra com a H redueix les opcions per a les altres dues "
      "posicions."),
-   D("$3$ paraules, oblidant multiplicar les opcions de les dues "
-     "últimes posicions", "PRINCIPI_MULTIPLICATIU_MAL_APLICAT",
+   D("$3$ paraules", "PRINCIPI_MULTIPLICATIU_MAL_APLICAT",
      "Amb la H fixada a la primera posició, encara calen $2$ "
      "posicions més per triar (entre O, L, A): cal multiplicar les "
      "seves opcions, $3\\cdot2$, no comptar-ne només una."),
-   D("$2$ paraules, com si només restés una posició per triar",
+   D("$2$ paraules",
      "PRINCIPI_MULTIPLICATIU_MAL_APLICAT",
      "Amb la H fixada, encara queden DUES posicions per omplir "
      "(segona i tercera lletra), no només una: cal "
@@ -925,18 +900,17 @@ Q("248c", 248, "c", B2, tipus="A",
   enunciat="I quantes paraules contenen alhora les lletres L i A (en "
   "qualsevol ordre)?",
   correcta="$12$ paraules",
-  distractors=[D("$6$ paraules, oblidant que la tercera lletra pot ser H o O "
-     "(2 opcions)", "CASOS_FAVORABLES_MAL_COMPTATS",
+  distractors=[D("$6$ paraules", "CASOS_FAVORABLES_MAL_COMPTATS",
      "La tercera lletra de la paraula (a més de L i A) pot ser H o "
      "O: dues opcions diferents, no només una. Cal multiplicar-ho "
      "pel nombre d'ordenacions possibles."),
-   D("$3$ paraules, un ordre per cada tercera lletra possible",
+   D("$2$ paraules",
      "FACTORIAL_MAL_APLICAT",
      "Un cop triades les $3$ lletres (L, A i la tercera), es poden "
      "ordenar de $3!=6$ maneres diferents, no d'una sola: cal "
      "multiplicar les $2$ opcions de tercera lletra per aquestes "
      "$6$ ordenacions."),
-   D("$24$ paraules, totes, perquè L i A hi són sempre",
+   D("$24$ paraules",
      "CASOS_FAVORABLES_MAL_COMPTATS",
      "No totes les $24$ paraules contenen alhora L i A: moltes "
      "combinacions no inclouen totes dues lletres a la vegada "
@@ -953,17 +927,16 @@ Q("248c", 248, "c", B2, tipus="A",
 Q("248d", 248, "d", B2, tipus="A",
   enunciat="Quantes paraules acabaran amb la lletra O?",
   correcta="$6$ paraules",
-  distractors=[D("$24$ paraules, totes, perquè qualsevol ordre és vàlid",
+  distractors=[D("$24$ paraules",
      "PRINCIPI_MULTIPLICATIU_MAL_APLICAT",
      "No totes les $24$ paraules acaben en O: fixar l'última "
      "lletra com a O redueix les opcions per a les altres dues "
      "posicions."),
-   D("$3$ paraules, oblidant multiplicar les opcions de les dues "
-     "primeres posicions", "PRINCIPI_MULTIPLICATIU_MAL_APLICAT",
+   D("$3$ paraules", "PRINCIPI_MULTIPLICATIU_MAL_APLICAT",
      "Amb la O fixada a l'última posició, encara calen $2$ "
      "posicions més per triar (entre H, L, A): cal multiplicar les "
      "seves opcions, $3\\cdot2$, no comptar-ne només una."),
-   D("$2$ paraules, com si només restés una posició per triar",
+   D("$2$ paraules",
      "PRINCIPI_MULTIPLICATIU_MAL_APLICAT",
      "Amb la O fixada, encara queden DUES posicions per omplir "
      "(primera i segona lletra), no només una: cal "
@@ -981,18 +954,16 @@ Q("248e", 248, "e", B2, tipus="A",
   enunciat="Quantes paraules acabaran amb les lletres \"LO\" (penúltima L, "
   "última O)?",
   correcta="$2$ paraules",
-  distractors=[D("$6$ paraules, com si només es fixés l'última lletra",
+  distractors=[D("$6$ paraules",
      "PRINCIPI_MULTIPLICATIU_MAL_APLICAT",
      "Aquí es fixen DUES posicions (penúltima L, última O), no "
      "només una: només queda per triar la primera lletra, entre "
      "H i A."),
-   D("$1$ paraula, oblidant que la primera lletra pot ser H o A "
-     "(2 opcions)", "CASOS_FAVORABLES_MAL_COMPTATS",
+   D("$1$ paraula", "CASOS_FAVORABLES_MAL_COMPTATS",
      "Un cop fixades L i O a les seves posicions, encara queden "
      "dues lletres possibles per a la primera posició: H o A, no "
      "només una."),
-   D("$3$ paraules, comptant també la O com a possible primera "
-     "lletra", "CASOS_FAVORABLES_MAL_COMPTATS",
+   D("$3$ paraules", "CASOS_FAVORABLES_MAL_COMPTATS",
      "La lletra O ja s'ha fet servir a l'última posició: no es pot "
      "tornar a fer servir a la primera. Només queden H i A "
      "disponibles.")],
@@ -1015,16 +986,16 @@ E241 = ("D'una baralla de 40 cartes traiem una carta. Calcula les "
 Q("241a", 241, "a", B3, tipus="A",
   enunciat="$A=$ «Obtenir ors»",
   correcta="$P(A)=\\dfrac{10}{40}=\\dfrac14$",
-  distractors=[D("$P(A)=\\dfrac{1}{40}$, comptant només una carta d'ors",
+  distractors=[D("$P(A)=\\dfrac{1}{40}$",
      "CASOS_FAVORABLES_MAL_COMPTATS",
      "\"Obtenir ors\" inclou QUALSEVOL carta del coll d'ors, no "
      "només una en concret: n'hi ha $10$ cartes d'ors a la "
      "baralla."),
-   D("$P(A)=\\dfrac{4}{40}=\\dfrac1{10}$, comptant els $4$ colls",
+   D("$P(A)=\\dfrac{4}{40}=\\dfrac1{10}$",
      "CASOS_FAVORABLES_MAL_COMPTATS",
      "$4$ és el nombre de colls DIFERENTS, no el nombre de cartes "
      "d'ors: el coll d'ors té $10$ cartes, no $4$."),
-   D("$P(A)=\\dfrac{10}{4}$, invertint numerador i denominador",
+   D("$P(A)=\\dfrac{10}{4}$",
      "CASOS_FAVORABLES_MAL_COMPTATS",
      "Una probabilitat mai pot ser més gran que $1$: el nombre de "
      "casos favorables va al numerador, i el de casos possibles "
@@ -1038,17 +1009,15 @@ Q("241a", 241, "a", B3, tipus="A",
 Q("241b", 241, "b", B3, tipus="A",
   enunciat="$B=$ «Obtenir el rei d'ors»",
   correcta="$P(B)=\\dfrac{1}{40}$",
-  distractors=[D("$P(B)=\\dfrac{10}{40}=\\dfrac14$, com si fos \"obtenir un or "
-     "qualsevol\"", "CASOS_FAVORABLES_MAL_COMPTATS",
+  distractors=[D("$P(B)=\\dfrac{10}{40}=\\dfrac14$", "CASOS_FAVORABLES_MAL_COMPTATS",
      "\"El rei d'ors\" és UNA única carta concreta, no qualsevol "
      "carta del coll d'ors: només hi ha $1$ cas favorable, no "
      "$10$."),
-   D("$P(B)=\\dfrac{4}{40}=\\dfrac1{10}$, comptant els $4$ reis de "
-     "la baralla", "CASOS_FAVORABLES_MAL_COMPTATS",
+   D("$P(B)=\\dfrac{4}{40}=\\dfrac1{10}$", "CASOS_FAVORABLES_MAL_COMPTATS",
      "L'esdeveniment demana EXACTAMENT el rei d'ors, no qualsevol "
      "rei de qualsevol coll: només compta la carta concreta \"rei "
      "d'ors\", $1$ cas favorable."),
-   D("$P(B)=\\dfrac{3}{40}$, comptant les $3$ figures d'ors",
+   D("$P(B)=\\dfrac{3}{40}$",
      "CASOS_FAVORABLES_MAL_COMPTATS",
      "L'esdeveniment no és \"obtenir alguna figura d'ors\": és "
      "obtenir EXACTAMENT el rei d'ors, una única carta.")],
@@ -1060,20 +1029,18 @@ Q("241b", 241, "b", B3, tipus="A",
 Q("241c", 241, "c", B3, tipus="A",
   enunciat="$C=$ «Obtenir espases o copes»",
   correcta="$P(C)=\\dfrac{20}{40}=\\dfrac12$",
-  distractors=[D("$P(C)=\\dfrac{10}{40}=\\dfrac14$, comptant només un coll",
+  distractors=[D("$P(C)=\\dfrac{10}{40}=\\dfrac14$",
      "CASOS_FAVORABLES_MAL_COMPTATS",
      "L'esdeveniment inclou DOS colls (espases I copes), no només "
      "un: cal sumar les cartes de tots dos, $10+10=20$."),
-   D("$P(C)=\\dfrac{40}{40}=1$, comptant tota la baralla",
+   D("$P(C)=\\dfrac{40}{40}=1$",
      "CASOS_FAVORABLES_MAL_COMPTATS",
      "No totes les cartes de la baralla són d'espases o copes: "
      "també n'hi ha d'ors i de bastos, que no compleixen "
      "l'esdeveniment."),
-   D("$P(C)=\\dfrac{20}{40\\cdot2}=\\dfrac14$, dividint el "
-     "denominador per error", "CASOS_POSSIBLES_MAL_COMPTATS",
-     "El denominador de la probabilitat és sempre el nombre TOTAL "
-     "de cartes de la baralla, $40$, no cap múltiple d'aquest "
-     "nombre.")],
+   D("$P(C)=\\dfrac14\\cdot\\dfrac14=\\dfrac1{16}$", "UNIO_INTERSECCIO_CONFOSES",
+     "Has multiplicat les probabilitats dels dos colls. «Espases o copes» vol "
+     "dir que serveix qualsevol dels dos: les probabilitats se sumen.")],
   pistes=["Espases i copes sumen quantes cartes en total?",
    "$10+10=20$ cartes favorables d'entre $40$ possibles."],
   resolucio=["Espases i copes sumen $10+10=20$ cartes. "
@@ -1083,16 +1050,16 @@ Q("241c", 241, "c", B3, tipus="A",
 Q("241d", 241, "d", B3, tipus="A",
   enunciat="$D=$ «Obtenir una figura»",
   correcta="$P(D)=\\dfrac{12}{40}=\\dfrac{3}{10}$",
-  distractors=[D("$P(D)=\\dfrac{3}{40}$, comptant només les figures d'un coll",
+  distractors=[D("$P(D)=\\dfrac{3}{40}$",
      "CASOS_FAVORABLES_MAL_COMPTATS",
      "Cada coll té $3$ figures (sota, cavall, rei), però hi ha "
      "$4$ colls diferents: cal multiplicar $3\\cdot4=12$ figures "
      "en total, no comptar només un coll."),
-   D("$P(D)=\\dfrac{4}{40}=\\dfrac1{10}$, comptant només els reis",
+   D("$P(D)=\\dfrac{4}{40}=\\dfrac1{10}$",
      "CASOS_FAVORABLES_MAL_COMPTATS",
      "\"Figura\" inclou sotes, cavalls I reis, no només els reis: "
      "cal comptar les tres figures de cada coll, $3\\cdot4=12$."),
-   D("$P(D)=\\dfrac{12}{4}$, invertint numerador i denominador",
+   D("$P(D)=\\dfrac{12}{4}$",
      "CASOS_FAVORABLES_MAL_COMPTATS",
      "Una probabilitat mai pot ser més gran que $1$: el nombre de "
      "cartes favorables va al numerador, i el total de la baralla "
@@ -1107,15 +1074,15 @@ Q("241d", 241, "d", B3, tipus="A",
 Q("241e", 241, "e", B3, tipus="A",
   enunciat="$E=$ «Obtenir un as»",
   correcta="$P(E)=\\dfrac{4}{40}=\\dfrac1{10}$",
-  distractors=[D("$P(E)=\\dfrac{1}{40}$, comptant només un as", "CASOS_FAVORABLES_MAL_COMPTATS",
+  distractors=[D("$P(E)=\\dfrac{1}{40}$", "CASOS_FAVORABLES_MAL_COMPTATS",
      "Hi ha un as per coll, i $4$ colls diferents: en total, $4$ "
      "asos a la baralla, no només $1$."),
-   D("$P(E)=\\dfrac{10}{40}=\\dfrac14$, com si fos \"obtenir un or\"",
+   D("$P(E)=\\dfrac{10}{40}=\\dfrac14$",
      "CASOS_FAVORABLES_MAL_COMPTATS",
      "L'esdeveniment és \"obtenir un as\" (de qualsevol coll), no "
      "\"obtenir un or\": només compten els $4$ asos, un per coll, no "
      "les $10$ cartes d'un coll sencer."),
-   D("$P(E)=\\dfrac{3}{40}$, comptant només $3$ colls",
+   D("$P(E)=\\dfrac{3}{40}$",
      "CASOS_FAVORABLES_MAL_COMPTATS",
      "Hi ha $4$ colls a la baralla espanyola (ors, copes, espases, "
      "bastos), no $3$: cada un té el seu propi as.")],
@@ -1136,19 +1103,16 @@ Q("249a", 249, "a", B3, tipus="A",
   enunciat="Quina és la freqüència relativa de l'esdeveniment $A=$«Múltiple "
   "de $3$»?",
   correcta="$\\dfrac{42}{100}=\\dfrac{21}{50}$",
-  distractors=[D("$\\dfrac{4}{100}$, comptant només els valors de $A$ "
-     "($0,3,6,9$) com a $4$ boles", "FREQ_RELATIVA_PROBABILITAT_CONFOSES",
+  distractors=[D("$\\dfrac{4}{100}$", "FREQ_RELATIVA_PROBABILITAT_CONFOSES",
      "$A$ està format per $4$ valors DIFERENTS ($0,3,6,9$), però la "
      "freqüència relativa suma les vegades que ha SORTIT cadascun "
      "d'ells ($7+12+12+11=42$), no només compta quants valors "
      "diferents formen l'esdeveniment."),
-   D("$\\dfrac{30}{100}$, comptant només un subconjunt dels valors "
-     "de $A$", "RECOMPTE_MAL_FET",
+   D("$\\dfrac{30}{100}$", "RECOMPTE_MAL_FET",
      "$A=$«Múltiple de $3$» inclou el $0$, el $3$, el $6$ i el $9$: "
      "revisa que has sumat les freqüències dels quatre valors, no "
      "només d'alguns."),
-   D("$\\dfrac{9}{100}$, prenent només el valor $9$ com a "
-     "representant de $A$", "ESPAI_MOSTRAL_MAL_COMPTAT",
+   D("$\\dfrac{11}{100}$", "ESPAI_MOSTRAL_MAL_COMPTAT",
      "\"Múltiple de $3$\" no és només el valor $9$: també inclou el "
      "$0$, el $3$ i el $6$. Cal sumar les freqüències de tots "
      "quatre.")],
@@ -1162,17 +1126,15 @@ Q("249b", 249, "b", B3, tipus="A",
   enunciat="Quina és la freqüència relativa de $A\\cup B$ (múltiple de $3$ "
   "o nombre senar)?",
   correcta="$\\dfrac{71}{100}$",
-  distractors=[D("$\\dfrac{94}{100}$, sumant directament les freqüències de $A$ "
-     "i de $B$ sense ajustar res", "UNIO_DOBLE_COMPTADA",
+  distractors=[D("$\\dfrac{94}{100}$", "UNIO_DOBLE_COMPTADA",
      "Sumar directament $f_A+f_B$ compta DUES vegades les boles que "
      "compleixen totes dues condicions alhora (el $3$ i el $9$, que "
      "són múltiples de $3$ i senars): cal no repetir-les en la unió."),
-   D("$\\dfrac{23}{100}$, calculant en realitat la intersecció "
-     "$A\\cap B$", "UNIO_INTERSECCIO_CONFOSES",
+   D("$\\dfrac{23}{100}$", "UNIO_INTERSECCIO_CONFOSES",
      "$23$ és la freqüència de la INTERSECCIÓ ($A\\cap B$, boles que "
      "compleixen totes dues condicions), no de la unió (boles que "
      "compleixen almenys una de les dues)."),
-   D("$\\dfrac{52}{100}$, agafant només la freqüència de $B$",
+   D("$\\dfrac{52}{100}$",
      "UNIO_INTERSECCIO_CONFOSES",
      "$52$ és la freqüència relativa de $B$ tot sol, no de la unió "
      "$A\\cup B$: cal combinar-la amb els valors que només "
@@ -1190,17 +1152,16 @@ Q("249c", 249, "c", B3, tipus="A",
   enunciat="Quina és la freqüència relativa de $A\\cap B$ (múltiple de $3$ "
   "i, alhora, senar)?",
   correcta="$\\dfrac{23}{100}$",
-  distractors=[D("$\\dfrac{71}{100}$, calculant en realitat la unió $A\\cup B$",
+  distractors=[D("$\\dfrac{71}{100}$",
      "UNIO_INTERSECCIO_CONFOSES",
      "$71$ és la freqüència de la UNIÓ ($A\\cup B$, boles que "
      "compleixen almenys una condició), no de la intersecció (boles "
      "que compleixen totes dues alhora)."),
-   D("$\\dfrac{94}{100}$, sumant les freqüències de $A$ i $B$ sense "
-     "ajustar res", "UNIO_INTERSECCIO_CONFOSES",
+   D("$\\dfrac{94}{100}$", "UNIO_INTERSECCIO_CONFOSES",
      "Sumar directament $f_A+f_B$ no dona la intersecció: cal "
      "identificar quins valors compleixen TOTES DUES condicions "
      "alhora ($3$ i $9$), i sumar només les seves freqüències."),
-   D("$\\dfrac{42}{100}$, agafant només la freqüència de $A$",
+   D("$\\dfrac{42}{100}$",
      "UNIO_INTERSECCIO_CONFOSES",
      "$42$ és la freqüència relativa de $A$ tot sol, no de la "
      "intersecció $A\\cap B$: cal identificar quins valors de $A$ "
@@ -1218,19 +1179,17 @@ Q("249d", 249, "d", B3, tipus="A",
   enunciat="Quina és la freqüència relativa de $A\\cup C$ (múltiple de $3$ "
   "o divisor de $6$)?",
   correcta="$\\dfrac{66}{100}=\\dfrac{33}{50}$",
-  distractors=[D("$\\dfrac{90}{100}$, sumant directament les freqüències de $A$ "
-     "i de $C$ sense ajustar res", "UNIO_DOBLE_COMPTADA",
+  distractors=[D("$\\dfrac{90}{100}$", "UNIO_DOBLE_COMPTADA",
      "Sumar directament $f_A+f_C$ compta DUES vegades les boles que "
      "compleixen totes dues condicions alhora ($3$ i $6$, que són "
      "múltiples de $3$ i alhora divisors de $6$): cal no "
      "repetir-les en la unió."),
-   D("$\\dfrac{24}{100}$, calculant la intersecció en comptes de la "
-     "unió", "UNIO_INTERSECCIO_CONFOSES",
+   D("$\\dfrac{24}{100}$", "UNIO_INTERSECCIO_CONFOSES",
      "Aquest valor correspondria, si de cas, a la intersecció "
      "$A\\cap C$ (boles múltiples de $3$ i divisors de $6$ alhora), "
      "no a la unió, que inclou totes les boles que compleixen "
      "almenys una de les dues condicions."),
-   D("$\\dfrac{48}{100}$, agafant només la freqüència de $C$",
+   D("$\\dfrac{48}{100}$",
      "UNIO_INTERSECCIO_CONFOSES",
      "$48$ és la freqüència relativa de $C$ tot sol, no de la unió "
      "$A\\cup C$: cal combinar-la amb els valors que només "
@@ -1254,19 +1213,14 @@ Q("250a", 250, "a", B3, tipus="A",
   enunciat="Quina és la freqüència relativa de l'esdeveniment «Múltiple de "
   "$3$»?",
   correcta="$\\dfrac{30}{100}=\\dfrac{3}{10}$",
-  distractors=[D("$\\dfrac{3}{100}$, confonent el valor de la cara amb la seva "
-     "freqüència", "FREQ_RELATIVA_PROBABILITAT_CONFOSES",
+  distractors=[D("$\\dfrac{3}{100}$", "FREQ_RELATIVA_PROBABILITAT_CONFOSES",
      "\"Múltiple de $3$\" en aquest dau (cares $1$ a $4$) només "
      "l'és la cara $3$: la freqüència relativa és la seva "
      "freqüència observada ($30$) entre el total ($100$), no el "
      "propi valor $3$."),
-   D("$\\dfrac{50}{100}$, comptant també la cara $6$ com si el dau "
-     "en tingués", "ESPAI_MOSTRAL_MAL_COMPTAT",
-     "Aquest és un dau TETRAÈDRIC: només té $4$ cares (de l'$1$ al "
-     "$4$), no $6$ com un dau normal. Només la cara $3$ és múltiple "
-     "de $3$."),
-   D("$\\dfrac{100}{100}=1$, com si totes les cares fossin "
-     "múltiples de $3$", "ESPAI_MOSTRAL_MAL_COMPTAT",
+   D("$\\dfrac{50}{100}$", "ESPAI_MOSTRAL_MAL_COMPTAT",
+     "$50=30+20$: has comptat també la cara $4$, que no és múltiple de $3$."),
+   D("$\\dfrac{100}{100}=1$", "ESPAI_MOSTRAL_MAL_COMPTAT",
      "Només la cara $3$ és múltiple de $3$ entre les $4$ possibles "
      "($1,2,3,4$): no totes les tirades compleixen aquesta "
      "condició.")],
@@ -1282,15 +1236,15 @@ Q("250b", 250, "b", B3, tipus="A",
   enunciat="Quina és la freqüència relativa de l'esdeveniment «Múltiple de "
   "$2$»?",
   correcta="$\\dfrac{42}{100}=\\dfrac{21}{50}$",
-  distractors=[D("$\\dfrac{22}{100}$, comptant només la cara $2$",
+  distractors=[D("$\\dfrac{22}{100}$",
      "CASOS_FAVORABLES_MAL_COMPTATS",
      "\"Múltiple de $2$\" no és només la cara $2$: la cara $4$ "
      "també ho és. Cal sumar les freqüències de totes dues."),
-   D("$\\dfrac{20}{100}$, comptant només la cara $4$",
+   D("$\\dfrac{20}{100}$",
      "CASOS_FAVORABLES_MAL_COMPTATS",
      "\"Múltiple de $2$\" no és només la cara $4$: la cara $2$ "
      "també ho és. Cal sumar les freqüències de totes dues."),
-   D("$\\dfrac{72}{100}$, calculant en realitat \"més gran que $1$\"",
+   D("$\\dfrac{72}{100}$",
      "ESPAI_MOSTRAL_MAL_COMPTAT",
      "Aquest valor correspon a les cares $2$, $3$ i $4$ (més grans "
      "que $1$), no a les que són múltiples de $2$: entre aquestes, "
@@ -1305,17 +1259,15 @@ Q("250c", 250, "c", B3, tipus="A",
   enunciat="Quina és la freqüència relativa de l'esdeveniment «Cara més gran "
   "que $1$»?",
   correcta="$\\dfrac{72}{100}=\\dfrac{18}{25}$",
-  distractors=[D("$\\dfrac{28}{100}$, calculant en realitat el contrari (cara "
-     "igual a $1$)", "ESDEVENIMENT_CONTRARI_MAL_CALCULAT",
+  distractors=[D("$\\dfrac{28}{100}$", "ESDEVENIMENT_CONTRARI_MAL_CALCULAT",
      "$28$ és la freqüència de la cara $1$ (l'esdeveniment "
      "CONTRARI), no de les cares més grans que $1$: cal sumar les "
      "freqüències de $2$, $3$ i $4$, o bé restar $28$ de $100$."),
-   D("$\\dfrac{42}{100}$, comptant només les cares $2$ i $4$",
+   D("$\\dfrac{42}{100}$",
      "CASOS_FAVORABLES_MAL_COMPTATS",
      "\"Més gran que $1$\" inclou també la cara $3$, no només $2$ "
      "i $4$: cal sumar les freqüències de les tres cares."),
-   D("$\\dfrac{100}{100}=1$, com si totes les cares complissin la "
-     "condició", "CASOS_FAVORABLES_MAL_COMPTATS",
+   D("$\\dfrac{100}{100}=1$", "CASOS_FAVORABLES_MAL_COMPTATS",
      "La cara $1$ NO és més gran que $1$: no totes les $4$ cares "
      "compleixen aquesta condició, només $3$ d'elles.")],
   pistes=["\"Més gran que $1$\" inclou les cares $2$, $3$ i $4$.",
@@ -1327,14 +1279,12 @@ Q("250c", 250, "c", B3, tipus="A",
 Q("250d", 250, "d", B3, tipus="A",
   enunciat="Quina és la freqüència relativa de l'esdeveniment «Cara més "
   "petita que $1$»?",
-  correcta="$0$ (esdeveniment impossible: cap cara del dau tetraèdric és més "
-  "petita que $1$)",
-  distractors=[D("$\\dfrac{28}{100}$, confonent-lo amb la freqüència de la cara "
-     "$1$", "ESDEVENIMENT_CONTRARI_MAL_CALCULAT",
+  correcta="$0$",
+  distractors=[D("$\\dfrac{28}{100}$", "ESDEVENIMENT_CONTRARI_MAL_CALCULAT",
      "\"Més petita que $1$\" NO inclou la pròpia cara $1$ (que és "
      "IGUAL a $1$, no MÉS PETITA): cap cara del dau (numerades de "
      "l'$1$ al $4$) compleix aquesta condició."),
-   D("$\\dfrac{1}{100}$, com si hi hagués un únic cas favorable",
+   D("$\\dfrac{1}{100}$",
      "CASOS_FAVORABLES_MAL_COMPTATS",
      "No hi ha cap cas favorable, ni tan sols un: el dau tetraèdric "
      "només té cares numerades de l'$1$ al $4$, i cap d'elles és "
@@ -1358,18 +1308,14 @@ E251 = "Llancem 4 monedes iguals."
 Q("251a", 251, "a", B3, tipus="A",
   enunciat="Quina és la probabilitat d'obtenir $4$ cares?",
   correcta="$P=\\dfrac{1}{16}$",
-  distractors=[D("$P=\\dfrac14$, com si cada moneda es tractés per separat i es "
-     "multipliquessin per $4$", "PRINCIPI_MULTIPLICATIU_MAL_APLICAT",
-     "Amb $4$ monedes hi ha $2^4=16$ resultats possibles en total, "
-     "no $4$: cal comptar tots els resultats possibles, no només "
-     "el nombre de monedes."),
-   D("$P=\\dfrac{4}{16}=\\dfrac14$, com si hi haguessin $4$ maneres "
-     "diferents d'obtenir $4$ cares", "CASOS_FAVORABLES_MAL_COMPTATS",
+  distractors=[D("$P=\\dfrac18$", "PRINCIPI_MULTIPLICATIU_MAL_APLICAT",
+     "$\\left(\\frac12\\right)^3=\\frac18$ és la probabilitat amb $3$ monedes. "
+     "Aquí en llancem $4$."),
+   D("$P=\\dfrac{4}{16}=\\dfrac14$", "CASOS_FAVORABLES_MAL_COMPTATS",
      "Només hi ha UNA manera d'obtenir $4$ cares (CCCC): les $4$ "
      "monedes han de sortir totes cara alhora, no hi ha cap altra "
      "combinació que doni aquest resultat."),
-   D("$P=\\dfrac12$, com si cada moneda contribuís independentment "
-     "amb probabilitat $\\frac12$ sense combinar-les",
+   D("$P=\\dfrac12$",
      "ESDEVENIMENTS_INDEPENDENTS_MAL_COMBINATS",
      "La probabilitat de CADA moneda per separat és $\\frac12$, "
      "però per combinar-les en un sol esdeveniment (les $4$ cares "
@@ -1387,18 +1333,16 @@ Q("251b", 251, "b", B3, tipus="A",
   enunciat="Quina és la probabilitat de NO obtenir cap cara (és a dir, "
   "totes creus)?",
   correcta="$P=\\dfrac{1}{16}$",
-  distractors=[D("$P=0$, perquè sempre surt alguna cara amb $4$ monedes",
+  distractors=[D("$P=0$",
      "VEREDICTE_INVERTIT",
      "No és impossible que surtin $4$ creus seguides: és poc "
      "probable, però perfectament possible. La probabilitat és "
      "$\\frac{1}{16}$, no $0$."),
-   D("$P=\\dfrac{4}{16}=\\dfrac14$, com si hi haguessin diverses "
-     "maneres d'obtenir totes creus", "CASOS_FAVORABLES_MAL_COMPTATS",
+   D("$P=\\dfrac{4}{16}=\\dfrac14$", "CASOS_FAVORABLES_MAL_COMPTATS",
      "Només hi ha UNA manera d'obtenir $4$ creus (XXXX): les $4$ "
      "monedes han de sortir totes creu alhora, no hi ha cap altra "
      "combinació que doni aquest resultat."),
-   D("$P=\\dfrac{15}{16}$, calculant en realitat \"almenys una "
-     "cara\"", "ESDEVENIMENT_CONTRARI_MAL_CALCULAT",
+   D("$P=\\dfrac{15}{16}$", "ESDEVENIMENT_CONTRARI_MAL_CALCULAT",
      "Aquest valor correspon a l'esdeveniment CONTRARI, \"obtenir "
      "almenys una cara\": la pregunta demana \"cap cara\", que és "
      "l'esdeveniment complementari.")],
@@ -1452,21 +1396,18 @@ Q("252a", 252, "a", B3, tipus="A",
   enunciat="Calcula la probabilitat d'encertar exactament $3$ preguntes si "
   "contestes a l'atzar.",
   correcta="$P=\\dfrac{40}{243}$",
-  distractors=[D("$P=\\dfrac{10}{243}$, oblidant multiplicar les maneres de "
-     "fallar les $2$ preguntes restants", "COMBINACIONS_MAL_COMPTADES",
+  distractors=[D("$P=\\dfrac{10}{243}$", "COMBINACIONS_MAL_COMPTADES",
      "Un cop triades les $3$ preguntes que s'encerten "
      "($\\binom{5}{3}=10$ maneres), per a les $2$ preguntes "
      "restants (que s'han de FALLAR) hi ha $2$ respostes "
      "incorrectes possibles a cadascuna: cal multiplicar per "
      "$2\\cdot2=4$."),
-   D("$P=\\dfrac{1}{243}$, com si només hi hagués una manera "
-     "d'encertar exactament $3$ preguntes", "COMBINACIONS_MAL_COMPTADES",
+   D("$P=\\dfrac{1}{243}$", "COMBINACIONS_MAL_COMPTADES",
      "Hi ha diverses maneres de triar QUINES $3$ preguntes "
      "s'encerten ($\\binom{5}{3}=10$ maneres), i per cadascuna cal "
      "considerar també com es fallen les altres $2$: no és un únic "
      "cas."),
-   D("$P=\\dfrac{3}{5}$, dividint preguntes correctes entre "
-     "preguntes totals", "CASOS_POSSIBLES_MAL_COMPTATS",
+   D("$P=\\dfrac{3}{5}$", "CASOS_POSSIBLES_MAL_COMPTATS",
      "El denominador de la probabilitat ha de ser el nombre TOTAL "
      "de maneres de contestar l'examen sencer ($3^5=243$), no el "
      "nombre de preguntes.")],
@@ -1485,19 +1426,16 @@ Q("252b", 252, "b", B3, tipus="A",
   enunciat="Si per aprovar l'examen s'han de contestar almenys $3$ preguntes "
   "correctament, quina és la probabilitat d'aprovar?",
   correcta="$P(\\text{aprovar})=\\dfrac{51}{243}=\\dfrac{17}{81}$",
-  distractors=[D("$P(\\text{aprovar})=\\dfrac{40}{243}$, comptant només els "
-     "casos d'encertar exactament $3$", "CASOS_FAVORABLES_MAL_COMPTATS",
+  distractors=[D("$P(\\text{aprovar})=\\dfrac{40}{243}$", "CASOS_FAVORABLES_MAL_COMPTATS",
      "\"Almenys $3$\" inclou també encertar exactament $4$ o "
      "exactament $5$ preguntes, no només $3$: cal sumar els casos "
      "favorables dels tres escenaris."),
-   D("$P(\\text{aprovar})=\\dfrac{55}{243}$, sumant malament els "
-     "casos de $3$, $4$ i $5$ encerts", "COMBINACIONS_MAL_COMPTADES",
+   D("$P(\\text{aprovar})=\\dfrac{55}{243}$", "COMBINACIONS_MAL_COMPTADES",
      "Revisa el recompte de cada escenari per separat: exactament "
      "$3$ encerts ($40$ casos), exactament $4$ ($10$ casos) i "
      "exactament $5$ ($1$ cas). La suma correcta és $51$, no "
      "$55$."),
-   D("$P(\\text{aprovar})=\\dfrac{3}{5}$, com si cada pregunta "
-     "aportés $\\frac35$ de possibilitat d'aprovar",
+   D("$P(\\text{aprovar})=\\dfrac{3}{5}$",
      "CASOS_POSSIBLES_MAL_COMPTATS",
      "Aprovar depèn del resultat CONJUNT de les $5$ preguntes, no "
      "d'una fracció fixa per pregunta: cal comptar tots els casos "
@@ -1518,23 +1456,18 @@ Q("252b", 252, "b", B3, tipus="A",
 Q("252c", 252, "c", B3, tipus="A",
   enunciat="I quina és la probabilitat de suspendre l'examen?",
   correcta="$P(\\text{suspendre})=1-\\dfrac{17}{81}=\\dfrac{64}{81}$",
-  distractors=[D("$P(\\text{suspendre})=\\dfrac{17}{81}$, confonent-la amb la "
-     "d'aprovar", "ESDEVENIMENT_CONTRARI_MAL_CALCULAT",
+  distractors=[D("$P(\\text{suspendre})=\\dfrac{17}{81}$", "ESDEVENIMENT_CONTRARI_MAL_CALCULAT",
      "Aquest és el valor de $P(\\text{aprovar})$, no de "
      "$P(\\text{suspendre})$: com que suspendre és l'esdeveniment "
      "CONTRARI d'aprovar, cal restar-lo d'$1$, no repetir-lo."),
-   D("$P(\\text{suspendre})=1-51=-50$, restant els casos "
-     "favorables en comptes de la probabilitat", "ESDEVENIMENT_CONTRARI_MAL_CALCULAT",
+   D("$P(\\text{suspendre})=1-51=-50$", "ESDEVENIMENT_CONTRARI_MAL_CALCULAT",
      "Cal restar la PROBABILITAT ($\\frac{17}{81}$, un valor entre "
      "$0$ i $1$) de $1$, no el nombre de casos favorables (que és "
      "$51$, un enter): una probabilitat mai pot ser negativa."),
-   D("$P(\\text{suspendre})=\\dfrac{192}{243}$, sense simplificar "
-     "ni verificar contra $1-P(\\text{aprovar})$",
-     "ESDEVENIMENT_CONTRARI_MAL_CALCULAT",
-     "$\\frac{192}{243}$ no coincideix amb $1-\\frac{51}{243}="
-     "\\frac{192}{243}$... torna a fer la resta amb cura: el "
-     "numerador correcte de $1-\\frac{51}{243}$ és $243-51=192$, "
-     "que simplificat dona $\\frac{64}{81}$, no un altre valor.")],
+   D("$P(\\text{suspendre})=1-\\dfrac{40}{243}=\\dfrac{203}{243}$", "CASOS_FAVORABLES_MAL_COMPTATS",
+     "$\\frac{40}{243}$ és la probabilitat d'encertar-ne exactament $3$. També "
+     "s'aprova amb $4$ o $5$ encerts: cal restar d'$1$ tota la probabilitat "
+     "d'aprovar, $\\frac{17}{81}$.")],
   pistes=["Suspendre és l'esdeveniment CONTRARI d'aprovar.",
    "$P(\\text{suspendre})=1-P(\\text{aprovar})$."],
   resolucio=["Com que suspendre és el contrari d'aprovar: "
@@ -1560,12 +1493,11 @@ Q("253a", 253, "a", B4, tipus="A",
      "Una probabilitat mai pot ser més gran que $1$: el nombre de "
      "múltiples de $3$ va al numerador, i el total de boles ($100$) "
      "al denominador, no al revés."),
-   D("$34$ esdeveniments elementals (comptant l'\"$1$\" com a "
-     "múltiple)", "CASOS_FAVORABLES_MAL_COMPTATS",
+   D("$34$ esdeveniments elementals; $P(B)=\\dfrac{34}{100}$", "CASOS_FAVORABLES_MAL_COMPTATS",
      "L'$1$ no és múltiple de $3$: el nombre de múltiples de $3$ "
      "entre $1$ i $100$ és $\\left\\lfloor\\frac{100}{3}\\right"
      "\\rfloor=33$, no $34$."),
-   D("$30$ esdeveniments elementals, comptant només fins a $90$",
+   D("$30$ esdeveniments elementals; $P(B)=\\dfrac{30}{100}$",
      "CASOS_FAVORABLES_MAL_COMPTATS",
      "T'has deixat pel camí els múltiples de $3$ entre $91$ i "
      "$100$ (com el $93$, el $96$ i el $99$): el recompte correcte "
@@ -1581,18 +1513,15 @@ Q("253a", 253, "a", B4, tipus="A",
 Q("253b", 253, "b", B4, tipus="A",
   enunciat="Quina és la probabilitat de $D=$«divisible per $10$»?",
   correcta="$P(D)=\\dfrac{10}{100}=\\dfrac1{10}$",
-  distractors=[D("$P(D)=\\dfrac{100}{100}=1$, com si tots els números ho "
-     "complissin", "CASOS_FAVORABLES_MAL_COMPTATS",
+  distractors=[D("$P(D)=\\dfrac{100}{100}=1$", "CASOS_FAVORABLES_MAL_COMPTATS",
      "No tots els números de l'$1$ al $100$ són divisibles per "
      "$10$: només ho són $10, 20, 30,\\ldots,100$, en total $10$ "
      "d'ells."),
-   D("$P(D)=\\dfrac{50}{100}=\\dfrac12$, confonent-lo amb "
-     "divisible per $2$", "CASOS_FAVORABLES_MAL_COMPTATS",
+   D("$P(D)=\\dfrac{50}{100}=\\dfrac12$", "CASOS_FAVORABLES_MAL_COMPTATS",
      "\"Divisible per $10$\" és més restrictiu que \"divisible per "
      "$2$\": només compleixen la condició $10, 20, \\ldots, 100$, "
      "no tots els parells."),
-   D("$P(D)=\\dfrac{20}{100}=\\dfrac15$, confonent-lo amb "
-     "múltiple de $5$", "CASOS_FAVORABLES_MAL_COMPTATS",
+   D("$P(D)=\\dfrac{20}{100}=\\dfrac15$", "CASOS_FAVORABLES_MAL_COMPTATS",
      "\"Divisible per $10$\" és més restrictiu que \"múltiple de "
      "$5$\": tots els múltiples de $10$ ho són també de $5$, però "
      "no al revés (el $5$, el $15$... són múltiples de $5$ però "
@@ -1606,19 +1535,16 @@ Q("253b", 253, "b", B4, tipus="A",
 
 Q("253c", 253, "c", B4, tipus="A",
   enunciat="Quina és la probabilitat de $F=$«divisible per $1$»?",
-  correcta="$P(F)=1$ (és l'esdeveniment segur: tots els números són "
-  "divisibles per $1$)",
-  distractors=[D("$P(F)=\\dfrac{1}{100}$, com si només un número ho complís",
+  correcta="$P(F)=1$",
+  distractors=[D("$P(F)=\\dfrac{1}{100}$",
      "CASOS_FAVORABLES_MAL_COMPTATS",
      "TOTS els nombres enters són divisibles per $1$, no només "
      "un: els $100$ nombres de l'urna compleixen aquesta condició."),
-   D("$P(F)=0$, perquè \"divisible per $1$\" no és una condició "
-     "real", "CASOS_FAVORABLES_MAL_COMPTATS",
+   D("$P(F)=0$", "CASOS_FAVORABLES_MAL_COMPTATS",
      "És una condició real, i la compleixen absolutament tots els "
      "nombres: per això la seva probabilitat és $1$ (esdeveniment "
      "segur), no $0$ (impossible)."),
-   D("$P(F)=\\dfrac{50}{100}=\\dfrac12$, confonent-lo amb "
-     "divisible per $2$", "CASOS_FAVORABLES_MAL_COMPTATS",
+   D("$P(F)=\\dfrac{50}{100}=\\dfrac12$", "CASOS_FAVORABLES_MAL_COMPTATS",
      "\"Divisible per $1$\" no és el mateix que \"divisible per "
      "$2$\": absolutament tots els nombres compleixen la primera "
      "condició, no només la meitat.")],
@@ -1701,17 +1627,14 @@ Q("254a", 254, "a", B4, tipus="A",
   enunciat="Si escollim una persona a l'atzar, quina és la probabilitat que "
   "sigui home?",
   correcta="$P(\\text{home})=\\dfrac{28}{60}=\\dfrac{7}{15}$",
-  distractors=[D("$P(\\text{home})=\\dfrac{16}{60}$, comptant només els homes "
-     "que han menjat carn", "PROBABILITAT_CONDICIONADA_MAL",
+  distractors=[D("$P(\\text{home})=\\dfrac{16}{60}$", "PROBABILITAT_CONDICIONADA_MAL",
      "La pregunta demana la probabilitat de ser home EN GENERAL, no "
      "d'entre els que han menjat carn: cal el total d'homes ($28$), "
      "no només els $16$ que han menjat carn."),
-   D("$P(\\text{home})=\\dfrac{28}{32}$, comparant-lo amb el "
-     "nombre de dones", "CASOS_POSSIBLES_MAL_COMPTATS",
+   D("$P(\\text{home})=\\dfrac{28}{32}$", "CASOS_POSSIBLES_MAL_COMPTATS",
      "El denominador de la probabilitat ha de ser el TOTAL de "
      "persones al dinar ($28+32=60$), no el nombre de dones."),
-   D("$P(\\text{home})=\\dfrac12$, com si hi haguessin el mateix "
-     "nombre d'homes i dones", "CASOS_FAVORABLES_MAL_COMPTATS",
+   D("$P(\\text{home})=\\dfrac12$", "CASOS_FAVORABLES_MAL_COMPTATS",
      "Hi ha $28$ homes i $32$ dones: no són el mateix nombre, així "
      "que la probabilitat no és exactament $\\frac12$.")],
   pistes=["El total de persones al dinar és $28+32=60$.",
@@ -1723,18 +1646,14 @@ Q("254a", 254, "a", B4, tipus="A",
 Q("254b", 254, "b", B4, tipus="A",
   enunciat="Quina és la probabilitat que hagi menjat peix?",
   correcta="$P(\\text{peix})=\\dfrac{24}{60}=\\dfrac25$",
-  distractors=[D("$P(\\text{peix})=\\dfrac{36}{60}$, calculant en realitat la "
-     "probabilitat de menjar carn", "ESDEVENIMENT_CONTRARI_MAL_CALCULAT",
+  distractors=[D("$P(\\text{peix})=\\dfrac{36}{60}$", "ESDEVENIMENT_CONTRARI_MAL_CALCULAT",
      "$36$ és el total de persones que han menjat CARN "
      "($16+20$), no peix: la resta, $60-36=24$, és qui ha menjat "
      "peix."),
-   D("$P(\\text{peix})=\\dfrac{16}{60}$, comptant només els homes "
-     "que han menjat peix", "PROBABILITAT_CONDICIONADA_MAL",
-     "La pregunta demana la probabilitat de menjar peix EN GENERAL, "
-     "no només entre els homes: cal comptar homes I dones que han "
-     "menjat peix."),
-   D("$P(\\text{peix})=\\dfrac{20}{60}$, comptant només les dones "
-     "que han menjat peix", "PROBABILITAT_CONDICIONADA_MAL",
+   D("$P(\\text{peix})=\\dfrac{16}{60}$", "PROBABILITAT_CONDICIONADA_MAL",
+     "$16$ són els homes que han menjat CARN, no peix. Cal comptar totes les "
+     "persones que han menjat peix, homes i dones."),
+   D("$P(\\text{peix})=\\dfrac{20}{60}$", "PROBABILITAT_CONDICIONADA_MAL",
      "$20$ és el nombre de dones que han menjat CARN, no peix: cal "
      "calcular primer qui ha menjat peix (la resta, $60-36=24$ "
      "persones en total).")],
@@ -1748,20 +1667,16 @@ Q("254b", 254, "b", B4, tipus="A",
 Q("254c", 254, "c", B4, tipus="A",
   enunciat="Quina és la probabilitat que sigui home I hagi menjat peix?",
   correcta="$P(\\text{home i peix})=\\dfrac{12}{60}=\\dfrac15$",
-  distractors=[D("$P(\\text{home i peix})=\\dfrac{28}{60}$, agafant només la "
-     "probabilitat de ser home", "UNIO_INTERSECCIO_CONFOSES",
+  distractors=[D("$P(\\text{home i peix})=\\dfrac{28}{60}$", "UNIO_INTERSECCIO_CONFOSES",
      "\"Home i peix\" demana totes dues condicions ALHORA, no "
      "només \"ser home\": cal comptar quants homes concretament han "
      "menjat peix, no tots els homes."),
-   D("$P(\\text{home i peix})=\\dfrac{16}{60}$, comptant els homes "
-     "que han menjat CARN", "UNIO_INTERSECCIO_CONFOSES",
+   D("$P(\\text{home i peix})=\\dfrac{16}{60}$", "UNIO_INTERSECCIO_CONFOSES",
      "$16$ homes van menjar carn, no peix: dels $28$ homes, els que "
      "han menjat peix són $28-16=12$."),
-   D("$P(\\text{home i peix})=\\dfrac{28+24}{60}$, sumant les "
-     "probabilitats individuals com si fos una unió", "UNIO_INTERSECCIO_CONFOSES",
-     "\"Home I peix\" (amb la I) és una INTERSECCIÓ, no una unió: no "
-     "es couen sumant les probabilitats individuals, cal comptar "
-     "directament quantes persones compleixen totes dues condicions "
+   D("$P(\\text{home i peix})=\\dfrac{28+24}{60}=\\dfrac{52}{60}$", "UNIO_INTERSECCIO_CONFOSES",
+     "«Home i peix» és una intersecció, no una unió: les dues probabilitats no "
+     "se sumen. Cal comptar quantes persones compleixen les dues condicions "
      "alhora.")],
   pistes=["Dels $28$ homes, quants han menjat peix (no carn)?",
    "$28-16=12$ homes han menjat peix: aquest és el numerador."],
@@ -1777,21 +1692,19 @@ Q("255", 255, "", B4, tipus="A",
   "resta, rossos. Quina és la probabilitat que, si n'escollim un a "
   "l'atzar, sigui nen o tingui els cabells negres?",
   correcta="$P=\\dfrac{32}{36}=\\dfrac89$",
-  distractors=[D("$P=\\dfrac{20}{36}+\\dfrac{22}{36}$, sumant \"ser nen\" i "
-     "\"tenir cabells negres\" sense evitar la doble comptabilitat",
+  distractors=[D("$P=\\dfrac{20}{36}+\\dfrac{22}{36}=\\dfrac{42}{36}$",
      "UNIO_DOBLE_COMPTADA",
      "Tots els nens amb cabells negres ($10$) ja estan comptats "
      "dins de \"ser nen\": sumar directament les dues probabilitats "
      "els compta dues vegades. Cal restar la intersecció, o bé "
      "sumar només les nenes de cabells negres als nens (que ja "
      "inclouen tots els colors)."),
-   D("$P=\\dfrac{10}{36}$, comptant només els nens amb cabells "
-     "negres", "UNIO_INTERSECCIO_CONFOSES",
+   D("$P=\\dfrac{10}{36}$", "UNIO_INTERSECCIO_CONFOSES",
      "$10$ és la INTERSECCIÓ (nens I cabells negres alhora), però "
      "la pregunta demana la UNIÓ (\"nen O cabells negres\"), que "
      "inclou molta més gent: tots els nens (siguin rossos o no) i "
      "totes les nenes de cabells negres."),
-   D("$P=\\dfrac{20}{36}=\\dfrac59$, comptant només \"ser nen\"",
+   D("$P=\\dfrac{20}{36}=\\dfrac59$",
      "UNIO_INTERSECCIO_CONFOSES",
      "\"Nen o cabells negres\" inclou més gent que només \"ser "
      "nen\": també hi entren les nenes que tenen els cabells "
@@ -1817,16 +1730,15 @@ Q("256a", 256, "a", B4, tipus="A",
   enunciat="Quina probabilitat hi ha que, si n'escollim un a l'atzar, "
   "llegeixi algun dels dos diaris?",
   correcta="$P(A\\cup B)=0{,}43$",
-  distractors=[D("$P(A\\cup B)=0{,}50$, sumant directament $0{,}30+0{,}20$ "
-     "sense restar res", "UNIO_DOBLE_COMPTADA",
+  distractors=[D("$P(A\\cup B)=0{,}50$", "UNIO_DOBLE_COMPTADA",
      "Sumar directament $P(A)+P(B)$ compta dues vegades les "
      "persones que llegeixen tots dos diaris: cal restar-los un "
      "cop, $P(A)+P(B)-P(A\\cap B)$."),
-   D("$P(A\\cup B)=0{,}07$, agafant només la intersecció",
+   D("$P(A\\cup B)=0{,}07$",
      "UNIO_INTERSECCIO_CONFOSES",
      "$0{,}07$ és la probabilitat de llegir TOTS DOS diaris "
      "(intersecció), no d'algun dels dos (unió), que és més gran."),
-   D("$P(A\\cup B)=0{,}57$, calculant en realitat \"cap diari\"",
+   D("$P(A\\cup B)=0{,}57$",
      "ESDEVENIMENT_CONTRARI_MAL_CALCULAT",
      "$0{,}57$ correspondria, si de cas, a la probabilitat contrària "
      "(\"no llegir cap diari\"), no a la de \"llegir algun dels "
@@ -1841,17 +1753,14 @@ Q("256a", 256, "a", B4, tipus="A",
 Q("256b", 256, "b", B4, tipus="A",
   enunciat="I quina probabilitat hi ha que no llegeixi cap dels dos diaris?",
   correcta="$P(\\text{cap diari})=1-0{,}43=0{,}57$",
-  distractors=[D("$P(\\text{cap diari})=0{,}43$, confonent-la amb \"llegir "
-     "algun dels dos\"", "ESDEVENIMENT_CONTRARI_MAL_CALCULAT",
+  distractors=[D("$P(\\text{cap diari})=0{,}43$", "ESDEVENIMENT_CONTRARI_MAL_CALCULAT",
      "Aquest és el valor de $P(A\\cup B)$ (llegir algun diari), no "
      "de \"no llegir cap\": cal restar-lo d'$1$, no repetir-lo."),
-   D("$P(\\text{cap diari})=1-0{,}30-0{,}20=0{,}50$, sense tenir "
-     "en compte la intersecció", "UNIO_DOBLE_COMPTADA",
+   D("$P(\\text{cap diari})=1-0{,}30-0{,}20=0{,}50$", "UNIO_DOBLE_COMPTADA",
      "Cal restar la probabilitat de la UNIÓ ($P(A\\cup B)=0{,}43$) "
      "d'$1$, no restar directament $P(A)$ i $P(B)$ per separat "
      "(això no compensa correctament la intersecció)."),
-   D("$P(\\text{cap diari})=0{,}07$, confonent-la amb la "
-     "intersecció", "UNIO_INTERSECCIO_CONFOSES",
+   D("$P(\\text{cap diari})=0{,}07$", "UNIO_INTERSECCIO_CONFOSES",
      "$0{,}07$ és la probabilitat de llegir TOTS DOS diaris alhora, "
      "no de no llegir-ne cap: són esdeveniments completament "
      "diferents.")],
@@ -1867,18 +1776,15 @@ Q("256c", 256, "c", B4, tipus="A",
   enunciat="Quina probabilitat hi ha que llegeixi exactament UN dels dos "
   "diaris (no els dos)?",
   correcta="$P(\\text{exactament un})=0{,}36$",
-  distractors=[D("$P(\\text{exactament un})=0{,}43$, confonent-la amb \"algun "
-     "dels dos\"", "UNIO_INTERSECCIO_CONFOSES",
+  distractors=[D("$P(\\text{exactament un})=0{,}43$", "UNIO_INTERSECCIO_CONFOSES",
      "$0{,}43$ inclou també els que en llegeixen els DOS: "
      "\"exactament un\" ha d'excloure aquest grup, restant-lo de "
      "cada diari per separat."),
-   D("$P(\\text{exactament un})=0{,}50$, sumant $P(A)+P(B)$ sense "
-     "restar la intersecció enlloc", "UNIO_DOBLE_COMPTADA",
+   D("$P(\\text{exactament un})=0{,}50$", "UNIO_DOBLE_COMPTADA",
      "Sumar $0{,}30+0{,}20$ directament inclou dues vegades qui "
      "llegeix els dos diaris: cal restar-los de cada probabilitat "
      "abans de sumar-les, $(0{,}30-0{,}07)+(0{,}20-0{,}07)$."),
-   D("$P(\\text{exactament un})=0{,}07$, agafant la intersecció "
-     "en comptes de la resta", "UNIO_INTERSECCIO_CONFOSES",
+   D("$P(\\text{exactament un})=0{,}07$", "UNIO_INTERSECCIO_CONFOSES",
      "$0{,}07$ és la probabilitat de llegir els DOS diaris, que és "
      "precisament el que cal EXCLOURE per calcular \"exactament "
      "un\".")],
@@ -1908,12 +1814,12 @@ Q("257a", 257, "a", B4, tipus="A",
      "$3+2+1=6$, no $5$: sembla que t'has deixat la bola blava en "
      "comptar-les."),
    D("$P(\\text{vermella})=\\dfrac13$, $P(\\text{verda})=\\dfrac12$, "
-     "intercanviant vermella i verda", "RECOMPTE_MAL_FET",
+     "$P(\\text{blava})=\\dfrac16$", "RECOMPTE_MAL_FET",
      "Revisa quin color té més boles: n'hi ha $3$ vermelles i "
      "només $2$ verdes, així que la vermella ha de tenir la "
      "probabilitat més alta, no la verda."),
-   D("Totes les boles tenen la mateixa probabilitat, "
-     "$\\dfrac13$ cadascuna, perquè hi ha $3$ colors",
+   D("$P(\\text{vermella})=\\dfrac13$, $P(\\text{verda})=\\dfrac13$, "
+     "$P(\\text{blava})=\\dfrac13$",
      "CASOS_FAVORABLES_MAL_COMPTATS",
      "El nombre de COLORS diferents ($3$) no determina la "
      "probabilitat: cal comptar quantes boles té cada color, i no "
@@ -2029,26 +1935,21 @@ Q("258", 258, "", B4, tipus="A",
 # ---- exercici 259: coincidència Paula/Robert a la botiga ----
 Q("259", 259, "", B4, tipus="A",
   enunciat="La Paula va a una botiga 2 vegades per setmana, i en Robert hi "
-  "treballa 4 dies a la setmana. Si el divendres és l'únic dia en "
-  "què no hi va cap dels dos (i la botiga tanca els diumenges), "
-  "quina és la probabilitat que coincideixin dos dies?",
+  "treballa 4 dies a la setmana. Si el divendres no hi va cap dels dos (i la "
+  "botiga tanca els diumenges), quina és la probabilitat que coincideixin dos "
+  "dies?",
   correcta="$P=\\dfrac{30}{50}=\\dfrac35$",
-  distractors=[D("$P=\\dfrac{2}{4}=\\dfrac12$, comparant directament els dies "
-     "de cadascú sense combinatòria", "COMBINACIONS_MAL_COMPTADES",
+  distractors=[D("$P=\\dfrac{2}{4}=\\dfrac12$", "COMBINACIONS_MAL_COMPTADES",
      "El càlcul no és una simple comparació de $2$ contra $4$: cal "
      "comptar de quantes maneres es poden triar els dies de "
      "cadascú ($\\binom{5}{2}$ i $\\binom{5}{4}$) i, d'entre totes "
      "aquestes combinacions, quantes fan que coincideixin "
      "exactament els $2$ dies de la Paula."),
-   D("$P=\\dfrac{6}{10}=\\dfrac35$, calculant-ho correctament però "
-     "sobre un total mal comptat ($10$ en comptes de $50$)",
-     "CASOS_POSSIBLES_MAL_COMPTATS",
-     "El total de combinacions possibles és "
-     "$\\binom{5}{2}\\cdot\\binom{5}{4}=10\\cdot5=50$, no $10$: "
-     "aquest darrer valor és només el nombre de tries de la Paula, "
-     "sense combinar-lo amb les d'en Robert."),
-   D("$P=1$, perquè en Robert treballa gairebé tots els dies i "
-     "sempre hi hauria de coincidir", "CASOS_FAVORABLES_MAL_COMPTATS",
+   D("$P=\\dfrac45\\cdot\\dfrac45=\\dfrac{16}{25}$", "REEMPLACAMENT_MAL_CONSIDERAT",
+     "El primer $\\frac45$ és correcte, el segon no. Si en Robert treballa el "
+     "primer dia que hi va la Paula, dels $4$ dies que queden en treballa $3$: "
+     "el segon factor és $\\frac34$."),
+   D("$P=1$", "CASOS_FAVORABLES_MAL_COMPTATS",
      "Encara que en Robert treballi $4$ dels $5$ dies, no és segur "
      "que els $2$ dies concrets de la Paula hi coincideixin "
      "tots dos: si un d'ells és justament el dia lliure d'en "
@@ -2146,8 +2047,7 @@ Q("305a", 305, "a", BC1, tipus="A",
      "La probabilitat de dos esdeveniments seguits \"i\" es "
      "multiplica, no se suma: sumar-les donaria una probabilitat "
      "més gran que la de treure'n només una."),
-   D("$P(V,V)=\\dfrac{4}{10}$, com si la segona extracció no "
-     "comptés", "CAMI_ARBRE_MAL_MULTIPLICAT",
+   D("$P(V,V)=\\dfrac{4}{10}$", "CAMI_ARBRE_MAL_MULTIPLICAT",
      "Cal tenir en compte TOTES DUES extraccions, no només la "
      "primera: la probabilitat que passin les dues coses alhora és "
      "més petita que la d'una de sola.")],
@@ -2179,15 +2079,13 @@ Q("305b", 305, "b", BC1, tipus="A",
    #
    # A canvi, es modela un error que sí que dona un número diferent i que és
    # molt més freqüent: comptar els dos ordres quan l'enunciat en demana un.
-   D("$P(V,B)=2\\cdot\\dfrac{4}{10}\\cdot\\dfrac{6}{10}=\\dfrac{12}{25}$, "
-     "comptant els dos ordres",
+   D("$P(V,B)=2\\cdot\\dfrac{4}{10}\\cdot\\dfrac{6}{10}=\\dfrac{12}{25}$",
      "ORDRE_NO_DEMANAT",
      "Això és la probabilitat de treure una de cada color en QUALSEVOL "
      "ordre: suma el camí (V,B) i el camí (B,V). L'enunciat en demana un "
      "de concret, primera vermella i segona blava, que és un sol camí de "
      "l'arbre."),
-   D("$P(V,B)=\\dfrac{4}{10}\\cdot\\dfrac{4}{10}=\\dfrac{4}{25}$, "
-     "repetint la probabilitat de vermella",
+   D("$P(V,B)=\\dfrac{4}{10}\\cdot\\dfrac{4}{10}=\\dfrac{4}{25}$",
      "CASOS_FAVORABLES_MAL_COMPTATS",
      "La segona bola ha de ser BLAVA, no vermella una altra vegada: "
      "la seva probabilitat és $6/10$, no $4/10$.")],
@@ -2205,12 +2103,11 @@ Q("305c", 305, "c", BC1, tipus="A",
       "REEMPLACAMENT_MAL_CONSIDERAT",
       "La bola es reposa: la segona extracció torna a tenir $10$ "
       "boles en total, $6$ de blaves."),
-   D("$P(B,B)=1-\\dfrac{4}{25}=\\dfrac{21}{25}$, com si fos el "
-     "contrari de l'apartat a)", "COMPLEMENT_ALMENYS_UN_MAL",
+   D("$P(B,B)=1-\\dfrac{4}{25}=\\dfrac{21}{25}$", "COMPLEMENT_ALMENYS_UN_MAL",
      "\"Les dues blaves\" no és el contrari de \"les dues "
      "vermelles\": entre aquests dos casos encara hi ha les "
      "combinacions amb un color de cada."),
-   D("$P(B,B)=\\dfrac{6}{10}=0{,}6$, calculant només una extracció",
+   D("$P(B,B)=\\dfrac{6}{10}=0{,}6$",
      "CAMI_ARBRE_MAL_MULTIPLICAT",
      "Cal que TOTES DUES boles siguin blaves, no només una: "
      "s'han de multiplicar les probabilitats de les dues "
@@ -2230,16 +2127,15 @@ E306 = ("La mateixa bossa, 4 boles vermelles i 6 de blaves. Ara en "
 Q("306a", 306, "a", BC1, tipus="A",
   enunciat="Quina és la probabilitat que la primera sigui vermella?",
   correcta="$P(V_1)=\\dfrac{4}{10}=\\dfrac{2}{5}$",
-  distractors=[D("$P(V_1)=\\dfrac{4}{9}$, ja descomptant la bola que encara no "
-     "s'ha tret", "REEMPLACAMENT_MAL_CONSIDERAT",
+  distractors=[D("$P(V_1)=\\dfrac{4}{9}$", "REEMPLACAMENT_MAL_CONSIDERAT",
      "La PRIMERA extracció encara es fa amb totes les boles a la "
      "bossa: $10$ en total, $4$ de vermelles. El denominador només "
      "canvia a partir de la segona extracció."),
-   D("$P(V_1)=\\dfrac{4}{6}$, comparant-la amb les blaves",
+   D("$P(V_1)=\\dfrac{4}{6}$",
      "CASOS_POSSIBLES_MAL_COMPTATS",
      "El denominador ha de ser el TOTAL de boles a la bossa "
      "($4+6=10$), no només el nombre de blaves."),
-   D("$P(V_1)=\\dfrac{6}{10}$, calculant la de blava",
+   D("$P(V_1)=\\dfrac{6}{10}$",
      "ESDEVENIMENT_CONTRARI_MAL_CALCULAT",
      "Es demana la probabilitat de VERMELLA, i n'hi ha $4$ de $10$; "
      "$6/10$ és la de blava.")],
@@ -2254,15 +2150,14 @@ Q("306b", 306, "b", BC1, tipus="A",
   enunciat="Si la primera ha sortit vermella, quina és ara la probabilitat "
   "que la segona també ho sigui?",
   correcta="$P(V_2|V_1)=\\dfrac{3}{9}=\\dfrac{1}{3}$",
-  distractors=[DT("$P(V_2|V_1)=\\dfrac{4}{9}$, sense descomptar la vermella ja "
-      "treta", "REEMPLACAMENT_MAL_CONSIDERAT",
+  distractors=[DT("$P(V_2|V_1)=\\dfrac{4}{9}$", "REEMPLACAMENT_MAL_CONSIDERAT",
       "La bola vermella que ha sortit primer NO torna a la bossa: "
       "de les $4$ vermelles inicials, ara en queden $3$."),
-   D("$P(V_2|V_1)=\\dfrac{4}{10}$, com si res no hagués canviat",
+   D("$P(V_2|V_1)=\\dfrac{4}{10}$",
      "REEMPLACAMENT_MAL_CONSIDERAT",
      "El total de boles a la bossa també ha baixat: ja no en queden "
      "$10$, sinó $9$, perquè n'hem tret una i no l'hem tornada."),
-   D("$P(V_2|V_1)=\\dfrac{3}{10}$, descomptant només el numerador",
+   D("$P(V_2|V_1)=\\dfrac{3}{10}$",
      "REEMPLACAMENT_MAL_CONSIDERAT",
      "Si es descompta la bola vermella treta del numerador ($4\\to"
      "3$), també cal descomptar-la del total de boles a la bossa "
@@ -2282,12 +2177,11 @@ Q("306c", 306, "c", BC1, tipus="A",
       "Aquí NO es reposa la bola: la segona extracció es fa amb "
       "una bola vermella menys i una bola menys en total, així que "
       "la seva probabilitat no és la mateixa que la primera."),
-   D("$P(V,V)=\\dfrac{4}{10}+\\dfrac{3}{9}=\\dfrac{29}{30}$",
+   D("$P(V,V)=\\dfrac{4}{10}+\\dfrac{3}{9}=\\dfrac{11}{15}$",
      "CAMI_ARBRE_MAL_MULTIPLICAT",
      "\"I\" (les dues coses alhora) es tradueix en multiplicar les "
      "probabilitats, no en sumar-les."),
-   D("$P(V,V)=\\dfrac{3}{9}=\\dfrac13$, agafant només la segona "
-     "probabilitat", "CAMI_ARBRE_MAL_MULTIPLICAT",
+   D("$P(V,V)=\\dfrac{3}{9}=\\dfrac13$", "CAMI_ARBRE_MAL_MULTIPLICAT",
      "Cal tenir en compte TOTES DUES extraccions: la probabilitat "
      "que la primera també surti vermella s'ha de multiplicar, no "
      "descartar.")],
@@ -2355,13 +2249,11 @@ Q("308a", 308, "a", BC1, tipus="A",
      "CAMI_ARBRE_MAL_MULTIPLICAT",
      "La probabilitat d'un camí de l'arbre (cara, i després un $6$) "
      "és el PRODUCTE de les dues branques, no la seva suma."),
-   D("$P(\\text{Cara},6)=\\dfrac16$, agafant només la branca del "
-     "dau", "CAMI_ARBRE_MAL_MULTIPLICAT",
+   D("$P(\\text{Cara},6)=\\dfrac16$", "CAMI_ARBRE_MAL_MULTIPLICAT",
      "Cal seguir tot el camí des de l'arrel: primer la branca de "
      "\"Cara\" ($1/2$) i després la de \"surt 6\" ($1/6$), "
      "multiplicant-les totes dues."),
-   D("$P(\\text{Cara},6)=\\dfrac12\\cdot\\dfrac56=\\dfrac{5}{12}$, "
-     "agafant la branca de \"no surt 6\"",
+   D("$P(\\text{Cara},6)=\\dfrac12\\cdot\\dfrac56=\\dfrac{5}{12}$",
      "CASOS_FAVORABLES_MAL_COMPTATS",
      "La pregunta demana la probabilitat que SURTI el $6$, que és "
      "la branca $1/6$, no la de \"no surt 6\" ($5/6$).")],
@@ -2377,14 +2269,12 @@ Q("308b", 308, "b", BC1, tipus="A",
   "parell (de l'$1$ al $6$)?",
   correcta="$P(\\text{Creu},\\text{parell})=\\dfrac{1}{2}\\cdot\\dfrac{1}{2}"
   "=\\dfrac{1}{4}$",
-  distractors=[D("$P(\\text{Creu},\\text{parell})=\\dfrac{1}{2}\\cdot\\dfrac{1}{6}"
-     "=\\dfrac{1}{12}$, seguint la branca del $6$ per error",
+  distractors=[D("$P(\\text{Creu},\\text{parell})=\\dfrac{1}{2}\\cdot\\dfrac{1}{6}=\\dfrac{1}{12}$",
      "CAMI_ARBRE_MAL_MULTIPLICAT",
      "Un cop surt CREU, la branca del dau que toca és la de "
      "\"parell\" ($1/2$), no la de \"surt 6\" ($1/6$): aquesta "
      "última només penja de la branca de \"Cara\"."),
-   D("$P(\\text{Creu},\\text{parell})=\\dfrac12$, agafant només la "
-     "probabilitat de creu", "CAMI_ARBRE_MAL_MULTIPLICAT",
+   D("$P(\\text{Creu},\\text{parell})=\\dfrac12$", "CAMI_ARBRE_MAL_MULTIPLICAT",
      "Cal completar el camí sencer fins al final: la probabilitat "
      "de creu ($1/2$) multiplicada per la de \"parell\" un cop ha "
      "sortit creu ($1/2$)."),
@@ -2416,18 +2306,15 @@ Q("309a", 309, "a", BC1, tipus="A",
   enunciat="Quina probabilitat falta a la branca marcada amb «?», sabent que "
   "la seva branca veïna (la de «B») val $3/4$?",
   correcta="$P(V_2|V_1)=\\dfrac{1}{4}$",
-  distractors=[DT("$P(V_2|V_1)=\\dfrac{3}{4}$, copiant la branca veïna «B» del "
-      "mateix node", "BRANCA_ARBRE_MAL_CALCULADA",
+  distractors=[DT("$P(V_2|V_1)=\\dfrac{3}{4}$", "BRANCA_ARBRE_MAL_CALCULADA",
       "Les dues branques que surten d'un mateix node han de sumar "
       "$1$: si la de «B» és $3/4$, la de «V» ha de ser "
       "$1-3/4=1/4$, no la mateixa xifra."),
-   D("$P(V_2|V_1)=\\dfrac{2}{5}$, repetint la probabilitat de la "
-     "primera extracció", "REEMPLACAMENT_MAL_CONSIDERAT",
+   D("$P(V_2|V_1)=\\dfrac{2}{5}$", "REEMPLACAMENT_MAL_CONSIDERAT",
      "Un cop treta una vermella sense reposar-la, ja no queden "
      "$5$ boles ni $2$ vermelles: en queden $4$ en total i $1$ "
      "vermella."),
-   D("$P(V_2|V_1)=\\dfrac{1}{5}$, com si només quedés 1 bola de "
-     "cada 5", "BRANCA_ARBRE_MAL_CALCULADA",
+   D("$P(V_2|V_1)=\\dfrac{1}{5}$", "BRANCA_ARBRE_MAL_CALCULADA",
      "Un cop treta la primera bola, en queden $4$ a l'urna (no "
      "$5$): d'aquestes $4$, en queda $1$ de vermella.")],
   pistes=["Les dues branques que surten d'un mateix node sumen $1$.",
@@ -2441,8 +2328,7 @@ Q("309b", 309, "b", BC1, tipus="A",
   "val $1/4$, quina és la probabilitat de treure dues boles "
   "vermelles?",
   correcta="$P(V,V)=\\dfrac{2}{5}\\cdot\\dfrac{1}{4}=\\dfrac{1}{10}$",
-  distractors=[D("$P(V,V)=\\dfrac{2}{5}\\cdot\\dfrac{2}{5}=\\dfrac{4}{25}$, "
-     "repetint la probabilitat inicial a la segona branca",
+  distractors=[D("$P(V,V)=\\dfrac{2}{5}\\cdot\\dfrac{2}{5}=\\dfrac{4}{25}$",
      "REEMPLACAMENT_MAL_CONSIDERAT",
      "La segona probabilitat, un cop treta una vermella sense "
      "reposar-la, és $1/4$ (la que acabes de calcular), no $2/5$ "
@@ -2451,7 +2337,7 @@ Q("309b", 309, "b", BC1, tipus="A",
      "CAMI_ARBRE_MAL_MULTIPLICAT",
      "La probabilitat d'un camí de l'arbre és el producte de les "
      "seves branques, no la suma."),
-   D("$P(V,V)=\\dfrac{1}{4}$, agafant només la segona branca",
+   D("$P(V,V)=\\dfrac{1}{4}$",
      "CAMI_ARBRE_MAL_MULTIPLICAT",
      "Cal seguir el camí sencer des de l'arrel: la probabilitat de "
      "la primera vermella ($2/5$) també compta, multiplicada per "
@@ -2475,8 +2361,7 @@ Q("310a", 310, "a", BC1, tipus="A",
       "Els mitjons no es reposen: un cop tret un mitjó negre, en "
       "queden $4$ de $7$ per a la segona extracció, no $5$ de "
       "$8$ una altra vegada."),
-   D("$P(N,N)=\\dfrac58\\cdot\\dfrac48=\\dfrac{5}{16}$, sense "
-     "descomptar el total del calaix a la segona extracció",
+   D("$P(N,N)=\\dfrac58\\cdot\\dfrac48=\\dfrac{5}{16}$",
      "REEMPLACAMENT_MAL_CONSIDERAT",
      "Un cop tret un mitjó, al calaix ja no en queden $8$, sinó "
      "$7$: el denominador de la segona branca també baixa."),
@@ -2499,20 +2384,17 @@ Q("310b", 310, "b", BC1, tipus="A",
   enunciat="Quina és la probabilitat que els dos mitjons siguin del mateix "
   "color?",
   correcta="$P(N,N)+P(B,B)=\\dfrac{5}{14}+\\dfrac{3}{28}=\\dfrac{13}{28}$",
-  distractors=[D("$P(N,N)\\cdot P(B,B)=\\dfrac{5}{14}\\cdot\\dfrac{3}{28}"
-     "=\\dfrac{15}{392}$, multiplicant els dos casos en lloc de "
-     "sumar-los", "UNIO_INTERSECCIO_CONFOSES",
+  distractors=[D("$P(N,N)\\cdot "
+     "P(B,B)=\\dfrac{5}{14}\\cdot\\dfrac{3}{28}=\\dfrac{15}{392}$", "UNIO_INTERSECCIO_CONFOSES",
      "\"Del mateix color\" vol dir «tots dos negres» O «tots dos "
      "blancs»: com que són dues maneres diferents (i incompatibles "
      "entre si) d'aconseguir-ho, les probabilitats se sumen, no es "
      "multipliquen."),
-   D("$P(N,N)=\\dfrac{5}{14}$ només, oblidant el cas dels dos "
-     "blancs", "CASOS_FAVORABLES_MAL_COMPTATS",
+   D("$P(N,N)=\\dfrac{5}{14}$", "CASOS_FAVORABLES_MAL_COMPTATS",
      "\"Del mateix color\" inclou TOTES DUES possibilitats: que "
      "surtin dos mitjons negres o que en surtin dos blancs, no "
      "només la primera."),
-   D("$P(B,B)=\\dfrac38\\cdot\\dfrac38=\\dfrac{9}{64}$, calculant-la "
-     "com si es reposessin els mitjons",
+   D("$P(B,B)=\\dfrac38\\cdot\\dfrac38=\\dfrac{9}{64}$",
      "REEMPLACAMENT_MAL_CONSIDERAT",
      "Els mitjons no es reposen: un cop tret un mitjó blanc, en "
      "queden $2$ de $7$ per a la segona extracció, no $3$ de "
@@ -2534,20 +2416,14 @@ Q("311", 311, "", BC1, tipus="A",
   enunciat="Quina és la probabilitat de treure almenys una cara?",
   correcta="$P(\\text{almenys 1 cara})=1-P(\\text{cap cara})=1-\\dfrac{1}{8}"
   "=\\dfrac{7}{8}$",
-  distractors=[D("$P(\\text{almenys 1 cara})=3\\cdot\\dfrac12=\\dfrac32$, "
-     "multiplicant la probabilitat d'una moneda pel nombre "
-     "d'intents", "COMPLEMENT_ALMENYS_UN_MAL",
+  distractors=[D("$P(\\text{almenys 1 cara})=3\\cdot\\dfrac12=\\dfrac32$", "COMPLEMENT_ALMENYS_UN_MAL",
      "Aquest càlcul dona més d'$1$, cosa impossible per a una "
      "probabilitat: \"almenys un\" no es calcula multiplicant la "
      "probabilitat d'un sol intent pel nombre d'intents."),
-   D("$P(\\text{almenys 1 cara})=\\dfrac12+\\dfrac12+\\dfrac12"
-     "=\\dfrac32$, sumant la probabilitat de cada moneda",
-     "COMPLEMENT_ALMENYS_UN_MAL",
-     "Sumar les probabilitats de cada moneda per separat tampoc "
-     "funciona (i tornaria a donar més d'$1$): cal fer servir el "
-     "contrari, \"cap cara\", i restar-lo d'$1$."),
-   D("$P(\\text{almenys 1 cara})=P(\\text{cap cara})=\\dfrac18$, "
-     "confonent l'esdeveniment amb el seu contrari",
+   D("$P(\\text{almenys 1 cara})=\\dfrac38$", "CASOS_FAVORABLES_MAL_COMPTATS",
+     "$\\frac38$ és la probabilitat de treure exactament una cara. «Almenys "
+     "una» també inclou treure'n dues o tres."),
+   D("$P(\\text{almenys 1 cara})=P(\\text{cap cara})=\\dfrac18$",
      "ESDEVENIMENT_CONTRARI_MAL_CALCULAT",
      "$1/8$ és la probabilitat que NO surti cap cara (les 3 "
      "creus): la que es demana, \"almenys una cara\", és tot el "
@@ -2569,20 +2445,16 @@ Q("312", 312, "", BC1, tipus="A",
   enunciat="Quina és la probabilitat de treure almenys un $6$?",
   correcta="$P(\\text{almenys un }6)=1-\\left(\\dfrac{5}{6}\\right)^2"
   "=1-\\dfrac{25}{36}=\\dfrac{11}{36}$",
-  distractors=[D("$P(\\text{almenys un }6)=2\\cdot\\dfrac16=\\dfrac13$, "
-     "multiplicant la probabilitat d'un $6$ pel nombre de tirades",
+  distractors=[D("$P(\\text{almenys un }6)=2\\cdot\\dfrac16=\\dfrac13$",
      "COMPLEMENT_ALMENYS_UN_MAL",
      "\"Almenys un\" no es calcula multiplicant la probabilitat "
      "d'un sol intent pel nombre d'intents: cal fer servir el "
      "contrari, \"cap 6 en les dues tirades\", i restar-lo d'$1$."),
-   D("$P(\\text{almenys un }6)=\\left(\\dfrac{1}{6}\\right)^2"
-     "=\\dfrac{1}{36}$, calculant la probabilitat de treure DOS "
-     "sisos", "ESDEVENIMENT_CONTRARI_MAL_CALCULAT",
+   D("$P(\\text{almenys un }6)=\\left(\\dfrac{1}{6}\\right)^2=\\dfrac{1}{36}$", "ESDEVENIMENT_CONTRARI_MAL_CALCULAT",
      "\"Almenys un $6$\" inclou també el cas de treure'n només un "
      "(i no dos): $1/36$ és la probabilitat de \"exactament dos "
      "sisos\", una possibilitat més restrictiva."),
-   D("$P(\\text{almenys un }6)=\\dfrac56$, calculant només la "
-     "probabilitat de NO treure un $6$ en una tirada",
+   D("$P(\\text{almenys un }6)=\\dfrac56$",
      "COMPLEMENT_ALMENYS_UN_MAL",
      "$5/6$ és la probabilitat de no treure un $6$ en UNA sola "
      "tirada: falta elevar-ho al quadrat per a les dues tirades, i "
@@ -2611,14 +2483,14 @@ Q("313", 313, "", BC1, tipus="A",
       "Les bombetes no es reposen: un cop triada la primera bona, "
       "en queden $8$ de bones i $11$ en total per a la segona, "
       "no $9$ de $12$ una altra vegada."),
-   D("$P(\\text{almenys 1 defectuosa})=\\dfrac{3}{12}+\\dfrac{3}{12}"
-     "=\\dfrac12$, sumant la probabilitat de cada extracció",
+   D("$P(\\text{almenys 1 "
+     "defectuosa})=\\dfrac{3}{12}+\\dfrac{3}{12}=\\dfrac12$",
      "COMPLEMENT_ALMENYS_UN_MAL",
      "\"Almenys una\" es calcula amb el contrari, \"cap "
      "defectuosa\", i restant-lo d'$1$; no sumant directament la "
      "probabilitat de defectuosa a cada extracció."),
-   D("$P(\\text{almenys 1 defectuosa})=\\dfrac{9}{12}\\cdot\\dfrac"
-     "{8}{11}=\\dfrac{6}{11}$, oblidant restar-ho d'$1$ al final",
+   D("$P(\\text{almenys 1 "
+     "defectuosa})=\\dfrac{9}{12}\\cdot\\dfrac{8}{11}=\\dfrac{6}{11}$",
      "COMPLEMENT_ALMENYS_UN_MAL",
      "$\\dfrac{9}{12}\\cdot\\dfrac{8}{11}=\\dfrac{6}{11}$ és la "
      "probabilitat que CAP de les dues sigui defectuosa (les dues "
@@ -2654,19 +2526,16 @@ Q("314a", 314, "a", BC2, tipus="A",
   enunciat="D'entre els $28$ HOMES només, quina és la probabilitat que hagi "
   "menjat peix? (és a dir, $P(\\text{peix}|\\text{home})$)",
   correcta="$P(\\text{peix}|\\text{home})=\\dfrac{12}{28}=\\dfrac{3}{7}$",
-  distractors=[DT("$P(\\text{peix}|\\text{home})=\\dfrac{12}{60}=\\dfrac{1}{5}$, "
-      "dividint pel total de persones en lloc del total d'homes",
+  distractors=[DT("$P(\\text{peix}|\\text{home})=\\dfrac{12}{60}=\\dfrac{1}{5}$",
       "PROBABILITAT_CONDICIONADA_MAL",
       "\"D'entre els homes\" fixa el grup de referència en els "
       "homes ($28$ persones), no en el total del dinar ($60$): el "
       "denominador ha de ser $28$."),
-   D("$P(\\text{peix}|\\text{home})=\\dfrac{20}{28}$, agafant els "
-     "homes que han menjat carn en lloc de peix",
+   D("$P(\\text{peix}|\\text{home})=\\dfrac{20}{28}$",
      "ESDEVENIMENT_CONTRARI_MAL_CALCULAT",
      "$20$ és el nombre de DONES que han menjat carn: dels $28$ "
      "homes, els que han menjat peix són $28-16=12$."),
-   D("$P(\\text{peix}|\\text{home})=\\dfrac{12}{32}$, dividint pel "
-     "total de dones en lloc del total d'homes",
+   D("$P(\\text{peix}|\\text{home})=\\dfrac{12}{32}$",
      "CASOS_POSSIBLES_MAL_COMPTATS",
      "El denominador ha de ser el nombre d'HOMES ($28$), que és el "
      "grup sobre el qual es demana la probabilitat, no el de "
@@ -2684,20 +2553,16 @@ Q("314b", 314, "b", BC2, tipus="A",
   "probabilitat que sigui home? (és a dir, "
   "$P(\\text{home}|\\text{peix})$)",
   correcta="$P(\\text{home}|\\text{peix})=\\dfrac{12}{24}=\\dfrac{1}{2}$",
-  distractors=[DT("$P(\\text{home}|\\text{peix})=\\dfrac{12}{60}=\\dfrac{1}{5}$, "
-      "dividint pel total de persones en lloc del total que ha "
-      "menjat peix", "PROBABILITAT_CONDICIONADA_MAL",
+  distractors=[DT("$P(\\text{home}|\\text{peix})=\\dfrac{12}{60}=\\dfrac{1}{5}$", "PROBABILITAT_CONDICIONADA_MAL",
       "\"D'entre qui ha menjat peix\" fixa el grup en les persones "
       "que han menjat peix ($24$), no en el total del dinar "
       "($60$)."),
-   D("$P(\\text{home}|\\text{peix})=\\dfrac{12}{28}$, fent servir el "
-     "denominador de l'apartat anterior per error",
+   D("$P(\\text{home}|\\text{peix})=\\dfrac{12}{28}$",
      "CONDICIONADA_I_CONJUNTA_CONFOSES",
      "$28$ és el total d'homes, el denominador que toca quan la "
      "condició és \"ser home\". Aquí la condició és \"haver menjat "
      "peix\": el denominador ha de ser el total de peix, $24$."),
-   D("$P(\\text{home}|\\text{peix})=\\dfrac{24}{60}$, calculant en "
-     "realitat $P(\\text{peix})$",
+   D("$P(\\text{home}|\\text{peix})=\\dfrac{24}{60}$",
      "CONDICIONADA_I_CONJUNTA_CONFOSES",
      "$\\dfrac{24}{60}$ és la probabilitat de menjar peix EN "
      "GENERAL, no la d'ésser home entre qui ha menjat peix.")],
@@ -2761,8 +2626,7 @@ Q("315a", 315, "a", BC2, tipus="A",
   enunciat="La caixa A té $2$ boles vermelles i $1$ de blava. Quina és la "
   "probabilitat de triar la caixa A i treure'n una bola vermella?",
   correcta="$P(A,V)=\\dfrac{1}{2}\\cdot\\dfrac{2}{3}=\\dfrac{1}{3}$",
-  distractors=[D("$P(A,V)=\\dfrac{2}{3}$, agafant només la probabilitat de la "
-     "caixa A", "CAMI_ARBRE_MAL_MULTIPLICAT",
+  distractors=[D("$P(A,V)=\\dfrac{2}{3}$", "CAMI_ARBRE_MAL_MULTIPLICAT",
      "Cal seguir el camí sencer: primer triar la caixa A ($1/2$) i "
      "després treure'n una vermella ($2/3$), multiplicant-les."),
    D("$P(A,V)=\\dfrac{1}{2}+\\dfrac{2}{3}=\\dfrac{7}{6}$",
@@ -2770,8 +2634,7 @@ Q("315a", 315, "a", BC2, tipus="A",
      "La probabilitat d'un camí de l'arbre és el producte de les "
      "seves branques, no la suma (i el resultat, a més, seria més "
      "gran que $1$, cosa impossible)."),
-   D("$P(A,V)=\\dfrac{1}{2}\\cdot\\dfrac{1}{4}=\\dfrac{1}{8}$, fent "
-     "servir la proporció de vermelles de la caixa B per error",
+   D("$P(A,V)=\\dfrac{1}{2}\\cdot\\dfrac{1}{4}=\\dfrac{1}{8}$",
      "CASOS_FAVORABLES_MAL_COMPTATS",
      "La branca «V» que toca és la que penja de la caixa A "
      "($2/3$, perquè hi ha $2$ vermelles de $3$ boles), no la de "
@@ -2790,22 +2653,17 @@ Q("315b", 315, "b", BC2, tipus="A",
   "total, de treure una bola vermella (sigui de la caixa que "
   "sigui)?",
   correcta="$P(V)=\\dfrac{1}{3}+\\dfrac{1}{8}=\\dfrac{11}{24}$",
-  distractors=[D("$P(V)=\\dfrac{2}{3}+\\dfrac{1}{4}=\\dfrac{11}{12}$, sumant "
-     "les dues branques «V» directament, sense multiplicar-les "
-     "abans per la probabilitat de triar cada caixa",
-     "CAMI_ARBRE_MAL_MULTIPLICAT",
-     "Abans de sumar els dos camins, cal calcular la probabilitat "
-     "de CADA camí sencer (triar la caixa I després la bola "
-     "vermella), no només la branca final del dau."),
-   D("$P(V)=\\dfrac{1}{3}\\cdot\\dfrac{1}{8}=\\dfrac{1}{24}$, "
-     "multiplicant els dos camins en lloc de sumar-los",
+  distractors=[D("$P(V)=\\dfrac{2}{3}+\\dfrac{1}{4}=\\dfrac{11}{12}$", "CAMI_ARBRE_MAL_MULTIPLICAT",
+     "Abans de sumar els dos camins, cal calcular la probabilitat de cada camí "
+     "sencer (triar la caixa i després la bola vermella), no només la branca "
+     "final."),
+   D("$P(V)=\\dfrac{1}{3}\\cdot\\dfrac{1}{8}=\\dfrac{1}{24}$",
      "UNIO_INTERSECCIO_CONFOSES",
      "Hi ha dues maneres DIFERENTS i incompatibles d'acabar amb "
      "una bola vermella (per la caixa A o per la caixa B): quan un "
      "resultat es pot obtenir per camins que exclouen l'altre, les "
      "probabilitats se sumen."),
-   D("$P(V)=\\dfrac{1}{3}$, oblidant el camí que passa per la "
-     "caixa B", "CASOS_FAVORABLES_MAL_COMPTATS",
+   D("$P(V)=\\dfrac{1}{3}$", "CASOS_FAVORABLES_MAL_COMPTATS",
      "Una bola vermella també es pot treure triant la caixa B "
      "(encara que hi hagi menys probabilitat): cal sumar-hi també "
      "aquest camí, $1/8$.")],
@@ -2823,21 +2681,18 @@ Q("315c", 315, "c", BC2, tipus="A",
   enunciat="Sabent que la bola ha sortit vermella (amb $P(V)=11/24$ en "
   "total), quina és la probabilitat que vingués de la caixa A?",
   correcta="$P(A|V)=\\dfrac{P(A,V)}{P(V)}=\\dfrac{1/3}{11/24}=\\dfrac{8}{11}$",
-  distractors=[D("$P(A|V)=\\dfrac{1}{2}$, com si un cop sabent el color, cada "
-     "caixa tornés a tenir la mateixa probabilitat",
+  distractors=[D("$P(A|V)=\\dfrac{1}{2}$",
      "ASIMETRIA_CONDICIONADA_MAL",
      "Saber que la bola és vermella SÍ que canvia les "
      "probabilitats: la caixa A té més vermelles que la B, així "
      "que és més probable que la bola vingués d'A un cop se sap "
      "que és vermella."),
-   D("$P(A|V)=P(A,V)=\\dfrac{1}{3}$, confonent la condicionada amb "
-     "la conjunta", "CONDICIONADA_I_CONJUNTA_CONFOSES",
+   D("$P(A|V)=P(A,V)=\\dfrac{1}{3}$", "CONDICIONADA_I_CONJUNTA_CONFOSES",
      "$P(A,V)=1/3$ és la probabilitat de \"caixa A I vermella\" "
      "sobre TOTS els casos possibles; $P(A|V)$ pregunta només "
      "sobre els casos on ja ha sortit vermella, i per això cal "
      "dividir per $P(V)$, no deixar-ho tal qual."),
-   D("$P(A|V)=\\dfrac{2}{3}$, agafant la probabilitat de vermella "
-     "dins la caixa A sense combinar-la amb res més",
+   D("$P(A|V)=\\dfrac{2}{3}$",
      "CONDICIONADA_I_CONJUNTA_CONFOSES",
      "$2/3$ és $P(V|A)$ (la probabilitat de vermella SABENT que és "
      "la caixa A), que és una pregunta diferent de $P(A|V)$ (la "
@@ -2862,21 +2717,16 @@ Q("316a", 316, "a", BC2, tipus="A",
   enunciat="D'entre les $50$ persones enquestades, quina és la probabilitat "
   "que una triada a l'atzar sigui fumadora I tingui tos?",
   correcta="$P(\\text{F i T})=\\dfrac{14}{50}=\\dfrac{7}{25}$",
-  distractors=[DT("$P(\\text{F i T})=\\dfrac{14}{20}=\\dfrac{7}{10}$, dividint "
-      "pel total de fumadores en lloc del total de persones",
+  distractors=[DT("$P(\\text{F i T})=\\dfrac{14}{20}=\\dfrac{7}{10}$",
       "PROBABILITAT_CONDICIONADA_MAL",
       "\"Triada a l'atzar\" sense cap condició prèvia vol dir que "
       "el denominador és el total de persones enquestades ($50$), "
       "no només el de fumadores."),
-   D("$P(\\text{F i T})=\\dfrac{20}{50}+\\dfrac{23}{50}"
-     "=\\dfrac{43}{50}$, sumant la probabilitat de fumar amb la "
-     "de tenir tos", "UNIO_INTERSECCIO_CONFOSES",
-     "\"Fumadora I tos\" (amb la I) és una intersecció, no una "
-     "unió: no es couen sumant les probabilitats individuals, cal "
-     "comptar directament quantes persones compleixen totes dues "
-     "condicions alhora."),
-   D("$P(\\text{F i T})=\\dfrac{9}{50}$, agafant les no fumadores "
-     "amb tos per error", "CASOS_FAVORABLES_MAL_COMPTATS",
+   D("$P(\\text{F i T})=\\dfrac{20}{50}+\\dfrac{23}{50}=\\dfrac{43}{50}$", "UNIO_INTERSECCIO_CONFOSES",
+     "«Fumadora i amb tos» és una intersecció, no una unió: les dues "
+     "probabilitats no se sumen. Cal comptar quantes persones compleixen les "
+     "dues condicions alhora."),
+   D("$P(\\text{F i T})=\\dfrac{9}{50}$", "CASOS_FAVORABLES_MAL_COMPTATS",
      "$9$ són les persones NO fumadores amb tos: les fumadores amb "
      "tos són $14$.")],
   pistes=["\"Fumadora i tos\" alhora: quantes persones compleixen totes "
@@ -2890,20 +2740,16 @@ Q("316b", 316, "b", BC2, tipus="A",
   enunciat="D'entre les $20$ persones FUMADORES, quina és la probabilitat "
   "que tinguin tos?",
   correcta="$P(\\text{T}|\\text{F})=\\dfrac{14}{20}=\\dfrac{7}{10}$",
-  distractors=[DT("$P(\\text{T}|\\text{F})=\\dfrac{14}{50}=\\dfrac{7}{25}$, "
-      "dividint pel total de persones en lloc del total de "
-      "fumadores", "PROBABILITAT_CONDICIONADA_MAL",
+  distractors=[DT("$P(\\text{T}|\\text{F})=\\dfrac{14}{50}=\\dfrac{7}{25}$", "PROBABILITAT_CONDICIONADA_MAL",
       "\"D'entre les fumadores\" fixa el grup en les $20$ "
       "fumadores, no en el total de les $50$ persones "
       "enquestades."),
-   D("$P(\\text{T}|\\text{F})=\\dfrac{23}{50}$, calculant en "
-     "realitat la probabilitat general de tenir tos",
+   D("$P(\\text{T}|\\text{F})=\\dfrac{23}{50}$",
      "CONDICIONADA_I_CONJUNTA_CONFOSES",
      "$23/50$ és la probabilitat de tenir tos EN GENERAL (sense "
      "restringir-se a les fumadores): aquí es demana només "
      "d'entre les $20$ fumadores."),
-   D("$P(\\text{T}|\\text{F})=\\dfrac{14}{23}$, dividint pel total "
-     "de persones amb tos en lloc del total de fumadores",
+   D("$P(\\text{T}|\\text{F})=\\dfrac{14}{23}$",
      "CONDICIONADA_I_CONJUNTA_CONFOSES",
      "$23$ és el total de persones amb tos (fumadores i no "
      "fumadores): el denominador que toca aquí és el de "
@@ -2920,21 +2766,17 @@ Q("317", 317, "", BC2, tipus="A",
   enunciat="D'entre les $23$ persones que TENEN TOS, quina és la "
   "probabilitat que siguin fumadores? Compara el resultat amb el "
   "de l'apartat anterior.",
-  correcta="$P(\\text{F}|\\text{T})=\\dfrac{14}{23}$, diferent de "
-  "$P(\\text{T}|\\text{F})=\\dfrac{7}{10}$ de l'exercici anterior",
-  distractors=[DT("$P(\\text{F}|\\text{T})=\\dfrac{7}{10}$, el mateix resultat "
-      "que $P(\\text{T}|\\text{F})$", "ASIMETRIA_CONDICIONADA_MAL",
+  correcta="$P(\\text{F}|\\text{T})=\\dfrac{14}{23}$",
+  distractors=[DT("$P(\\text{F}|\\text{T})=\\dfrac{7}{10}$", "ASIMETRIA_CONDICIONADA_MAL",
       "$P(\\text{F}|\\text{T})$ i $P(\\text{T}|\\text{F})$ es "
       "calculen sobre denominadors diferents (persones amb tos en "
       "un cas, fumadores en l'altre): no hi ha cap motiu perquè "
       "coincideixin."),
-   D("$P(\\text{F}|\\text{T})=\\dfrac{14}{50}$, dividint pel total "
-     "de persones en lloc del total amb tos",
+   D("$P(\\text{F}|\\text{T})=\\dfrac{14}{50}$",
      "PROBABILITAT_CONDICIONADA_MAL",
      "\"D'entre qui té tos\" fixa el grup en les $23$ persones amb "
      "tos, no en el total de $50$."),
-   D("$P(\\text{F}|\\text{T})=\\dfrac{9}{23}$, agafant les persones "
-     "amb tos que NO fumen", "ESDEVENIMENT_CONTRARI_MAL_CALCULAT",
+   D("$P(\\text{F}|\\text{T})=\\dfrac{9}{23}$", "ESDEVENIMENT_CONTRARI_MAL_CALCULAT",
      "$9$ són les persones amb tos que NO fumen: les que fumen I "
      "tenen tos són $14$, no $9$.")],
   pistes=["El total de persones amb tos és $14+9=23$: aquest és ara el "
@@ -2958,22 +2800,20 @@ Q("318", 318, "", BC2, tipus="A",
   enunciat="Sabent que el primer dau ha sortit parell, quina és la "
   "probabilitat que la suma sigui $8$? (és a dir, $P(B|A)$)",
   correcta="$P(B|A)=\\dfrac{3}{18}=\\dfrac{1}{6}$",
-  distractors=[DT("$P(B|A)=\\dfrac{5}{36}$, calculant en realitat "
-      "$P(B)$ sense fer servir la condició del primer dau",
+  distractors=[DT("$P(B|A)=\\dfrac{5}{36}$",
       "PROBABILITAT_CONDICIONADA_MAL",
       "$5/36$ és la probabilitat que la suma sigui $8$ SENSE cap "
       "condició prèvia (hi ha $5$ parelles de $36$ que sumen $8$): "
       "aquí ja se sap que el primer dau és parell, així que el "
       "denominador s'ha de restringir a aquests casos."),
-   D("$P(B|A)=\\dfrac{1}{12}$, confonent-ho amb $P(A\\text{ i }B)$",
+   D("$P(B|A)=\\dfrac{1}{12}$",
      "CONDICIONADA_I_CONJUNTA_CONFOSES",
      "$1/12$ és $P(A\\text{ i }B)$, la probabilitat que passin "
      "totes dues coses sobre el total de $36$ resultats possibles. "
      "$P(B|A)$ ja parteix del fet que $A$ s'ha complert, i el "
      "denominador ha de ser els casos amb primer dau parell "
      "($18$), no els $36$ inicials."),
-   D("$P(B|A)=\\dfrac{2}{18}=\\dfrac{1}{9}$, oblidant-ne una de les "
-     "tres parelles que sumen $8$",
+   D("$P(B|A)=\\dfrac{2}{18}=\\dfrac{1}{9}$",
      "CASOS_POSSIBLES_MAL_COMPTATS",
      "El denominador ($18$, els casos amb primer dau parell) és "
      "correcte, però al numerador falta comptar $(2,6)$: amb "
@@ -3004,20 +2844,16 @@ Q("319", 319, "", BC2, tipus="A",
   "el test doni positiu SABENT que la persona és malalta? (és a "
   "dir, $P(\\text{positiu}|\\text{malalt})$)",
   correcta="$P(\\text{positiu}|\\text{malalt})=\\dfrac{9}{10}$",
-  distractors=[D("$P(\\text{positiu}|\\text{malalt})=\\dfrac{9}{1000}$, "
-     "dividint pel total de la població en lloc del total de "
-     "malalts", "PROBABILITAT_CONDICIONADA_MAL",
+  distractors=[D("$P(\\text{positiu}|\\text{malalt})=\\dfrac{9}{1000}$", "PROBABILITAT_CONDICIONADA_MAL",
      "\"Sabent que la persona és malalta\" fixa el grup en les "
      "$10$ persones malaltes, no en tota la població de $1000$: "
      "el denominador ha de ser $10$, no $1000$."),
-   D("$P(\\text{positiu}|\\text{malalt})=\\dfrac{1}{10}$, agafant "
-     "la probabilitat de fals positiu per error",
+   D("$P(\\text{positiu}|\\text{malalt})=\\dfrac{1}{10}$",
      "ASIMETRIA_CONDICIONADA_MAL",
      "$1/10$ és la probabilitat de positiu ENTRE ELS SANS (el fals "
      "positiu): entre els malalts, la probabilitat de positiu és "
      "$9/10$, l'altra dada de l'enunciat."),
-   D("$P(\\text{positiu}|\\text{malalt})=\\dfrac{9}{108}$, dividint "
-     "pel total de positius en lloc del total de malalts",
+   D("$P(\\text{positiu}|\\text{malalt})=\\dfrac{9}{108}$",
      "CONDICIONADA_I_CONJUNTA_CONFOSES",
      "El denominador que toca aquí és el de MALALTS ($10$), perquè "
      "la condició de la pregunta és \"ser malalt\"; el total de "
@@ -3037,26 +2873,19 @@ Q("320", 320, "", BC2, tipus="A",
   "positiu). Ara al revés: si el test ha donat POSITIU, quina és "
   "la probabilitat que la persona realment estigui malalta? "
   "Compara-ho amb el resultat de l'exercici anterior.",
-  correcta="$P(\\text{malalt}|\\text{positiu})=\\dfrac{9}{108}=\\dfrac{1}{12}"
-  "\\approx0{,}083$, molt més petita que $P(\\text{positiu}|"
-  "\\text{malalt})=\\dfrac{9}{10}=0{,}9$ de l'exercici anterior",
-  distractors=[DT("$P(\\text{malalt}|\\text{positiu})=\\dfrac{9}{10}$, el mateix "
-      "resultat que $P(\\text{positiu}|\\text{malalt})$",
+  correcta="$P(\\text{malalt}|\\text{positiu})=\\dfrac{9}{108}=\\dfrac{1}{12}\\approx0{,}083$",
+  distractors=[DT("$P(\\text{malalt}|\\text{positiu})=\\dfrac{9}{10}$",
       "ASIMETRIA_CONDICIONADA_MAL",
       "Encara que el test sigui molt fiable (\"positiu sabent que "
       "és malalt\" val $9/10$), això no vol dir que \"malalt sabent "
       "que és positiu\" valgui el mateix: com que la malaltia és "
       "poc freqüent, la majoria de positius són falsos positius "
       "de gent sana."),
-   D("$P(\\text{malalt}|\\text{positiu})=\\dfrac{9}{1000}$, "
-     "dividint pel total de la població en lloc del total de "
-     "positius", "PROBABILITAT_CONDICIONADA_MAL",
+   D("$P(\\text{malalt}|\\text{positiu})=\\dfrac{9}{1000}$", "PROBABILITAT_CONDICIONADA_MAL",
      "\"Sabent que el test ha donat positiu\" fixa el grup en les "
      "persones amb positiu ($9+99=108$), no en tota la població "
      "($1000$)."),
-   D("$P(\\text{malalt}|\\text{positiu})=\\dfrac{9}{99}=\\dfrac{1}{11}"
-     "$, comparant els malalts positius només amb els sans "
-     "positius", "CASOS_POSSIBLES_MAL_COMPTATS",
+   D("$P(\\text{malalt}|\\text{positiu})=\\dfrac{9}{99}=\\dfrac{1}{11}$", "CASOS_POSSIBLES_MAL_COMPTATS",
      "El denominador ha de ser el total de PERSONES amb positiu "
      "($99$ sans positius MÉS els $9$ malalts positius, "
      "$99+9=108$), no només els sans positius.")],

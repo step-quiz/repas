@@ -102,8 +102,10 @@ window.FULL = {
   "ARREL_FACTOR_OBLIDAT": "Has arribat al valor de dins de l'arrel però t'has deixat el factor que l'acompanya (sovint un $\\sqrt3$ o un $2$). Escriu la fórmula sencera abans de substituir-hi els números.",
   "ARREL_OBLIDADA": "T'has quedat amb el quadrat (o el cub) de la incògnita. De $x^2=k$ encara falta l'arrel per arribar a $x$: comprova sempre quina de les dues quantitats et demanen.",
   "CATET_MAL_IDENTIFICAT": "El costat que busques no és el que has triat. Fes un dibuix ràpid i marca quin costat coneixes i quin has d'aïllar abans de calcular.",
+  "DADES_MAL_TRIADES": "Has fet servir una dada de l'enunciat que no és la que toca. Torna a llegir què representa cada número abans de col·locar-lo.",
   "DIVISIO_REPETIDA": "Has dividit dues vegades pel mateix nombre. Sol passar quan la fórmula ja porta la divisió incorporada i se li torna a aplicar al final: escriu la fórmula sencera i substitueix-hi els valors d'un sol cop.",
-  "FACTOR_OBLIDAT": "T'has deixat pel camí un dels factors en combinar els exponents.",
+  "MEITAT_OBLIDADA": "Hi ha un factor $2$ pel mig que t'has deixat: radi i diàmetre, semibase i base, semidiagonal i diagonal. Comprova quina de les dues et demanen.",
+  "PART_PEL_TOT": "Has donat el tot on et demanaven una part, o al revés. Compta quantes peces iguals hi ha a la figura i mira quantes n'entren a la resposta.",
   "PAS_INTERMEDI_PER_RESPOSTA": "El valor que has triat és correcte, però és un pas intermedi, no el que et demanen. Torna a llegir la pregunta i mira quina magnitud has d'acabar donant: sovint només falta una operació més.",
   "SUMA_CATETS_SENSE_QUADRAT": "Has sumat els costats directament. Pitàgores diu que es sumen els seus QUADRATS, i al final es fa l'arrel del resultat.",
   "TERME_OBLIDAT_OPERACIO": "T'has deixat algun terme pel camí en combinar els polinomis: revisa'ls tots un per un, grau a grau."
@@ -163,7 +165,7 @@ window.FULL = {
    "tipus": "A",
    "dif": 4,
    "encapcalament": "",
-   "enunciat": "Als costats d'un camp quadrangular s'han plantat 32 arbres, separats 5 m entre ells. Quant mesura el costat del camp?",
+   "enunciat": "Als costats d'un camp quadrat s'han plantat 32 arbres, separats 5 m entre ells. Quant mesura el costat del camp?",
    "opcions": [
     "$40$ m",
     "$32$ m",
@@ -172,7 +174,7 @@ window.FULL = {
    ],
    "pistes": [
     "Cada arbre marca una separació de $5$ m al voltant de tot el perímetre: perímetre $=32\\times5$.",
-    "El camp és quadrangular (quadrat): costat $=\\dfrac{\\text{perímetre}}{4}$."
+    "El camp és quadrat: costat $=\\dfrac{\\text{perímetre}}{4}$."
    ],
    "nota": "",
    "clau": "eyJvayI6IDAsICJkaWFnIjogWyIiLCAiQXF1ZXN0IMOpcyBlbCBub21icmUgZCdhcmJyZXMsIG5vIGVsIGNvc3RhdDogcHJpbWVyIGNhbCB0cm9iYXIgZWwgcGVyw61tZXRyZSB0b3RhbCAoJDMyJCBhcmJyZXMgJFxcdGltZXM1JCBtIGRlIHNlcGFyYWNpw7MpIGkgZGVzcHLDqXMgZGl2aWRpci1sbyBlbnRyZSBlbHMgJDQkIGNvc3RhdHMuIiwgIkFxdWVzdCDDqXMgZWwgUEVSw41NRVRSRSBkZWwgY2FtcCAoJDMyXFx0aW1lczUkKSwgbm8gZWwgY29zdGF0OiBlbmNhcmEgZmFsdGEgZGl2aWRpci1sbyBlbnRyZSBlbHMgJDQkIGNvc3RhdHMuIiwgIkFxdWVzdGEgw6lzIGxhIHNlcGFyYWNpw7MgZW50cmUgYXJicmVzLCBubyBlbCBjb3N0YXQgZGVsIGNhbXA6IGVuY2FyYSBmYWx0YSBjYWxjdWxhciBlbCBwZXLDrW1ldHJlIHRvdGFsIGkgZGl2aWRpciBlbnRyZSA0LiJdLCAiZXJyIjogWyIiLCAiQ0FURVRfTUFMX0lERU5USUZJQ0FUIiwgIlBBU19JTlRFUk1FRElfUEVSX1JFU1BPU1RBIiwgIlBBU19JTlRFUk1FRElfUEVSX1JFU1BPU1RBIl0sICJyZXMiOiBbIlBlcsOtbWV0cmU6ICQzMlxcdGltZXM1PTE2MCQgbSIsICJDb3N0YXQ6ICRcXGRmcmFjezE2MH17NH09NDAkIG0iXX0=",
@@ -186,7 +188,7 @@ window.FULL = {
    "tipus": "A",
    "dif": 4,
    "encapcalament": "",
-   "enunciat": "Amb les mateixes dades de l'apartat anterior (32 arbres, separats 5 m, camp quadrangular): quina és l'àrea del camp?",
+   "enunciat": "Amb les mateixes dades de l'apartat anterior (32 arbres, separats 5 m, camp quadrat): quina és l'àrea del camp?",
    "opcions": [
     "$80$ m$^2$",
     "$6\\,400$ m$^2$",
@@ -198,7 +200,7 @@ window.FULL = {
     "L'àrea d'un quadrat és costat al quadrat: $40^2$."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDMsICJkaWFnIjogWyJBcXVlc3QgdmFsb3Igbm8gZWxldmEgZWwgY29zdGF0IGFsIHF1YWRyYXQ6IGwnw6ByZWEgZCd1biBxdWFkcmF0IGRlIGNvc3RhdCAkTCQgw6lzICRMXjIkLCBubyAkMkwkLiIsICJBcXVlc3QgdmFsb3IgZWxldmEgZWwgcGVyw61tZXRyZSBhbCBxdWFkcmF0ICgkMTYwXjIkKSBlbiBsbG9jIGRlbCBjb3N0YXQ6IHByaW1lciBjYWwgdHJvYmFyIGVsIGNvc3RhdCAoJDE2MDo0PTQwJCkgaSBkZXNwcsOpcyBlbGV2YXItbG8gYWwgcXVhZHJhdC4iLCAiQXF1ZXN0IMOpcyBlbCBwZXLDrW1ldHJlIGRlbCBjYW1wLCBubyBsJ8OgcmVhOiBlbmNhcmEgZmFsdGEgZWxldmFyIGVsIGNvc3RhdCBhbCBxdWFkcmF0LiIsICIiXSwgImVyciI6IFsiQVJSRUxfRkFDVE9SX09CTElEQVQiLCAiQ0FURVRfTUFMX0lERU5USUZJQ0FUIiwgIlBBU19JTlRFUk1FRElfUEVSX1JFU1BPU1RBIiwgIiJdLCAicmVzIjogWyJDb3N0YXQ6ICRcXGRmcmFjezE2MH17NH09NDAkIG0iLCAiw4ByZWE6ICQ0MF4yPTFcXCw2MDAkIG0kXjIkIl19",
+   "clau": "eyJvayI6IDMsICJkaWFnIjogWyJBcXVlc3QgdmFsb3Igbm8gZWxldmEgZWwgY29zdGF0IGFsIHF1YWRyYXQ6IGwnw6ByZWEgZCd1biBxdWFkcmF0IGRlIGNvc3RhdCAkTCQgw6lzICRMXjIkLCBubyAkMkwkLiIsICJIYXMgbXVsdGlwbGljYXQgZWwgcGVyw61tZXRyZSBwZWwgY29zdGF0LCAkMTYwXFxjZG90NDAkLiBMJ8OgcmVhIGQndW4gcXVhZHJhdCDDqXMgY29zdGF0IHBlciBjb3N0YXQuIiwgIkFxdWVzdCDDqXMgZWwgcGVyw61tZXRyZSBkZWwgY2FtcCwgbm8gbCfDoHJlYTogZW5jYXJhIGZhbHRhIGVsZXZhciBlbCBjb3N0YXQgYWwgcXVhZHJhdC4iLCAiIl0sICJlcnIiOiBbIkFSUkVMX0ZBQ1RPUl9PQkxJREFUIiwgIkRBREVTX01BTF9UUklBREVTIiwgIlBBU19JTlRFUk1FRElfUEVSX1JFU1BPU1RBIiwgIiJdLCAicmVzIjogWyJDb3N0YXQ6ICRcXGRmcmFjezE2MH17NH09NDAkIG0iLCAiw4ByZWE6ICQ0MF4yPTFcXCw2MDAkIG0kXjIkIl19",
    "figura": "<svg class=\"figura\" viewBox=\"0 0 156 189\" role=\"img\" xmlns=\"http://www.w3.org/2000/svg\"><title>Quadrat, costat 40 m.</title><g transform=\"translate(77.6,77.6)\"><polygon points=\"63.6,63.6 -63.6,63.6 -63.6,-63.6 63.6,-63.6\" fill=\"var(--fig-plena, #E9F0F6)\" stroke=\"currentColor\" stroke-width=\"2\"/><line class=\"fig-cota\" x1=\"63.6\" y1=\"66.1\" x2=\"63.6\" y2=\"83.1\" stroke=\"currentColor\" stroke-width=\"0.9\" stroke-opacity=\"0.65\"/><line class=\"fig-cota\" x1=\"-63.6\" y1=\"66.1\" x2=\"-63.6\" y2=\"83.1\" stroke=\"currentColor\" stroke-width=\"0.9\" stroke-opacity=\"0.65\"/><line class=\"fig-cota\" x1=\"63.6\" y1=\"79.6\" x2=\"-63.6\" y2=\"79.6\" stroke=\"currentColor\" stroke-width=\"1.1\"/><line class=\"fig-cota\" x1=\"67.6\" y1=\"75.6\" x2=\"59.6\" y2=\"83.6\" stroke=\"currentColor\" stroke-width=\"1.1\"/><line class=\"fig-cota\" x1=\"-59.6\" y1=\"75.6\" x2=\"-67.6\" y2=\"83.6\" stroke=\"currentColor\" stroke-width=\"1.1\"/><text x=\"0\" y=\"94\" text-anchor=\"middle\" class=\"fig-etq\">40 m</text></g></svg>"
   },
   {
@@ -258,8 +260,8 @@ window.FULL = {
    "enunciat": "Un pastisser ha cobert de sucre la part superior de 200 rosquilles: cadascuna té diàmetre exterior 6 cm i un forat central de diàmetre 5 cm. Si ha fet servir 5 kg de sucre, quants grams de sucre fan falta per cobrir cada centímetre quadrat de rosquilla?",
    "opcions": [
     "$\\approx2{,}89$ g/cm$^2$",
-    "$\\approx0{,}91$ g/cm$^2$",
-    "$\\approx28{,}94$ g/cm$^2$",
+    "$\\approx0{,}88$ g/cm$^2$",
+    "$\\approx0{,}72$ g/cm$^2$",
     "$\\approx1{,}45$ g/cm$^2$"
    ],
    "pistes": [
@@ -267,7 +269,7 @@ window.FULL = {
     "Multiplica l'àrea d'una rosquilla per les $200$ unitats, i divideix els $5\\,000$ g de sucre entre aquesta àrea total."
    ],
    "nota": "La \"rosquilla\" es tracta com una corona circular plana (només la cara de dalt, que és la que es cobreix de sucre), no com un cos de tres dimensions: els $6$ cm i els $5$ cm són diàmetres, l'exterior i el del forat.",
-   "clau": "eyJvayI6IDAsICJkaWFnIjogWyIiLCAiQXF1ZXN0IHZhbG9yIHNlbWJsYSBkaXZpZGlyIGVscyAkNVxcLDAwMCQgZyBlbnRyZSBsJ8OgcmVhIGQnVU5BIHNvbGEgcm9zcXVpbGxhLCBubyBlbnRyZSBsJ8OgcmVhIHRvdGFsIGRlIGxlcyAkMjAwJCByb3NxdWlsbGVzLiIsICJBcXVlc3QgdmFsb3Igbm8gbXVsdGlwbGljYSBsJ8OgcmVhIGQndW5hIHJvc3F1aWxsYSBwZXIgbGVzICQyMDAkIHVuaXRhdHMgYWJhbnMgZGUgZGl2aWRpciBlbCBzdWNyZTogcmV2aXNhIHF1ZSBoYXMgY2FsY3VsYXQgbCfDoHJlYSBUT1RBTCwgbm8gbGEgZCd1bmEgc29sYSByb3NxdWlsbGEuIiwgIkFxdWVzdCB2YWxvciBzZW1ibGEgZmV0IHNlcnZpciBlbHMgZGnDoG1ldHJlcyBkaXJlY3RhbWVudCBjb20gYSByYWRpcyBlbiBjYWxjdWxhciBsJ8OgcmVhIGRlIGxhIGNvcm9uYSBjaXJjdWxhcjogZWwgcmFkaSDDqXMgbGEgTUVJVEFUIGRlbCBkacOgbWV0cmUgKCQzJCBjbSBpICQyeyx9NSQgY20pLCBubyBlbCBkacOgbWV0cmUgc2VuY2VyICgkNiQgY20gaSAkNSQgY20pLiJdLCAiZXJyIjogWyIiLCAiRkFDVE9SX09CTElEQVQiLCAiVEVSTUVfT0JMSURBVF9PUEVSQUNJTyIsICJDQVRFVF9NQUxfSURFTlRJRklDQVQiXSwgInJlcyI6IFsiw4ByZWEgZCd1bmEgcm9zcXVpbGxhOiAkXFxwaVxcY2RvdDNeMi1cXHBpXFxjZG90MnssfTVeMj04eyx9NjQkIGNtJF4yJCIsICLDgHJlYSB0b3RhbCAoJDIwMCQgcm9zcXVpbGxlcyk6ICQ4eyx9NjRcXHRpbWVzMjAwPTFcXCw3Mjd7LH04OCQgY20kXjIkIiwgIlN1Y3JlIHBlciBjbSReMiQ6ICRcXGRmcmFjezVcXCwwMDB9ezFcXCw3Mjd7LH04OH1cXGFwcHJveDJ7LH04OSQgZy9jbSReMiQiXX0=",
+   "clau": "eyJvayI6IDAsICJkaWFnIjogWyIiLCAiVCdoYXMgb2JsaWRhdCBkZWwgZm9yYXQuIEwnw6ByZWEgZCd1bmEgcm9zcXVpbGxhIMOpcyBsYSBkZWwgY2VyY2xlIGdyYW4gbWVueXMgbGEgZGVsIGNlcmNsZSBwZXRpdC4iLCAiSGFzIGZldCBzZXJ2aXIgZWxzIGRpw6BtZXRyZXMgY29tIHNpIGZvc3NpbiByYWRpcy4gRWwgcmFkaSBuJ8OpcyBsYSBtZWl0YXQ6ICQzJCBjbSBpICQyeyx9NSQgY20uIiwgIkhhcyBjb21wdGF0IGxlcyBkdWVzIGNhcmVzIGRlIGxhIHJvc3F1aWxsYS4gRWwgc3VjcmUgbm9tw6lzIGNvYnJlaXggbGEgcGFydCBkZSBkYWx0LiJdLCAiZXJyIjogWyIiLCAiVEVSTUVfT0JMSURBVF9PUEVSQUNJTyIsICJNRUlUQVRfT0JMSURBREEiLCAiUEFSVF9QRUxfVE9UIl0sICJyZXMiOiBbIsOAcmVhIGQndW5hIHJvc3F1aWxsYTogJFxccGlcXGNkb3QzXjItXFxwaVxcY2RvdDJ7LH01XjJcXGFwcHJveDh7LH02NCQgY20kXjIkIiwgIsOAcmVhIHRvdGFsICgkMjAwJCByb3NxdWlsbGVzKTogJDh7LH02NFxcY2RvdDIwMD0xXFwsNzI4JCBjbSReMiQiLCAiU3VjcmUgcGVyIGNtJF4yJDogJFxcZGZyYWN7NVxcLDAwMH17MVxcLDcyOH1cXGFwcHJveDJ7LH04OSQgZy9jbSReMiQiXX0=",
    "figura": "<svg class=\"figura\" viewBox=\"0 0 267 188\" role=\"img\" xmlns=\"http://www.w3.org/2000/svg\"><title>Corona circular: radi exterior 3 cm, radi interior 2,5 cm.</title><g transform=\"translate(94.0,94.0)\"><path d=\"M0,0 m-80,0 a80,80 0 1,0 160,0 a80,80 0 1,0 -160,0 M0,0 m-66.6667,0 a66.6667,66.6667 0 1,0 133.333,0 a66.6667,66.6667 0 1,0 -133.333,0\" fill-rule=\"evenodd\" fill=\"var(--fig-plena, #E9F0F6)\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"0.0\" y1=\"0.0\" x2=\"66.7\" y2=\"0.0\" stroke=\"var(--fig-marca, #B3453C)\" stroke-width=\"2\"/><line x1=\"0.0\" y1=\"0.0\" x2=\"-56.6\" y2=\"-56.6\" stroke=\"var(--fig-marca, #B3453C)\" stroke-width=\"2\"/><line class=\"fig-crida\" x1=\"33.3\" y1=\"0.0\" x2=\"85.1\" y2=\"0.0\" stroke=\"currentColor\" stroke-width=\"1\" stroke-opacity=\"0.55\"/><text x=\"123.3\" y=\"2.9\" text-anchor=\"middle\" class=\"fig-etq petita\">int. 2,5 cm</text><text x=\"-3.1\" y=\"-36.9\" text-anchor=\"middle\" class=\"fig-etq petita\">ext. 3 cm</text></g></svg>"
   }
  ]

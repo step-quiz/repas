@@ -800,7 +800,7 @@ window.FULL = {
     "$-\\dfrac{91}{60}$"
    ],
    "pistes": [
-    "L'últim parèntesi dóna un nombre negatiu: vigila el doble signe.",
+    "L'últim parèntesi dona un nombre negatiu: vigila el doble signe.",
     "$\\dfrac{5}{6}-\\dfrac{7}{6} = -\\dfrac{1}{3}$, i restar-lo és sumar $\\dfrac{1}{3}$."
    ],
    "nota": "",
@@ -1152,7 +1152,7 @@ window.FULL = {
     "$\\dfrac{153}{40}$"
    ],
    "pistes": [
-    "El parèntesi dóna un nombre negatiu: restar-lo és sumar-lo.",
+    "El parèntesi dona un nombre negatiu: restar-lo és sumar-lo.",
     "$\\dfrac{7}{8}\\cdot 5 - 9 = \\dfrac{35}{8} - \\dfrac{72}{8} = -\\dfrac{37}{8}$."
    ],
    "nota": "",

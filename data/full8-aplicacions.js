@@ -118,14 +118,13 @@ window.FULL = {
   }
  ],
  "errors": {
-  "ARITMETICA_PAS_INTERMEDI": "El plantejament és bo, però hi ha un error de càlcul en un dels passos del mig. Refes l'operació pas a pas i comprova el resultat substituint-lo a l'enunciat original.",
   "CATET_HIPOTENUSA_CONFOSOS": "Has intercanviat un catet amb la hipotenusa. La hipotenusa és sempre el costat més llarg i va sola a un costat de la igualtat.",
   "CREUAMENT_INVERTIT": "Has creuat els termes al revés en aïllar la incògnita.",
   "DIVISIO_QUOCIENT_RESIDU_CANVIATS": "Has intercanviat el quocient i el residu: el quocient és el polinomi que queda a la fila de baix (llevat de l'últim terme), i el residu és l'últim número, una constant.",
+  "PAS_INTERMEDI_PER_RESPOSTA": "El valor que has triat és correcte, però és un pas intermedi, no el que et demanen. Torna a llegir la pregunta i mira quina magnitud has d'acabar donant: sovint només falta una operació més.",
   "PRODUCTE_MAL": "Has multiplicat els dos nombres que et donaven en comptes d'aïllar la incògnita amb els productes creuats.",
   "PROGRESSIO_INVENTADA": "El terme s'ha de calcular seguint estrictament la regla que defineix la successió (el terme general o la relació de recurrència), no un patró aproximat o inventat.",
   "RAONAMENT_ADDITIU": "Has passat d'una fracció a l'altra sumant. Dues fraccions són equivalents quan es passa d'una a l'altra MULTIPLICANT els dos termes pel mateix nombre.",
-  "SUMA_EN_LLOC_RESTA": "Sumar un nombre negatiu és restar-lo.",
   "TERME_OBLIDAT_OPERACIO": "T'has deixat algun terme pel camí en combinar els polinomis: revisa'ls tots un per un, grau a grau."
  },
  "items": [
@@ -160,19 +159,19 @@ window.FULL = {
    "tipus": "A",
    "dif": 4,
    "encapcalament": "",
-   "enunciat": "Una antena està subjectada amb dos cables que formen entre ells un angle de $90^\\circ$ i mesuren $8$ i $5$ m, respectivament. A quina altura s'enganxen a l'antena?",
+   "enunciat": "Una antena vertical se subjecta amb dos cables, un a cada costat, que van del mateix punt de l'antena fins a terra. Els cables mesuren $8$ m i $5$ m, i formen entre ells un angle de $90^\\circ$. A quina altura s'enganxen a l'antena?",
    "opcions": [
-    "$13$ m",
-    "$6{,}24$ m",
     "$9{,}43$ m (aproximadament)",
-    "$40$ m"
+    "$6{,}24$ m (aproximadament)",
+    "$4{,}24$ m (aproximadament)",
+    "$4{,}72$ m (aproximadament)"
    ],
    "pistes": [
-    "Com que els dos cables formen un angle de $90^\\circ$ entre ells, són els catets d'un triangle rectangle, i el tram d'antena entre els dos punts d'ancoratge n'és la hipotenusa.",
-    "Aplica el teorema de Pitàgores: $h=\\sqrt{8^2+5^2}$."
+    "Els dos cables i el terra formen un triangle rectangle. Els cables en són els catets, i la distància a terra entre tots dos, la hipotenusa.",
+    "L'altura que busques va de l'angle recte a la hipotenusa. Calcula l'àrea del triangle de dues maneres: amb els dos catets, i amb la hipotenusa i l'altura."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJIYXMgc3VtYXQgbGVzIGR1ZXMgbG9uZ2l0dWRzICgkOCs1JCkgZW5sbG9jIGQnYXBsaWNhciBlbCB0ZW9yZW1hIGRlIFBpdMOgZ29yZXM6IGNvbSBxdWUgZWxzIGNhYmxlcyBmb3JtZW4gdW4gYW5nbGUgcmVjdGUsIHPDs24gZWxzIGNhdGV0cyBkJ3VuIHRyaWFuZ2xlIHJlY3RhbmdsZSwgaSBjYWwgJGg9XFxzcXJ0ezheMis1XjJ9JC4iLCAiQXF1ZXN0IHZhbG9yIHN1cnQgZGUgJFxcc3FydHs4XjItNV4yfSQsIGNvbSBzaSAkOCQgZm9zIGxhIGhpcG90ZW51c2EgaSAkNSQgdW4gY2F0ZXQ7IGFxdcOtIGVscyBET1MgY2FibGVzIHPDs24gY2F0ZXRzIChmb3JtZW4gbCdhbmdsZSByZWN0ZSBlbnRyZSBlbGxzKSwgaSBsJ2FudGVuYSDDqXMgbGEgaGlwb3RlbnVzYTogY2FsIHN1bWFyIGVscyBxdWFkcmF0cywgbm8gcmVzdGFyLWxvcy4iLCAiIiwgIkFxdWVzdCB2YWxvciBzdXJ0IGRlIG11bHRpcGxpY2FyICQ4XFxjZG90NSQ6IGVsIHRlb3JlbWEgZGUgUGl0w6Bnb3JlcyByZWxhY2lvbmEgZWxzIFFVQURSQVRTIGRlbHMgY2F0ZXRzLCBubyBlbCBzZXUgcHJvZHVjdGUgZGlyZWN0ZS4iXSwgImVyciI6IFsiU1VNQV9FTl9MTE9DX1JFU1RBIiwgIkNBVEVUX0hJUE9URU5VU0FfQ09ORk9TT1MiLCAiIiwgIlBST0RVQ1RFX01BTCJdLCAicmVzIjogWyIkaD1cXHNxcnR7OF4yKzVeMn09XFxzcXJ0ezY0KzI1fT1cXHNxcnR7ODl9JCIsICIkaFxcYXBwcm94OXssfTQzJCBtIl19"
+   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJBcXVlc3RhIMOpcyBsYSBkaXN0w6BuY2lhIGEgdGVycmEgZW50cmUgZWxzIGRvcyBjYWJsZXMsICRcXHNxcnR7OF4yKzVeMn0kLiBMJ2FsdHVyYSBubyBwb3Qgc2VyIG3DqXMgZ3JhbiBxdWUgZWwgY2FibGUgbcOpcyBjdXJ0LCBxdWUgZmEgJDUkIG0uIiwgIkFxdWVzdCB2YWxvciBzdXJ0IGRlICRcXHNxcnR7OF4yLTVeMn0kLCBjb20gc2kgZWwgY2FibGUgZGUgJDgkIG0gZm9zIGxhIGhpcG90ZW51c2EuIEwnYW5nbGUgcmVjdGUgw6lzIGVudHJlIGVscyBkb3MgY2FibGVzOiB0b3RzIGRvcyBzw7NuIGNhdGV0cy4iLCAiIiwgIkFxdWVzdCB2YWxvciDDqXMgbGEgbWVpdGF0IGRlICQ5eyx9NDMkIG0sIGxhIGRpc3TDoG5jaWEgYSB0ZXJyYSBlbnRyZSBlbHMgZG9zIGNhYmxlcy4gTCdhbHR1cmEgbm9tw6lzIGVuIHNlcmlhIGxhIG1laXRhdCBzaSBlbHMgZG9zIGNhYmxlcyBtZXN1cmVzc2luIGVsIG1hdGVpeC4iXSwgImVyciI6IFsiUEFTX0lOVEVSTUVESV9QRVJfUkVTUE9TVEEiLCAiQ0FURVRfSElQT1RFTlVTQV9DT05GT1NPUyIsICIiLCAiQ1JJVEVSSV9GQUxTIl0sICJyZXMiOiBbIkRpc3TDoG5jaWEgYSB0ZXJyYSBlbnRyZSBlbHMgZG9zIGNhYmxlczogJFxcc3FydHs4XjIrNV4yfT1cXHNxcnR7ODl9XFxhcHByb3g5eyx9NDMkIG0iLCAiTCfDoHJlYSBkZWwgdHJpYW5nbGUsIGRlIGR1ZXMgbWFuZXJlczogJFxcZGZyYWN7OFxcY2RvdDV9ezJ9PVxcZGZyYWN7XFxzcXJ0ezg5fVxcY2RvdCBofXsyfSQiLCAiJGg9XFxkZnJhY3s4XFxjZG90NX17XFxzcXJ0ezg5fX1cXGFwcHJveDR7LH0yNCQgbSJdLCAiY29tIjogIkwnYWx0dXJhIHNvYnJlIGxhIGhpcG90ZW51c2Egc2VtcHJlIMOpcyBtw6lzIHBldGl0YSBxdWUgZWxzIGRvcyBjYXRldHMuIEFxdcOtLCB1biByZXN1bHRhdCBkZSBtw6lzIGRlICQ1JCBtIG5vIHBvdCBzZXIgYm8uIn0="
   },
   {
    "id": "163",
@@ -232,7 +231,7 @@ window.FULL = {
    "opcions": [
     "$1{,}525$ m",
     "$4{,}95$ m",
-    "$1{,}575$ m",
+    "$0{,}575$ m",
     "$2{,}475$ m"
    ],
    "pistes": [
@@ -240,7 +239,7 @@ window.FULL = {
     "Calcula primer la diferència d'altures ($3{,}05-1{,}9$) i suma'n la meitat a l'altura inicial."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDMsICJkaWFnIjogWyJBcXVlc3QgdmFsb3Igw6lzIGxhIG1laXRhdCBkZSAkM3ssfTA1JCBtOiBubyB0w6kgZW4gY29tcHRlIHF1ZSBsYSBwaWxvdGEgamEgcGFydGVpeCBkJ3VuYSBhbHR1cmEgaW5pY2lhbCBkJyQxeyx9OSQgbSwgbm8gZGUgdGVycmEuIiwgIkFxdWVzdCB2YWxvciBzdXJ0IGRlIHN1bWFyIGxlcyBkdWVzIGFsdHVyZXMgaSBkaXZpZGlyLWxlcyBlbnRyZSAkMiQ6IGNvbSBxdWUgbGEgcGlsb3RhIHB1amEgZGVzIGQnJDF7LH05JCBtLCBjYWwgc3VtYXItaGkgTk9Nw4lTIGxhIG1laXRhdCBkZSBsYSBkaWZlcsOobmNpYSwgbm8gZmVyIGxhIG1pdGphbmEgYXJpdG3DqHRpY2EgZGlyZWN0YSAocXVlIHBlciBhcXVlc3QgY2FzIGRvbmEgZWwgbWF0ZWl4IHJlc3VsdGF0IHBlcsOyIHBlbCBtb3RpdSBlcXVpdm9jYXQ7IGNvbXByb3ZhLWhvIGFtYiBsYSBkaWZlcsOobmNpYSBkJ2FsdHVyZXMpLiIsICJBcXVlc3QgdmFsb3Igc3VydCBkZSAkXFxmcmFjezN7LH0wNX17Mn0tXFxmcmFjezF7LH05fXsyfSQ6IGNhbCBwYXJ0aXIgZGUgbCdhbHR1cmEgaW5pY2lhbCAoJDF7LH05JCBtKSBpIHN1bWFyLWhpIGxhIE1FSVRBVCBkZSBsYSBkaWZlcsOobmNpYSBkJ2FsdHVyZXMsIG5vIGNhbGN1bGFyIGxhIG1laXRhdCBkZSBjYWRhIGFsdHVyYSBwZXIgc2VwYXJhdC4iLCAiIl0sICJlcnIiOiBbIlBST0dSRVNTSU9fSU5WRU5UQURBIiwgIlNVTUFfRU5fTExPQ19SRVNUQSIsICJBUklUTUVUSUNBX1BBU19JTlRFUk1FREkiLCAiIl0sICJyZXMiOiBbIkRpZmVyw6huY2lhIGQnYWx0dXJhOiAkM3ssfTA1LTF7LH05PTF7LH0xNSQgbSIsICIkeD0xeyx9OStcXGRmcmFjezF7LH0xNX17Mn09MXssfTkrMHssfTU3NSQiLCAiJHg9MnssfTQ3NSQgbSJdfQ=="
+   "clau": "eyJvayI6IDMsICJkaWFnIjogWyJBcXVlc3QgdmFsb3Igw6lzIGxhIG1laXRhdCBkZSAkM3ssfTA1JCBtOiBubyB0w6kgZW4gY29tcHRlIHF1ZSBsYSBwaWxvdGEgamEgcGFydGVpeCBkJ3VuYSBhbHR1cmEgaW5pY2lhbCBkJyQxeyx9OSQgbSwgbm8gZGUgdGVycmEuIiwgIiQ0eyx9OTUkIMOpcyBsYSBzdW1hIGRlIGxlcyBkdWVzIGFsdHVyZXMsICQxeyx9OSszeyx9MDUkLiBMJ2FsdHVyYSBhIG1pZyByZWNvcnJlZ3V0IMOpcyBsYSBtaXRqYW5hIGRlIHRvdGVzIGR1ZXM6IGVuY2FyYSBmYWx0YSBkaXZpZGlyIHBlciAkMiQuIiwgIkFpeMOyIMOpcyBlbCBxdWUgaGEgcHVqYXQgbGEgcGlsb3RhIGEgbWlnIHJlY29ycmVndXQsICRcXGRmcmFjezN7LH0wNS0xeyx9OX17Mn0kLiBMYSBwaWxvdGEgbm8gc3VydCBkZSB0ZXJyYTogY2FsIHN1bWFyLWhpIGwnYWx0dXJhIGRlIHNvcnRpZGEsICQxeyx9OSQgbS4iLCAiIl0sICJlcnIiOiBbIlBST0dSRVNTSU9fSU5WRU5UQURBIiwgIlBBU19JTlRFUk1FRElfUEVSX1JFU1BPU1RBIiwgIlBBU19JTlRFUk1FRElfUEVSX1JFU1BPU1RBIiwgIiJdLCAicmVzIjogWyJEaWZlcsOobmNpYSBkJ2FsdHVyYTogJDN7LH0wNS0xeyx9OT0xeyx9MTUkIG0iLCAiJHg9MXssfTkrXFxkZnJhY3sxeyx9MTV9ezJ9PTF7LH05KzB7LH01NzUkIiwgIiR4PTJ7LH00NzUkIG0iXX0="
   },
   {
    "id": "166",
@@ -321,7 +320,7 @@ window.FULL = {
    "enunciat": "Un home que té una alçada d'$1{,}75$ m veu reflectit un edifici de $52{,}5$ m sobre un bassal d'aigua que hi ha a $4$ m d'ell. A quina distància del bassal es troba l'edifici?",
    "opcions": [
     "$30$ m",
-    "$1{,}75$ m",
+    "$22{,}97$ m",
     "$120$ m",
     "$210$ m"
    ],
@@ -330,7 +329,7 @@ window.FULL = {
     "Alçada entre distància dona el mateix als dos triangles: $\\dfrac{1{,}75}{4}=\\dfrac{52{,}5}{x}$. Aïlla $x$."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJBcXVlc3QgdmFsb3Igc3VydCBkZSAkNTJ7LH01OjF7LH03NSQgc2Vuc2UgbXVsdGlwbGljYXIgcGVscyAkNCQgbTogcmV2aXNhIGxhIHByb3BvcmNpw7MgJFxcZnJhY3sxeyx9NzV9ezR9PVxcZnJhY3s1MnssfTV9e3h9JCBwYXMgYSBwYXMuIiwgIkFxdWVzdCB2YWxvciBzdXJ0IGQnaW52ZXJ0aXIgbGEgcHJvcG9yY2nDszogcGxhbnRlamEgJFxcZnJhY3sxeyx9NzV9ezR9PVxcZnJhY3s1MnssfTV9e3h9JCwgYW1iIGwnYWzDp2FkYSBkZSBsJ2hvbWUgY29ycmVzcG9uZW50IGEgbGEgc2V2YSBwcsOycGlhIGRpc3TDoG5jaWEgYWwgYmFzc2FsLiIsICIiLCAiQXF1ZXN0IHZhbG9yIHN1cnQgZGUgJDRcXGNkb3Q1MnssfTUkIHNlbnNlIGRpdmlkaXIgcGVyICQxeyx9NzUkOiAkeD1cXGZyYWN7NFxcY2RvdDUyeyx9NX17MXssfTc1fSQsIG5vIG5vbcOpcyBlbCBudW1lcmFkb3IuIl0sICJlcnIiOiBbIkRJVklTSU9fUVVPQ0lFTlRfUkVTSURVX0NBTlZJQVRTIiwgIkNSRVVBTUVOVF9JTlZFUlRJVCIsICIiLCAiVEVSTUVfT0JMSURBVF9PUEVSQUNJTyJdLCAicmVzIjogWyIkXFxkZnJhY3sxeyx9NzV9ezR9PVxcZGZyYWN7NTJ7LH01fXt4fSBcXDtcXExvbmdyaWdodGFycm93XFw7IHg9XFxkZnJhY3s0XFxjZG90NTJ7LH01fXsxeyx9NzV9JCIsICIkeD0xMjAkIG0iXX0=",
+   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJBcXVlc3QgdmFsb3Igc3VydCBkZSAkNTJ7LH01OjF7LH03NSQgc2Vuc2UgbXVsdGlwbGljYXIgcGVscyAkNCQgbTogcmV2aXNhIGxhIHByb3BvcmNpw7MgJFxcZnJhY3sxeyx9NzV9ezR9PVxcZnJhY3s1MnssfTV9e3h9JCBwYXMgYSBwYXMuIiwgIkhhcyBpbnZlcnRpdCB1bmEgZGUgbGVzIGR1ZXMgcmFvbnM6ICRcXGRmcmFjezF7LH03NX17NH09XFxkZnJhY3t4fXs1MnssfTV9JC4gU2kgYSBkYWx0IGhpIHZhIGwnYWzDp2FkYSBkZSBsJ2hvbWUsIGEgZGFsdCB0YW1iw6kgaGkgdmEgbGEgZGUgbCdlZGlmaWNpLiIsICIiLCAiQXF1ZXN0IHZhbG9yIHN1cnQgZGUgJDRcXGNkb3Q1MnssfTUkIHNlbnNlIGRpdmlkaXIgcGVyICQxeyx9NzUkOiAkeD1cXGZyYWN7NFxcY2RvdDUyeyx9NX17MXssfTc1fSQsIG5vIG5vbcOpcyBlbCBudW1lcmFkb3IuIl0sICJlcnIiOiBbIkRJVklTSU9fUVVPQ0lFTlRfUkVTSURVX0NBTlZJQVRTIiwgIkNSRVVBTUVOVF9JTlZFUlRJVCIsICIiLCAiVEVSTUVfT0JMSURBVF9PUEVSQUNJTyJdLCAicmVzIjogWyIkXFxkZnJhY3sxeyx9NzV9ezR9PVxcZGZyYWN7NTJ7LH01fXt4fSBcXDtcXExvbmdyaWdodGFycm93XFw7IHg9XFxkZnJhY3s0XFxjZG90NTJ7LH01fXsxeyx9NzV9JCIsICIkeD0xMjAkIG0iXX0=",
    "figura": "<svg class=\"figura\" viewBox=\"0 0 289 92\" role=\"img\" xmlns=\"http://www.w3.org/2000/svg\"><title>Dos triangles rectangles semblants, cadascun amb un costat vertical i un costat horitzontal, units per una mateixa línia de referència amb la mateixa inclinació.</title><g transform=\"translate(74.2,62.1)\"><line x1=\"0.0\" y1=\"0.0\" x2=\"0.0\" y2=\"-21.9\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"0.0\" y1=\"0.0\" x2=\"50.0\" y2=\"0.0\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"0.0\" y1=\"-21.9\" x2=\"50.0\" y2=\"0.0\" stroke=\"currentColor\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/><line x1=\"90.0\" y1=\"0.0\" x2=\"90.0\" y2=\"-48.1\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"90.0\" y1=\"0.0\" x2=\"200.0\" y2=\"0.0\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"90.0\" y1=\"-48.1\" x2=\"200.0\" y2=\"0.0\" stroke=\"currentColor\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/><line class=\"fig-cota\" x1=\"-2.5\" y1=\"-21.9\" x2=\"-18.5\" y2=\"-21.9\" stroke=\"currentColor\" stroke-width=\"0.9\" stroke-opacity=\"0.65\"/><line class=\"fig-cota\" x1=\"-2.5\" y1=\"0.0\" x2=\"-18.5\" y2=\"0.0\" stroke=\"currentColor\" stroke-width=\"0.9\" stroke-opacity=\"0.65\"/><line class=\"fig-cota\" x1=\"-15.0\" y1=\"-21.9\" x2=\"-15.0\" y2=\"0.0\" stroke=\"currentColor\" stroke-width=\"1.1\"/><line class=\"fig-cota\" x1=\"-11.0\" y1=\"-25.9\" x2=\"-19.0\" y2=\"-17.9\" stroke=\"currentColor\" stroke-width=\"1.1\"/><line class=\"fig-cota\" x1=\"-11.0\" y1=\"-4.0\" x2=\"-19.0\" y2=\"4.0\" stroke=\"currentColor\" stroke-width=\"1.1\"/><line class=\"fig-cota\" x1=\"0.0\" y1=\"-2.5\" x2=\"0.0\" y2=\"-18.5\" stroke=\"currentColor\" stroke-width=\"0.9\" stroke-opacity=\"0.65\"/><line class=\"fig-cota\" x1=\"50.0\" y1=\"-2.5\" x2=\"50.0\" y2=\"-18.5\" stroke=\"currentColor\" stroke-width=\"0.9\" stroke-opacity=\"0.65\"/><line class=\"fig-cota\" x1=\"0.0\" y1=\"-15.0\" x2=\"50.0\" y2=\"-15.0\" stroke=\"currentColor\" stroke-width=\"1.1\"/><line class=\"fig-cota\" x1=\"-4.0\" y1=\"-11.0\" x2=\"4.0\" y2=\"-19.0\" stroke=\"currentColor\" stroke-width=\"1.1\"/><line class=\"fig-cota\" x1=\"46.0\" y1=\"-11.0\" x2=\"54.0\" y2=\"-19.0\" stroke=\"currentColor\" stroke-width=\"1.1\"/><line class=\"fig-cota\" x1=\"87.5\" y1=\"-48.1\" x2=\"71.5\" y2=\"-48.1\" stroke=\"currentColor\" stroke-width=\"0.9\" stroke-opacity=\"0.65\"/><line class=\"fig-cota\" x1=\"87.5\" y1=\"0.0\" x2=\"71.5\" y2=\"0.0\" stroke=\"currentColor\" stroke-width=\"0.9\" stroke-opacity=\"0.65\"/><line class=\"fig-cota\" x1=\"75.0\" y1=\"-48.1\" x2=\"75.0\" y2=\"0.0\" stroke=\"currentColor\" stroke-width=\"1.1\"/><line class=\"fig-cota\" x1=\"79.0\" y1=\"-52.1\" x2=\"71.0\" y2=\"-44.1\" stroke=\"currentColor\" stroke-width=\"1.1\"/><line class=\"fig-cota\" x1=\"79.0\" y1=\"-4.0\" x2=\"71.0\" y2=\"4.0\" stroke=\"currentColor\" stroke-width=\"1.1\"/><line class=\"fig-cota\" x1=\"90.0\" y1=\"-2.5\" x2=\"90.0\" y2=\"-18.5\" stroke=\"currentColor\" stroke-width=\"0.9\" stroke-opacity=\"0.65\"/><line class=\"fig-cota\" x1=\"200.0\" y1=\"-2.5\" x2=\"200.0\" y2=\"-18.5\" stroke=\"currentColor\" stroke-width=\"0.9\" stroke-opacity=\"0.65\"/><line class=\"fig-cota\" x1=\"90.0\" y1=\"-15.0\" x2=\"200.0\" y2=\"-15.0\" stroke=\"currentColor\" stroke-width=\"1.1\"/><line class=\"fig-cota\" x1=\"86.0\" y1=\"-11.0\" x2=\"94.0\" y2=\"-19.0\" stroke=\"currentColor\" stroke-width=\"1.1\"/><line class=\"fig-cota\" x1=\"196.0\" y1=\"-11.0\" x2=\"204.0\" y2=\"-19.0\" stroke=\"currentColor\" stroke-width=\"1.1\"/><text x=\"-41\" y=\"-8\" text-anchor=\"middle\" class=\"fig-etq petita\">1,75 m</text><text x=\"25\" y=\"-23.1\" text-anchor=\"middle\" class=\"fig-etq petita\">4 m</text><line class=\"fig-crida\" x1=\"75.0\" y1=\"-24.1\" x2=\"-0.8\" y2=\"-24.1\" stroke=\"currentColor\" stroke-width=\"1\" stroke-opacity=\"0.55\"/><text x=\"-23\" y=\"-21.1\" text-anchor=\"middle\" class=\"fig-etq petita\">52,5 m</text><text x=\"171.4\" y=\"-23.1\" text-anchor=\"middle\" class=\"fig-etq petita\">x</text><text x=\"25\" y=\"12.9\" text-anchor=\"middle\" class=\"fig-etq fig-etq-nom petita\">home</text><text x=\"145\" y=\"12.9\" text-anchor=\"middle\" class=\"fig-etq fig-etq-nom petita\">edifici</text></g></svg>"
   }
  ]

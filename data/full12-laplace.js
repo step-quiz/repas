@@ -224,10 +224,10 @@ window.FULL = {
    "encapcalament": "D'una baralla de 40 cartes traiem una carta. Calcula les probabilitats d'aquests esdeveniments.",
    "enunciat": "$A=$ «Obtenir ors»",
    "opcions": [
-    "$P(A)=\\dfrac{1}{40}$, comptant només una carta d'ors",
+    "$P(A)=\\dfrac{1}{40}$",
     "$P(A)=\\dfrac{10}{40}=\\dfrac14$",
-    "$P(A)=\\dfrac{4}{40}=\\dfrac1{10}$, comptant els $4$ colls",
-    "$P(A)=\\dfrac{10}{4}$, invertint numerador i denominador"
+    "$P(A)=\\dfrac{4}{40}=\\dfrac1{10}$",
+    "$P(A)=\\dfrac{10}{4}$"
    ],
    "pistes": [
     "Hi ha $10$ ors a la baralla de $40$ cartes.",
@@ -246,10 +246,10 @@ window.FULL = {
    "encapcalament": "D'una baralla de 40 cartes traiem una carta. Calcula les probabilitats d'aquests esdeveniments.",
    "enunciat": "$B=$ «Obtenir el rei d'ors»",
    "opcions": [
-    "$P(B)=\\dfrac{4}{40}=\\dfrac1{10}$, comptant els $4$ reis de la baralla",
+    "$P(B)=\\dfrac{4}{40}=\\dfrac1{10}$",
     "$P(B)=\\dfrac{1}{40}$",
-    "$P(B)=\\dfrac{10}{40}=\\dfrac14$, com si fos \"obtenir un or qualsevol\"",
-    "$P(B)=\\dfrac{3}{40}$, comptant les $3$ figures d'ors"
+    "$P(B)=\\dfrac{10}{40}=\\dfrac14$",
+    "$P(B)=\\dfrac{3}{40}$"
    ],
    "pistes": [
     "El rei d'ors és una única carta a tota la baralla.",
@@ -268,9 +268,9 @@ window.FULL = {
    "encapcalament": "D'una baralla de 40 cartes traiem una carta. Calcula les probabilitats d'aquests esdeveniments.",
    "enunciat": "$C=$ «Obtenir espases o copes»",
    "opcions": [
-    "$P(C)=\\dfrac{40}{40}=1$, comptant tota la baralla",
-    "$P(C)=\\dfrac{20}{40\\cdot2}=\\dfrac14$, dividint el denominador per error",
-    "$P(C)=\\dfrac{10}{40}=\\dfrac14$, comptant només un coll",
+    "$P(C)=\\dfrac{40}{40}=1$",
+    "$P(C)=\\dfrac14\\cdot\\dfrac14=\\dfrac1{16}$",
+    "$P(C)=\\dfrac{10}{40}=\\dfrac14$",
     "$P(C)=\\dfrac{20}{40}=\\dfrac12$"
    ],
    "pistes": [
@@ -278,7 +278,7 @@ window.FULL = {
     "$10+10=20$ cartes favorables d'entre $40$ possibles."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDMsICJkaWFnIjogWyJObyB0b3RlcyBsZXMgY2FydGVzIGRlIGxhIGJhcmFsbGEgc8OzbiBkJ2VzcGFzZXMgbyBjb3BlczogdGFtYsOpIG4naGkgaGEgZCdvcnMgaSBkZSBiYXN0b3MsIHF1ZSBubyBjb21wbGVpeGVuIGwnZXNkZXZlbmltZW50LiIsICJFbCBkZW5vbWluYWRvciBkZSBsYSBwcm9iYWJpbGl0YXQgw6lzIHNlbXByZSBlbCBub21icmUgVE9UQUwgZGUgY2FydGVzIGRlIGxhIGJhcmFsbGEsICQ0MCQsIG5vIGNhcCBtw7psdGlwbGUgZCdhcXVlc3Qgbm9tYnJlLiIsICJMJ2VzZGV2ZW5pbWVudCBpbmNsb3UgRE9TIGNvbGxzIChlc3Bhc2VzIEkgY29wZXMpLCBubyBub23DqXMgdW46IGNhbCBzdW1hciBsZXMgY2FydGVzIGRlIHRvdHMgZG9zLCAkMTArMTA9MjAkLiIsICIiXSwgImVyciI6IFsiQ0FTT1NfRkFWT1JBQkxFU19NQUxfQ09NUFRBVFMiLCAiQ0FTT1NfUE9TU0lCTEVTX01BTF9DT01QVEFUUyIsICJDQVNPU19GQVZPUkFCTEVTX01BTF9DT01QVEFUUyIsICIiXSwgInJlcyI6IFsiRXNwYXNlcyBpIGNvcGVzIHN1bWVuICQxMCsxMD0yMCQgY2FydGVzLiAkUChDKT1cXGRmcmFjezIwfXs0MH09XFxkZnJhYzEyJCJdfQ=="
+   "clau": "eyJvayI6IDMsICJkaWFnIjogWyJObyB0b3RlcyBsZXMgY2FydGVzIGRlIGxhIGJhcmFsbGEgc8OzbiBkJ2VzcGFzZXMgbyBjb3BlczogdGFtYsOpIG4naGkgaGEgZCdvcnMgaSBkZSBiYXN0b3MsIHF1ZSBubyBjb21wbGVpeGVuIGwnZXNkZXZlbmltZW50LiIsICJIYXMgbXVsdGlwbGljYXQgbGVzIHByb2JhYmlsaXRhdHMgZGVscyBkb3MgY29sbHMuIMKrRXNwYXNlcyBvIGNvcGVzwrsgdm9sIGRpciBxdWUgc2VydmVpeCBxdWFsc2V2b2wgZGVscyBkb3M6IGxlcyBwcm9iYWJpbGl0YXRzIHNlIHN1bWVuLiIsICJMJ2VzZGV2ZW5pbWVudCBpbmNsb3UgRE9TIGNvbGxzIChlc3Bhc2VzIEkgY29wZXMpLCBubyBub23DqXMgdW46IGNhbCBzdW1hciBsZXMgY2FydGVzIGRlIHRvdHMgZG9zLCAkMTArMTA9MjAkLiIsICIiXSwgImVyciI6IFsiQ0FTT1NfRkFWT1JBQkxFU19NQUxfQ09NUFRBVFMiLCAiVU5JT19JTlRFUlNFQ0NJT19DT05GT1NFUyIsICJDQVNPU19GQVZPUkFCTEVTX01BTF9DT01QVEFUUyIsICIiXSwgInJlcyI6IFsiRXNwYXNlcyBpIGNvcGVzIHN1bWVuICQxMCsxMD0yMCQgY2FydGVzLiAkUChDKT1cXGRmcmFjezIwfXs0MH09XFxkZnJhYzEyJCJdfQ=="
   },
   {
    "id": "241d",
@@ -290,10 +290,10 @@ window.FULL = {
    "encapcalament": "D'una baralla de 40 cartes traiem una carta. Calcula les probabilitats d'aquests esdeveniments.",
    "enunciat": "$D=$ «Obtenir una figura»",
    "opcions": [
-    "$P(D)=\\dfrac{12}{4}$, invertint numerador i denominador",
-    "$P(D)=\\dfrac{3}{40}$, comptant només les figures d'un coll",
+    "$P(D)=\\dfrac{12}{4}$",
+    "$P(D)=\\dfrac{3}{40}$",
     "$P(D)=\\dfrac{12}{40}=\\dfrac{3}{10}$",
-    "$P(D)=\\dfrac{4}{40}=\\dfrac1{10}$, comptant només els reis"
+    "$P(D)=\\dfrac{4}{40}=\\dfrac1{10}$"
    ],
    "pistes": [
     "Cada coll té $3$ figures (sota, cavall, rei), i hi ha $4$ colls.",
@@ -312,10 +312,10 @@ window.FULL = {
    "encapcalament": "D'una baralla de 40 cartes traiem una carta. Calcula les probabilitats d'aquests esdeveniments.",
    "enunciat": "$E=$ «Obtenir un as»",
    "opcions": [
-    "$P(E)=\\dfrac{10}{40}=\\dfrac14$, com si fos \"obtenir un or\"",
+    "$P(E)=\\dfrac{10}{40}=\\dfrac14$",
     "$P(E)=\\dfrac{4}{40}=\\dfrac1{10}$",
-    "$P(E)=\\dfrac{1}{40}$, comptant només un as",
-    "$P(E)=\\dfrac{3}{40}$, comptant només $3$ colls"
+    "$P(E)=\\dfrac{1}{40}$",
+    "$P(E)=\\dfrac{3}{40}$"
    ],
    "pistes": [
     "Hi ha un as per coll, i quatre colls diferents.",
@@ -335,9 +335,9 @@ window.FULL = {
    "enunciat": "Quina és la freqüència relativa de l'esdeveniment $A=$«Múltiple de $3$»?",
    "opcions": [
     "$\\dfrac{42}{100}=\\dfrac{21}{50}$",
-    "$\\dfrac{4}{100}$, comptant només els valors de $A$ ($0,3,6,9$) com a $4$ boles",
-    "$\\dfrac{9}{100}$, prenent només el valor $9$ com a representant de $A$",
-    "$\\dfrac{30}{100}$, comptant només un subconjunt dels valors de $A$"
+    "$\\dfrac{4}{100}$",
+    "$\\dfrac{11}{100}$",
+    "$\\dfrac{30}{100}$"
    ],
    "pistes": [
     "\"Múltiple de $3$\" agrupa les boles $0$, $3$, $6$ i $9$.",
@@ -356,9 +356,9 @@ window.FULL = {
    "encapcalament": "En un bombo hi ha 10 boles numerades del 0 al 9. Es repeteix 100 vegades l'experiment de treure una bola i tornar-la al bombo. Els resultats: bola 0->7, 1->13, 2->11, 3->12, 4->8, 5->10, 6->12, 7->6, 8->10, 9->11. Esdeveniments: $A=$«Múltiple de 3», $B=$«Nombre senar», $C=$«Divisor de 6».",
    "enunciat": "Quina és la freqüència relativa de $A\\cup B$ (múltiple de $3$ o nombre senar)?",
    "opcions": [
-    "$\\dfrac{94}{100}$, sumant directament les freqüències de $A$ i de $B$ sense ajustar res",
-    "$\\dfrac{23}{100}$, calculant en realitat la intersecció $A\\cap B$",
-    "$\\dfrac{52}{100}$, agafant només la freqüència de $B$",
+    "$\\dfrac{94}{100}$",
+    "$\\dfrac{23}{100}$",
+    "$\\dfrac{52}{100}$",
     "$\\dfrac{71}{100}$"
    ],
    "pistes": [
@@ -378,10 +378,10 @@ window.FULL = {
    "encapcalament": "En un bombo hi ha 10 boles numerades del 0 al 9. Es repeteix 100 vegades l'experiment de treure una bola i tornar-la al bombo. Els resultats: bola 0->7, 1->13, 2->11, 3->12, 4->8, 5->10, 6->12, 7->6, 8->10, 9->11. Esdeveniments: $A=$«Múltiple de 3», $B=$«Nombre senar», $C=$«Divisor de 6».",
    "enunciat": "Quina és la freqüència relativa de $A\\cap B$ (múltiple de $3$ i, alhora, senar)?",
    "opcions": [
-    "$\\dfrac{94}{100}$, sumant les freqüències de $A$ i $B$ sense ajustar res",
+    "$\\dfrac{94}{100}$",
     "$\\dfrac{23}{100}$",
-    "$\\dfrac{71}{100}$, calculant en realitat la unió $A\\cup B$",
-    "$\\dfrac{42}{100}$, agafant només la freqüència de $A$"
+    "$\\dfrac{71}{100}$",
+    "$\\dfrac{42}{100}$"
    ],
    "pistes": [
     "$A\\cap B$ inclou només les boles que són múltiple de $3$ I senars alhora: revisa quins valors de $\\{0,3,6,9\\}$ són senars.",
@@ -400,9 +400,9 @@ window.FULL = {
    "encapcalament": "En un bombo hi ha 10 boles numerades del 0 al 9. Es repeteix 100 vegades l'experiment de treure una bola i tornar-la al bombo. Els resultats: bola 0->7, 1->13, 2->11, 3->12, 4->8, 5->10, 6->12, 7->6, 8->10, 9->11. Esdeveniments: $A=$«Múltiple de 3», $B=$«Nombre senar», $C=$«Divisor de 6».",
    "enunciat": "Quina és la freqüència relativa de $A\\cup C$ (múltiple de $3$ o divisor de $6$)?",
    "opcions": [
-    "$\\dfrac{24}{100}$, calculant la intersecció en comptes de la unió",
-    "$\\dfrac{90}{100}$, sumant directament les freqüències de $A$ i de $C$ sense ajustar res",
-    "$\\dfrac{48}{100}$, agafant només la freqüència de $C$",
+    "$\\dfrac{24}{100}$",
+    "$\\dfrac{90}{100}$",
+    "$\\dfrac{48}{100}$",
     "$\\dfrac{66}{100}=\\dfrac{33}{50}$"
    ],
    "pistes": [
@@ -422,17 +422,17 @@ window.FULL = {
    "encapcalament": "Llancem 100 vegades un dau tetraèdric, anotem el nombre de la cara oculta: cara 1->28, cara 2->22, cara 3->30, cara 4->20.",
    "enunciat": "Quina és la freqüència relativa de l'esdeveniment «Múltiple de $3$»?",
    "opcions": [
-    "$\\dfrac{50}{100}$, comptant també la cara $6$ com si el dau en tingués",
+    "$\\dfrac{50}{100}$",
     "$\\dfrac{30}{100}=\\dfrac{3}{10}$",
-    "$\\dfrac{3}{100}$, confonent el valor de la cara amb la seva freqüència",
-    "$\\dfrac{100}{100}=1$, com si totes les cares fossin múltiples de $3$"
+    "$\\dfrac{3}{100}$",
+    "$\\dfrac{100}{100}=1$"
    ],
    "pistes": [
     "Aquest dau té només $4$ cares. Quina d'elles és múltiple de $3$?",
     "La freqüència relativa és el nombre de vegades que ha sortit aquella cara dividit pel total de tirades, $100$."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJBcXVlc3Qgw6lzIHVuIGRhdSBURVRSQcOIRFJJQzogbm9tw6lzIHTDqSAkNCQgY2FyZXMgKGRlIGwnJDEkIGFsICQ0JCksIG5vICQ2JCBjb20gdW4gZGF1IG5vcm1hbC4gTm9tw6lzIGxhIGNhcmEgJDMkIMOpcyBtw7psdGlwbGUgZGUgJDMkLiIsICIiLCAiXCJNw7psdGlwbGUgZGUgJDMkXCIgZW4gYXF1ZXN0IGRhdSAoY2FyZXMgJDEkIGEgJDQkKSBub23DqXMgbCfDqXMgbGEgY2FyYSAkMyQ6IGxhIGZyZXHDvMOobmNpYSByZWxhdGl2YSDDqXMgbGEgc2V2YSBmcmVxw7zDqG5jaWEgb2JzZXJ2YWRhICgkMzAkKSBlbnRyZSBlbCB0b3RhbCAoJDEwMCQpLCBubyBlbCBwcm9waSB2YWxvciAkMyQuIiwgIk5vbcOpcyBsYSBjYXJhICQzJCDDqXMgbcO6bHRpcGxlIGRlICQzJCBlbnRyZSBsZXMgJDQkIHBvc3NpYmxlcyAoJDEsMiwzLDQkKTogbm8gdG90ZXMgbGVzIHRpcmFkZXMgY29tcGxlaXhlbiBhcXVlc3RhIGNvbmRpY2nDsy4iXSwgImVyciI6IFsiRVNQQUlfTU9TVFJBTF9NQUxfQ09NUFRBVCIsICIiLCAiRlJFUV9SRUxBVElWQV9QUk9CQUJJTElUQVRfQ09ORk9TRVMiLCAiRVNQQUlfTU9TVFJBTF9NQUxfQ09NUFRBVCJdLCAicmVzIjogWyJNw7psdGlwbGUgZGUgJDMkIChub23DqXMgbGEgY2FyYSAkMyQpOiAkXFxkZnJhY3szMH17MTAwfT1cXGRmcmFjezN9ezEwfSQiXX0="
+   "clau": "eyJvayI6IDEsICJkaWFnIjogWyIkNTA9MzArMjAkOiBoYXMgY29tcHRhdCB0YW1iw6kgbGEgY2FyYSAkNCQsIHF1ZSBubyDDqXMgbcO6bHRpcGxlIGRlICQzJC4iLCAiIiwgIlwiTcO6bHRpcGxlIGRlICQzJFwiIGVuIGFxdWVzdCBkYXUgKGNhcmVzICQxJCBhICQ0JCkgbm9tw6lzIGwnw6lzIGxhIGNhcmEgJDMkOiBsYSBmcmVxw7zDqG5jaWEgcmVsYXRpdmEgw6lzIGxhIHNldmEgZnJlccO8w6huY2lhIG9ic2VydmFkYSAoJDMwJCkgZW50cmUgZWwgdG90YWwgKCQxMDAkKSwgbm8gZWwgcHJvcGkgdmFsb3IgJDMkLiIsICJOb23DqXMgbGEgY2FyYSAkMyQgw6lzIG3Dumx0aXBsZSBkZSAkMyQgZW50cmUgbGVzICQ0JCBwb3NzaWJsZXMgKCQxLDIsMyw0JCk6IG5vIHRvdGVzIGxlcyB0aXJhZGVzIGNvbXBsZWl4ZW4gYXF1ZXN0YSBjb25kaWNpw7MuIl0sICJlcnIiOiBbIkVTUEFJX01PU1RSQUxfTUFMX0NPTVBUQVQiLCAiIiwgIkZSRVFfUkVMQVRJVkFfUFJPQkFCSUxJVEFUX0NPTkZPU0VTIiwgIkVTUEFJX01PU1RSQUxfTUFMX0NPTVBUQVQiXSwgInJlcyI6IFsiTcO6bHRpcGxlIGRlICQzJCAobm9tw6lzIGxhIGNhcmEgJDMkKTogJFxcZGZyYWN7MzB9ezEwMH09XFxkZnJhY3szfXsxMH0kIl19"
   },
   {
    "id": "250b",
@@ -444,9 +444,9 @@ window.FULL = {
    "encapcalament": "Llancem 100 vegades un dau tetraèdric, anotem el nombre de la cara oculta: cara 1->28, cara 2->22, cara 3->30, cara 4->20.",
    "enunciat": "Quina és la freqüència relativa de l'esdeveniment «Múltiple de $2$»?",
    "opcions": [
-    "$\\dfrac{22}{100}$, comptant només la cara $2$",
-    "$\\dfrac{20}{100}$, comptant només la cara $4$",
-    "$\\dfrac{72}{100}$, calculant en realitat \"més gran que $1$\"",
+    "$\\dfrac{22}{100}$",
+    "$\\dfrac{20}{100}$",
+    "$\\dfrac{72}{100}$",
     "$\\dfrac{42}{100}=\\dfrac{21}{50}$"
    ],
    "pistes": [
@@ -466,10 +466,10 @@ window.FULL = {
    "encapcalament": "Llancem 100 vegades un dau tetraèdric, anotem el nombre de la cara oculta: cara 1->28, cara 2->22, cara 3->30, cara 4->20.",
    "enunciat": "Quina és la freqüència relativa de l'esdeveniment «Cara més gran que $1$»?",
    "opcions": [
-    "$\\dfrac{42}{100}$, comptant només les cares $2$ i $4$",
+    "$\\dfrac{42}{100}$",
     "$\\dfrac{72}{100}=\\dfrac{18}{25}$",
-    "$\\dfrac{100}{100}=1$, com si totes les cares complissin la condició",
-    "$\\dfrac{28}{100}$, calculant en realitat el contrari (cara igual a $1$)"
+    "$\\dfrac{100}{100}=1$",
+    "$\\dfrac{28}{100}$"
    ],
    "pistes": [
     "\"Més gran que $1$\" inclou les cares $2$, $3$ i $4$.",
@@ -488,10 +488,10 @@ window.FULL = {
    "encapcalament": "Llancem 100 vegades un dau tetraèdric, anotem el nombre de la cara oculta: cara 1->28, cara 2->22, cara 3->30, cara 4->20.",
    "enunciat": "Quina és la freqüència relativa de l'esdeveniment «Cara més petita que $1$»?",
    "opcions": [
-    "$\\dfrac{1}{100}$, com si hi hagués un únic cas favorable",
-    "$\\dfrac{28}{100}$, confonent-lo amb la freqüència de la cara $1$",
+    "$\\dfrac{1}{100}$",
+    "$\\dfrac{28}{100}$",
     "Aquest esdeveniment no es pot calcular perquè no té sentit",
-    "$0$ (esdeveniment impossible: cap cara del dau tetraèdric és més petita que $1$)"
+    "$0$"
    ],
    "pistes": [
     "El dau tetraèdric té cares numerades de l'$1$ al $4$: n'hi ha alguna més petita que $1$?",
@@ -510,17 +510,17 @@ window.FULL = {
    "encapcalament": "Llancem 4 monedes iguals.",
    "enunciat": "Quina és la probabilitat d'obtenir $4$ cares?",
    "opcions": [
-    "$P=\\dfrac12$, com si cada moneda contribuís independentment amb probabilitat $\\frac12$ sense combinar-les",
-    "$P=\\dfrac{4}{16}=\\dfrac14$, com si hi haguessin $4$ maneres diferents d'obtenir $4$ cares",
+    "$P=\\dfrac12$",
+    "$P=\\dfrac{4}{16}=\\dfrac14$",
     "$P=\\dfrac{1}{16}$",
-    "$P=\\dfrac14$, com si cada moneda es tractés per separat i es multipliquessin per $4$"
+    "$P=\\dfrac18$"
    ],
    "pistes": [
     "Amb $4$ monedes hi ha $2^4=16$ resultats possibles en total, tots igualment probables.",
     "Només hi ha UNA manera d'obtenir $4$ cares (CCCC)."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJMYSBwcm9iYWJpbGl0YXQgZGUgQ0FEQSBtb25lZGEgcGVyIHNlcGFyYXQgw6lzICRcXGZyYWMxMiQsIHBlcsOyIHBlciBjb21iaW5hci1sZXMgZW4gdW4gc29sIGVzZGV2ZW5pbWVudCAobGVzICQ0JCBjYXJlcyBhbGhvcmEpIGNhbCBtdWx0aXBsaWNhci1sZXMgdG90ZXMsIG5vIHF1ZWRhci1zZSBhbWIgbGEgcHJvYmFiaWxpdGF0IGQndW5hIHNvbGEgbW9uZWRhLiIsICJOb23DqXMgaGkgaGEgVU5BIG1hbmVyYSBkJ29idGVuaXIgJDQkIGNhcmVzIChDQ0NDKTogbGVzICQ0JCBtb25lZGVzIGhhbiBkZSBzb3J0aXIgdG90ZXMgY2FyYSBhbGhvcmEsIG5vIGhpIGhhIGNhcCBhbHRyYSBjb21iaW5hY2nDsyBxdWUgZG9uaSBhcXVlc3QgcmVzdWx0YXQuIiwgIiIsICJBbWIgJDQkIG1vbmVkZXMgaGkgaGEgJDJeND0xNiQgcmVzdWx0YXRzIHBvc3NpYmxlcyBlbiB0b3RhbCwgbm8gJDQkOiBjYWwgY29tcHRhciB0b3RzIGVscyByZXN1bHRhdHMgcG9zc2libGVzLCBubyBub23DqXMgZWwgbm9tYnJlIGRlIG1vbmVkZXMuIl0sICJlcnIiOiBbIkVTREVWRU5JTUVOVFNfSU5ERVBFTkRFTlRTX01BTF9DT01CSU5BVFMiLCAiQ0FTT1NfRkFWT1JBQkxFU19NQUxfQ09NUFRBVFMiLCAiIiwgIlBSSU5DSVBJX01VTFRJUExJQ0FUSVVfTUFMX0FQTElDQVQiXSwgInJlcyI6IFsiQW1iICQ0JCBtb25lZGVzOiAkMl40PTE2JCByZXN1bHRhdHMgcG9zc2libGVzIiwgIk5vbcOpcyBoaSBoYSB1bmEgbWFuZXJhIGQnb2J0ZW5pciAkNCQgY2FyZXMgKENDQ0MpOiAkUD1cXGRmcmFjezF9ezE2fSQiXX0="
+   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJMYSBwcm9iYWJpbGl0YXQgZGUgQ0FEQSBtb25lZGEgcGVyIHNlcGFyYXQgw6lzICRcXGZyYWMxMiQsIHBlcsOyIHBlciBjb21iaW5hci1sZXMgZW4gdW4gc29sIGVzZGV2ZW5pbWVudCAobGVzICQ0JCBjYXJlcyBhbGhvcmEpIGNhbCBtdWx0aXBsaWNhci1sZXMgdG90ZXMsIG5vIHF1ZWRhci1zZSBhbWIgbGEgcHJvYmFiaWxpdGF0IGQndW5hIHNvbGEgbW9uZWRhLiIsICJOb23DqXMgaGkgaGEgVU5BIG1hbmVyYSBkJ29idGVuaXIgJDQkIGNhcmVzIChDQ0NDKTogbGVzICQ0JCBtb25lZGVzIGhhbiBkZSBzb3J0aXIgdG90ZXMgY2FyYSBhbGhvcmEsIG5vIGhpIGhhIGNhcCBhbHRyYSBjb21iaW5hY2nDsyBxdWUgZG9uaSBhcXVlc3QgcmVzdWx0YXQuIiwgIiIsICIkXFxsZWZ0KFxcZnJhYzEyXFxyaWdodCleMz1cXGZyYWMxOCQgw6lzIGxhIHByb2JhYmlsaXRhdCBhbWIgJDMkIG1vbmVkZXMuIEFxdcOtIGVuIGxsYW5jZW0gJDQkLiJdLCAiZXJyIjogWyJFU0RFVkVOSU1FTlRTX0lOREVQRU5ERU5UU19NQUxfQ09NQklOQVRTIiwgIkNBU09TX0ZBVk9SQUJMRVNfTUFMX0NPTVBUQVRTIiwgIiIsICJQUklOQ0lQSV9NVUxUSVBMSUNBVElVX01BTF9BUExJQ0FUIl0sICJyZXMiOiBbIkFtYiAkNCQgbW9uZWRlczogJDJeND0xNiQgcmVzdWx0YXRzIHBvc3NpYmxlcyIsICJOb23DqXMgaGkgaGEgdW5hIG1hbmVyYSBkJ29idGVuaXIgJDQkIGNhcmVzIChDQ0NDKTogJFA9XFxkZnJhY3sxfXsxNn0kIl19"
   },
   {
    "id": "251b",
@@ -532,9 +532,9 @@ window.FULL = {
    "encapcalament": "Llancem 4 monedes iguals.",
    "enunciat": "Quina és la probabilitat de NO obtenir cap cara (és a dir, totes creus)?",
    "opcions": [
-    "$P=\\dfrac{4}{16}=\\dfrac14$, com si hi haguessin diverses maneres d'obtenir totes creus",
-    "$P=\\dfrac{15}{16}$, calculant en realitat \"almenys una cara\"",
-    "$P=0$, perquè sempre surt alguna cara amb $4$ monedes",
+    "$P=\\dfrac{4}{16}=\\dfrac14$",
+    "$P=\\dfrac{15}{16}$",
+    "$P=0$",
     "$P=\\dfrac{1}{16}$"
    ],
    "pistes": [
@@ -576,10 +576,10 @@ window.FULL = {
    "encapcalament": "Un examen de tipus test consta de 5 preguntes, cada una de les quals té 3 respostes possibles.",
    "enunciat": "Calcula la probabilitat d'encertar exactament $3$ preguntes si contestes a l'atzar.",
    "opcions": [
-    "$P=\\dfrac{1}{243}$, com si només hi hagués una manera d'encertar exactament $3$ preguntes",
-    "$P=\\dfrac{10}{243}$, oblidant multiplicar les maneres de fallar les $2$ preguntes restants",
+    "$P=\\dfrac{1}{243}$",
+    "$P=\\dfrac{10}{243}$",
     "$P=\\dfrac{40}{243}$",
-    "$P=\\dfrac{3}{5}$, dividint preguntes correctes entre preguntes totals"
+    "$P=\\dfrac{3}{5}$"
    ],
    "pistes": [
     "El total de maneres de contestar l'examen és $3^5=243$.",
@@ -599,9 +599,9 @@ window.FULL = {
    "enunciat": "Si per aprovar l'examen s'han de contestar almenys $3$ preguntes correctament, quina és la probabilitat d'aprovar?",
    "opcions": [
     "$P(\\text{aprovar})=\\dfrac{51}{243}=\\dfrac{17}{81}$",
-    "$P(\\text{aprovar})=\\dfrac{3}{5}$, com si cada pregunta aportés $\\frac35$ de possibilitat d'aprovar",
-    "$P(\\text{aprovar})=\\dfrac{40}{243}$, comptant només els casos d'encertar exactament $3$",
-    "$P(\\text{aprovar})=\\dfrac{55}{243}$, sumant malament els casos de $3$, $4$ i $5$ encerts"
+    "$P(\\text{aprovar})=\\dfrac{3}{5}$",
+    "$P(\\text{aprovar})=\\dfrac{40}{243}$",
+    "$P(\\text{aprovar})=\\dfrac{55}{243}$"
    ],
    "pistes": [
     "\"Almenys $3$\" inclou $3$, $4$ i $5$ encerts. Calcula els casos favorables de cada escenari per separat i suma'ls.",
@@ -620,17 +620,17 @@ window.FULL = {
    "encapcalament": "Un examen de tipus test consta de 5 preguntes, cada una de les quals té 3 respostes possibles.",
    "enunciat": "I quina és la probabilitat de suspendre l'examen?",
    "opcions": [
-    "$P(\\text{suspendre})=\\dfrac{17}{81}$, confonent-la amb la d'aprovar",
+    "$P(\\text{suspendre})=\\dfrac{17}{81}$",
     "$P(\\text{suspendre})=1-\\dfrac{17}{81}=\\dfrac{64}{81}$",
-    "$P(\\text{suspendre})=\\dfrac{192}{243}$, sense simplificar ni verificar contra $1-P(\\text{aprovar})$",
-    "$P(\\text{suspendre})=1-51=-50$, restant els casos favorables en comptes de la probabilitat"
+    "$P(\\text{suspendre})=1-\\dfrac{40}{243}=\\dfrac{203}{243}$",
+    "$P(\\text{suspendre})=1-51=-50$"
    ],
    "pistes": [
     "Suspendre és l'esdeveniment CONTRARI d'aprovar.",
     "$P(\\text{suspendre})=1-P(\\text{aprovar})$."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJBcXVlc3Qgw6lzIGVsIHZhbG9yIGRlICRQKFxcdGV4dHthcHJvdmFyfSkkLCBubyBkZSAkUChcXHRleHR7c3VzcGVuZHJlfSkkOiBjb20gcXVlIHN1c3BlbmRyZSDDqXMgbCdlc2RldmVuaW1lbnQgQ09OVFJBUkkgZCdhcHJvdmFyLCBjYWwgcmVzdGFyLWxvIGQnJDEkLCBubyByZXBldGlyLWxvLiIsICIiLCAiJFxcZnJhY3sxOTJ9ezI0M30kIG5vIGNvaW5jaWRlaXggYW1iICQxLVxcZnJhY3s1MX17MjQzfT1cXGZyYWN7MTkyfXsyNDN9JC4uLiB0b3JuYSBhIGZlciBsYSByZXN0YSBhbWIgY3VyYTogZWwgbnVtZXJhZG9yIGNvcnJlY3RlIGRlICQxLVxcZnJhY3s1MX17MjQzfSQgw6lzICQyNDMtNTE9MTkyJCwgcXVlIHNpbXBsaWZpY2F0IGRvbmEgJFxcZnJhY3s2NH17ODF9JCwgbm8gdW4gYWx0cmUgdmFsb3IuIiwgIkNhbCByZXN0YXIgbGEgUFJPQkFCSUxJVEFUICgkXFxmcmFjezE3fXs4MX0kLCB1biB2YWxvciBlbnRyZSAkMCQgaSAkMSQpIGRlICQxJCwgbm8gZWwgbm9tYnJlIGRlIGNhc29zIGZhdm9yYWJsZXMgKHF1ZSDDqXMgJDUxJCwgdW4gZW50ZXIpOiB1bmEgcHJvYmFiaWxpdGF0IG1haSBwb3Qgc2VyIG5lZ2F0aXZhLiJdLCAiZXJyIjogWyJFU0RFVkVOSU1FTlRfQ09OVFJBUklfTUFMX0NBTENVTEFUIiwgIiIsICJFU0RFVkVOSU1FTlRfQ09OVFJBUklfTUFMX0NBTENVTEFUIiwgIkVTREVWRU5JTUVOVF9DT05UUkFSSV9NQUxfQ0FMQ1VMQVQiXSwgInJlcyI6IFsiQ29tIHF1ZSBzdXNwZW5kcmUgw6lzIGVsIGNvbnRyYXJpIGQnYXByb3ZhcjogJFAoXFx0ZXh0e3N1c3BlbmRyZX0pPTEtXFxkZnJhY3sxN317ODF9PVxcZGZyYWN7NjR9ezgxfSQiXX0="
+   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJBcXVlc3Qgw6lzIGVsIHZhbG9yIGRlICRQKFxcdGV4dHthcHJvdmFyfSkkLCBubyBkZSAkUChcXHRleHR7c3VzcGVuZHJlfSkkOiBjb20gcXVlIHN1c3BlbmRyZSDDqXMgbCdlc2RldmVuaW1lbnQgQ09OVFJBUkkgZCdhcHJvdmFyLCBjYWwgcmVzdGFyLWxvIGQnJDEkLCBubyByZXBldGlyLWxvLiIsICIiLCAiJFxcZnJhY3s0MH17MjQzfSQgw6lzIGxhIHByb2JhYmlsaXRhdCBkJ2VuY2VydGFyLW5lIGV4YWN0YW1lbnQgJDMkLiBUYW1iw6kgcydhcHJvdmEgYW1iICQ0JCBvICQ1JCBlbmNlcnRzOiBjYWwgcmVzdGFyIGQnJDEkIHRvdGEgbGEgcHJvYmFiaWxpdGF0IGQnYXByb3ZhciwgJFxcZnJhY3sxN317ODF9JC4iLCAiQ2FsIHJlc3RhciBsYSBQUk9CQUJJTElUQVQgKCRcXGZyYWN7MTd9ezgxfSQsIHVuIHZhbG9yIGVudHJlICQwJCBpICQxJCkgZGUgJDEkLCBubyBlbCBub21icmUgZGUgY2Fzb3MgZmF2b3JhYmxlcyAocXVlIMOpcyAkNTEkLCB1biBlbnRlcik6IHVuYSBwcm9iYWJpbGl0YXQgbWFpIHBvdCBzZXIgbmVnYXRpdmEuIl0sICJlcnIiOiBbIkVTREVWRU5JTUVOVF9DT05UUkFSSV9NQUxfQ0FMQ1VMQVQiLCAiIiwgIkNBU09TX0ZBVk9SQUJMRVNfTUFMX0NPTVBUQVRTIiwgIkVTREVWRU5JTUVOVF9DT05UUkFSSV9NQUxfQ0FMQ1VMQVQiXSwgInJlcyI6IFsiQ29tIHF1ZSBzdXNwZW5kcmUgw6lzIGVsIGNvbnRyYXJpIGQnYXByb3ZhcjogJFAoXFx0ZXh0e3N1c3BlbmRyZX0pPTEtXFxkZnJhY3sxN317ODF9PVxcZGZyYWN7NjR9ezgxfSQiXX0="
   }
  ]
 };

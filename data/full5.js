@@ -177,7 +177,7 @@ window.FULL = {
   "ORDRE_MULTIPLICACIO_DIVISIO": "La divisió i la multiplicació tenen la mateixa prioritat i es fan d'esquerra a dreta: no es pot agrupar la multiplicació primer perquè \"queda més bé\".",
   "ORDRE_RESTA": "Has restat en l'ordre equivocat: revisa quin terme ha d'anar primer.",
   "PARENTESI_NO_DISTRIBUIT": "No has canviat cap signe en treure el parèntesi. Restar un parèntesi vol dir restar-ne tots els termes.",
-  "PARITAT_EXPONENT": "Revisa la paritat de l'exponent: amb exponent parell, una base negativa dóna resultat positiu; amb exponent senar, el resultat es queda negatiu.",
+  "PARITAT_EXPONENT": "Revisa la paritat de l'exponent: amb exponent parell, una base negativa dona resultat positiu; amb exponent senar, el resultat es queda negatiu.",
   "POTENCIA_COM_PRODUCTE": "$x^2$ no és $2x$: és $x\\cdot x$. Prova-ho amb $x=3$, que dona $9$ i no $6$.",
   "POTENCIA_DE_SUMA": "Aquí els dos nombres es MULTIPLIQUEN dins del parèntesi, no se sumen: la potència és d'un producte, $(a\\cdot b)^n$, no d'una suma, $(a+b)^n$.",
   "PRODUCTE_CREUAT": "Per multiplicar fraccions es fa numerador per numerador i denominador per denominador. Creuar-los és el que es fa per COMPARAR-les, no per multiplicar-les.",
@@ -875,7 +875,7 @@ window.FULL = {
     "$\\Delta=(-6)^2-4\\cdot1\\cdot5$."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDAsICJkaWFnIjogWyIiLCAiJCgtNileMj0rMzYkLCBubyAkLTM2JC4gUmV2aXNhIGxhIHBhcml0YXQgZGUgbCdleHBvbmVudDogYW1iIGV4cG9uZW50IHBhcmVsbCwgdW5hIGJhc2UgbmVnYXRpdmEgZMOzbmEgcmVzdWx0YXQgcG9zaXRpdTsgYW1iIGV4cG9uZW50IHNlbmFyLCBlbCByZXN1bHRhdCBlcyBxdWVkYSBuZWdhdGl1LiIsICJIYXMgc3VtYXQgJDRhYyQuIExhIGbDs3JtdWxhIGVsIFJFU1RBOiAkMzYtMjAkLiIsICIkYl4yPSgtNileMj0zNiQsIG5vICQyXFxjZG90KC02KT0tMTIkLiAkeF4yJCBubyDDqXMgJDJ4JDogw6lzICR4XFxjZG90IHgkLiBQcm92YS1obyBhbWIgJHg9MyQsIHF1ZSBkb25hICQ5JCBpIG5vICQ2JC4iXSwgImVyciI6IFsiIiwgIlBBUklUQVRfRVhQT05FTlQiLCAiU1VNQV9FTl9MTE9DX1JFU1RBIiwgIlBPVEVOQ0lBX0NPTV9QUk9EVUNURSJdLCAicmVzIjogWyIkYT0xLFxcIGI9LTYsXFwgYz01JCIsICIkXFxEZWx0YT0oLTYpXjItNFxcY2RvdDFcXGNkb3Q1PTM2LTIwPTE2JCJdfQ=="
+   "clau": "eyJvayI6IDAsICJkaWFnIjogWyIiLCAiJCgtNileMj0rMzYkLCBubyAkLTM2JC4gUmV2aXNhIGxhIHBhcml0YXQgZGUgbCdleHBvbmVudDogYW1iIGV4cG9uZW50IHBhcmVsbCwgdW5hIGJhc2UgbmVnYXRpdmEgZG9uYSByZXN1bHRhdCBwb3NpdGl1OyBhbWIgZXhwb25lbnQgc2VuYXIsIGVsIHJlc3VsdGF0IGVzIHF1ZWRhIG5lZ2F0aXUuIiwgIkhhcyBzdW1hdCAkNGFjJC4gTGEgZsOzcm11bGEgZWwgUkVTVEE6ICQzNi0yMCQuIiwgIiRiXjI9KC02KV4yPTM2JCwgbm8gJDJcXGNkb3QoLTYpPS0xMiQuICR4XjIkIG5vIMOpcyAkMngkOiDDqXMgJHhcXGNkb3QgeCQuIFByb3ZhLWhvIGFtYiAkeD0zJCwgcXVlIGRvbmEgJDkkIGkgbm8gJDYkLiJdLCAiZXJyIjogWyIiLCAiUEFSSVRBVF9FWFBPTkVOVCIsICJTVU1BX0VOX0xMT0NfUkVTVEEiLCAiUE9URU5DSUFfQ09NX1BST0RVQ1RFIl0sICJyZXMiOiBbIiRhPTEsXFwgYj0tNixcXCBjPTUkIiwgIiRcXERlbHRhPSgtNileMi00XFxjZG90MVxcY2RvdDU9MzYtMjA9MTYkIl19"
   },
   {
    "id": "80a",
@@ -2327,7 +2327,7 @@ window.FULL = {
     "Planteja l'equació $(x+1)^2-x^2=567$ i observa que el terme $x^2$ es cancel·la en desenvolupar-la."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJDb21wcm92YS1obzogJDI4M14yLTI4Ml4yPTE2MVxcLDg0NS03OVxcLDUyNCQuLi4gbWlsbG9yIHRvcm5hIGEgcGxhbnRlamFyIGwnZXF1YWNpw7MgJCh4KzEpXjIteF4yPTU2NyQgaSByZXNvbC1sYSBkZXMgZGUgemVyby4iLCAiIiwgIlwiQ29uc2VjdXRpdXNcIiB2b2wgZGlyIHF1ZSBkaWZlcmVpeGVuIGVuICQxJCwgbm8gZW4gJDIkOiBzaSB1biDDqXMgJHgkLCBsJ2FsdHJlIMOpcyAkeCsxJC4iLCAiRWwgJDU2NyQgw6lzIGxhIGRpZmVyw6huY2lhIGRlIHF1YWRyYXRzIHF1ZSBkb25hIGwnZW51bmNpYXQsIG5vIHVuIGRlbHMgZG9zIG5vbWJyZXMgcXVlIGJ1c3F1ZXMuIl0sICJlcnIiOiBbIlRFUk1FX09CTElEQVRfT1BFUkFDSU8iLCAiIiwgIkRFU1BMQUNBTUVOVF9JTkRFWCIsICJQUk9HUkVTU0lPX0lOVkVOVEFEQSJdLCAicmVzIjogWyIkKHgrMSleMi14XjI9NTY3IFxcO1xcTG9uZ3JpZ2h0YXJyb3dcXDsgeF4yKzJ4KzEteF4yPTU2NyQiLCAiJDJ4KzE9NTY3IFxcO1xcTG9uZ3JpZ2h0YXJyb3dcXDsgMng9NTY2IFxcO1xcTG9uZ3JpZ2h0YXJyb3dcXDsgeD0yODMkIiwgIkVscyBkb3Mgbm9tYnJlcyBjb25zZWN1dGl1cyBzw7NuICQyODMkIGkgJDI4NCQuIl19"
+   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJDb21wcm92YS1obzogJDI4M14yLTI4Ml4yPTgwXFwsMDg5LTc5XFwsNTI0PTU2NSQsIGkgaGEgZGUgZG9uYXIgJDU2NyQuIFRvcm5hIGEgcmVzb2xkcmUgJCh4KzEpXjIteF4yPTU2NyQuIiwgIiIsICJcIkNvbnNlY3V0aXVzXCIgdm9sIGRpciBxdWUgZGlmZXJlaXhlbiBlbiAkMSQsIG5vIGVuICQyJDogc2kgdW4gw6lzICR4JCwgbCdhbHRyZSDDqXMgJHgrMSQuIiwgIkVsICQ1NjckIMOpcyBsYSBkaWZlcsOobmNpYSBkZSBxdWFkcmF0cyBxdWUgZG9uYSBsJ2VudW5jaWF0LCBubyB1biBkZWxzIGRvcyBub21icmVzIHF1ZSBidXNxdWVzLiJdLCAiZXJyIjogWyJURVJNRV9PQkxJREFUX09QRVJBQ0lPIiwgIiIsICJERVNQTEFDQU1FTlRfSU5ERVgiLCAiUFJPR1JFU1NJT19JTlZFTlRBREEiXSwgInJlcyI6IFsiJCh4KzEpXjIteF4yPTU2NyBcXDtcXExvbmdyaWdodGFycm93XFw7IHheMisyeCsxLXheMj01NjckIiwgIiQyeCsxPTU2NyBcXDtcXExvbmdyaWdodGFycm93XFw7IDJ4PTU2NiBcXDtcXExvbmdyaWdodGFycm93XFw7IHg9MjgzJCIsICJFbHMgZG9zIG5vbWJyZXMgY29uc2VjdXRpdXMgc8OzbiAkMjgzJCBpICQyODQkLiJdfQ=="
   },
   {
    "id": "91",
@@ -2459,7 +2459,7 @@ window.FULL = {
     "Com que se n'han fet servir $300$ per cobrir tota la sala: $300\\cdot L^2=48$."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDMsICJkaWFnIjogWyJDb21wcm92YS1obzogdW5hIHJham9sYSBkZSAkNCQgbSBkZSBjb3N0YXQgdGluZHJpYSAkMTYkIG0kXjIkLCBtb2x0IG3DqXMgZ3JhbiBxdWUgdG90YSBsYSBzYWxhOyByZXZpc2EgbCdlcXVhY2nDsyAkMzAwXFxjZG90IExeMj00OCQuIiwgIkFxdWVzdCBzZXJpYSBlbCB2YWxvciBkZSAkTF4yJCAobCfDoHJlYSBkJ3VuYSByYWpvbGEpLCBubyBkZSAkTCQgKGVsIGNvc3RhdCk6IGVuY2FyYSBmYWx0YSBmZXIgbCdhcnJlbCBxdWFkcmFkYS4iLCAiQXF1ZXN0IHZhbG9yIHN1cnQgZGUgZGl2aWRpciAkMzAwJCBlbnRyZSAkNDgkIGVubGxvYyBkZSAkNDgkIGVudHJlICQzMDAkIGRpbnMgZGUgbCdlcXVhY2nDsyAkMzAwXFxjZG90IExeMj00OCQuIiwgIiJdLCAiZXJyIjogWyJPUkRSRV9NVUxUSVBMSUNBQ0lPX0RJVklTSU8iLCAiQVJSRUxfT0JMSURBREEiLCAiRElWSVNJT19RVU9DSUVOVF9SRVNJRFVfQ0FOVklBVFMiLCAiIl0sICJyZXMiOiBbIiQzMDBcXGNkb3QgTF4yPTQ4IFxcO1xcTG9uZ3JpZ2h0YXJyb3dcXDsgTF4yPVxcZGZyYWN7NDh9ezMwMH09XFxkZnJhY3s0fXsyNX0kIiwgIiRMPVxcc3FydHtcXGRmcmFjezR9ezI1fX09XFxkZnJhY3syfXs1fT0weyx9NCQgbSJdfQ=="
+   "clau": "eyJvayI6IDMsICJkaWFnIjogWyJDb21wcm92YS1obzogdW5hIHJham9sYSBkZSAkNCQgbSBkZSBjb3N0YXQgdGluZHJpYSAkMTYkIG0kXjIkLCBtb2x0IG3DqXMgZ3JhbiBxdWUgdG90YSBsYSBzYWxhOyByZXZpc2EgbCdlcXVhY2nDsyAkMzAwXFxjZG90IExeMj00OCQuIiwgIkFxdWVzdCBzZXJpYSBlbCB2YWxvciBkZSAkTF4yJCAobCfDoHJlYSBkJ3VuYSByYWpvbGEpLCBubyBkZSAkTCQgKGVsIGNvc3RhdCk6IGVuY2FyYSBmYWx0YSBmZXIgbCdhcnJlbCBxdWFkcmFkYS4iLCAiQXF1ZXN0IHZhbG9yIHN1cnQgZGUgZGl2aWRpciAkMzAwJCBlbnRyZSAkNDgkIGVuIGxsb2MgZGUgJDQ4JCBlbnRyZSAkMzAwJCBkaW5zIGRlIGwnZXF1YWNpw7MgJDMwMFxcY2RvdCBMXjI9NDgkLiIsICIiXSwgImVyciI6IFsiT1JEUkVfTVVMVElQTElDQUNJT19ESVZJU0lPIiwgIkFSUkVMX09CTElEQURBIiwgIkRJVklTSU9fUVVPQ0lFTlRfUkVTSURVX0NBTlZJQVRTIiwgIiJdLCAicmVzIjogWyIkMzAwXFxjZG90IExeMj00OCBcXDtcXExvbmdyaWdodGFycm93XFw7IExeMj1cXGRmcmFjezQ4fXszMDB9PVxcZGZyYWN7NH17MjV9JCIsICIkTD1cXHNxcnR7XFxkZnJhY3s0fXsyNX19PVxcZGZyYWN7Mn17NX09MHssfTQkIG0iXX0="
   },
   {
    "id": "97",

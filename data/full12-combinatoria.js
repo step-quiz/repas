@@ -238,9 +238,9 @@ window.FULL = {
    "encapcalament": "",
    "enunciat": "La Susanna té a l'armari 2 faldilles, 3 parells de pantalons de diferents colors, 2 bruses, 3 samarretes i 3 barrets. Quantes combinacions diferents pot fer (una peça de la part de baix, una de la part de dalt i un barret)?",
    "opcions": [
-    "$45$ combinacions, multiplicant $5\\cdot3\\cdot3$ sense agrupar bé la part de baix i la de dalt",
-    "$10$ combinacions, sumant totes les peces ($2+3+2+3+3$)",
-    "$18$ combinacions, comptant només faldilles, bruses i barrets (sense pantalons ni samarretes)",
+    "$45$ combinacions",
+    "$13$ combinacions",
+    "$12$ combinacions",
     "$75$ combinacions"
    ],
    "pistes": [
@@ -248,7 +248,7 @@ window.FULL = {
     "Compta les opcions de cada nivell per separat: $2+3=5$ (baix), $2+3=5$ (dalt), $3$ (barret). Multiplica-les."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDMsICJkaWFnIjogWyJSZXZpc2EgcXVhbnRlcyBvcGNpb25zIGhpIGhhIGEgY2FkYSBuaXZlbGwgZGUgbCdhcmJyZTogbGEgcGFydCBkZSBiYWl4ICgkMiszPTUkIG9wY2lvbnMpIGkgbGEgcGFydCBkZSBkYWx0ICgkMiszPTUkIG9wY2lvbnMpIG5vIHRlbmVuIGVsIG1hdGVpeCBub21icmUgZCdvcGNpb25zIHBlciBjYXN1YWxpdGF0LCBjYWwgY2FsY3VsYXItbGVzIHBlciBzZXBhcmF0LiIsICJRdWFuIGVzIGNvbWJpbmVuIGRpdmVyc2VzIGVsZWNjaW9ucyBpbmRlcGVuZGVudHMgKHBhcnQgZGUgYmFpeCwgcGFydCBkZSBkYWx0LCBiYXJyZXQpLCBlbCBub21icmUgZGUgY29tYmluYWNpb25zIGVzIE1VTFRJUExJQ0EsIG5vIHNlIHN1bWEuIiwgIkwnYXJtYXJpIHRhbWLDqSBpbmNsb3UgcGFudGFsb25zIChwYXJ0IGRlIGJhaXgpIGkgc2FtYXJyZXRlcyAocGFydCBkZSBkYWx0KSBjb20gYSBhbHRlcm5hdGl2ZXM6IGNhbCBzdW1hci1sb3MgYSBsZXMgc2V2ZXMgY2F0ZWdvcmllcyByZXNwZWN0aXZlcywgbm8gaWdub3Jhci1sb3MuIiwgIiJdLCAiZXJyIjogWyJQUklOQ0lQSV9NVUxUSVBMSUNBVElVX01BTF9BUExJQ0FUIiwgIlBSSU5DSVBJX01VTFRJUExJQ0FUSVVfTUFMX0FQTElDQVQiLCAiUFJJTkNJUElfTVVMVElQTElDQVRJVV9NQUxfQVBMSUNBVCIsICIiXSwgInJlcyI6IFsiUGXDp2EgZGUgYmFpeDogJDIkIGZhbGRpbGxlcyAkKzMkIHBhbnRhbG9ucyAkPTUkIG9wY2lvbnMiLCAiUGXDp2EgZGUgZGFsdDogJDIkIGJydXNlcyAkKzMkIHNhbWFycmV0ZXMgJD01JCBvcGNpb25zIiwgIkJhcnJldDogJDMkIG9wY2lvbnMiLCAiUGVsIHByaW5jaXBpIG11bHRpcGxpY2F0aXU6ICQ1XFxjZG90NVxcY2RvdDM9NzUkIGNvbWJpbmFjaW9ucyJdfQ=="
+   "clau": "eyJvayI6IDMsICJkaWFnIjogWyIkNDU9NVxcY2RvdDNcXGNkb3QzJC4gQSBsYSBwYXJ0IGRlIGRhbHQgaGkgaGEgJDIkIGJydXNlcyBpICQzJCBzYW1hcnJldGVzOiBzw7NuICQ1JCBvcGNpb25zLCBubyAkMyQuIiwgIlF1YW4gZXMgY29tYmluZW4gZGl2ZXJzZXMgZWxlY2Npb25zIGluZGVwZW5kZW50cyAocGFydCBkZSBiYWl4LCBwYXJ0IGRlIGRhbHQsIGJhcnJldCksIGVsIG5vbWJyZSBkZSBjb21iaW5hY2lvbnMgZXMgTVVMVElQTElDQSwgbm8gc2Ugc3VtYS4iLCAiJDEyPTJcXGNkb3QyXFxjZG90MyQgbm9tw6lzIGNvbXB0YSBmYWxkaWxsZXMsIGJydXNlcyBpIGJhcnJldHMuIEVscyBwYW50YWxvbnMgdGFtYsOpIHPDs24gdW5hIG9wY2nDsyBkZSBsYSBwYXJ0IGRlIGJhaXgsIGkgbGVzIHNhbWFycmV0ZXMsIGRlIGxhIHBhcnQgZGUgZGFsdC4iLCAiIl0sICJlcnIiOiBbIlBSSU5DSVBJX01VTFRJUExJQ0FUSVVfTUFMX0FQTElDQVQiLCAiUFJJTkNJUElfTVVMVElQTElDQVRJVV9NQUxfQVBMSUNBVCIsICJQUklOQ0lQSV9NVUxUSVBMSUNBVElVX01BTF9BUExJQ0FUIiwgIiJdLCAicmVzIjogWyJQZcOnYSBkZSBiYWl4OiAkMiQgZmFsZGlsbGVzICQrMyQgcGFudGFsb25zICQ9NSQgb3BjaW9ucyIsICJQZcOnYSBkZSBkYWx0OiAkMiQgYnJ1c2VzICQrMyQgc2FtYXJyZXRlcyAkPTUkIG9wY2lvbnMiLCAiQmFycmV0OiAkMyQgb3BjaW9ucyIsICJQZWwgcHJpbmNpcGkgbXVsdGlwbGljYXRpdTogJDVcXGNkb3Q1XFxjZG90Mz03NSQgY29tYmluYWNpb25zIl19"
   },
   {
    "id": "245",
@@ -260,10 +260,10 @@ window.FULL = {
    "encapcalament": "",
    "enunciat": "En un restaurant, el menú del dia té $3$ primers plats, $3$ segons i $4$ postres. Quants menús diferents es poden confeccionar, triant un primer, un segon i unes postres?",
    "opcions": [
-    "$9$ menús diferents, multiplicant només primers i segons ($3\\cdot3$)",
+    "$9$ menús diferents",
     "$36$ menús diferents",
-    "$10$ menús diferents, sumant $3+3+4$",
-    "$4$ menús diferents, un per cada opció de postres"
+    "$10$ menús diferents",
+    "$4$ menús diferents"
    ],
    "pistes": [
     "Cada client tria un plat de cada categoria de manera independent: primer, segon i postres.",
@@ -282,10 +282,10 @@ window.FULL = {
    "encapcalament": "",
    "enunciat": "El codi PIN d'un telèfon mòbil està format per $4$ dígits. Troba el nombre de codis diferents que podem posar al telèfon.",
    "opcions": [
-    "$4!=24$ codis diferents, com si es tractés d'ordenar $4$ dígits fixos",
+    "$4!=24$ codis diferents",
     "$10^4=10\\,000$ codis diferents",
     "$10\\cdot4=40$ codis diferents",
-    "$10\\cdot9\\cdot8\\cdot7$ codis diferents, sense poder repetir cap dígit"
+    "$10\\cdot9\\cdot8\\cdot7=5\\,040$ codis diferents"
    ],
    "pistes": [
     "Cada posició del PIN es tria de manera independent, entre $10$ dígits possibles (del $0$ al $9$), i es poden repetir.",
@@ -304,17 +304,17 @@ window.FULL = {
    "encapcalament": "Escriu totes les paraules de 3 lletres, amb o sense sentit, que es poden formar amb les lletres de la paraula HOLA (sense repetir cap lletra dins de la mateixa paraula).",
    "enunciat": "Quantes paraules de $3$ lletres es poden formar en total?",
    "opcions": [
-    "$4!=24$... però calculat com $4\\cdot4\\cdot4$ per error",
+    "$9$ paraules",
     "$24$ paraules",
-    "$4^3=64$ paraules, permetent repetir lletres",
-    "$12$ paraules, la meitat per error de comptar només la meitat dels ordres"
+    "$4^3=64$ paraules",
+    "$12$ paraules"
    ],
    "pistes": [
     "HOLA té $4$ lletres totes diferents. Per a la primera posició hi ha $4$ opcions; per a la segona, com que ja se n'ha fet servir una, en queden $3$; per a la tercera, $2$.",
     "Multiplica $4\\cdot3\\cdot2$."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJFbCByZXN1bHRhdCBmaW5hbCwgJDI0JCwgw6lzIGNvcnJlY3RlLCBwZXLDsiBubyBzJ29idMOpIG11bHRpcGxpY2FudCAkNCQgdHJlcyB2ZWdhZGVzIHNlZ3VpZGVzICgkNF4zPTY0JCk6IGNhbCBhbmFyIHJlZHVpbnQgbGVzIG9wY2lvbnMgZGlzcG9uaWJsZXMgYSBjYWRhIHBvc2ljacOzLCAkNFxcY2RvdDNcXGNkb3QyJC4iLCAiIiwgIkNhZGEgbGxldHJhIGRlIEhPTEEgbm9tw6lzIGFwYXJlaXggdW5hIHZlZ2FkYSBhIGxhIHBhcmF1bGEgb3JpZ2luYWw6IG5vIGVzIHBvdCByZXBldGlyIGNhcCBsbGV0cmEgZGlucyBkZSBsYSBtYXRlaXhhIHBhcmF1bGEgZGUgMyBsbGV0cmVzLCBhaXjDrSBxdWUgbGVzIG9wY2lvbnMgZGlzbWludWVpeGVuIGEgY2FkYSBwb3NpY2nDsyBlbiBjb21wdGVzIGRlIG1hbnRlbmlyLXNlIHNlbXByZSBlbiAkNCQuIiwgIlBlciBhIGNhZGEgdHJpYSBkZSAkMyQgbGxldHJlcyBkZSBsZXMgJDQkLCBjYWwgY29tcHRhciBUT1RTIGVscyBvcmRyZXMgcG9zc2libGVzIGVuIHF1w6ggZXMgcG9kZW4gY29swrdsb2Nhciwgbm8gbm9tw6lzIGxhIG1laXRhdC4iXSwgImVyciI6IFsiUFJJTkNJUElfTVVMVElQTElDQVRJVV9NQUxfQVBMSUNBVCIsICIiLCAiVkFSSUFDSU9OU19TRU5TRV9SRVBFVElDSU9fTUFMIiwgIlZBUklBQ0lPTlNfU0VOU0VfUkVQRVRJQ0lPX01BTCJdLCAicmVzIjogWyJQcmltZXJhIHBvc2ljacOzOiAkNCQgbGxldHJlcyBwb3NzaWJsZXM7IHNlZ29uYTogJDMkIChqYSBuJ2hlbSBmZXQgc2VydmlyIHVuYSk7IHRlcmNlcmE6ICQyJCIsICIkNFxcY2RvdDNcXGNkb3QyPTI0JCBwYXJhdWxlcyBkZSAkMyQgbGxldHJlcyBkaWZlcmVudHMiXX0="
+   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJIYXMgc3VtYXQgJDQrMysyJC4gQ2FkYSBsbGV0cmEgZXMgcG90IGNvbWJpbmFyIGFtYiB0b3RlcyBsZXMgYWx0cmVzOiBsZXMgb3BjaW9ucyBlcyBtdWx0aXBsaXF1ZW4uIiwgIiIsICJDYWRhIGxsZXRyYSBkZSBIT0xBIG5vbcOpcyBhcGFyZWl4IHVuYSB2ZWdhZGEgYSBsYSBwYXJhdWxhIG9yaWdpbmFsOiBubyBlcyBwb3QgcmVwZXRpciBjYXAgbGxldHJhIGRpbnMgZGUgbGEgbWF0ZWl4YSBwYXJhdWxhIGRlIDMgbGxldHJlcywgYWl4w60gcXVlIGxlcyBvcGNpb25zIGRpc21pbnVlaXhlbiBhIGNhZGEgcG9zaWNpw7MgZW4gY29tcHRlcyBkZSBtYW50ZW5pci1zZSBzZW1wcmUgZW4gJDQkLiIsICIkMTI9NFxcY2RvdDMkIG5vbcOpcyBjb21wdGEgbGVzIGR1ZXMgcHJpbWVyZXMgbGxldHJlcy4gUGVyIGEgbGEgdGVyY2VyYSBlbmNhcmEgcXVlZGVuICQyJCBvcGNpb25zLiJdLCAiZXJyIjogWyJQUklOQ0lQSV9NVUxUSVBMSUNBVElVX01BTF9BUExJQ0FUIiwgIiIsICJWQVJJQUNJT05TX1NFTlNFX1JFUEVUSUNJT19NQUwiLCAiVkFSSUFDSU9OU19TRU5TRV9SRVBFVElDSU9fTUFMIl0sICJyZXMiOiBbIlByaW1lcmEgcG9zaWNpw7M6ICQ0JCBsbGV0cmVzIHBvc3NpYmxlczsgc2Vnb25hOiAkMyQgKGphIG4naGVtIGZldCBzZXJ2aXIgdW5hKTsgdGVyY2VyYTogJDIkIiwgIiQ0XFxjZG90M1xcY2RvdDI9MjQkIHBhcmF1bGVzIGRlICQzJCBsbGV0cmVzIGRpZmVyZW50cyJdfQ=="
   },
   {
    "id": "248b",
@@ -326,10 +326,10 @@ window.FULL = {
    "encapcalament": "Escriu totes les paraules de 3 lletres, amb o sense sentit, que es poden formar amb les lletres de la paraula HOLA (sense repetir cap lletra dins de la mateixa paraula).",
    "enunciat": "Quantes d'aquestes paraules comencen amb la lletra H?",
    "opcions": [
-    "$2$ paraules, com si només restés una posició per triar",
-    "$24$ paraules, totes, perquè qualsevol ordre és vàlid",
+    "$2$ paraules",
+    "$24$ paraules",
     "$6$ paraules",
-    "$3$ paraules, oblidant multiplicar les opcions de les dues últimes posicions"
+    "$3$ paraules"
    ],
    "pistes": [
     "Si la paraula comença per H, la primera posició ja està fixada (1 opció).",
@@ -348,9 +348,9 @@ window.FULL = {
    "encapcalament": "Escriu totes les paraules de 3 lletres, amb o sense sentit, que es poden formar amb les lletres de la paraula HOLA (sense repetir cap lletra dins de la mateixa paraula).",
    "enunciat": "I quantes paraules contenen alhora les lletres L i A (en qualsevol ordre)?",
    "opcions": [
-    "$3$ paraules, un ordre per cada tercera lletra possible",
-    "$24$ paraules, totes, perquè L i A hi són sempre",
-    "$6$ paraules, oblidant que la tercera lletra pot ser H o O (2 opcions)",
+    "$2$ paraules",
+    "$24$ paraules",
+    "$6$ paraules",
     "$12$ paraules"
    ],
    "pistes": [
@@ -370,10 +370,10 @@ window.FULL = {
    "encapcalament": "Escriu totes les paraules de 3 lletres, amb o sense sentit, que es poden formar amb les lletres de la paraula HOLA (sense repetir cap lletra dins de la mateixa paraula).",
    "enunciat": "Quantes paraules acabaran amb la lletra O?",
    "opcions": [
-    "$24$ paraules, totes, perquè qualsevol ordre és vàlid",
+    "$24$ paraules",
     "$6$ paraules",
-    "$3$ paraules, oblidant multiplicar les opcions de les dues primeres posicions",
-    "$2$ paraules, com si només restés una posició per triar"
+    "$3$ paraules",
+    "$2$ paraules"
    ],
    "pistes": [
     "Si la paraula acaba en O, l'última posició ja està fixada (1 opció).",
@@ -392,9 +392,9 @@ window.FULL = {
    "encapcalament": "Escriu totes les paraules de 3 lletres, amb o sense sentit, que es poden formar amb les lletres de la paraula HOLA (sense repetir cap lletra dins de la mateixa paraula).",
    "enunciat": "Quantes paraules acabaran amb les lletres \"LO\" (penúltima L, última O)?",
    "opcions": [
-    "$3$ paraules, comptant també la O com a possible primera lletra",
-    "$1$ paraula, oblidant que la primera lletra pot ser H o A (2 opcions)",
-    "$6$ paraules, com si només es fixés l'última lletra",
+    "$3$ paraules",
+    "$1$ paraula",
+    "$6$ paraules",
     "$2$ paraules"
    ],
    "pistes": [
@@ -414,10 +414,10 @@ window.FULL = {
    "encapcalament": "",
    "enunciat": "Llancem un dau a l'aire i sumem els punts de totes les cares MENYS la de dalt. Calcula la probabilitat d'obtenir un nombre múltiple de $3$.",
    "opcions": [
-    "$P=\\dfrac12$, comptant $3$ casos favorables",
-    "$P=\\dfrac{3}{21}=\\dfrac17$, dividint pels punts totals del dau",
-    "$P=\\dfrac16$, comptant només un cas favorable",
-    "$P=\\dfrac13$ ($18$ i $15$ són $2$ casos favorables d'entre $6$)"
+    "$P=\\dfrac12$",
+    "$P=\\dfrac{3}{21}=\\dfrac17$",
+    "$P=\\dfrac16$",
+    "$P=\\dfrac13$"
    ],
    "pistes": [
     "La suma de totes les cares d'un dau és $21$. Si la cara de dalt és $i$, la resta de cares suma $21-i$.",

@@ -357,7 +357,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="it"><div class="cap"><span class="cod">351b</span><span class="tip">tipus A · dificultat 1 (trivial)</span></div>
 <div class="enun">$x^2-6x+5=0$</div>
 <ol class="op"><li><span class="ok">$\Delta=16$</span> — resposta correcta</li>
-<li>$\Delta=-56$<br><span class="err">PARITAT_EXPONENT</span><span class="fb">$(-6)^2=+36$, no $-36$. Revisa la paritat de l'exponent: amb exponent parell, una base negativa dóna resultat positiu; amb exponent senar, el resultat es queda negatiu.</span></li>
+<li>$\Delta=-56$<br><span class="err">PARITAT_EXPONENT</span><span class="fb">$(-6)^2=+36$, no $-36$. Revisa la paritat de l'exponent: amb exponent parell, una base negativa dona resultat positiu; amb exponent senar, el resultat es queda negatiu.</span></li>
 <li>$\Delta=56$<br><span class="err">SUMA_EN_LLOC_RESTA</span><span class="fb">Has sumat $4ac$. La fórmula el RESTA: $36-20$.</span></li>
 <li>$\Delta=-32$<br><span class="err">POTENCIA_COM_PRODUCTE</span><span class="fb">$b^2=(-6)^2=36$, no $2\cdot(-6)=-12$. $x^2$ no és $2x$: és $x\cdot x$. Prova-ho amb $x=3$, que dona $9$ i no $6$.</span></li>
 </ol>
@@ -1033,7 +1033,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="it"><div class="cap"><span class="cod">90</span><span class="tip">tipus A · dificultat 4 (completa)</span></div>
 <div class="enun">Troba dos nombres consecutius, sabent que la diferència dels seus quadrats és 567.</div>
 <ol class="op"><li><span class="ok">$283$ i $284$</span> — resposta correcta</li>
-<li>$282$ i $283$<br><span class="err">TERME_OBLIDAT_OPERACIO</span><span class="fb">Comprova-ho: $283^2-282^2=161\,845-79\,524$... millor torna a plantejar l'equació $(x+1)^2-x^2=567$ i resol-la des de zero.</span></li>
+<li>$282$ i $283$<br><span class="err">TERME_OBLIDAT_OPERACIO</span><span class="fb">Comprova-ho: $283^2-282^2=80\,089-79\,524=565$, i ha de donar $567$. Torna a resoldre $(x+1)^2-x^2=567$.</span></li>
 <li>$283$ i $285$<br><span class="err">DESPLACAMENT_INDEX</span><span class="fb">"Consecutius" vol dir que difereixen en $1$, no en $2$: si un és $x$, l'altre és $x+1$.</span></li>
 <li>$567$ i $568$<br><span class="err">PROGRESSIO_INVENTADA</span><span class="fb">El $567$ és la diferència de quadrats que dona l'enunciat, no un dels dos nombres que busques.</span></li>
 </ol>
@@ -1101,7 +1101,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <ol class="op"><li><span class="ok">$0{,}4$ m (és a dir, $40$ cm) de costat</span> — resposta correcta</li>
 <li>$0{,}16$ m de costat<br><span class="err">ARREL_OBLIDADA</span><span class="fb">Aquest seria el valor de $L^2$ (l'àrea d'una rajola), no de $L$ (el costat): encara falta fer l'arrel quadrada.</span></li>
 <li>$4$ m de costat<br><span class="err">ORDRE_MULTIPLICACIO_DIVISIO</span><span class="fb">Comprova-ho: una rajola de $4$ m de costat tindria $16$ m$^2$, molt més gran que tota la sala; revisa l'equació $300\cdot L^2=48$.</span></li>
-<li>$1{,}25$ m de costat<br><span class="err">DIVISIO_QUOCIENT_RESIDU_CANVIATS</span><span class="fb">Aquest valor surt de dividir $300$ entre $48$ enlloc de $48$ entre $300$ dins de l'equació $300\cdot L^2=48$.</span></li>
+<li>$1{,}25$ m de costat<br><span class="err">DIVISIO_QUOCIENT_RESIDU_CANVIATS</span><span class="fb">Aquest valor surt de dividir $300$ entre $48$ en lloc de $48$ entre $300$ dins de l'equació $300\cdot L^2=48$.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>La superfície de la sala és $8\cdot6=48$ m$^2$. Si $L$ és el costat d'una rajola, la seva àrea és $L^2$.</li><li>Com que se n'han fet servir $300$ per cobrir tota la sala: $300\cdot L^2=48$.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>$300\cdot L^2=48 \;\Longrightarrow\; L^2=\dfrac{48}{300}=\dfrac{4}{25}$</li><li>$L=\sqrt{\dfrac{4}{25}}=\dfrac{2}{5}=0{,}4$ m</li></ol>

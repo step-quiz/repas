@@ -79,10 +79,9 @@ Q("101", 101, "", B1, tipus="A",
    # Fracció impròpia, no nombre mixt: la notació $7\\,\\frac12$ no
    # s'ensenya a l'escola a Catalunya i l'alumne no la reconeix com un
    # nombre.
-   D("$\\dfrac{15}{2}$ g", "PRODUCTE_MAL",
-     "Sembla que has calculat $240:8\\cdot6$ o similar; el que cal és "
-     "$\\dfrac{240\\cdot8}{6}$: la quantitat de salmó creix amb el "
-     "nombre de persones, no en el sentit contrari."),
+   D("$242$ g", "RAONAMENT_ADDITIU",
+     "Has sumat $2$ perquè hi ha $2$ persones més. La quantitat no creix "
+     "sumant: cada persona necessita $240:6=40$ g."),
    D("$300$ g", "PROGRESSIO_INVENTADA",
      "Aquest valor no surt de la proporció donada: comprova-ho amb la "
      "regla de tres $\\frac{6}{240}=\\frac{8}{x}$ en comptes d'estimar-lo.")],
@@ -174,50 +173,49 @@ Q("104", 104, "", B1, tipus="A",
   ex_text="")
 
 # ---- exercici 105: densitat (directa, dues preguntes independents) ----
-E105 = "La densitat mitjana del cos humà és d'1,15 kg/ℓ."
+# (24/12/2026: al llibre hi diu 1,15 kg/ℓ, que és més que qualsevol cos humà, que sura; 0,98 és un valor real)
+E105 = "La densitat mitjana del cos humà és d'uns 0,98 kg/ℓ."
 
-# 105a: V = m/d, m=65 -> V ≈ 56,52 ℓ (valor no exacte al solucionari: es
-# presenta arrodonit a 2 decimals, igual que r-im7.tex)
+# 105a: V = m/d, m=65 -> V ≈ 66,33 ℓ (es presenta arrodonit a 2 decimals)
 Q("105a", 105, "a", B1, tipus="A",
   enunciat="Quin és el volum d'una persona que pesa 65 kg?",
-  correcta="$56{,}52$ ℓ (aproximadament)",
-  distractors=[D("$74{,}75$ ℓ", "CREUAMENT_INVERTIT",
-     "Aquest valor surt de multiplicar $65\\cdot1{,}15$ en comptes de "
-     "dividir: per aïllar el volum de $d=\\frac{m}{V}$ cal fer "
-     "$V=\\frac{m}{d}$, no $m\\cdot d$."),
-   D("$0{,}018$ ℓ", "DIVISIO_QUOCIENT_RESIDU_CANVIATS",
-     "Sembla que has calculat $1{,}15:65$ en comptes de $65:1{,}15$: "
-     "la massa es divideix entre la densitat, no al revés."),
+  correcta="$66{,}33$ ℓ (aproximadament)",
+  distractors=[D("$63{,}7$ ℓ", "CREUAMENT_INVERTIT",
+     "Aquest valor surt de multiplicar $65\\cdot0{,}98$ en comptes de dividir: "
+     "per aïllar el volum de $d=\\frac{m}{V}$ cal fer $V=\\frac{m}{d}$, no "
+     "$m\\cdot d$."),
+   D("$0{,}015$ ℓ", "DIVISIO_QUOCIENT_RESIDU_CANVIATS",
+     "Sembla que has calculat $0{,}98:65$ en comptes de $65:0{,}98$: la massa "
+     "es divideix entre la densitat, no al revés."),
    D("$65$ ℓ", "MAGNITUD_NO_CONVERTIDA",
      "No has fet servir la densitat per convertir la massa en volum: "
      "$65$ kg i $65$ ℓ no representen el mateix a menys que la "
      "densitat fos exactament $1$ kg/ℓ.")],
   pistes=["La densitat relaciona massa i volum: $d=\\dfrac{m}{V}$, amb "
-   "$d=1{,}15$ kg/ℓ.",
+   "$d=0{,}98$ kg/ℓ.",
    "Aïlla el volum: $V=\\dfrac{m}{d}$, i substitueix $m=65$ kg."],
-  resolucio=[r"$V=\dfrac{m}{d}=\dfrac{65}{1{,}15}$",
-   "$V\\approx56{,}52$ ℓ"],
+  resolucio=["$V=\\dfrac{m}{d}=\\dfrac{65}{0{,}98}$",
+   "$V\\approx66{,}33$ ℓ"],
   ex_text=E105)
 
-# 105b: m = d*V, V=42 -> 48,3 kg (exacte)
+# 105b: m = d*V, V=42 -> 41,16 kg (exacte)
 Q("105b", 105, "b", B1, tipus="A",
   enunciat="Quant pesarà una persona que té un volum de 42 ℓ?",
-  correcta="$48{,}3$ kg",
-  distractors=[D("$36{,}52$ kg", "CREUAMENT_INVERTIT",
-     "Aquest valor surt de dividir $42:1{,}15$ en comptes de "
-     "multiplicar: per trobar la massa a partir del volum cal "
-     "$m=d\\cdot V$, no $\\frac{V}{d}$."),
-   D("$43{,}15$ kg", "TERME_OBLIDAT_OPERACIO",
-     "No coincideix amb $1{,}15\\cdot42$: torna a fer el producte "
-     "xifra a xifra."),
+  correcta="$41{,}16$ kg",
+  distractors=[D("$42{,}86$ kg", "CREUAMENT_INVERTIT",
+     "Aquest valor surt de dividir $42:0{,}98$ en comptes de multiplicar: per "
+     "trobar la massa a partir del volum cal $m=d\\cdot V$, no $\\frac{V}{d}$."),
+   D("$42{,}98$ kg", "PRODUCTE_PER_SUMA",
+     "Has sumat $42+0{,}98$. La massa és densitat per volum: cal multiplicar, "
+     "$0{,}98\\cdot42$."),
    D("$42$ kg", "MAGNITUD_NO_CONVERTIDA",
      "No has fet servir la densitat per convertir el volum en massa: "
      "$42$ ℓ i $42$ kg no representen el mateix a menys que la "
      "densitat fos exactament $1$ kg/ℓ.")],
   pistes=["Aïlla la massa de la mateixa fórmula: $m=d\\cdot V$.",
-   "Substitueix $d=1{,}15$ kg/ℓ i $V=42$ ℓ."],
-  resolucio=["$m=d\\cdot V=1{,}15\\cdot42$",
-   "$m=48{,}3$ kg"],
+   "Substitueix $d=0{,}98$ kg/ℓ i $V=42$ ℓ."],
+  resolucio=["$m=d\\cdot V=0{,}98\\cdot42$",
+   "$m=41{,}16$ kg"],
   ex_text=E105)
 
 # ---- exercici 106: eco (directa, dues preguntes independents) ----

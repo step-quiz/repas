@@ -317,7 +317,7 @@ window.FULL = {
     "Queda $36 - 60$, i $60$ és més gran que $36$."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDIsICJkaWFnIjogWyIkKC0zKVxcY2RvdCgtMTIpJCDDqXMgJCszNiQsIG5vICQtMzYkOiBlbHMgZG9zIGZhY3RvcnMgc8OzbiBuZWdhdGl1cy4iLCAiSGFzIHJlc3RhdCBhIGwnaW5yZXbDqXMgKCQ2MCAtIDM2JCkuIExhIHJlc3RhIG5vIMOpcyBjb21tdXRhdGl2YS4iLCAiIiwgIkhhcyBmZXQgJCgtMTUpXFxjZG90KC00KSA9IC02MCQuIE1lbnlzIHBlciBtZW55cyBkw7NuYSBtw6lzOiDDqXMgJCs2MCQsIGkgY2FsIHJlc3Rhci1sby4iXSwgImVyciI6IFsiTUVOWVNfUEVSX01FTllTX1BSSU1FUiIsICJPUkRSRV9SRVNUQSIsICIiLCAiTUVOWVNfUEVSX01FTllTIl0sICJyZXMiOiBbIiQoLTMpXFxjZG90KC0xMikgPSArMzYkIFxccXVhZCBpIFxccXVhZCAkKC0xNSlcXGNkb3QoLTQpID0gKzYwJCIsICIkMzYgLSA2MCA9IC0yNCQiXX0="
+   "clau": "eyJvayI6IDIsICJkaWFnIjogWyIkKC0zKVxcY2RvdCgtMTIpJCDDqXMgJCszNiQsIG5vICQtMzYkOiBlbHMgZG9zIGZhY3RvcnMgc8OzbiBuZWdhdGl1cy4iLCAiSGFzIHJlc3RhdCBhIGwnaW5yZXbDqXMgKCQ2MCAtIDM2JCkuIExhIHJlc3RhIG5vIMOpcyBjb21tdXRhdGl2YS4iLCAiIiwgIkhhcyBmZXQgJCgtMTUpXFxjZG90KC00KSA9IC02MCQuIE1lbnlzIHBlciBtZW55cyBkb25hIG3DqXM6IMOpcyAkKzYwJCwgaSBjYWwgcmVzdGFyLWxvLiJdLCAiZXJyIjogWyJNRU5ZU19QRVJfTUVOWVNfUFJJTUVSIiwgIk9SRFJFX1JFU1RBIiwgIiIsICJNRU5ZU19QRVJfTUVOWVMiXSwgInJlcyI6IFsiJCgtMylcXGNkb3QoLTEyKSA9ICszNiQgXFxxdWFkIGkgXFxxdWFkICQoLTE1KVxcY2RvdCgtNCkgPSArNjAkIiwgIiQzNiAtIDYwID0gLTI0JCJdfQ=="
   },
   {
    "id": "1c",
@@ -361,7 +361,7 @@ window.FULL = {
     "Dins queda $-25 + 5 + 4 = -16$, i després divideix entre $-8$."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJEaW5zIGRlbCBjbGF1ZMOgdG9yLCAkLSgtNCkkIMOpcyAkKzQkLCBubyAkLTQkLiIsICIiLCAiJC0xNiQgZGl2aWRpdCBlbnRyZSAkLTgkIGTDs25hICQrMiQ6IGRvcyBuZWdhdGl1cywgcXVvY2llbnQgcG9zaXRpdS4iLCAiRG9zIGVycm9ycyBhbGhvcmE6ICQtKC00KSQgw6lzICQrNCQsIGkgdW4gbmVnYXRpdSBlbnRyZSB1biBuZWdhdGl1IGTDs25hIHBvc2l0aXUuIl0sICJlcnIiOiBbIlJFU1RBX05FR0FUSVUiLCAiIiwgIk1FTllTX0VOVFJFX01FTllTIiwgIlJFU1RBX05FR0FUSVVfSV9RVU9DSUVOVCJdLCAicmVzIjogWyIkWygtMjUpICsgNSAtICgtNCldID0gLTI1ICsgNSArIDQgPSAtMTYkIiwgIiQoLTE2KSA6ICgtOCkgPSAyJCJdfQ=="
+   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJEaW5zIGRlbCBjbGF1ZMOgdG9yLCAkLSgtNCkkIMOpcyAkKzQkLCBubyAkLTQkLiIsICIiLCAiJC0xNiQgZGl2aWRpdCBlbnRyZSAkLTgkIGRvbmEgJCsyJDogZG9zIG5lZ2F0aXVzLCBxdW9jaWVudCBwb3NpdGl1LiIsICJEb3MgZXJyb3JzIGFsaG9yYTogJC0oLTQpJCDDqXMgJCs0JCwgaSB1biBuZWdhdGl1IGVudHJlIHVuIG5lZ2F0aXUgZG9uYSBwb3NpdGl1LiJdLCAiZXJyIjogWyJSRVNUQV9ORUdBVElVIiwgIiIsICJNRU5ZU19FTlRSRV9NRU5ZUyIsICJSRVNUQV9ORUdBVElVX0lfUVVPQ0lFTlQiXSwgInJlcyI6IFsiJFsoLTI1KSArIDUgLSAoLTQpXSA9IC0yNSArIDUgKyA0ID0gLTE2JCIsICIkKC0xNikgOiAoLTgpID0gMiQiXX0="
   },
   {
    "id": "1e",
@@ -383,7 +383,7 @@ window.FULL = {
     "Dins queda $-20$."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDAsICJkaWFnIjogWyIiLCAiJC0yMCQgZW50cmUgJC00JCBkw7NuYSAkKzUkLCBubyAkLTUkLiIsICJFbCAkKzUkIG5vIMOpcyBuZWdhdGl1OiBub23DqXMgaG8gc8OzbiBlbCAkLTE2JCBpIGVsICQtOSQuIiwgIiQrKC05KSQgdm9sIGRpciByZXN0YXIgJDkkLCBubyBzdW1hci1sby4iXSwgImVyciI6IFsiIiwgIk1FTllTX0VOVFJFX01FTllTIiwgIlNJR05FX0VOR0xPQkFUIiwgIlNVTUFfTkVHQVRJVSJdLCAicmVzIjogWyIkWygtMTYpICsgKC05KSArIDVdID0gLTIwJCIsICIkKC0yMCkgOiAoLTQpID0gNSQiXX0="
+   "clau": "eyJvayI6IDAsICJkaWFnIjogWyIiLCAiJC0yMCQgZW50cmUgJC00JCBkb25hICQrNSQsIG5vICQtNSQuIiwgIkVsICQrNSQgbm8gw6lzIG5lZ2F0aXU6IG5vbcOpcyBobyBzw7NuIGVsICQtMTYkIGkgZWwgJC05JC4iLCAiJCsoLTkpJCB2b2wgZGlyIHJlc3RhciAkOSQsIG5vIHN1bWFyLWxvLiJdLCAiZXJyIjogWyIiLCAiTUVOWVNfRU5UUkVfTUVOWVMiLCAiU0lHTkVfRU5HTE9CQVQiLCAiU1VNQV9ORUdBVElVIl0sICJyZXMiOiBbIiRbKC0xNikgKyAoLTkpICsgNV0gPSAtMjAkIiwgIiQoLTIwKSA6ICgtNCkgPSA1JCJdfQ=="
   },
   {
    "id": "1f",
@@ -405,7 +405,7 @@ window.FULL = {
     "$(-3)\\cdot(-6) = 18$, i després $-4 + 18$."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJEaW5zIGRlbCBjbGF1ZMOgdG9yLCBsYSBtdWx0aXBsaWNhY2nDsyB2YSBhYmFucyBxdWUgbGEgc3VtYTogbm8gZXMgZmEgJCgtNCkrKC0zKSQgcHJpbWVyLiIsICIiLCAiJCgtMylcXGNkb3QoLTYpJCDDqXMgJCsxOCQ6IG1lbnlzIHBlciBtZW55cyBkw7NuYSBtw6lzLiIsICJFbCBwcmltZXIgdGVybWUgZGVsIGNsYXVkw6B0b3Igw6lzICQtNCQsIG5vICQrNCQuIl0sICJlcnIiOiBbIkpFUkFSUVVJQSIsICIiLCAiTUVOWVNfUEVSX01FTllTIiwgIlNJR05FX1BSSU1FUl9URVJNRSJdLCAicmVzIjogWyIkKC0zKVxcY2RvdCgtNikgPSArMTgkIiwgIiRbLTQgKyAxOF0gPSAxNCQiLCAiJDE0IDogNyA9IDIkIl19"
+   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJEaW5zIGRlbCBjbGF1ZMOgdG9yLCBsYSBtdWx0aXBsaWNhY2nDsyB2YSBhYmFucyBxdWUgbGEgc3VtYTogbm8gZXMgZmEgJCgtNCkrKC0zKSQgcHJpbWVyLiIsICIiLCAiJCgtMylcXGNkb3QoLTYpJCDDqXMgJCsxOCQ6IG1lbnlzIHBlciBtZW55cyBkb25hIG3DqXMuIiwgIkVsIHByaW1lciB0ZXJtZSBkZWwgY2xhdWTDoHRvciDDqXMgJC00JCwgbm8gJCs0JC4iXSwgImVyciI6IFsiSkVSQVJRVUlBIiwgIiIsICJNRU5ZU19QRVJfTUVOWVMiLCAiU0lHTkVfUFJJTUVSX1RFUk1FIl0sICJyZXMiOiBbIiQoLTMpXFxjZG90KC02KSA9ICsxOCQiLCAiJFstNCArIDE4XSA9IDE0JCIsICIkMTQgOiA3ID0gMiQiXX0="
   },
   {
    "id": "2a",
@@ -493,7 +493,7 @@ window.FULL = {
     "$[(-19)+3] = -16$ i $[(-11)-(-5)] = -6$."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDIsICJkaWFnIjogWyIkMzIgXFxjZG90ICgtMTYpJCDDqXMgJC01MTIkOiB1biBwb3NpdGl1IHBlciB1biBuZWdhdGl1IGTDs25hIG5lZ2F0aXUuIiwgIiQoLTE5KSArIDMkIMOpcyAkLTE2JDogc3VtYXIgJDMkIGEgdW4gbmVnYXRpdSBsJ2Fwcm9wYSBhIHplcm8uIiwgIiIsICIkMjQgOiAoLTYpJCDDqXMgJC00JCwgaSByZXN0YXIgJC00JCDDqXMgc3VtYXIgJDQkLiJdLCAiZXJyIjogWyJTSUdORV9QUk9EVUNURSIsICJTSUdORV9FTkdMT0JBVCIsICIiLCAiU0lHTkVfUVVPQ0lFTlQiXSwgInJlcyI6IFsiJFsoLTE5KSArIDNdID0gLTE2JCBcXHF1YWQgaSBcXHF1YWQgJFsoLTExKSAtICgtNSldID0gLTYkIiwgIiQzMiBcXGNkb3QgKC0xNikgLSAyNCA6ICgtNikgPSAtNTEyIC0gKC00KSQiLCAiJD0gLTUxMiArIDQgPSAtNTA4JCJdfQ=="
+   "clau": "eyJvayI6IDIsICJkaWFnIjogWyIkMzIgXFxjZG90ICgtMTYpJCDDqXMgJC01MTIkOiB1biBwb3NpdGl1IHBlciB1biBuZWdhdGl1IGRvbmEgbmVnYXRpdS4iLCAiJCgtMTkpICsgMyQgw6lzICQtMTYkOiBzdW1hciAkMyQgYSB1biBuZWdhdGl1IGwnYXByb3BhIGEgemVyby4iLCAiIiwgIiQyNCA6ICgtNikkIMOpcyAkLTQkLCBpIHJlc3RhciAkLTQkIMOpcyBzdW1hciAkNCQuIl0sICJlcnIiOiBbIlNJR05FX1BST0RVQ1RFIiwgIlNJR05FX0VOR0xPQkFUIiwgIiIsICJTSUdORV9RVU9DSUVOVCJdLCAicmVzIjogWyIkWygtMTkpICsgM10gPSAtMTYkIFxccXVhZCBpIFxccXVhZCAkWygtMTEpIC0gKC01KV0gPSAtNiQiLCAiJDMyIFxcY2RvdCAoLTE2KSAtIDI0IDogKC02KSA9IC01MTIgLSAoLTQpJCIsICIkPSAtNTEyICsgNCA9IC01MDgkIl19"
   },
   {
    "id": "3a",
@@ -581,7 +581,7 @@ window.FULL = {
     "$(-4)^3 = -64$ i dins queda $-3 - 405$."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDAsICJkaWFnIjogWyIiLCAiJCgtNCleMyA9IC02NCQ6IGFtYiBleHBvbmVudCBzZW5hciwgZWwgc2lnbmUgbmVnYXRpdSBlcyBtYW50w6kuIiwgIiQoLTE1KTo1JCDDqXMgJC0zJCwgbm8gJCszJC4iLCAiJCgtNDUpXFxjZG90KC05KSA9ICs0MDUkLCBpIHJlc3Rhci1sbyBkw7NuYSAkLTMgLSA0MDUkLiJdLCAiZXJyIjogWyIiLCAiUE9URU5DSUFfQkFTRV9ORUdBVElWQSIsICJTSUdORV9RVU9DSUVOVCIsICJNRU5ZU19QRVJfTUVOWVMiXSwgInJlcyI6IFsiJCgtNCleMyA9IC02NCQiLCAiJCgtMTUpOjUgPSAtMyQgXFxxdWFkIGkgXFxxdWFkICQoLTQ1KVxcY2RvdCgtOSkgPSArNDA1JCIsICIkWy0zIC0gNDA1XSA9IC00MDgkIiwgIiQoLTY0KSA6ICgtNDA4KSA9IFxcZGZyYWN7OH17NTF9JCJdfQ=="
+   "clau": "eyJvayI6IDAsICJkaWFnIjogWyIiLCAiJCgtNCleMyA9IC02NCQ6IGFtYiBleHBvbmVudCBzZW5hciwgZWwgc2lnbmUgbmVnYXRpdSBlcyBtYW50w6kuIiwgIiQoLTE1KTo1JCDDqXMgJC0zJCwgbm8gJCszJC4iLCAiJCgtNDUpXFxjZG90KC05KSA9ICs0MDUkLCBpIHJlc3Rhci1sbyBkb25hICQtMyAtIDQwNSQuIl0sICJlcnIiOiBbIiIsICJQT1RFTkNJQV9CQVNFX05FR0FUSVZBIiwgIlNJR05FX1FVT0NJRU5UIiwgIk1FTllTX1BFUl9NRU5ZUyJdLCAicmVzIjogWyIkKC00KV4zID0gLTY0JCIsICIkKC0xNSk6NSA9IC0zJCBcXHF1YWQgaSBcXHF1YWQgJCgtNDUpXFxjZG90KC05KSA9ICs0MDUkIiwgIiRbLTMgLSA0MDVdID0gLTQwOCQiLCAiJCgtNjQpIDogKC00MDgpID0gXFxkZnJhY3s4fXs1MX0kIl19"
   },
   {
    "id": "4a",
@@ -647,7 +647,7 @@ window.FULL = {
     "Dins: $-6 + 7 + 2 = 3$."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDMsICJkaWFnIjogWyIkNy0oLTIpJCDDqXMgJDkkLCBubyAkNSQuIiwgIiQ1IC0gWy02ICsgXFxkb3RzXSQgZMOzbmEgJCs2JDogZWwgc2lnbmUgZGUgZm9yYSBjYW52aWEgZWwgJC02JCBhICQrNiQuIiwgIlVuIGRlbHMgdGVybWVzIGNhbnZpYSBkZSBzaWduZSBtYWxhbWVudCwgaSBlbCByZXN1bHRhdCBjb3JyZWN0ZSDDqXMgJDIkLiIsICIiXSwgImVyciI6IFsiUkVTVEFfTkVHQVRJVV8yIiwgIlJFU1RBX05FR0FUSVUiLCAiQ0FQX0VSUk9SIiwgIiJdLCAicmVzIjogWyIkWy02ICsgNyAtICgtMildID0gLTYgKyA3ICsgMiA9IDMkIiwgIiQ1IC0gMyA9IDIkIiwgIlRyYWllbnQgZWwgY2xhdWTDoHRvcjogJDUgKyA2IC0gNyAtIDIgPSAyJC4gRWwgdGVybWUgJC0oLTIpJCBwYXNzYSBhICQtMiQuIl19"
+   "clau": "eyJvayI6IDMsICJkaWFnIjogWyIkNy0oLTIpJCDDqXMgJDkkLCBubyAkNSQuIiwgIiQ1IC0gWy02ICsgXFxkb3RzXSQgZG9uYSAkKzYkOiBlbCBzaWduZSBkZSBmb3JhIGNhbnZpYSBlbCAkLTYkIGEgJCs2JC4iLCAiVW4gZGVscyB0ZXJtZXMgY2FudmlhIGRlIHNpZ25lIG1hbGFtZW50LCBpIGVsIHJlc3VsdGF0IGNvcnJlY3RlIMOpcyAkMiQuIiwgIiJdLCAiZXJyIjogWyJSRVNUQV9ORUdBVElVXzIiLCAiUkVTVEFfTkVHQVRJVSIsICJDQVBfRVJST1IiLCAiIl0sICJyZXMiOiBbIiRbLTYgKyA3IC0gKC0yKV0gPSAtNiArIDcgKyAyID0gMyQiLCAiJDUgLSAzID0gMiQiLCAiVHJhaWVudCBlbCBjbGF1ZMOgdG9yOiAkNSArIDYgLSA3IC0gMiA9IDIkLiBFbCB0ZXJtZSAkLSgtMikkIHBhc3NhIGEgJC0yJC4iXX0="
   },
   {
    "id": "4d",
@@ -660,7 +660,7 @@ window.FULL = {
    "enunciat": "$4 \\cdot (-3) + (-5) \\cdot (-2) = -12 - 10 = -22$",
    "opcions": [
     "Calia sumar $4 + (-3)$ abans de multiplicar.",
-    "$(-5)\\cdot(-2)$ és $+10$: menys per menys dóna més.",
+    "$(-5)\\cdot(-2)$ és $+10$: menys per menys dona més.",
     "No hi ha cap error: el resultat és $-22$.",
     "$4\\cdot(-3)$ hauria de ser $+12$."
    ],
@@ -820,7 +820,7 @@ window.FULL = {
    ],
    "pistes": [
     "Treu primer el signe i descompon $432$.",
-    "$432 : 2 = 216 : 2 = 108 : 2 = 54 : 2 = 27$."
+    "$432:2=216$, $216:2=108$, $108:2=54$ i $54:2=27$: quatre dosos, i queda $27$."
    ],
    "nota": "",
    "clau": "eyJvayI6IDAsICJkaWFnIjogWyIiLCAiJDkkIG5vIMOpcyBwcmltZXI6ICQ5ID0gM157Mn0kLiBJIGEgbcOpcyBlbiBmYWx0YSB1bjogJDQzMiA9IDJeezR9XFxjZG90IDNeezN9JC4iLCAiRWwgbm9tYnJlIMOpcyBuZWdhdGl1OiBsYSBkZXNjb21wb3NpY2nDsyBoYSBkZSBkdXIgZWwgc2lnbmUgJC0kIGFsIGRhdmFudCwgcGVycXXDqCBjYXAgZmFjdG9yIHByaW1lciDDqXMgbmVnYXRpdS4iLCAiSGFzIGludGVyY2FudmlhdCBlbHMgZXhwb25lbnRzOiAkMl57M31cXGNkb3QgM157NH0gPSA2NDgkLCBubyAkNDMyJC4iXSwgImVyciI6IFsiIiwgIkZBQ1RPUl9OT19QUklNRVIiLCAiU0lHTkVfUEVSRFVUIiwgIkVYUE9ORU5UU19JTlRFUkNBTlZJQVRTIl0sICJyZXMiOiBbIiQ0MzIgPSAyXns0fVxcY2RvdCAyNyQiLCAiJDI3ID0gM157M30kIiwgIiQtNDMyID0gLTJeezR9XFxjZG90IDNeezN9JCJdfQ=="
@@ -999,7 +999,7 @@ window.FULL = {
     "$12=2^{2}\\cdot 3$, $18=2\\cdot 3^{2}$. Agafa TOTS els factors, comuns i no comuns, elevats al major exponent."
    ],
    "nota": "El signe no afecta el m.c.m.: es treballa amb els valors absoluts.",
-   "clau": "eyJvayI6IDAsICJkaWFnIjogWyIiLCAiRWwgbcOpcyBncmFuIG5vbcOpcyDDqXMgZWwgbS5jLm0uIHNpIMOpcyBtw7psdGlwbGUgZGUgdG90cyBlbHMgYWx0cmVzLiIsICJBaXjDsiDDqXMgZWwgbS5jLmQuLCBlbCBkaXZpc29yIGNvbcO6IG3DqXMgZ3Jhbi4gRWwgbS5jLm0uIMOpcyB1biBtw7psdGlwbGU6IGhhIGRlIHNlciBtw6lzIGdyYW4gbyBpZ3VhbCBxdWUgdG90cyBlbHMgbm9tYnJlcy4iLCAiTXVsdGlwbGljYXItbG9zIHNlbXByZSBkw7NuYSB1biBtw7psdGlwbGUgY29tw7osIHBlcsOyIG5vIGVsIG3DqXMgcGV0aXQgKG5vbcOpcyBjb2luY2lkZWl4IHNpIGVsIG0uYy5kLiDDqXMgJDEkKS4iXSwgImVyciI6IFsiIiwgIkVMX01FU19HUkFOIiwgIk1DRF9FTl9MTE9DX0RFX01DTSIsICJQUk9EVUNURSJdLCAicmVzIjogWyJEZXNjb21wb3NpY2lvbnM6ICQxMiA9IDJeezJ9XFxjZG90IDMkIMK3ICQxOCA9IDJcXGNkb3QgM157Mn0kIiwgIlRvdHMgZWxzIGZhY3RvcnMgYW1iIGVsIG1ham9yIGV4cG9uZW50OiAkXFxvcGVyYXRvcm5hbWV7bS5jLm0ufSA9IDJeezJ9XFxjZG90IDNeezJ9JCIsICIkXFxvcGVyYXRvcm5hbWV7bS5jLm0ufSA9IDM2JCJdfQ=="
+   "clau": "eyJvayI6IDAsICJkaWFnIjogWyIiLCAiRWwgbcOpcyBncmFuIG5vbcOpcyDDqXMgZWwgbS5jLm0uIHNpIMOpcyBtw7psdGlwbGUgZGUgdG90cyBlbHMgYWx0cmVzLiIsICJBaXjDsiDDqXMgZWwgbS5jLmQuLCBlbCBkaXZpc29yIGNvbcO6IG3DqXMgZ3Jhbi4gRWwgbS5jLm0uIMOpcyB1biBtw7psdGlwbGU6IGhhIGRlIHNlciBtw6lzIGdyYW4gbyBpZ3VhbCBxdWUgdG90cyBlbHMgbm9tYnJlcy4iLCAiTXVsdGlwbGljYXItbG9zIHNlbXByZSBkb25hIHVuIG3Dumx0aXBsZSBjb23DuiwgcGVyw7Igbm8gZWwgbcOpcyBwZXRpdCAobm9tw6lzIGNvaW5jaWRlaXggc2kgZWwgbS5jLmQuIMOpcyAkMSQpLiJdLCAiZXJyIjogWyIiLCAiRUxfTUVTX0dSQU4iLCAiTUNEX0VOX0xMT0NfREVfTUNNIiwgIlBST0RVQ1RFIl0sICJyZXMiOiBbIkRlc2NvbXBvc2ljaW9uczogJDEyID0gMl57Mn1cXGNkb3QgMyQgwrcgJDE4ID0gMlxcY2RvdCAzXnsyfSQiLCAiVG90cyBlbHMgZmFjdG9ycyBhbWIgZWwgbWFqb3IgZXhwb25lbnQ6ICRcXG9wZXJhdG9ybmFtZXttLmMubS59ID0gMl57Mn1cXGNkb3QgM157Mn0kIiwgIiRcXG9wZXJhdG9ybmFtZXttLmMubS59ID0gMzYkIl19"
   },
   {
    "id": "9b",
@@ -1021,7 +1021,7 @@ window.FULL = {
     "$15=3\\cdot 5$, $45=3^{2}\\cdot 5$. Agafa TOTS els factors, comuns i no comuns, elevats al major exponent."
    ],
    "nota": "El signe no afecta el m.c.m.: es treballa amb els valors absoluts.",
-   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJIYXMgc3VtYXQgZWxzIG5vbWJyZXM7IGVsIG0uYy5tLiBubyB0w6kgcmVzIGEgdmV1cmUgYW1iIGxhIHN1bWEuIiwgIiIsICJBaXjDsiDDqXMgZWwgbS5jLmQuLCBlbCBkaXZpc29yIGNvbcO6IG3DqXMgZ3Jhbi4gRWwgbS5jLm0uIMOpcyB1biBtw7psdGlwbGU6IGhhIGRlIHNlciBtw6lzIGdyYW4gbyBpZ3VhbCBxdWUgdG90cyBlbHMgbm9tYnJlcy4iLCAiTXVsdGlwbGljYXItbG9zIHNlbXByZSBkw7NuYSB1biBtw7psdGlwbGUgY29tw7osIHBlcsOyIG5vIGVsIG3DqXMgcGV0aXQgKG5vbcOpcyBjb2luY2lkZWl4IHNpIGVsIG0uYy5kLiDDqXMgJDEkKS4iXSwgImVyciI6IFsiU1VNQSIsICIiLCAiTUNEX0VOX0xMT0NfREVfTUNNIiwgIlBST0RVQ1RFIl0sICJyZXMiOiBbIkRlc2NvbXBvc2ljaW9uczogJDE1ID0gM1xcY2RvdCA1JCDCtyAkNDUgPSAzXnsyfVxcY2RvdCA1JCIsICJUb3RzIGVscyBmYWN0b3JzIGFtYiBlbCBtYWpvciBleHBvbmVudDogJFxcb3BlcmF0b3JuYW1le20uYy5tLn0gPSAzXnsyfVxcY2RvdCA1JCIsICIkXFxvcGVyYXRvcm5hbWV7bS5jLm0ufSA9IDQ1JCJdfQ=="
+   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJIYXMgc3VtYXQgZWxzIG5vbWJyZXM7IGVsIG0uYy5tLiBubyB0w6kgcmVzIGEgdmV1cmUgYW1iIGxhIHN1bWEuIiwgIiIsICJBaXjDsiDDqXMgZWwgbS5jLmQuLCBlbCBkaXZpc29yIGNvbcO6IG3DqXMgZ3Jhbi4gRWwgbS5jLm0uIMOpcyB1biBtw7psdGlwbGU6IGhhIGRlIHNlciBtw6lzIGdyYW4gbyBpZ3VhbCBxdWUgdG90cyBlbHMgbm9tYnJlcy4iLCAiTXVsdGlwbGljYXItbG9zIHNlbXByZSBkb25hIHVuIG3Dumx0aXBsZSBjb23DuiwgcGVyw7Igbm8gZWwgbcOpcyBwZXRpdCAobm9tw6lzIGNvaW5jaWRlaXggc2kgZWwgbS5jLmQuIMOpcyAkMSQpLiJdLCAiZXJyIjogWyJTVU1BIiwgIiIsICJNQ0RfRU5fTExPQ19ERV9NQ00iLCAiUFJPRFVDVEUiXSwgInJlcyI6IFsiRGVzY29tcG9zaWNpb25zOiAkMTUgPSAzXFxjZG90IDUkIMK3ICQ0NSA9IDNeezJ9XFxjZG90IDUkIiwgIlRvdHMgZWxzIGZhY3RvcnMgYW1iIGVsIG1ham9yIGV4cG9uZW50OiAkXFxvcGVyYXRvcm5hbWV7bS5jLm0ufSA9IDNeezJ9XFxjZG90IDUkIiwgIiRcXG9wZXJhdG9ybmFtZXttLmMubS59ID0gNDUkIl19"
   },
   {
    "id": "9c",
@@ -1043,7 +1043,7 @@ window.FULL = {
     "$27=3^{3}$, $18=2\\cdot 3^{2}$. Agafa TOTS els factors, comuns i no comuns, elevats al major exponent."
    ],
    "nota": "El signe no afecta el m.c.m.: es treballa amb els valors absoluts.",
-   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJNdWx0aXBsaWNhci1sb3Mgc2VtcHJlIGTDs25hIHVuIG3Dumx0aXBsZSBjb23DuiwgcGVyw7Igbm8gZWwgbcOpcyBwZXRpdCAobm9tw6lzIGNvaW5jaWRlaXggc2kgZWwgbS5jLmQuIMOpcyAkMSQpLiIsICIiLCAiRWwgbcOpcyBncmFuIG5vbcOpcyDDqXMgZWwgbS5jLm0uIHNpIMOpcyBtw7psdGlwbGUgZGUgdG90cyBlbHMgYWx0cmVzLiIsICJBaXjDsiDDqXMgZWwgbS5jLmQuLCBlbCBkaXZpc29yIGNvbcO6IG3DqXMgZ3Jhbi4gRWwgbS5jLm0uIMOpcyB1biBtw7psdGlwbGU6IGhhIGRlIHNlciBtw6lzIGdyYW4gbyBpZ3VhbCBxdWUgdG90cyBlbHMgbm9tYnJlcy4iXSwgImVyciI6IFsiUFJPRFVDVEUiLCAiIiwgIkVMX01FU19HUkFOIiwgIk1DRF9FTl9MTE9DX0RFX01DTSJdLCAicmVzIjogWyJEZXNjb21wb3NpY2lvbnM6ICQyNyA9IDNeezN9JCDCtyAkMTggPSAyXFxjZG90IDNeezJ9JCIsICJUb3RzIGVscyBmYWN0b3JzIGFtYiBlbCBtYWpvciBleHBvbmVudDogJFxcb3BlcmF0b3JuYW1le20uYy5tLn0gPSAyXFxjZG90IDNeezN9JCIsICIkXFxvcGVyYXRvcm5hbWV7bS5jLm0ufSA9IDU0JCJdfQ=="
+   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJNdWx0aXBsaWNhci1sb3Mgc2VtcHJlIGRvbmEgdW4gbcO6bHRpcGxlIGNvbcO6LCBwZXLDsiBubyBlbCBtw6lzIHBldGl0IChub23DqXMgY29pbmNpZGVpeCBzaSBlbCBtLmMuZC4gw6lzICQxJCkuIiwgIiIsICJFbCBtw6lzIGdyYW4gbm9tw6lzIMOpcyBlbCBtLmMubS4gc2kgw6lzIG3Dumx0aXBsZSBkZSB0b3RzIGVscyBhbHRyZXMuIiwgIkFpeMOyIMOpcyBlbCBtLmMuZC4sIGVsIGRpdmlzb3IgY29tw7ogbcOpcyBncmFuLiBFbCBtLmMubS4gw6lzIHVuIG3Dumx0aXBsZTogaGEgZGUgc2VyIG3DqXMgZ3JhbiBvIGlndWFsIHF1ZSB0b3RzIGVscyBub21icmVzLiJdLCAiZXJyIjogWyJQUk9EVUNURSIsICIiLCAiRUxfTUVTX0dSQU4iLCAiTUNEX0VOX0xMT0NfREVfTUNNIl0sICJyZXMiOiBbIkRlc2NvbXBvc2ljaW9uczogJDI3ID0gM157M30kIMK3ICQxOCA9IDJcXGNkb3QgM157Mn0kIiwgIlRvdHMgZWxzIGZhY3RvcnMgYW1iIGVsIG1ham9yIGV4cG9uZW50OiAkXFxvcGVyYXRvcm5hbWV7bS5jLm0ufSA9IDJcXGNkb3QgM157M30kIiwgIiRcXG9wZXJhdG9ybmFtZXttLmMubS59ID0gNTQkIl19"
   },
   {
    "id": "9d",
@@ -1065,7 +1065,7 @@ window.FULL = {
     "$42=2\\cdot 3\\cdot 7$, $14=2\\cdot 7$. Agafa TOTS els factors, comuns i no comuns, elevats al major exponent."
    ],
    "nota": "El signe no afecta el m.c.m.: es treballa amb els valors absoluts.",
-   "clau": "eyJvayI6IDMsICJkaWFnIjogWyJNdWx0aXBsaWNhci1sb3Mgc2VtcHJlIGTDs25hIHVuIG3Dumx0aXBsZSBjb23DuiwgcGVyw7Igbm8gZWwgbcOpcyBwZXRpdCAobm9tw6lzIGNvaW5jaWRlaXggc2kgZWwgbS5jLmQuIMOpcyAkMSQpLiIsICJBaXjDsiDDqXMgZWwgbS5jLmQuLCBlbCBkaXZpc29yIGNvbcO6IG3DqXMgZ3Jhbi4gRWwgbS5jLm0uIMOpcyB1biBtw7psdGlwbGU6IGhhIGRlIHNlciBtw6lzIGdyYW4gbyBpZ3VhbCBxdWUgdG90cyBlbHMgbm9tYnJlcy4iLCAiSGFzIHN1bWF0IGVscyBub21icmVzOyBlbCBtLmMubS4gbm8gdMOpIHJlcyBhIHZldXJlIGFtYiBsYSBzdW1hLiIsICIiXSwgImVyciI6IFsiUFJPRFVDVEUiLCAiTUNEX0VOX0xMT0NfREVfTUNNIiwgIlNVTUEiLCAiIl0sICJyZXMiOiBbIkRlc2NvbXBvc2ljaW9uczogJDQyID0gMlxcY2RvdCAzXFxjZG90IDckIMK3ICQxNCA9IDJcXGNkb3QgNyQiLCAiVG90cyBlbHMgZmFjdG9ycyBhbWIgZWwgbWFqb3IgZXhwb25lbnQ6ICRcXG9wZXJhdG9ybmFtZXttLmMubS59ID0gMlxcY2RvdCAzXFxjZG90IDckIiwgIiRcXG9wZXJhdG9ybmFtZXttLmMubS59ID0gNDIkIl19"
+   "clau": "eyJvayI6IDMsICJkaWFnIjogWyJNdWx0aXBsaWNhci1sb3Mgc2VtcHJlIGRvbmEgdW4gbcO6bHRpcGxlIGNvbcO6LCBwZXLDsiBubyBlbCBtw6lzIHBldGl0IChub23DqXMgY29pbmNpZGVpeCBzaSBlbCBtLmMuZC4gw6lzICQxJCkuIiwgIkFpeMOyIMOpcyBlbCBtLmMuZC4sIGVsIGRpdmlzb3IgY29tw7ogbcOpcyBncmFuLiBFbCBtLmMubS4gw6lzIHVuIG3Dumx0aXBsZTogaGEgZGUgc2VyIG3DqXMgZ3JhbiBvIGlndWFsIHF1ZSB0b3RzIGVscyBub21icmVzLiIsICJIYXMgc3VtYXQgZWxzIG5vbWJyZXM7IGVsIG0uYy5tLiBubyB0w6kgcmVzIGEgdmV1cmUgYW1iIGxhIHN1bWEuIiwgIiJdLCAiZXJyIjogWyJQUk9EVUNURSIsICJNQ0RfRU5fTExPQ19ERV9NQ00iLCAiU1VNQSIsICIiXSwgInJlcyI6IFsiRGVzY29tcG9zaWNpb25zOiAkNDIgPSAyXFxjZG90IDNcXGNkb3QgNyQgwrcgJDE0ID0gMlxcY2RvdCA3JCIsICJUb3RzIGVscyBmYWN0b3JzIGFtYiBlbCBtYWpvciBleHBvbmVudDogJFxcb3BlcmF0b3JuYW1le20uYy5tLn0gPSAyXFxjZG90IDNcXGNkb3QgNyQiLCAiJFxcb3BlcmF0b3JuYW1le20uYy5tLn0gPSA0MiQiXX0="
   },
   {
    "id": "10a",
@@ -1087,7 +1087,7 @@ window.FULL = {
     "$12=2^{2}\\cdot 3$, $9=3^{2}$, $10=2\\cdot 5$. Agafa TOTS els factors, comuns i no comuns, elevats al major exponent."
    ],
    "nota": "El signe no afecta el m.c.m.: es treballa amb els valors absoluts.",
-   "clau": "eyJvayI6IDMsICJkaWFnIjogWyJFbCBtw6lzIGdyYW4gbm9tw6lzIMOpcyBlbCBtLmMubS4gc2kgw6lzIG3Dumx0aXBsZSBkZSB0b3RzIGVscyBhbHRyZXMuIiwgIk11bHRpcGxpY2FyLWxvcyBzZW1wcmUgZMOzbmEgdW4gbcO6bHRpcGxlIGNvbcO6LCBwZXLDsiBubyBlbCBtw6lzIHBldGl0IChub23DqXMgY29pbmNpZGVpeCBzaSBlbCBtLmMuZC4gw6lzICQxJCkuIiwgIkFpeMOyIMOpcyBlbCBtLmMuZC4sIGVsIGRpdmlzb3IgY29tw7ogbcOpcyBncmFuLiBFbCBtLmMubS4gw6lzIHVuIG3Dumx0aXBsZTogaGEgZGUgc2VyIG3DqXMgZ3JhbiBvIGlndWFsIHF1ZSB0b3RzIGVscyBub21icmVzLiIsICIiXSwgImVyciI6IFsiRUxfTUVTX0dSQU4iLCAiUFJPRFVDVEUiLCAiTUNEX0VOX0xMT0NfREVfTUNNIiwgIiJdLCAicmVzIjogWyJEZXNjb21wb3NpY2lvbnM6ICQxMiA9IDJeezJ9XFxjZG90IDMkIMK3ICQ5ID0gM157Mn0kIMK3ICQxMCA9IDJcXGNkb3QgNSQiLCAiVG90cyBlbHMgZmFjdG9ycyBhbWIgZWwgbWFqb3IgZXhwb25lbnQ6ICRcXG9wZXJhdG9ybmFtZXttLmMubS59ID0gMl57Mn1cXGNkb3QgM157Mn1cXGNkb3QgNSQiLCAiJFxcb3BlcmF0b3JuYW1le20uYy5tLn0gPSAxODAkIl19"
+   "clau": "eyJvayI6IDMsICJkaWFnIjogWyJFbCBtw6lzIGdyYW4gbm9tw6lzIMOpcyBlbCBtLmMubS4gc2kgw6lzIG3Dumx0aXBsZSBkZSB0b3RzIGVscyBhbHRyZXMuIiwgIk11bHRpcGxpY2FyLWxvcyBzZW1wcmUgZG9uYSB1biBtw7psdGlwbGUgY29tw7osIHBlcsOyIG5vIGVsIG3DqXMgcGV0aXQgKG5vbcOpcyBjb2luY2lkZWl4IHNpIGVsIG0uYy5kLiDDqXMgJDEkKS4iLCAiQWl4w7Igw6lzIGVsIG0uYy5kLiwgZWwgZGl2aXNvciBjb23DuiBtw6lzIGdyYW4uIEVsIG0uYy5tLiDDqXMgdW4gbcO6bHRpcGxlOiBoYSBkZSBzZXIgbcOpcyBncmFuIG8gaWd1YWwgcXVlIHRvdHMgZWxzIG5vbWJyZXMuIiwgIiJdLCAiZXJyIjogWyJFTF9NRVNfR1JBTiIsICJQUk9EVUNURSIsICJNQ0RfRU5fTExPQ19ERV9NQ00iLCAiIl0sICJyZXMiOiBbIkRlc2NvbXBvc2ljaW9uczogJDEyID0gMl57Mn1cXGNkb3QgMyQgwrcgJDkgPSAzXnsyfSQgwrcgJDEwID0gMlxcY2RvdCA1JCIsICJUb3RzIGVscyBmYWN0b3JzIGFtYiBlbCBtYWpvciBleHBvbmVudDogJFxcb3BlcmF0b3JuYW1le20uYy5tLn0gPSAyXnsyfVxcY2RvdCAzXnsyfVxcY2RvdCA1JCIsICIkXFxvcGVyYXRvcm5hbWV7bS5jLm0ufSA9IDE4MCQiXX0="
   },
   {
    "id": "10b",
@@ -1109,7 +1109,7 @@ window.FULL = {
     "$4=2^{2}$, $18=2\\cdot 3^{2}$, $27=3^{3}$. Agafa TOTS els factors, comuns i no comuns, elevats al major exponent."
    ],
    "nota": "El signe no afecta el m.c.m.: es treballa amb els valors absoluts.",
-   "clau": "eyJvayI6IDAsICJkaWFnIjogWyIiLCAiQWl4w7Igw6lzIGVsIG0uYy5kLiwgZWwgZGl2aXNvciBjb23DuiBtw6lzIGdyYW4uIEVsIG0uYy5tLiDDqXMgdW4gbcO6bHRpcGxlOiBoYSBkZSBzZXIgbcOpcyBncmFuIG8gaWd1YWwgcXVlIHRvdHMgZWxzIG5vbWJyZXMuIiwgIkVsIG3DqXMgZ3JhbiBub23DqXMgw6lzIGVsIG0uYy5tLiBzaSDDqXMgbcO6bHRpcGxlIGRlIHRvdHMgZWxzIGFsdHJlcy4iLCAiTXVsdGlwbGljYXItbG9zIHNlbXByZSBkw7NuYSB1biBtw7psdGlwbGUgY29tw7osIHBlcsOyIG5vIGVsIG3DqXMgcGV0aXQgKG5vbcOpcyBjb2luY2lkZWl4IHNpIGVsIG0uYy5kLiDDqXMgJDEkKS4iXSwgImVyciI6IFsiIiwgIk1DRF9FTl9MTE9DX0RFX01DTSIsICJFTF9NRVNfR1JBTiIsICJQUk9EVUNURSJdLCAicmVzIjogWyJEZXNjb21wb3NpY2lvbnM6ICQ0ID0gMl57Mn0kIMK3ICQxOCA9IDJcXGNkb3QgM157Mn0kIMK3ICQyNyA9IDNeezN9JCIsICJUb3RzIGVscyBmYWN0b3JzIGFtYiBlbCBtYWpvciBleHBvbmVudDogJFxcb3BlcmF0b3JuYW1le20uYy5tLn0gPSAyXnsyfVxcY2RvdCAzXnszfSQiLCAiJFxcb3BlcmF0b3JuYW1le20uYy5tLn0gPSAxMDgkIl19"
+   "clau": "eyJvayI6IDAsICJkaWFnIjogWyIiLCAiQWl4w7Igw6lzIGVsIG0uYy5kLiwgZWwgZGl2aXNvciBjb23DuiBtw6lzIGdyYW4uIEVsIG0uYy5tLiDDqXMgdW4gbcO6bHRpcGxlOiBoYSBkZSBzZXIgbcOpcyBncmFuIG8gaWd1YWwgcXVlIHRvdHMgZWxzIG5vbWJyZXMuIiwgIkVsIG3DqXMgZ3JhbiBub23DqXMgw6lzIGVsIG0uYy5tLiBzaSDDqXMgbcO6bHRpcGxlIGRlIHRvdHMgZWxzIGFsdHJlcy4iLCAiTXVsdGlwbGljYXItbG9zIHNlbXByZSBkb25hIHVuIG3Dumx0aXBsZSBjb23DuiwgcGVyw7Igbm8gZWwgbcOpcyBwZXRpdCAobm9tw6lzIGNvaW5jaWRlaXggc2kgZWwgbS5jLmQuIMOpcyAkMSQpLiJdLCAiZXJyIjogWyIiLCAiTUNEX0VOX0xMT0NfREVfTUNNIiwgIkVMX01FU19HUkFOIiwgIlBST0RVQ1RFIl0sICJyZXMiOiBbIkRlc2NvbXBvc2ljaW9uczogJDQgPSAyXnsyfSQgwrcgJDE4ID0gMlxcY2RvdCAzXnsyfSQgwrcgJDI3ID0gM157M30kIiwgIlRvdHMgZWxzIGZhY3RvcnMgYW1iIGVsIG1ham9yIGV4cG9uZW50OiAkXFxvcGVyYXRvcm5hbWV7bS5jLm0ufSA9IDJeezJ9XFxjZG90IDNeezN9JCIsICIkXFxvcGVyYXRvcm5hbWV7bS5jLm0ufSA9IDEwOCQiXX0="
   },
   {
    "id": "10c",
@@ -1131,7 +1131,7 @@ window.FULL = {
     "$8=2^{3}$, $30=2\\cdot 3\\cdot 5$, $24=2^{3}\\cdot 3$. Agafa TOTS els factors, comuns i no comuns, elevats al major exponent."
    ],
    "nota": "El signe no afecta el m.c.m.: es treballa amb els valors absoluts.",
-   "clau": "eyJvayI6IDAsICJkaWFnIjogWyIiLCAiRWwgbcOpcyBncmFuIG5vbcOpcyDDqXMgZWwgbS5jLm0uIHNpIMOpcyBtw7psdGlwbGUgZGUgdG90cyBlbHMgYWx0cmVzLiIsICJBaXjDsiDDqXMgZWwgbS5jLmQuLCBlbCBkaXZpc29yIGNvbcO6IG3DqXMgZ3Jhbi4gRWwgbS5jLm0uIMOpcyB1biBtw7psdGlwbGU6IGhhIGRlIHNlciBtw6lzIGdyYW4gbyBpZ3VhbCBxdWUgdG90cyBlbHMgbm9tYnJlcy4iLCAiTXVsdGlwbGljYXItbG9zIHNlbXByZSBkw7NuYSB1biBtw7psdGlwbGUgY29tw7osIHBlcsOyIG5vIGVsIG3DqXMgcGV0aXQgKG5vbcOpcyBjb2luY2lkZWl4IHNpIGVsIG0uYy5kLiDDqXMgJDEkKS4iXSwgImVyciI6IFsiIiwgIkVMX01FU19HUkFOIiwgIk1DRF9FTl9MTE9DX0RFX01DTSIsICJQUk9EVUNURSJdLCAicmVzIjogWyJEZXNjb21wb3NpY2lvbnM6ICQ4ID0gMl57M30kIMK3ICQzMCA9IDJcXGNkb3QgM1xcY2RvdCA1JCDCtyAkMjQgPSAyXnszfVxcY2RvdCAzJCIsICJUb3RzIGVscyBmYWN0b3JzIGFtYiBlbCBtYWpvciBleHBvbmVudDogJFxcb3BlcmF0b3JuYW1le20uYy5tLn0gPSAyXnszfVxcY2RvdCAzXFxjZG90IDUkIiwgIiRcXG9wZXJhdG9ybmFtZXttLmMubS59ID0gMTIwJCJdfQ=="
+   "clau": "eyJvayI6IDAsICJkaWFnIjogWyIiLCAiRWwgbcOpcyBncmFuIG5vbcOpcyDDqXMgZWwgbS5jLm0uIHNpIMOpcyBtw7psdGlwbGUgZGUgdG90cyBlbHMgYWx0cmVzLiIsICJBaXjDsiDDqXMgZWwgbS5jLmQuLCBlbCBkaXZpc29yIGNvbcO6IG3DqXMgZ3Jhbi4gRWwgbS5jLm0uIMOpcyB1biBtw7psdGlwbGU6IGhhIGRlIHNlciBtw6lzIGdyYW4gbyBpZ3VhbCBxdWUgdG90cyBlbHMgbm9tYnJlcy4iLCAiTXVsdGlwbGljYXItbG9zIHNlbXByZSBkb25hIHVuIG3Dumx0aXBsZSBjb23DuiwgcGVyw7Igbm8gZWwgbcOpcyBwZXRpdCAobm9tw6lzIGNvaW5jaWRlaXggc2kgZWwgbS5jLmQuIMOpcyAkMSQpLiJdLCAiZXJyIjogWyIiLCAiRUxfTUVTX0dSQU4iLCAiTUNEX0VOX0xMT0NfREVfTUNNIiwgIlBST0RVQ1RFIl0sICJyZXMiOiBbIkRlc2NvbXBvc2ljaW9uczogJDggPSAyXnszfSQgwrcgJDMwID0gMlxcY2RvdCAzXFxjZG90IDUkIMK3ICQyNCA9IDJeezN9XFxjZG90IDMkIiwgIlRvdHMgZWxzIGZhY3RvcnMgYW1iIGVsIG1ham9yIGV4cG9uZW50OiAkXFxvcGVyYXRvcm5hbWV7bS5jLm0ufSA9IDJeezN9XFxjZG90IDNcXGNkb3QgNSQiLCAiJFxcb3BlcmF0b3JuYW1le20uYy5tLn0gPSAxMjAkIl19"
   },
   {
    "id": "10d",
@@ -1153,7 +1153,7 @@ window.FULL = {
     "$5=5$, $10=2\\cdot 5$, $25=5^{2}$. Agafa TOTS els factors, comuns i no comuns, elevats al major exponent."
    ],
    "nota": "El signe no afecta el m.c.m.: es treballa amb els valors absoluts.",
-   "clau": "eyJvayI6IDMsICJkaWFnIjogWyJFbCBtw6lzIGdyYW4gbm9tw6lzIMOpcyBlbCBtLmMubS4gc2kgw6lzIG3Dumx0aXBsZSBkZSB0b3RzIGVscyBhbHRyZXMuIiwgIkFpeMOyIMOpcyBlbCBtLmMuZC4sIGVsIGRpdmlzb3IgY29tw7ogbcOpcyBncmFuLiBFbCBtLmMubS4gw6lzIHVuIG3Dumx0aXBsZTogaGEgZGUgc2VyIG3DqXMgZ3JhbiBvIGlndWFsIHF1ZSB0b3RzIGVscyBub21icmVzLiIsICJNdWx0aXBsaWNhci1sb3Mgc2VtcHJlIGTDs25hIHVuIG3Dumx0aXBsZSBjb23DuiwgcGVyw7Igbm8gZWwgbcOpcyBwZXRpdCAobm9tw6lzIGNvaW5jaWRlaXggc2kgZWwgbS5jLmQuIMOpcyAkMSQpLiIsICIiXSwgImVyciI6IFsiRUxfTUVTX0dSQU4iLCAiTUNEX0VOX0xMT0NfREVfTUNNIiwgIlBST0RVQ1RFIiwgIiJdLCAicmVzIjogWyJEZXNjb21wb3NpY2lvbnM6ICQ1ID0gNSQgwrcgJDEwID0gMlxcY2RvdCA1JCDCtyAkMjUgPSA1XnsyfSQiLCAiVG90cyBlbHMgZmFjdG9ycyBhbWIgZWwgbWFqb3IgZXhwb25lbnQ6ICRcXG9wZXJhdG9ybmFtZXttLmMubS59ID0gMlxcY2RvdCA1XnsyfSQiLCAiJFxcb3BlcmF0b3JuYW1le20uYy5tLn0gPSA1MCQiXX0="
+   "clau": "eyJvayI6IDMsICJkaWFnIjogWyJFbCBtw6lzIGdyYW4gbm9tw6lzIMOpcyBlbCBtLmMubS4gc2kgw6lzIG3Dumx0aXBsZSBkZSB0b3RzIGVscyBhbHRyZXMuIiwgIkFpeMOyIMOpcyBlbCBtLmMuZC4sIGVsIGRpdmlzb3IgY29tw7ogbcOpcyBncmFuLiBFbCBtLmMubS4gw6lzIHVuIG3Dumx0aXBsZTogaGEgZGUgc2VyIG3DqXMgZ3JhbiBvIGlndWFsIHF1ZSB0b3RzIGVscyBub21icmVzLiIsICJNdWx0aXBsaWNhci1sb3Mgc2VtcHJlIGRvbmEgdW4gbcO6bHRpcGxlIGNvbcO6LCBwZXLDsiBubyBlbCBtw6lzIHBldGl0IChub23DqXMgY29pbmNpZGVpeCBzaSBlbCBtLmMuZC4gw6lzICQxJCkuIiwgIiJdLCAiZXJyIjogWyJFTF9NRVNfR1JBTiIsICJNQ0RfRU5fTExPQ19ERV9NQ00iLCAiUFJPRFVDVEUiLCAiIl0sICJyZXMiOiBbIkRlc2NvbXBvc2ljaW9uczogJDUgPSA1JCDCtyAkMTAgPSAyXFxjZG90IDUkIMK3ICQyNSA9IDVeezJ9JCIsICJUb3RzIGVscyBmYWN0b3JzIGFtYiBlbCBtYWpvciBleHBvbmVudDogJFxcb3BlcmF0b3JuYW1le20uYy5tLn0gPSAyXFxjZG90IDVeezJ9JCIsICIkXFxvcGVyYXRvcm5hbWV7bS5jLm0ufSA9IDUwJCJdfQ=="
   },
   {
    "id": "8",
@@ -1241,7 +1241,7 @@ window.FULL = {
     "$4=2^2$, $6=2\\cdot3$ i $9=3^2$: agafa cada factor primer que hi surti, amb l'exponent més gran."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDAsICJkaWFnIjogWyIiLCAiRWwgbcOpcyBncmFuIG5vbcOpcyDDqXMgZWwgbS5jLm0uIHNpIMOpcyBtw7psdGlwbGUgZGUgdG90cyBlbHMgYWx0cmVzLiIsICJBaXjDsiDDqXMgZWwgbS5jLmQuLCBlbCBkaXZpc29yIGNvbcO6IG3DqXMgZ3Jhbi4gRWwgbS5jLm0uIMOpcyB1biBtw7psdGlwbGU6IGhhIGRlIHNlciBtw6lzIGdyYW4gbyBpZ3VhbCBxdWUgdG90cyBlbHMgbm9tYnJlcy4iLCAiTXVsdGlwbGljYXItbG9zIHNlbXByZSBkw7NuYSB1biBtw7psdGlwbGUgY29tw7osIHBlcsOyIG5vIGVsIG3DqXMgcGV0aXQgKG5vbcOpcyBjb2luY2lkZWl4IHNpIGVsIG0uYy5kLiDDqXMgJDEkKS4iXSwgImVyciI6IFsiIiwgIkVMX01FU19HUkFOIiwgIk1DRF9FTl9MTE9DX0RFX01DTSIsICJQUk9EVUNURSJdLCAicmVzIjogWyJEZXNjb21wb3NpY2lvbnM6ICQ0ID0gMl57Mn0kIMK3ICQ2ID0gMlxcY2RvdCAzJCDCtyAkOSA9IDNeezJ9JCIsICJUb3RzIGVscyBmYWN0b3JzIGFtYiBlbCBtYWpvciBleHBvbmVudDogJFxcb3BlcmF0b3JuYW1le20uYy5tLn0gPSAyXnsyfVxcY2RvdCAzXnsyfSQiLCAiJFxcb3BlcmF0b3JuYW1le20uYy5tLn0gPSAzNiQiXX0="
+   "clau": "eyJvayI6IDAsICJkaWFnIjogWyIiLCAiRWwgbcOpcyBncmFuIG5vbcOpcyDDqXMgZWwgbS5jLm0uIHNpIMOpcyBtw7psdGlwbGUgZGUgdG90cyBlbHMgYWx0cmVzLiIsICJBaXjDsiDDqXMgZWwgbS5jLmQuLCBlbCBkaXZpc29yIGNvbcO6IG3DqXMgZ3Jhbi4gRWwgbS5jLm0uIMOpcyB1biBtw7psdGlwbGU6IGhhIGRlIHNlciBtw6lzIGdyYW4gbyBpZ3VhbCBxdWUgdG90cyBlbHMgbm9tYnJlcy4iLCAiTXVsdGlwbGljYXItbG9zIHNlbXByZSBkb25hIHVuIG3Dumx0aXBsZSBjb23DuiwgcGVyw7Igbm8gZWwgbcOpcyBwZXRpdCAobm9tw6lzIGNvaW5jaWRlaXggc2kgZWwgbS5jLmQuIMOpcyAkMSQpLiJdLCAiZXJyIjogWyIiLCAiRUxfTUVTX0dSQU4iLCAiTUNEX0VOX0xMT0NfREVfTUNNIiwgIlBST0RVQ1RFIl0sICJyZXMiOiBbIkRlc2NvbXBvc2ljaW9uczogJDQgPSAyXnsyfSQgwrcgJDYgPSAyXFxjZG90IDMkIMK3ICQ5ID0gM157Mn0kIiwgIlRvdHMgZWxzIGZhY3RvcnMgYW1iIGVsIG1ham9yIGV4cG9uZW50OiAkXFxvcGVyYXRvcm5hbWV7bS5jLm0ufSA9IDJeezJ9XFxjZG90IDNeezJ9JCIsICIkXFxvcGVyYXRvcm5hbWV7bS5jLm0ufSA9IDM2JCJdfQ=="
   },
   {
    "id": "13",
@@ -1351,7 +1351,7 @@ window.FULL = {
     "$12=2^2\\cdot3$ i $18=2\\cdot3^2$: agafa cada factor primer amb l'exponent més gran."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDMsICJkaWFnIjogWyJBaXjDsiDDqXMgZWwgbS5jLmQuLCBlbCBkaXZpc29yIGNvbcO6IG3DqXMgZ3Jhbi4gRWwgbS5jLm0uIMOpcyB1biBtw7psdGlwbGU6IGhhIGRlIHNlciBtw6lzIGdyYW4gbyBpZ3VhbCBxdWUgdG90cyBlbHMgbm9tYnJlcy4iLCAiRWwgbcOpcyBncmFuIG5vbcOpcyDDqXMgZWwgbS5jLm0uIHNpIMOpcyBtw7psdGlwbGUgZGUgdG90cyBlbHMgYWx0cmVzLiIsICJNdWx0aXBsaWNhci1sb3Mgc2VtcHJlIGTDs25hIHVuIG3Dumx0aXBsZSBjb23DuiwgcGVyw7Igbm8gZWwgbcOpcyBwZXRpdCAobm9tw6lzIGNvaW5jaWRlaXggc2kgZWwgbS5jLmQuIMOpcyAkMSQpLiIsICIiXSwgImVyciI6IFsiTUNEX0VOX0xMT0NfREVfTUNNIiwgIkVMX01FU19HUkFOIiwgIlBST0RVQ1RFIiwgIiJdLCAicmVzIjogWyJEZXNjb21wb3NpY2lvbnM6ICQxMiA9IDJeezJ9XFxjZG90IDMkIMK3ICQxOCA9IDJcXGNkb3QgM157Mn0kIiwgIlRvdHMgZWxzIGZhY3RvcnMgYW1iIGVsIG1ham9yIGV4cG9uZW50OiAkXFxvcGVyYXRvcm5hbWV7bS5jLm0ufSA9IDJeezJ9XFxjZG90IDNeezJ9JCIsICIkXFxvcGVyYXRvcm5hbWV7bS5jLm0ufSA9IDM2JCJdfQ=="
+   "clau": "eyJvayI6IDMsICJkaWFnIjogWyJBaXjDsiDDqXMgZWwgbS5jLmQuLCBlbCBkaXZpc29yIGNvbcO6IG3DqXMgZ3Jhbi4gRWwgbS5jLm0uIMOpcyB1biBtw7psdGlwbGU6IGhhIGRlIHNlciBtw6lzIGdyYW4gbyBpZ3VhbCBxdWUgdG90cyBlbHMgbm9tYnJlcy4iLCAiRWwgbcOpcyBncmFuIG5vbcOpcyDDqXMgZWwgbS5jLm0uIHNpIMOpcyBtw7psdGlwbGUgZGUgdG90cyBlbHMgYWx0cmVzLiIsICJNdWx0aXBsaWNhci1sb3Mgc2VtcHJlIGRvbmEgdW4gbcO6bHRpcGxlIGNvbcO6LCBwZXLDsiBubyBlbCBtw6lzIHBldGl0IChub23DqXMgY29pbmNpZGVpeCBzaSBlbCBtLmMuZC4gw6lzICQxJCkuIiwgIiJdLCAiZXJyIjogWyJNQ0RfRU5fTExPQ19ERV9NQ00iLCAiRUxfTUVTX0dSQU4iLCAiUFJPRFVDVEUiLCAiIl0sICJyZXMiOiBbIkRlc2NvbXBvc2ljaW9uczogJDEyID0gMl57Mn1cXGNkb3QgMyQgwrcgJDE4ID0gMlxcY2RvdCAzXnsyfSQiLCAiVG90cyBlbHMgZmFjdG9ycyBhbWIgZWwgbWFqb3IgZXhwb25lbnQ6ICRcXG9wZXJhdG9ybmFtZXttLmMubS59ID0gMl57Mn1cXGNkb3QgM157Mn0kIiwgIiRcXG9wZXJhdG9ybmFtZXttLmMubS59ID0gMzYkIl19"
   },
   {
    "id": "342a",
@@ -1941,7 +1941,7 @@ window.FULL = {
     "$-\\dfrac{91}{60}$"
    ],
    "pistes": [
-    "L'últim parèntesi dóna un nombre negatiu: vigila el doble signe.",
+    "L'últim parèntesi dona un nombre negatiu: vigila el doble signe.",
     "$\\dfrac{5}{6}-\\dfrac{7}{6} = -\\dfrac{1}{3}$, i restar-lo és sumar $\\dfrac{1}{3}$."
    ],
    "nota": "",
@@ -2293,7 +2293,7 @@ window.FULL = {
     "$\\dfrac{153}{40}$"
    ],
    "pistes": [
-    "El parèntesi dóna un nombre negatiu: restar-lo és sumar-lo.",
+    "El parèntesi dona un nombre negatiu: restar-lo és sumar-lo.",
     "$\\dfrac{7}{8}\\cdot 5 - 9 = \\dfrac{35}{8} - \\dfrac{72}{8} = -\\dfrac{37}{8}$."
    ],
    "nota": "",
@@ -3431,7 +3431,7 @@ window.FULL = {
    "encapcalament": "Fent servir les fraccions generatrius, comprova si les igualtats són certes o falses.",
    "enunciat": "$1{,}\\overline{3} : 3 = 0{,}\\overline{4}$",
    "opcions": [
-    "Fals: $1{,}\\overline{3} = \\dfrac{13}{9}$, i dividit entre $3$ no dóna $\\dfrac{4}{9}$.",
+    "Fals: $1{,}\\overline{3} = \\dfrac{13}{9}$, i dividit entre $3$ no dona $\\dfrac{4}{9}$.",
     "Fals: $1{,}3 : 3 = 0{,}4\\overline{3}$, que no és $0{,}\\overline{4}$.",
     "Cert: totes dues bandes valen $\\dfrac{4}{9}$.",
     "Fals: $\\dfrac{4}{3} : 3 = \\dfrac{4}{3}\\cdot 3 = 4$."
@@ -3463,7 +3463,7 @@ window.FULL = {
     "No arrodoneixis: $0{,}1\\overline{1}$ no és $0{,}1$. Passa cada decimal a fracció i suma amb denominador comú."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJBbCBudW1lcmFkb3IgY2FsIFJFU1RBUiBsYSBwYXJ0IHF1ZSBubyBlcyByZXBldGVpeDogdG90IGVsIG5vbWJyZSBzZW5zZSBjb21hLCBtZW55cyBsYSBwYXJ0IGFudGVyaW9yIGFsIHBlcsOtb2RlLiIsICIiLCAiSGFzIGFycm9kb25pdCBlbHMgZG9zIGRlY2ltYWxzLiAkMXssfThcXG92ZXJsaW5lezl9JCBzw60gcXVlIHZhbCAkMXssfTkkLCBwZXLDsiAkMHssfTFcXG92ZXJsaW5lezF9JCB2YWwgJFxcZGZyYWN7MX17OX0kLCBubyAkMHssfTEkLiIsICJDb21wcm92YSBsYSBzdW1hOiBkw7NuYSAkXFxkZnJhY3sxODF9ezkwfSQsIG5vICRcXGRmcmFjezE4MH17OTB9JC4iXSwgImVyciI6IFsiTk9fUkVTVEFfQU5URVBFUklPREUiLCAiIiwgIlRSQUNUQVRfQ09NX0VYQUNURSIsICJDQUxDVUxfRk9Sw4dBVCJdLCAicmVzIjogWyIkMXssfThcXG92ZXJsaW5lezl9ID0gXFxkZnJhY3sxODktMTh9ezkwfSA9IFxcZGZyYWN7MTl9ezEwfSQiLCAiJDB7LH0xXFxvdmVybGluZXsxfSA9IFxcZGZyYWN7MTEtMX17OTB9ID0gXFxkZnJhY3sxfXs5fSQiLCAiJFxcZGZyYWN7MTl9ezEwfSArIFxcZGZyYWN7MX17OX0gPSBcXGRmcmFjezE3MSsxMH17OTB9ID0gXFxkZnJhY3sxODF9ezkwfSQiLCAiJFxcZGZyYWN7MTgxfXs5MH0gXFxuZSAyID0gXFxkZnJhY3sxODB9ezkwfSQ6IGxhIGlndWFsdGF0IMOpcyBGQUxTQSAocGVyIHBvYykuIl19"
+   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJBbCBudW1lcmFkb3IgY2FsIFJFU1RBUiBsYSBwYXJ0IHF1ZSBubyBlcyByZXBldGVpeDogdG90IGVsIG5vbWJyZSBzZW5zZSBjb21hLCBtZW55cyBsYSBwYXJ0IGFudGVyaW9yIGFsIHBlcsOtb2RlLiIsICIiLCAiSGFzIGFycm9kb25pdCBlbHMgZG9zIGRlY2ltYWxzLiAkMXssfThcXG92ZXJsaW5lezl9JCBzw60gcXVlIHZhbCAkMXssfTkkLCBwZXLDsiAkMHssfTFcXG92ZXJsaW5lezF9JCB2YWwgJFxcZGZyYWN7MX17OX0kLCBubyAkMHssfTEkLiIsICJDb21wcm92YSBsYSBzdW1hOiBkb25hICRcXGRmcmFjezE4MX17OTB9JCwgbm8gJFxcZGZyYWN7MTgwfXs5MH0kLiJdLCAiZXJyIjogWyJOT19SRVNUQV9BTlRFUEVSSU9ERSIsICIiLCAiVFJBQ1RBVF9DT01fRVhBQ1RFIiwgIkNBTENVTF9GT1LDh0FUIl0sICJyZXMiOiBbIiQxeyx9OFxcb3ZlcmxpbmV7OX0gPSBcXGRmcmFjezE4OS0xOH17OTB9ID0gXFxkZnJhY3sxOX17MTB9JCIsICIkMHssfTFcXG92ZXJsaW5lezF9ID0gXFxkZnJhY3sxMS0xfXs5MH0gPSBcXGRmcmFjezF9ezl9JCIsICIkXFxkZnJhY3sxOX17MTB9ICsgXFxkZnJhY3sxfXs5fSA9IFxcZGZyYWN7MTcxKzEwfXs5MH0gPSBcXGRmcmFjezE4MX17OTB9JCIsICIkXFxkZnJhY3sxODF9ezkwfSBcXG5lIDIgPSBcXGRmcmFjezE4MH17OTB9JDogbGEgaWd1YWx0YXQgw6lzIEZBTFNBIChwZXIgcG9jKS4iXX0="
   },
   {
    "id": "33d",
@@ -3499,8 +3499,8 @@ window.FULL = {
    "opcions": [
     "Fals: $\\dfrac{3}{9} + \\dfrac{6}{9} = \\dfrac{9}{18}$.",
     "Cert: totes dues bandes valen $1$.",
-    "Fals: dóna $0{,}9$.",
-    "Fals: dóna $0{,}\\overline{9}$, que no arriba a $1$."
+    "Fals: dona $0{,}9$.",
+    "Fals: dona $0{,}\\overline{9}$, que no arriba a $1$."
    ],
    "pistes": [
     "Passa cada decimal a fracció generatriu i compara les dues bandes.",
@@ -3529,7 +3529,7 @@ window.FULL = {
     "$\\dfrac{128}{9999} = 0{,}\\overline{0128}$: el període té $4$ xifres. Divideix $26$ entre $4$ i mira el residu."
    ],
    "nota": "Aquest exercici demana raonament: fixa't que $\\dfrac{1}{9999}$ genera sempre períodes de $4$ xifres.",
-   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJFbCAkOCQgw6lzIGwnw7psdGltYSB4aWZyYSBkZWwgcGVyw61vZGU6IG9jdXBhIGxlcyBwb3NpY2lvbnMgbcO6bHRpcGxlcyBkZSAkNCQuIEVsICQyNiQgbm8gaG8gw6lzLiIsICIiLCAiRWwgJDIkIG9jdXBhIGxlcyBwb3NpY2lvbnMgcXVlIGRvbmVuIHJlc2lkdSAkMyQgZW4gZGl2aWRpciBlbnRyZSAkNCQ7ICQyNiA6IDQkIGTDs25hIHJlc2lkdSAkMiQuIiwgIkVsICQwJCBvY3VwYSBsZXMgcG9zaWNpb25zICQxLCA1LCA5LFxcZG90cyQgKGxlcyBxdWUgZG9uZW4gcmVzaWR1ICQxJCkuIExhICQyNiQgZMOzbmEgcmVzaWR1ICQyJC4iXSwgImVyciI6IFsiVUxUSU1BX1hJRlJBIiwgIiIsICJERVNQTEFDQU1FTlQiLCAiREVTUExBQ0FNRU5UIl0sICJyZXMiOiBbIiRcXGRmcmFjezEyOH17OTk5OX0gPSAweyx9MDEyOFxcLDAxMjhcXCwwMTI4XFxkb3RzID0gMHssfVxcb3ZlcmxpbmV7MDEyOH0kIiwgIkVsIHBlcsOtb2RlICQwMTI4JCB0w6kgJDQkIHhpZnJlcywgbyBzaWd1aSBxdWUgbGEgeGlmcmEgZXMgcmVwZXRlaXggY2FkYSAkNCQgcG9zaWNpb25zLiIsICIkMjYgPSA0XFxjZG90IDYgKyAyJDogbGEgeGlmcmEgJDI2JCDDqXMgbGEgbWF0ZWl4YSBxdWUgbGEgJDIkYSBkZWwgcGVyw61vZGUuIiwgIkxhICQyJGEgeGlmcmEgZGUgJDAxMjgkIMOpcyAkXFxtYXRoYmZ7MX0kLiJdfQ=="
+   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJFbCAkOCQgw6lzIGwnw7psdGltYSB4aWZyYSBkZWwgcGVyw61vZGU6IG9jdXBhIGxlcyBwb3NpY2lvbnMgbcO6bHRpcGxlcyBkZSAkNCQuIEVsICQyNiQgbm8gaG8gw6lzLiIsICIiLCAiRWwgJDIkIG9jdXBhIGxlcyBwb3NpY2lvbnMgcXVlIGRvbmVuIHJlc2lkdSAkMyQgZW4gZGl2aWRpciBlbnRyZSAkNCQ7ICQyNiA6IDQkIGRvbmEgcmVzaWR1ICQyJC4iLCAiRWwgJDAkIG9jdXBhIGxlcyBwb3NpY2lvbnMgJDEsIDUsIDksXFxkb3RzJCAobGVzIHF1ZSBkb25lbiByZXNpZHUgJDEkKS4gTGEgJDI2JCBkb25hIHJlc2lkdSAkMiQuIl0sICJlcnIiOiBbIlVMVElNQV9YSUZSQSIsICIiLCAiREVTUExBQ0FNRU5UIiwgIkRFU1BMQUNBTUVOVCJdLCAicmVzIjogWyIkXFxkZnJhY3sxMjh9ezk5OTl9ID0gMHssfTAxMjhcXCwwMTI4XFwsMDEyOFxcZG90cyA9IDB7LH1cXG92ZXJsaW5lezAxMjh9JCIsICJFbCBwZXLDrW9kZSAkMDEyOCQgdMOpICQ0JCB4aWZyZXMsIG8gc2lndWkgcXVlIGxhIHhpZnJhIGVzIHJlcGV0ZWl4IGNhZGEgJDQkIHBvc2ljaW9ucy4iLCAiJDI2ID0gNFxcY2RvdCA2ICsgMiQ6IGxhIHhpZnJhICQyNiQgw6lzIGxhIG1hdGVpeGEgcXVlIGxhICQyJGEgZGVsIHBlcsOtb2RlLiIsICJMYSAkMiRhIHhpZnJhIGRlICQwMTI4JCDDqXMgJFxcbWF0aGJmezF9JC4iXX0="
   }
  ]
 };

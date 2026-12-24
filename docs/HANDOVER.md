@@ -736,7 +736,7 @@ llegint. Val la pena saber-los perquè són els patrons que es repeteixen:
    el valor correcte no es pot marcar com a errònia, digui el que digui el
    text. Substituït per `2·(4/10)(6/10)=12/25`, que modela comptar els dos
    ordres quan se'n demana un. **Hi ha prova nova**: vegeu
-   `tests/test_opcions_distintes.py`.
+   `tests/test_opcions_distintes.py` (i, des del 24/12/2026, `tests/test_missatges.py`).
 2. **Unitats de les figures** — el patró `"%g cm" % valor` portava la unitat
    cablejada i el separador decimal amb punt. El 7/130 i el 7/140b-d deien
    metres a l'enunciat i centímetres a la figura, i el 140c mostrava

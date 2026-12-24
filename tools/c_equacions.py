@@ -1871,9 +1871,8 @@ Q("90", 90, "", B5, tipus="A",
   "quadrats és 567.",
   correcta="$283$ i $284$",
   distractors=[D("$282$ i $283$", "TERME_OBLIDAT_OPERACIO",
-     "Comprova-ho: $283^2-282^2=161\\,845-79\\,524$... millor "
-     "torna a plantejar l'equació $(x+1)^2-x^2=567$ i resol-la des "
-     "de zero."),
+     "Comprova-ho: $283^2-282^2=80\\,089-79\\,524=565$, i ha de donar $567$. "
+     "Torna a resoldre $(x+1)^2-x^2=567$."),
    D("$283$ i $285$", "DESPLACAMENT_INDEX",
      "\"Consecutius\" vol dir que difereixen en $1$, no en $2$: si "
      "un és $x$, l'altre és $x+1$."),
@@ -2023,8 +2022,8 @@ Q("96", 96, "", B5, tipus="A",
      "m$^2$, molt més gran que tota la sala; revisa l'equació "
      "$300\\cdot L^2=48$."),
    D("$1{,}25$ m de costat", "DIVISIO_QUOCIENT_RESIDU_CANVIATS",
-     "Aquest valor surt de dividir $300$ entre $48$ enlloc de $48$ "
-     "entre $300$ dins de l'equació $300\\cdot L^2=48$.")],
+     "Aquest valor surt de dividir $300$ entre $48$ en lloc de $48$ entre "
+     "$300$ dins de l'equació $300\\cdot L^2=48$.")],
   pistes=["La superfície de la sala és $8\\cdot6=48$ m$^2$. Si $L$ és el "
    "costat d'una rajola, la seva àrea és $L^2$.",
    "Com que se n'han fet servir $300$ per cobrir tota la sala: "

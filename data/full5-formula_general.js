@@ -151,7 +151,7 @@ window.FULL = {
  "errors": {
   "FACTOR_OBLIDAT": "T'has deixat pel camí un dels factors en combinar els exponents.",
   "ORDRE_MULTIPLICACIO_DIVISIO": "La divisió i la multiplicació tenen la mateixa prioritat i es fan d'esquerra a dreta: no es pot agrupar la multiplicació primer perquè \"queda més bé\".",
-  "PARITAT_EXPONENT": "Revisa la paritat de l'exponent: amb exponent parell, una base negativa dóna resultat positiu; amb exponent senar, el resultat es queda negatiu.",
+  "PARITAT_EXPONENT": "Revisa la paritat de l'exponent: amb exponent parell, una base negativa dona resultat positiu; amb exponent senar, el resultat es queda negatiu.",
   "POTENCIA_COM_PRODUCTE": "$x^2$ no és $2x$: és $x\\cdot x$. Prova-ho amb $x=3$, que dona $9$ i no $6$.",
   "PRODUCTE_CREUAT": "Per multiplicar fraccions es fa numerador per numerador i denominador per denominador. Creuar-los és el que es fa per COMPARAR-les, no per multiplicar-les.",
   "SIGNE_FINAL": "El resultat té el signe canviat. Revisa quin dels dos termes és més gran en valor absolut.",
@@ -204,7 +204,7 @@ window.FULL = {
     "$\\Delta=(-6)^2-4\\cdot1\\cdot5$."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDAsICJkaWFnIjogWyIiLCAiJCgtNileMj0rMzYkLCBubyAkLTM2JC4gUmV2aXNhIGxhIHBhcml0YXQgZGUgbCdleHBvbmVudDogYW1iIGV4cG9uZW50IHBhcmVsbCwgdW5hIGJhc2UgbmVnYXRpdmEgZMOzbmEgcmVzdWx0YXQgcG9zaXRpdTsgYW1iIGV4cG9uZW50IHNlbmFyLCBlbCByZXN1bHRhdCBlcyBxdWVkYSBuZWdhdGl1LiIsICJIYXMgc3VtYXQgJDRhYyQuIExhIGbDs3JtdWxhIGVsIFJFU1RBOiAkMzYtMjAkLiIsICIkYl4yPSgtNileMj0zNiQsIG5vICQyXFxjZG90KC02KT0tMTIkLiAkeF4yJCBubyDDqXMgJDJ4JDogw6lzICR4XFxjZG90IHgkLiBQcm92YS1obyBhbWIgJHg9MyQsIHF1ZSBkb25hICQ5JCBpIG5vICQ2JC4iXSwgImVyciI6IFsiIiwgIlBBUklUQVRfRVhQT05FTlQiLCAiU1VNQV9FTl9MTE9DX1JFU1RBIiwgIlBPVEVOQ0lBX0NPTV9QUk9EVUNURSJdLCAicmVzIjogWyIkYT0xLFxcIGI9LTYsXFwgYz01JCIsICIkXFxEZWx0YT0oLTYpXjItNFxcY2RvdDFcXGNkb3Q1PTM2LTIwPTE2JCJdfQ=="
+   "clau": "eyJvayI6IDAsICJkaWFnIjogWyIiLCAiJCgtNileMj0rMzYkLCBubyAkLTM2JC4gUmV2aXNhIGxhIHBhcml0YXQgZGUgbCdleHBvbmVudDogYW1iIGV4cG9uZW50IHBhcmVsbCwgdW5hIGJhc2UgbmVnYXRpdmEgZG9uYSByZXN1bHRhdCBwb3NpdGl1OyBhbWIgZXhwb25lbnQgc2VuYXIsIGVsIHJlc3VsdGF0IGVzIHF1ZWRhIG5lZ2F0aXUuIiwgIkhhcyBzdW1hdCAkNGFjJC4gTGEgZsOzcm11bGEgZWwgUkVTVEE6ICQzNi0yMCQuIiwgIiRiXjI9KC02KV4yPTM2JCwgbm8gJDJcXGNkb3QoLTYpPS0xMiQuICR4XjIkIG5vIMOpcyAkMngkOiDDqXMgJHhcXGNkb3QgeCQuIFByb3ZhLWhvIGFtYiAkeD0zJCwgcXVlIGRvbmEgJDkkIGkgbm8gJDYkLiJdLCAiZXJyIjogWyIiLCAiUEFSSVRBVF9FWFBPTkVOVCIsICJTVU1BX0VOX0xMT0NfUkVTVEEiLCAiUE9URU5DSUFfQ09NX1BST0RVQ1RFIl0sICJyZXMiOiBbIiRhPTEsXFwgYj0tNixcXCBjPTUkIiwgIiRcXERlbHRhPSgtNileMi00XFxjZG90MVxcY2RvdDU9MzYtMjA9MTYkIl19"
   },
   {
    "id": "80a",

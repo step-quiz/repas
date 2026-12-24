@@ -139,7 +139,7 @@ window.FULL = {
   "ORDRE_DIVISIONS": "El que hi ha entre claudàtors s'ha de resoldre primer: no es poden restar tots els exponents seguits com si no hi hagués claudàtor.",
   "ORDRE_MULTIPLICACIO_DIVISIO": "La divisió i la multiplicació tenen la mateixa prioritat i es fan d'esquerra a dreta: no es pot agrupar la multiplicació primer perquè \"queda més bé\".",
   "ORDRE_RESTA": "Has restat en l'ordre equivocat: revisa quin terme ha d'anar primer.",
-  "PARITAT_EXPONENT": "Revisa la paritat de l'exponent: amb exponent parell, una base negativa dóna resultat positiu; amb exponent senar, el resultat es queda negatiu.",
+  "PARITAT_EXPONENT": "Revisa la paritat de l'exponent: amb exponent parell, una base negativa dona resultat positiu; amb exponent senar, el resultat es queda negatiu.",
   "POTENCIA_DE_SUMA": "Aquí els dos nombres es MULTIPLIQUEN dins del parèntesi, no se sumen: la potència és d'un producte, $(a\\cdot b)^n$, no d'una suma, $(a+b)^n$.",
   "POTENCIA_PRODUCTE_UN_FACTOR": "L'exponent afecta TOTS els factors del producte, no només un: $(a\\cdot b)^n=a^n\\cdot b^n$.",
   "POTENCIA_QUOCIENT_UN_FACTOR": "L'exponent afecta els dos termes del quocient, no només un: $(a:b)^n=a^n:b^n$.",
@@ -277,7 +277,7 @@ window.FULL = {
     "$(-4)^9\\cdot(-4)^5\\cdot(-4)^1=(-4)^{15}$. Com que l'exponent és senar, el resultat és negatiu."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJUJ2hhcyBkZWl4YXQgcGVsIGNhbcOtIGVsIHRlcmNlciBmYWN0b3IsICQoLTQpXjEkOiBzZW5zZSBlbGwgbCdleHBvbmVudCBmaW5hbCBubyDDqXMgY29ycmVjdGUuIiwgIlVuIGNvcCBzaW1wbGlmaWNhdCBhICQoLTQpXnsxNX0kLCBoYXMgY2FudmlhdCBkZSBsbG9jIGxhIGJhc2UgaSBsJ2V4cG9uZW50LiIsICIiLCAiUmV2aXNhIGxhIHBhcml0YXQgZGUgbCdleHBvbmVudDogYW1iIGV4cG9uZW50IHBhcmVsbCwgdW5hIGJhc2UgbmVnYXRpdmEgZMOzbmEgcmVzdWx0YXQgcG9zaXRpdTsgYW1iIGV4cG9uZW50IHNlbmFyLCBlbCByZXN1bHRhdCBlcyBxdWVkYSBuZWdhdGl1LiJdLCAiZXJyIjogWyJGQUNUT1JfT0JMSURBVCIsICJCQVNFX0VYUE9ORU5UX0lOVEVSQ0FOVklBVFMiLCAiIiwgIlBBUklUQVRfRVhQT05FTlQiXSwgInJlcyI6IFsiJCgtNCleOVxcY2RvdCgtNCleNVxcY2RvdCgtNCk9KC00KV57OSs1KzF9PSgtNCleezE1fT0tMVxcLDA3M1xcLDc0MVxcLDgyNCQiXX0="
+   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJUJ2hhcyBkZWl4YXQgcGVsIGNhbcOtIGVsIHRlcmNlciBmYWN0b3IsICQoLTQpXjEkOiBzZW5zZSBlbGwgbCdleHBvbmVudCBmaW5hbCBubyDDqXMgY29ycmVjdGUuIiwgIlVuIGNvcCBzaW1wbGlmaWNhdCBhICQoLTQpXnsxNX0kLCBoYXMgY2FudmlhdCBkZSBsbG9jIGxhIGJhc2UgaSBsJ2V4cG9uZW50LiIsICIiLCAiUmV2aXNhIGxhIHBhcml0YXQgZGUgbCdleHBvbmVudDogYW1iIGV4cG9uZW50IHBhcmVsbCwgdW5hIGJhc2UgbmVnYXRpdmEgZG9uYSByZXN1bHRhdCBwb3NpdGl1OyBhbWIgZXhwb25lbnQgc2VuYXIsIGVsIHJlc3VsdGF0IGVzIHF1ZWRhIG5lZ2F0aXUuIl0sICJlcnIiOiBbIkZBQ1RPUl9PQkxJREFUIiwgIkJBU0VfRVhQT05FTlRfSU5URVJDQU5WSUFUUyIsICIiLCAiUEFSSVRBVF9FWFBPTkVOVCJdLCAicmVzIjogWyIkKC00KV45XFxjZG90KC00KV41XFxjZG90KC00KT0oLTQpXns5KzUrMX09KC00KV57MTV9PS0xXFwsMDczXFwsNzQxXFwsODI0JCJdfQ=="
   },
   {
    "id": "35e",
@@ -299,7 +299,7 @@ window.FULL = {
     "$(-4)^9:(-4)^5:(-4)=(-4)^{9-5-1}=(-4)^3$. Com que l'exponent és senar, el resultat és negatiu."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDAsICJkaWFnIjogWyIiLCAiSGFzIGNhbGN1bGF0ICQoLTQpXjU6KC00KV40JCBwcmltZXIsIGNvbSBzaSBlbCBzZWdvbiBpIGVsIHRlcmNlciB0ZXJtZSBhbmVzc2luIGp1bnRzLiBFbCBxdWUgaGkgaGEgZW50cmUgY2xhdWTDoHRvcnMgcydoYSBkZSByZXNvbGRyZSBwcmltZXI6IG5vIGVzIHBvZGVuIHJlc3RhciB0b3RzIGVscyBleHBvbmVudHMgc2VndWl0cyBjb20gc2kgbm8gaGkgaGFndcOpcyBjbGF1ZMOgdG9yLiIsICJFbiBkaXZpZGlyIHBvdMOobmNpZXMgZGUgbGEgbWF0ZWl4YSBiYXNlLCBlbHMgZXhwb25lbnRzIGVzIFJFU1RFTiwgbm8gc2Ugc3VtZW46ICRhXm06YV5uPWFee20tbn0kLiIsICJSZXZpc2EgbGEgcGFyaXRhdCBkZSBsJ2V4cG9uZW50OiBhbWIgZXhwb25lbnQgcGFyZWxsLCB1bmEgYmFzZSBuZWdhdGl2YSBkw7NuYSByZXN1bHRhdCBwb3NpdGl1OyBhbWIgZXhwb25lbnQgc2VuYXIsIGVsIHJlc3VsdGF0IGVzIHF1ZWRhIG5lZ2F0aXUuIl0sICJlcnIiOiBbIiIsICJPUkRSRV9ESVZJU0lPTlMiLCAiRVhQT05FTlRTX1NVTUFUU19RVU9DSUVOVCIsICJQQVJJVEFUX0VYUE9ORU5UIl0sICJyZXMiOiBbIiQoLTQpXjk6KC00KV41OigtNCk9KC00KV57OS01LTF9PSgtNCleMz0tNjQkIl19"
+   "clau": "eyJvayI6IDAsICJkaWFnIjogWyIiLCAiSGFzIGNhbGN1bGF0ICQoLTQpXjU6KC00KV40JCBwcmltZXIsIGNvbSBzaSBlbCBzZWdvbiBpIGVsIHRlcmNlciB0ZXJtZSBhbmVzc2luIGp1bnRzLiBFbCBxdWUgaGkgaGEgZW50cmUgY2xhdWTDoHRvcnMgcydoYSBkZSByZXNvbGRyZSBwcmltZXI6IG5vIGVzIHBvZGVuIHJlc3RhciB0b3RzIGVscyBleHBvbmVudHMgc2VndWl0cyBjb20gc2kgbm8gaGkgaGFndcOpcyBjbGF1ZMOgdG9yLiIsICJFbiBkaXZpZGlyIHBvdMOobmNpZXMgZGUgbGEgbWF0ZWl4YSBiYXNlLCBlbHMgZXhwb25lbnRzIGVzIFJFU1RFTiwgbm8gc2Ugc3VtZW46ICRhXm06YV5uPWFee20tbn0kLiIsICJSZXZpc2EgbGEgcGFyaXRhdCBkZSBsJ2V4cG9uZW50OiBhbWIgZXhwb25lbnQgcGFyZWxsLCB1bmEgYmFzZSBuZWdhdGl2YSBkb25hIHJlc3VsdGF0IHBvc2l0aXU7IGFtYiBleHBvbmVudCBzZW5hciwgZWwgcmVzdWx0YXQgZXMgcXVlZGEgbmVnYXRpdS4iXSwgImVyciI6IFsiIiwgIk9SRFJFX0RJVklTSU9OUyIsICJFWFBPTkVOVFNfU1VNQVRTX1FVT0NJRU5UIiwgIlBBUklUQVRfRVhQT05FTlQiXSwgInJlcyI6IFsiJCgtNCleOTooLTQpXjU6KC00KT0oLTQpXns5LTUtMX09KC00KV4zPS02NCQiXX0="
   },
   {
    "id": "35f",
@@ -695,7 +695,7 @@ window.FULL = {
     "Suma els exponents: $3+2=5$, que és senar, de manera que el resultat és negatiu."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJFbiBtdWx0aXBsaWNhciBwb3TDqG5jaWVzIGRlIGxhIG1hdGVpeGEgYmFzZSwgZWxzIGV4cG9uZW50cyBzZSBTVU1FTiwgbm8gZXMgbXVsdGlwbGlxdWVuOiAkYV5tXFxjZG90IGFebj1hXnttK259JC4iLCAiIiwgIlQnaGFzIGRlaXhhdCBwZWwgY2Ftw60gZWwgZmFjdG9yICRcXGxlZnQoLVxcZGZyYWMzNlxccmlnaHQpXjIkLiBUJ2hhcyBkZWl4YXQgcGVsIGNhbcOtIHVuIGRlbHMgZmFjdG9ycyBlbiBjb21iaW5hciBlbHMgZXhwb25lbnRzLiIsICJMJ2V4cG9uZW50IGZpbmFsLCAkNSQsIMOpcyBzZW5hcjogZWwgcmVzdWx0YXQgcydoYSBkZSBxdWVkYXIgbmVnYXRpdS4gUmV2aXNhIGxhIHBhcml0YXQgZGUgbCdleHBvbmVudDogYW1iIGV4cG9uZW50IHBhcmVsbCwgdW5hIGJhc2UgbmVnYXRpdmEgZMOzbmEgcmVzdWx0YXQgcG9zaXRpdTsgYW1iIGV4cG9uZW50IHNlbmFyLCBlbCByZXN1bHRhdCBlcyBxdWVkYSBuZWdhdGl1LiJdLCAiZXJyIjogWyJFWFBPTkVOVFNfTVVMVElQTElDQVRTIiwgIiIsICJGQUNUT1JfT0JMSURBVCIsICJQQVJJVEFUX0VYUE9ORU5UIl0sICJyZXMiOiBbIiQtXFxkZnJhYzM2PS1cXGRmcmFjMTIkOyAkXFxsZWZ0KC1cXGRmcmFjMTJcXHJpZ2h0KV4zXFxjZG90XFxsZWZ0KC1cXGRmcmFjMTJcXHJpZ2h0KV4yPVxcbGVmdCgtXFxkZnJhYzEyXFxyaWdodCleezV9PS1cXGRmcmFjezF9ezMyfSQiXX0="
+   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJFbiBtdWx0aXBsaWNhciBwb3TDqG5jaWVzIGRlIGxhIG1hdGVpeGEgYmFzZSwgZWxzIGV4cG9uZW50cyBzZSBTVU1FTiwgbm8gZXMgbXVsdGlwbGlxdWVuOiAkYV5tXFxjZG90IGFebj1hXnttK259JC4iLCAiIiwgIlQnaGFzIGRlaXhhdCBwZWwgY2Ftw60gZWwgZmFjdG9yICRcXGxlZnQoLVxcZGZyYWMzNlxccmlnaHQpXjIkLiBUJ2hhcyBkZWl4YXQgcGVsIGNhbcOtIHVuIGRlbHMgZmFjdG9ycyBlbiBjb21iaW5hciBlbHMgZXhwb25lbnRzLiIsICJMJ2V4cG9uZW50IGZpbmFsLCAkNSQsIMOpcyBzZW5hcjogZWwgcmVzdWx0YXQgcydoYSBkZSBxdWVkYXIgbmVnYXRpdS4gUmV2aXNhIGxhIHBhcml0YXQgZGUgbCdleHBvbmVudDogYW1iIGV4cG9uZW50IHBhcmVsbCwgdW5hIGJhc2UgbmVnYXRpdmEgZG9uYSByZXN1bHRhdCBwb3NpdGl1OyBhbWIgZXhwb25lbnQgc2VuYXIsIGVsIHJlc3VsdGF0IGVzIHF1ZWRhIG5lZ2F0aXUuIl0sICJlcnIiOiBbIkVYUE9ORU5UU19NVUxUSVBMSUNBVFMiLCAiIiwgIkZBQ1RPUl9PQkxJREFUIiwgIlBBUklUQVRfRVhQT05FTlQiXSwgInJlcyI6IFsiJC1cXGRmcmFjMzY9LVxcZGZyYWMxMiQ7ICRcXGxlZnQoLVxcZGZyYWMxMlxccmlnaHQpXjNcXGNkb3RcXGxlZnQoLVxcZGZyYWMxMlxccmlnaHQpXjI9XFxsZWZ0KC1cXGRmcmFjMTJcXHJpZ2h0KV57NX09LVxcZGZyYWN7MX17MzJ9JCJdfQ=="
   }
  ]
 };

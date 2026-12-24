@@ -462,7 +462,7 @@ item_cert("33b", "b", r"$1{,}\overline{3} : 3 = 0{,}\overline{4}$", _e33b, _d33b
            r"$0{,}\overline{4} = \dfrac{4}{9}$: la igualtat és certa."],
           [(r"Fals: $\dfrac{4}{3} : 3 = \dfrac{4}{3}\cdot 3 = 4$.", "DIVISIO_INVERTIDA",
             "Dividir entre $3$ és multiplicar per $\\dfrac{1}{3}$, no per $3$."),
-           (r"Fals: $1{,}\overline{3} = \dfrac{13}{9}$, i dividit entre $3$ no dóna $\dfrac{4}{9}$.",
+           (r"Fals: $1{,}\overline{3} = \dfrac{13}{9}$, i dividit entre $3$ no dona $\dfrac{4}{9}$.",
             "NO_RESTA_ANTEPERIODE", TAX["NO_RESTA_ANTEPERIODE"]),
            (r"Fals: $1{,}3 : 3 = 0{,}4\overline{3}$, que no és $0{,}\overline{4}$.",
             "TRACTAT_COM_EXACTE", TAX["TRACTAT_COM_EXACTE"])],
@@ -479,7 +479,7 @@ item_cert("33c", "c", r"$1{,}8\overline{9} + 0{,}1\overline{1} = 2$", _e33c, F(2
             "Has arrodonit els dos decimals. $1{,}8\\overline{9}$ sí que val $1{,}9$, "
             "però $0{,}1\\overline{1}$ val $\\dfrac{1}{9}$, no $0{,}1$."),
            (r"Cert: totes dues bandes valen $\dfrac{180}{90}$.", "CALCUL_FORÇAT",
-            "Comprova la suma: dóna $\\dfrac{181}{90}$, no $\\dfrac{180}{90}$."),
+            "Comprova la suma: dona $\\dfrac{181}{90}$, no $\\dfrac{180}{90}$."),
            (r"Fals: l'esquerra val $\dfrac{20}{9}$.", "NO_RESTA_ANTEPERIODE",
             TAX["NO_RESTA_ANTEPERIODE"])],
           r"No arrodoneixis: $0{,}1\overline{1}$ no és $0{,}1$. Passa cada "
@@ -504,11 +504,11 @@ _e33e = per_frac(0, "", "3") + per_frac(0, "", "6")
 item_cert("33e", "e", r"$0{,}\overline{3} + 0{,}\overline{6} = 1$", _e33e, F(1, 1),
           [r"$0{,}\overline{3} = \dfrac{3}{9}$ \quad i \quad $0{,}\overline{6} = \dfrac{6}{9}$",
            r"$\dfrac{3}{9} + \dfrac{6}{9} = \dfrac{9}{9} = 1$: cert."],
-          [(r"Fals: dóna $0{,}\overline{9}$, que no arriba a $1$.",
+          [(r"Fals: dona $0{,}\overline{9}$, que no arriba a $1$.",
             "INFINIT_MAI_ARRIBA", TAX["INFINIT_MAI_ARRIBA"]),
            (r"Fals: $\dfrac{3}{9} + \dfrac{6}{9} = \dfrac{9}{18}$.", "SUMA_NUMERADORS",
             TAX["SUMA_NUMERADORS"]),
-           (r"Fals: dóna $0{,}9$.", "TRACTAT_COM_EXACTE", TAX["TRACTAT_COM_EXACTE"])],
+           (r"Fals: dona $0{,}9$.", "TRACTAT_COM_EXACTE", TAX["TRACTAT_COM_EXACTE"])],
           r"Tots dos són periòdics purs d'una xifra: un $9$ al denominador. "
           r"Suma les dues fraccions i compara el resultat amb $1$.")
 
@@ -518,10 +518,10 @@ Q("34", 34, "", B, tipus="C",
   correcta="1",
   distractors=[D("0", "DESPLACAMENT",
      r"El $0$ ocupa les posicions $1, 5, 9,\dots$ (les que donen residu $1$). "
-     r"La $26$ dóna residu $2$."),
+     r"La $26$ dona residu $2$."),
    D("2", "DESPLACAMENT",
      r"El $2$ ocupa les posicions que donen residu $3$ en dividir entre $4$; "
-     r"$26 : 4$ dóna residu $2$."),
+     r"$26 : 4$ dona residu $2$."),
    D("8", "ULTIMA_XIFRA",
      r"El $8$ és l'última xifra del període: ocupa les posicions múltiples de $4$. "
      r"El $26$ no ho és.")],

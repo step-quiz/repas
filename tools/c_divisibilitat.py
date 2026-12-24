@@ -111,7 +111,7 @@ def item_mcm(qid, ex, ap, ns, ex_text, enunciat, pistes=None):
           "Això és el m.c.d., el divisor comú més gran. El m.c.m. és un múltiple: "
           "ha de ser més gran o igual que tots els nombres."),
         D(prod, "PRODUCTE",
-          "Multiplicar-los sempre dóna un múltiple comú, però no el més petit "
+          "Multiplicar-los sempre dona un múltiple comú, però no el més petit "
           "(només coincideix si el m.c.d. és $1$)."),
         D(max(abs(n) for n in ns), "EL_MES_GRAN",
           "El més gran només és el m.c.m. si és múltiple de tots els altres."),
@@ -167,7 +167,8 @@ Q("5b", 5, "b", B, tipus="A", enunciat=r"$-432$", correcta="-" + _p2,
    D(r"-2^{4}\cdot 9", "FACTOR_NO_PRIMER",
      r"$9$ no és primer: $9 = 3^{2}$. I a més en falta un: $432 = 2^{4}\cdot 3^{3}$.")],
   pistes=["Treu primer el signe i descompon $432$.",
-   "$432 : 2 = 216 : 2 = 108 : 2 = 54 : 2 = 27$."],
+   "$432:2=216$, $216:2=108$, $108:2=54$ i $54:2=27$: quatre dosos, i queda "
+   "$27$."],
   resolucio=[r"$432 = 2^{4}\cdot 27$", r"$27 = 3^{3}$",
    r"$-432 = -2^{4}\cdot 3^{3}$"],
   ex_text=E5)

@@ -150,7 +150,7 @@ window.FULL = {
   "ORDRE_DIVISIONS": "El que hi ha entre claudàtors s'ha de resoldre primer: no es poden restar tots els exponents seguits com si no hi hagués claudàtor.",
   "ORDRE_MULTIPLICACIO_DIVISIO": "La divisió i la multiplicació tenen la mateixa prioritat i es fan d'esquerra a dreta: no es pot agrupar la multiplicació primer perquè \"queda més bé\".",
   "ORDRE_RESTA": "Has restat en l'ordre equivocat: revisa quin terme ha d'anar primer.",
-  "PARITAT_EXPONENT": "Revisa la paritat de l'exponent: amb exponent parell, una base negativa dóna resultat positiu; amb exponent senar, el resultat es queda negatiu.",
+  "PARITAT_EXPONENT": "Revisa la paritat de l'exponent: amb exponent parell, una base negativa dona resultat positiu; amb exponent senar, el resultat es queda negatiu.",
   "POTENCIA_10": "El denominador d'un decimal exacte és una potència de $10$ amb tants zeros com xifres decimals hi ha. Torna-les a comptar.",
   "POTENCIA_APLICADA_MALAMENT": "La potència no s'ha aplicat a tot el que havia d'afectar: mira bé què queda dins del parèntesi.",
   "POTENCIA_DE_SUMA": "Aquí els dos nombres es MULTIPLIQUEN dins del parèntesi, no se sumen: la potència és d'un producte, $(a\\cdot b)^n$, no d'una suma, $(a+b)^n$.",
@@ -295,7 +295,7 @@ window.FULL = {
     "$(-4)^9\\cdot(-4)^5\\cdot(-4)^1=(-4)^{15}$. Com que l'exponent és senar, el resultat és negatiu."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJUJ2hhcyBkZWl4YXQgcGVsIGNhbcOtIGVsIHRlcmNlciBmYWN0b3IsICQoLTQpXjEkOiBzZW5zZSBlbGwgbCdleHBvbmVudCBmaW5hbCBubyDDqXMgY29ycmVjdGUuIiwgIlVuIGNvcCBzaW1wbGlmaWNhdCBhICQoLTQpXnsxNX0kLCBoYXMgY2FudmlhdCBkZSBsbG9jIGxhIGJhc2UgaSBsJ2V4cG9uZW50LiIsICIiLCAiUmV2aXNhIGxhIHBhcml0YXQgZGUgbCdleHBvbmVudDogYW1iIGV4cG9uZW50IHBhcmVsbCwgdW5hIGJhc2UgbmVnYXRpdmEgZMOzbmEgcmVzdWx0YXQgcG9zaXRpdTsgYW1iIGV4cG9uZW50IHNlbmFyLCBlbCByZXN1bHRhdCBlcyBxdWVkYSBuZWdhdGl1LiJdLCAiZXJyIjogWyJGQUNUT1JfT0JMSURBVCIsICJCQVNFX0VYUE9ORU5UX0lOVEVSQ0FOVklBVFMiLCAiIiwgIlBBUklUQVRfRVhQT05FTlQiXSwgInJlcyI6IFsiJCgtNCleOVxcY2RvdCgtNCleNVxcY2RvdCgtNCk9KC00KV57OSs1KzF9PSgtNCleezE1fT0tMVxcLDA3M1xcLDc0MVxcLDgyNCQiXX0="
+   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJUJ2hhcyBkZWl4YXQgcGVsIGNhbcOtIGVsIHRlcmNlciBmYWN0b3IsICQoLTQpXjEkOiBzZW5zZSBlbGwgbCdleHBvbmVudCBmaW5hbCBubyDDqXMgY29ycmVjdGUuIiwgIlVuIGNvcCBzaW1wbGlmaWNhdCBhICQoLTQpXnsxNX0kLCBoYXMgY2FudmlhdCBkZSBsbG9jIGxhIGJhc2UgaSBsJ2V4cG9uZW50LiIsICIiLCAiUmV2aXNhIGxhIHBhcml0YXQgZGUgbCdleHBvbmVudDogYW1iIGV4cG9uZW50IHBhcmVsbCwgdW5hIGJhc2UgbmVnYXRpdmEgZG9uYSByZXN1bHRhdCBwb3NpdGl1OyBhbWIgZXhwb25lbnQgc2VuYXIsIGVsIHJlc3VsdGF0IGVzIHF1ZWRhIG5lZ2F0aXUuIl0sICJlcnIiOiBbIkZBQ1RPUl9PQkxJREFUIiwgIkJBU0VfRVhQT05FTlRfSU5URVJDQU5WSUFUUyIsICIiLCAiUEFSSVRBVF9FWFBPTkVOVCJdLCAicmVzIjogWyIkKC00KV45XFxjZG90KC00KV41XFxjZG90KC00KT0oLTQpXns5KzUrMX09KC00KV57MTV9PS0xXFwsMDczXFwsNzQxXFwsODI0JCJdfQ=="
   },
   {
    "id": "35e",
@@ -317,7 +317,7 @@ window.FULL = {
     "$(-4)^9:(-4)^5:(-4)=(-4)^{9-5-1}=(-4)^3$. Com que l'exponent és senar, el resultat és negatiu."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDAsICJkaWFnIjogWyIiLCAiSGFzIGNhbGN1bGF0ICQoLTQpXjU6KC00KV40JCBwcmltZXIsIGNvbSBzaSBlbCBzZWdvbiBpIGVsIHRlcmNlciB0ZXJtZSBhbmVzc2luIGp1bnRzLiBFbCBxdWUgaGkgaGEgZW50cmUgY2xhdWTDoHRvcnMgcydoYSBkZSByZXNvbGRyZSBwcmltZXI6IG5vIGVzIHBvZGVuIHJlc3RhciB0b3RzIGVscyBleHBvbmVudHMgc2VndWl0cyBjb20gc2kgbm8gaGkgaGFndcOpcyBjbGF1ZMOgdG9yLiIsICJFbiBkaXZpZGlyIHBvdMOobmNpZXMgZGUgbGEgbWF0ZWl4YSBiYXNlLCBlbHMgZXhwb25lbnRzIGVzIFJFU1RFTiwgbm8gc2Ugc3VtZW46ICRhXm06YV5uPWFee20tbn0kLiIsICJSZXZpc2EgbGEgcGFyaXRhdCBkZSBsJ2V4cG9uZW50OiBhbWIgZXhwb25lbnQgcGFyZWxsLCB1bmEgYmFzZSBuZWdhdGl2YSBkw7NuYSByZXN1bHRhdCBwb3NpdGl1OyBhbWIgZXhwb25lbnQgc2VuYXIsIGVsIHJlc3VsdGF0IGVzIHF1ZWRhIG5lZ2F0aXUuIl0sICJlcnIiOiBbIiIsICJPUkRSRV9ESVZJU0lPTlMiLCAiRVhQT05FTlRTX1NVTUFUU19RVU9DSUVOVCIsICJQQVJJVEFUX0VYUE9ORU5UIl0sICJyZXMiOiBbIiQoLTQpXjk6KC00KV41OigtNCk9KC00KV57OS01LTF9PSgtNCleMz0tNjQkIl19"
+   "clau": "eyJvayI6IDAsICJkaWFnIjogWyIiLCAiSGFzIGNhbGN1bGF0ICQoLTQpXjU6KC00KV40JCBwcmltZXIsIGNvbSBzaSBlbCBzZWdvbiBpIGVsIHRlcmNlciB0ZXJtZSBhbmVzc2luIGp1bnRzLiBFbCBxdWUgaGkgaGEgZW50cmUgY2xhdWTDoHRvcnMgcydoYSBkZSByZXNvbGRyZSBwcmltZXI6IG5vIGVzIHBvZGVuIHJlc3RhciB0b3RzIGVscyBleHBvbmVudHMgc2VndWl0cyBjb20gc2kgbm8gaGkgaGFndcOpcyBjbGF1ZMOgdG9yLiIsICJFbiBkaXZpZGlyIHBvdMOobmNpZXMgZGUgbGEgbWF0ZWl4YSBiYXNlLCBlbHMgZXhwb25lbnRzIGVzIFJFU1RFTiwgbm8gc2Ugc3VtZW46ICRhXm06YV5uPWFee20tbn0kLiIsICJSZXZpc2EgbGEgcGFyaXRhdCBkZSBsJ2V4cG9uZW50OiBhbWIgZXhwb25lbnQgcGFyZWxsLCB1bmEgYmFzZSBuZWdhdGl2YSBkb25hIHJlc3VsdGF0IHBvc2l0aXU7IGFtYiBleHBvbmVudCBzZW5hciwgZWwgcmVzdWx0YXQgZXMgcXVlZGEgbmVnYXRpdS4iXSwgImVyciI6IFsiIiwgIk9SRFJFX0RJVklTSU9OUyIsICJFWFBPTkVOVFNfU1VNQVRTX1FVT0NJRU5UIiwgIlBBUklUQVRfRVhQT05FTlQiXSwgInJlcyI6IFsiJCgtNCleOTooLTQpXjU6KC00KT0oLTQpXns5LTUtMX09KC00KV4zPS02NCQiXX0="
   },
   {
    "id": "35f",
@@ -713,7 +713,7 @@ window.FULL = {
     "Suma els exponents: $3+2=5$, que és senar, de manera que el resultat és negatiu."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJFbiBtdWx0aXBsaWNhciBwb3TDqG5jaWVzIGRlIGxhIG1hdGVpeGEgYmFzZSwgZWxzIGV4cG9uZW50cyBzZSBTVU1FTiwgbm8gZXMgbXVsdGlwbGlxdWVuOiAkYV5tXFxjZG90IGFebj1hXnttK259JC4iLCAiIiwgIlQnaGFzIGRlaXhhdCBwZWwgY2Ftw60gZWwgZmFjdG9yICRcXGxlZnQoLVxcZGZyYWMzNlxccmlnaHQpXjIkLiBUJ2hhcyBkZWl4YXQgcGVsIGNhbcOtIHVuIGRlbHMgZmFjdG9ycyBlbiBjb21iaW5hciBlbHMgZXhwb25lbnRzLiIsICJMJ2V4cG9uZW50IGZpbmFsLCAkNSQsIMOpcyBzZW5hcjogZWwgcmVzdWx0YXQgcydoYSBkZSBxdWVkYXIgbmVnYXRpdS4gUmV2aXNhIGxhIHBhcml0YXQgZGUgbCdleHBvbmVudDogYW1iIGV4cG9uZW50IHBhcmVsbCwgdW5hIGJhc2UgbmVnYXRpdmEgZMOzbmEgcmVzdWx0YXQgcG9zaXRpdTsgYW1iIGV4cG9uZW50IHNlbmFyLCBlbCByZXN1bHRhdCBlcyBxdWVkYSBuZWdhdGl1LiJdLCAiZXJyIjogWyJFWFBPTkVOVFNfTVVMVElQTElDQVRTIiwgIiIsICJGQUNUT1JfT0JMSURBVCIsICJQQVJJVEFUX0VYUE9ORU5UIl0sICJyZXMiOiBbIiQtXFxkZnJhYzM2PS1cXGRmcmFjMTIkOyAkXFxsZWZ0KC1cXGRmcmFjMTJcXHJpZ2h0KV4zXFxjZG90XFxsZWZ0KC1cXGRmcmFjMTJcXHJpZ2h0KV4yPVxcbGVmdCgtXFxkZnJhYzEyXFxyaWdodCleezV9PS1cXGRmcmFjezF9ezMyfSQiXX0="
+   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJFbiBtdWx0aXBsaWNhciBwb3TDqG5jaWVzIGRlIGxhIG1hdGVpeGEgYmFzZSwgZWxzIGV4cG9uZW50cyBzZSBTVU1FTiwgbm8gZXMgbXVsdGlwbGlxdWVuOiAkYV5tXFxjZG90IGFebj1hXnttK259JC4iLCAiIiwgIlQnaGFzIGRlaXhhdCBwZWwgY2Ftw60gZWwgZmFjdG9yICRcXGxlZnQoLVxcZGZyYWMzNlxccmlnaHQpXjIkLiBUJ2hhcyBkZWl4YXQgcGVsIGNhbcOtIHVuIGRlbHMgZmFjdG9ycyBlbiBjb21iaW5hciBlbHMgZXhwb25lbnRzLiIsICJMJ2V4cG9uZW50IGZpbmFsLCAkNSQsIMOpcyBzZW5hcjogZWwgcmVzdWx0YXQgcydoYSBkZSBxdWVkYXIgbmVnYXRpdS4gUmV2aXNhIGxhIHBhcml0YXQgZGUgbCdleHBvbmVudDogYW1iIGV4cG9uZW50IHBhcmVsbCwgdW5hIGJhc2UgbmVnYXRpdmEgZG9uYSByZXN1bHRhdCBwb3NpdGl1OyBhbWIgZXhwb25lbnQgc2VuYXIsIGVsIHJlc3VsdGF0IGVzIHF1ZWRhIG5lZ2F0aXUuIl0sICJlcnIiOiBbIkVYUE9ORU5UU19NVUxUSVBMSUNBVFMiLCAiIiwgIkZBQ1RPUl9PQkxJREFUIiwgIlBBUklUQVRfRVhQT05FTlQiXSwgInJlcyI6IFsiJC1cXGRmcmFjMzY9LVxcZGZyYWMxMiQ7ICRcXGxlZnQoLVxcZGZyYWMxMlxccmlnaHQpXjNcXGNkb3RcXGxlZnQoLVxcZGZyYWMxMlxccmlnaHQpXjI9XFxsZWZ0KC1cXGRmcmFjMTJcXHJpZ2h0KV57NX09LVxcZGZyYWN7MX17MzJ9JCJdfQ=="
   },
   {
    "id": "321a",
@@ -1395,7 +1395,7 @@ window.FULL = {
     "Compte: no sumis els exponents ni elevis l'un a l'altre. La base es queda tal com és, amb el seu signe."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJFbiB1bmEgcG90w6huY2lhIGQndW5hIHBvdMOobmNpYSwgZWxzIGV4cG9uZW50cyBlcyBNVUxUSVBMSVFVRU4sIG5vIHNlIHN1bWVuOiAkKGFebSlebj1hXnttXFxjZG90IG59JC4iLCAiIiwgIkhhcyBpZ25vcmF0IGwnZXhwb25lbnQgZXh0ZXJpb3IsICQyJC4gVCdoYXMgZGVpeGF0IHBlbCBjYW3DrSB1biBkZWxzIGZhY3RvcnMgZW4gY29tYmluYXIgZWxzIGV4cG9uZW50cy4iLCAiSGFzIGNhbGN1bGF0IGwnZXhwb25lbnQgbm91IGNvbSAkM14yPTkkIGVuIGxsb2MgZGUgJDNcXGNkb3QgMj02JDogYWxzIGV4cG9uZW50cyBlcyBjb3VlbiBjb20gdW4gcHJvZHVjdGUgbm9ybWFsLCAkM1xcY2RvdCAyJCwgbm8gY29tIHVuYSBhbHRyYSBwb3TDqG5jaWEuIl0sICJlcnIiOiBbIlBPVEVOQ0lBX1BPVEVOQ0lBX1NVTUFEQSIsICIiLCAiRkFDVE9SX09CTElEQVQiLCAiUE9URU5DSUFfUE9URU5DSUFfU1VNQURBIl0sICJyZXMiOiBbIiRbKC0zKV4zXV4yPSgtMyleezNcXGNkb3QgMn09KC0zKV57Nn0kIl19"
+   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJFbiB1bmEgcG90w6huY2lhIGQndW5hIHBvdMOobmNpYSwgZWxzIGV4cG9uZW50cyBlcyBNVUxUSVBMSVFVRU4sIG5vIHNlIHN1bWVuOiAkKGFebSlebj1hXnttXFxjZG90IG59JC4iLCAiIiwgIkhhcyBpZ25vcmF0IGwnZXhwb25lbnQgZXh0ZXJpb3IsICQyJC4gVCdoYXMgZGVpeGF0IHBlbCBjYW3DrSB1biBkZWxzIGZhY3RvcnMgZW4gY29tYmluYXIgZWxzIGV4cG9uZW50cy4iLCAiSGFzIGNhbGN1bGF0IGwnZXhwb25lbnQgY29tICQzXjI9OSQuIEVuIHVuYSBwb3TDqG5jaWEgZCd1bmEgcG90w6huY2lhLCBlbHMgZXhwb25lbnRzIGVzIG11bHRpcGxpcXVlbjogJDNcXGNkb3QyJC4iXSwgImVyciI6IFsiUE9URU5DSUFfUE9URU5DSUFfU1VNQURBIiwgIiIsICJGQUNUT1JfT0JMSURBVCIsICJQT1RFTkNJQV9QT1RFTkNJQV9TVU1BREEiXSwgInJlcyI6IFsiJFsoLTMpXjNdXjI9KC0zKV57M1xcY2RvdCAyfT0oLTMpXns2fSQiXX0="
   },
   {
    "id": "43c",
@@ -1480,7 +1480,7 @@ window.FULL = {
    ],
    "pistes": [
     "$-5^2$ vol dir $-(5^2)$, un nombre negatiu. L'exponent exterior, $4$, és parell.",
-    "Un nombre negatiu elevat a un exponent parell dóna positiu: el signe desapareix."
+    "Un nombre negatiu elevat a un exponent parell dona positiu: el signe desapareix."
    ],
    "nota": "",
    "clau": "eyJvayI6IDMsICJkaWFnIjogWyJIYXMgaWdub3JhdCBsJ2V4cG9uZW50IGV4dGVyaW9yLCAkNCQuIFQnaGFzIGRlaXhhdCBwZWwgY2Ftw60gdW4gZGVscyBmYWN0b3JzIGVuIGNvbWJpbmFyIGVscyBleHBvbmVudHMuIiwgIiQtNV4yJCB2YWwgJC0oNV4yKSQsIHVuIG5vbWJyZSBuZWdhdGl1LCBwZXLDsiBsJ2V4cG9uZW50IGV4dGVyaW9yLCAkNCQsIMOpcyBwYXJlbGw6IGVsIHNpZ25lIG5lZ2F0aXUgZGVzYXBhcmVpeCBlbiBlbGV2YXItbG8gYSB1biBleHBvbmVudCBwYXJlbGwuIiwgIkVuIHVuYSBwb3TDqG5jaWEgZCd1bmEgcG90w6huY2lhLCBlbHMgZXhwb25lbnRzIGVzIE1VTFRJUExJUVVFTiwgbm8gc2Ugc3VtZW46ICQoYV5tKV5uPWFee21cXGNkb3Qgbn0kLiIsICIiXSwgImVyciI6IFsiRkFDVE9SX09CTElEQVQiLCAiUEFSSVRBVF9FWFBPTkVOVCIsICJQT1RFTkNJQV9QT1RFTkNJQV9TVU1BREEiLCAiIl0sICJyZXMiOiBbIiQtNV4yPS0oNV4yKSQsIG5lZ2F0aXU7ICRcXGxlZnRbLSg1XjIpXFxyaWdodF1eNCQgdMOpIGV4cG9uZW50IGV4dGVyaW9yIHBhcmVsbCwgYWl4w60gcXVlIGVsIHJlc3VsdGF0IMOpcyBwb3NpdGl1OiAkNV57MlxcY2RvdCA0fT01Xns4fSQiXX0="
@@ -1495,7 +1495,7 @@ window.FULL = {
    "encapcalament": "Digues si cada igualtat és certa o falsa, i per què.",
    "enunciat": "$9^{-1}=-9$",
    "opcions": [
-    "Fals: $9^{-1}=0$, perquè un exponent negatiu sempre dóna $0$.",
+    "Fals: $9^{-1}=0$, perquè un exponent negatiu sempre dona $0$.",
     "Fals: $9^{-1}=\\dfrac19$, l'invers de $9$, no el seu oposat $-9$.",
     "Fals: $9^{-1}=-\\dfrac19$, l'oposat de l'invers de $9$.",
     "Cert: un exponent negatiu fa que el resultat sigui negatiu."
@@ -1517,7 +1517,7 @@ window.FULL = {
    "encapcalament": "Digues si cada igualtat és certa o falsa, i per què.",
    "enunciat": "$(-2)^{-4}=2^4$",
    "opcions": [
-    "Fals: $(-2)^{-4}=\\dfrac{1}{(-2)^4}=\\dfrac1{16}$, i $2^4=16$: ni el valor ni si és invers o no coincideixen.",
+    "Fals: $(-2)^{-4}=\\dfrac{1}{(-2)^4}=\\dfrac1{16}$, i $2^4=16$: un és l'invers de l'altre.",
     "Cert: com que l'exponent $-4$ és parell, els dos costats donen el mateix.",
     "Fals: $(-2)^{-4}=-16$, i $2^4=16$; els signes són diferents.",
     "Cert: $(-2)^{-4}$ i $2^4$ tenen la mateixa base en valor absolut, i l'exponent no hi afecta."
@@ -1583,7 +1583,7 @@ window.FULL = {
    "encapcalament": "Digues si cada igualtat és certa o falsa, i per què.",
    "enunciat": "$4^{-3}=(-4)^{-1}\\cdot(-4)^4$",
    "opcions": [
-    "Cert: com que $-1+4=3$ i l'enunciat també té exponent $-3$, els dos costats es couen igual.",
+    "Cert: com que $-1+4=3$, els dos costats tenen el mateix exponent.",
     "Cert: totes dues expressions donen un nombre negatiu.",
     "Fals: $4^{-3}=\\dfrac1{64}$, però $(-4)^{-1}\\cdot(-4)^4=(-4)^{-1+4}=(-4)^3=-64$: ni el signe ni el valor coincideixen.",
     "Fals: perquè les bases $4$ i $-4$ no es poden combinar entre elles amb la regla de les potències."
@@ -1593,7 +1593,7 @@ window.FULL = {
     "$4^{-3}=\\dfrac1{64}$. $(-4)^{-1}\\cdot(-4)^4=(-4)^{-1+4}=(-4)^3=-64$."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDIsICJkaWFnIjogWyIkMyQgaSAkLTMkIG5vIHPDs24gZWwgbWF0ZWl4IGV4cG9uZW50OiBsYSBkcmV0YSBkw7NuYSAkKC00KV4zPS02NCQsIGkgbCdlc3F1ZXJyYSBkw7NuYSAkNF57LTN9PVxcZGZyYWMxezY0fSQuIiwgIiQ0XnstM309XFxkZnJhYzF7NjR9JCDDqXMgcG9zaXRpdSwgbm8gbmVnYXRpdTogbGVzIGR1ZXMgZXhwcmVzc2lvbnMgbmkgdGFuIHNvbHMgdGVuZW4gZWwgbWF0ZWl4IHNpZ25lLiIsICIiLCAiRWwgdmVyZWRpY3RlIChcImZhbHNcIikgw6lzIGNvcnJlY3RlLCBwZXLDsiBlbHMgZG9zIGZhY3RvcnMgZGUgbGEgZHJldGEgY29tcGFydGVpeGVuIGJhc2UgKCQtNCQpIGkgc8OtIHF1ZSBlcyBwb2RlbiBjb21iaW5hciBlbnRyZSBlbGxzOyBlbCBwcm9ibGVtYSDDqXMgcXVlIGVsIHJlc3VsdGF0IG5vIGNvaW5jaWRlaXggYW1iIGVsIGRlIGwnZXNxdWVycmEsIHF1ZSB0w6kgYmFzZSAkNCQuIl0sICJlcnIiOiBbIlZFUkVESUNURV9JTlZFUlRJVCIsICJWRVJFRElDVEVfSU5WRVJUSVQiLCAiIiwgIkJBU0VTX0RJRkVSRU5UU19DT01CSU5BREVTIl0sICJyZXMiOiBbIiQ0XnstM309XFxkZnJhYzF7NjR9JCBpICQoLTQpXnstMX1cXGNkb3QoLTQpXjQ9LTY0JDogbm8gY29pbmNpZGVpeGVuLCBsYSBpZ3VhbHRhdCDDqXMgZmFsc2EiXX0="
+   "clau": "eyJvayI6IDIsICJkaWFnIjogWyIkMyQgaSAkLTMkIG5vIHPDs24gZWwgbWF0ZWl4IGV4cG9uZW50OiBsYSBkcmV0YSBkb25hICQoLTQpXjM9LTY0JCwgaSBsJ2VzcXVlcnJhIGRvbmEgJDReey0zfT1cXGRmcmFjMXs2NH0kLiIsICIkNF57LTN9PVxcZGZyYWMxezY0fSQgw6lzIHBvc2l0aXUsIG5vIG5lZ2F0aXU6IGxlcyBkdWVzIGV4cHJlc3Npb25zIG5pIHRhbiBzb2xzIHRlbmVuIGVsIG1hdGVpeCBzaWduZS4iLCAiIiwgIkVsIHZlcmVkaWN0ZSAoXCJmYWxzXCIpIMOpcyBjb3JyZWN0ZSwgcGVyw7IgZWxzIGRvcyBmYWN0b3JzIGRlIGxhIGRyZXRhIGNvbXBhcnRlaXhlbiBiYXNlICgkLTQkKSBpIHPDrSBxdWUgZXMgcG9kZW4gY29tYmluYXIgZW50cmUgZWxsczsgZWwgcHJvYmxlbWEgw6lzIHF1ZSBlbCByZXN1bHRhdCBubyBjb2luY2lkZWl4IGFtYiBlbCBkZSBsJ2VzcXVlcnJhLCBxdWUgdMOpIGJhc2UgJDQkLiJdLCAiZXJyIjogWyJWRVJFRElDVEVfSU5WRVJUSVQiLCAiVkVSRURJQ1RFX0lOVkVSVElUIiwgIiIsICJCQVNFU19ESUZFUkVOVFNfQ09NQklOQURFUyJdLCAicmVzIjogWyIkNF57LTN9PVxcZGZyYWMxezY0fSQgaSAkKC00KV57LTF9XFxjZG90KC00KV40PS02NCQ6IG5vIGNvaW5jaWRlaXhlbiwgbGEgaWd1YWx0YXQgw6lzIGZhbHNhIl19"
   },
   {
    "id": "42f",
@@ -1608,14 +1608,14 @@ window.FULL = {
     "Fals: perquè cap potència amb exponent negatiu es pot elevar a un altre exponent negatiu.",
     "Cert: $(-5)+(-1)=-6$, que coincideix amb l'exponent del segon membre.",
     "Fals: $(2^{-5})^{-1}=2^{(-5)\\cdot(-1)}=2^5=32$, no $2^{-6}$: en una potència d'una potència els exponents es multipliquen, no se sumen.",
-    "Cert: els dos exponents negatius es couen i el resultat es queda negatiu."
+    "Cert: els dos exponents són negatius, i per això el resultat també té l'exponent negatiu."
    ],
    "pistes": [
     "En una potència d'una potència, què es fa amb els exponents: sumar-los o multiplicar-los?",
     "$(2^{-5})^{-1}=2^{(-5)\\cdot(-1)}=2^5$."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJFbCB2ZXJlZGljdGUgKFwiZmFsc1wiKSDDqXMgY29ycmVjdGUsIHBlcsOyIHPDrSBxdWUgZXMgcG90IGVsZXZhciB1bmEgcG90w6huY2lhIGQnZXhwb25lbnQgbmVnYXRpdSBhIHVuIGFsdHJlIGV4cG9uZW50IG5lZ2F0aXU6IGTDs25hICQoMl57LTV9KV57LTF9PTJeNT0zMiQuIiwgIkVuIHVuYSBwb3TDqG5jaWEgZCd1bmEgcG90w6huY2lhIGVscyBleHBvbmVudHMgZXMgbXVsdGlwbGlxdWVuLCBubyBzZSBzdW1lbjogJCgtNSlcXGNkb3QoLTEpPTUkLCBubyAkLTYkLiIsICIiLCAiRWwgcmVzdWx0YXQgbm8gZXMgcXVlZGEgbmVnYXRpdTogJCgyXnstNX0pXnstMX09Ml41PTMyJCwgdW4gbm9tYnJlIHBvc2l0aXUuIl0sICJlcnIiOiBbIlZFUkVESUNURV9JTlZFUlRJVCIsICJQT1RFTkNJQV9QT1RFTkNJQV9TVU1BREEiLCAiIiwgIlZFUkVESUNURV9JTlZFUlRJVCJdLCAicmVzIjogWyIkKDJeey01fSleey0xfT0yXnsoLTUpXFxjZG90KC0xKX09Ml41PTMyJCwgbm8gJDJeey02fSQ6IGxhIGlndWFsdGF0IMOpcyBmYWxzYSJdfQ=="
+   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJFbCB2ZXJlZGljdGUgKFwiZmFsc1wiKSDDqXMgY29ycmVjdGUsIHBlcsOyIHPDrSBxdWUgZXMgcG90IGVsZXZhciB1bmEgcG90w6huY2lhIGQnZXhwb25lbnQgbmVnYXRpdSBhIHVuIGFsdHJlIGV4cG9uZW50IG5lZ2F0aXU6IGRvbmEgJCgyXnstNX0pXnstMX09Ml41PTMyJC4iLCAiRW4gdW5hIHBvdMOobmNpYSBkJ3VuYSBwb3TDqG5jaWEgZWxzIGV4cG9uZW50cyBlcyBtdWx0aXBsaXF1ZW4sIG5vIHNlIHN1bWVuOiAkKC01KVxcY2RvdCgtMSk9NSQsIG5vICQtNiQuIiwgIiIsICJMJ2V4cG9uZW50IGRlbCByZXN1bHRhdCDDqXMgcG9zaXRpdTogJCgtNSlcXGNkb3QoLTEpPTUkLCBpICQoMl57LTV9KV57LTF9PTJeNT0zMiQuIl0sICJlcnIiOiBbIlZFUkVESUNURV9JTlZFUlRJVCIsICJQT1RFTkNJQV9QT1RFTkNJQV9TVU1BREEiLCAiIiwgIlZFUkVESUNURV9JTlZFUlRJVCJdLCAicmVzIjogWyIkKDJeey01fSleey0xfT0yXnsoLTUpXFxjZG90KC0xKX09Ml41PTMyJCwgbm8gJDJeey02fSQ6IGxhIGlndWFsdGF0IMOpcyBmYWxzYSJdfQ=="
   },
   {
    "id": "41a",
@@ -1659,7 +1659,7 @@ window.FULL = {
     "$3^5-3^5$ és una resta d'un nombre per ell mateix: sempre val $0$."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDEsICJkaWFnIjogWyIkM14wJCBzw60gcXVlIHZhbCAkMSQ6IGFxdWVzdGEgcGFydCDDqXMgY2VydGEuIEwnZXJyb3Igw6lzIGhhdmVyIGFycmliYXQgZmlucyBhcXXDrSwgcGVycXXDqCAkM141LTNeNSQgbm8gZXMgY29udmVydGVpeCBlbiAkM14wJC4iLCAiIiwgIlPDrSBxdWUgaGkgaGEgdW4gZXJyb3I6IHJlc3RhciB1bmEgcG90w6huY2lhIGQnZWxsYSBtYXRlaXhhIGTDs25hICQwJCwgbm8gJDNeMD0xJC4gTGEgcmVnbGEgZGUgcmVzdGFyIGV4cG9uZW50cyDDqXMgcGVyIGEgZGl2aXNpb25zLCBubyBwZXIgYSByZXN0ZXMuIiwgIkFxdWVzdCBwYXMgw6lzIGNvcnJlY3RlOiBlbiBtdWx0aXBsaWNhciBwb3TDqG5jaWVzIGRlIGxhIG1hdGVpeGEgYmFzZSwgZWxzIGV4cG9uZW50cyBzZSBzdW1lbi4gTCdlcnJvciDDqXMgbcOpcyBlbmRhdmFudC4iXSwgImVyciI6IFsiRVhQT05FTlRfWkVSTyIsICIiLCAiQ0FQX0VSUk9SIiwgIkVYUE9ORU5UU19NVUxUSVBMSUNBVFMiXSwgInJlcyI6IFsiJDNeMlxcY2RvdCAzXjMtM141PTNeNS0zXjU9MCQiXX0="
+   "clau": "eyJvayI6IDEsICJkaWFnIjogWyIkM14wJCBzw60gcXVlIHZhbCAkMSQ6IGFxdWVzdGEgcGFydCDDqXMgY2VydGEuIEwnZXJyb3Igw6lzIGhhdmVyIGFycmliYXQgZmlucyBhcXXDrSwgcGVycXXDqCAkM141LTNeNSQgbm8gZXMgY29udmVydGVpeCBlbiAkM14wJC4iLCAiIiwgIlPDrSBxdWUgaGkgaGEgdW4gZXJyb3I6IHJlc3RhciB1bmEgcG90w6huY2lhIGQnZWxsYSBtYXRlaXhhIGRvbmEgJDAkLCBubyAkM14wPTEkLiBMYSByZWdsYSBkZSByZXN0YXIgZXhwb25lbnRzIMOpcyBwZXIgYSBkaXZpc2lvbnMsIG5vIHBlciBhIHJlc3Rlcy4iLCAiQXF1ZXN0IHBhcyDDqXMgY29ycmVjdGU6IGVuIG11bHRpcGxpY2FyIHBvdMOobmNpZXMgZGUgbGEgbWF0ZWl4YSBiYXNlLCBlbHMgZXhwb25lbnRzIHNlIHN1bWVuLiBMJ2Vycm9yIMOpcyBtw6lzIGVuZGF2YW50LiJdLCAiZXJyIjogWyJFWFBPTkVOVF9aRVJPIiwgIiIsICJDQVBfRVJST1IiLCAiRVhQT05FTlRTX01VTFRJUExJQ0FUUyJdLCAicmVzIjogWyIkM14yXFxjZG90IDNeMy0zXjU9M141LTNeNT0wJCJdfQ=="
   },
   {
    "id": "41c",
@@ -1681,7 +1681,7 @@ window.FULL = {
     "$4^9:4^2\\cdot 4^4=(4^9:4^2)\\cdot 4^4=4^7\\cdot 4^4$."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDAsICJkaWFnIjogWyIiLCAiU8OtIHF1ZSBoaSBoYSB1biBlcnJvcjogcydoYSBhZ3J1cGF0ICQ0XjJcXGNkb3QgNF40JCBjb20gc2kgYW5lc3NpbiBqdW50cywgcXVhbiBlbiByZWFsaXRhdCBjYWwgZmVyIGxlcyBvcGVyYWNpb25zIGQnZXNxdWVycmEgYSBkcmV0YS4iLCAiU8OtIHF1ZSBlcyBwb2RlbiBjb21iaW5hcjogbGEgZGl2aXNpw7MgaSBsYSBtdWx0aXBsaWNhY2nDsyBkZSBwb3TDqG5jaWVzIGRlIGxhIG1hdGVpeGEgYmFzZSB0YW1iw6kgZXMgY291ZW4gYW1iIGV4cG9uZW50cywgc3VtYW50IG8gcmVzdGFudC4gRWwgcHJvYmxlbWEgw6lzIGwnb3JkcmUgZW4gcXXDqCBzJ2hhbiBhZ3J1cGF0LiIsICIkOS02PTMkIMOpcyBjb3JyZWN0ZTogYXF1ZXN0IHBhcyBubyB0w6kgZXJyb3IuIEwnZXJyb3Igw6lzIG3DqXMgYW11bnQsIGVuIGNvbSBzJ2hhbiBhZ3J1cGF0IGxlcyBvcGVyYWNpb25zLiJdLCAiZXJyIjogWyIiLCAiQ0FQX0VSUk9SIiwgIlJFR0xBX05PTUVTX1BST0RVQ1RFIiwgIkVYUE9ORU5UU19TVU1BVFNfUVVPQ0lFTlQiXSwgInJlcyI6IFsiJDReOTo0XjJcXGNkb3QgNF40PSg0Xjk6NF4yKVxcY2RvdCA0XjQ9NF57N31cXGNkb3QgNF57NH09NF57MTF9JCJdfQ=="
+   "clau": "eyJvayI6IDAsICJkaWFnIjogWyIiLCAiU8OtIHF1ZSBoaSBoYSB1biBlcnJvcjogcydoYSBhZ3J1cGF0ICQ0XjJcXGNkb3QgNF40JCBjb20gc2kgYW5lc3NpbiBqdW50cywgcXVhbiBlbiByZWFsaXRhdCBjYWwgZmVyIGxlcyBvcGVyYWNpb25zIGQnZXNxdWVycmEgYSBkcmV0YS4iLCAiU8OtIHF1ZSBlcyBwb2RlbiBjb21iaW5hcjogZW4gZGl2aWRpciBwb3TDqG5jaWVzIGRlIGxhIG1hdGVpeGEgYmFzZSBlcyByZXN0ZW4gZWxzIGV4cG9uZW50cywgaSBlbiBtdWx0aXBsaWNhci1sZXMgc2Ugc3VtZW4uIEVsIHByb2JsZW1hIMOpcyBsJ29yZHJlIGVuIHF1w6ggcydoYW4gYWdydXBhdC4iLCAiJDktNj0zJCDDqXMgY29ycmVjdGU6IGFxdWVzdCBwYXMgbm8gdMOpIGVycm9yLiBMJ2Vycm9yIMOpcyBtw6lzIGFtdW50LCBlbiBjb20gcydoYW4gYWdydXBhdCBsZXMgb3BlcmFjaW9ucy4iXSwgImVyciI6IFsiIiwgIkNBUF9FUlJPUiIsICJSRUdMQV9OT01FU19QUk9EVUNURSIsICJFWFBPTkVOVFNfU1VNQVRTX1FVT0NJRU5UIl0sICJyZXMiOiBbIiQ0Xjk6NF4yXFxjZG90IDReND0oNF45OjReMilcXGNkb3QgNF40PTReezd9XFxjZG90IDReezR9PTReezExfSQiXX0="
   },
   {
    "id": "41d",

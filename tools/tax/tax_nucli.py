@@ -114,7 +114,7 @@ TAX = {
         "Sense parèntesi, el signe $-$ no forma part de la base: $-a^n$ és $-(a^n)$, no "
         "$(-a)^n$.",
     "PARITAT_EXPONENT":
-        "Revisa la paritat de l'exponent: amb exponent parell, una base negativa dóna "
+        "Revisa la paritat de l'exponent: amb exponent parell, una base negativa dona "
         "resultat positiu; amb exponent senar, el resultat es queda negatiu.",
     "POTENCIA_PRODUCTE_UN_FACTOR":
         "L'exponent afecta TOTS els factors del producte, no només un: "

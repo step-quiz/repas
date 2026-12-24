@@ -31,7 +31,7 @@ did not intend, stop and find out why before continuing.
 **Test:** `sh tests/executa.sh`. **Run `npm install --no-save jsdom` first**
 — see task 9, this is not optional advice.
 
-Current baseline: 183 Python tests + 189 JS checks, all green. 1029 items
+Current baseline (2026-12-24): 197 Python tests + ~520 JS checks, all green. 1029 items
 across 12 sheets: 136 trivial, 257 direct, 398 chained, 238 complete.
 
 ---
@@ -372,6 +372,21 @@ against the original exercises and are the only guard against a
 transcription error that is internally consistent.
 
 ---
+
+## 12. Read every feedback message of the bank — OPEN, two sheets at a time
+
+**Decision (owner, 2026-12-24, review «Revisió a cegues», point C3):** the 3,087 `diag` messages are read in full, two
+sheets per round, each round with its own sentence-by-sentence review artifact before the ZIP.
+**Done:** the 40 items an external review had flagged plus `165`-style neighbours in the same items, and all of sheet 12's
+69 items whose wrong options used to spell out their own error (every value recomputed: `243`, `248a`, `248c`, `249a`,
+`306c` did not match their explanation). `tests/test_missatges.py` now holds the machine-checkable part.
+**What to look for, from what was found:** a value the explanation does not produce (recompute the wrong calculation); a
+generic `TAX` text glued by `DT()` that talks about another topic; a message that calls wrong a method that gives the
+right answer; a hint or `res` that shows a false chain of equalities.
+**Already seen and not fixed (start here):** `161` option 16 m («surt de $8\cdot2$») and `164` option 6,67 m
+(«$6:1{,}5\cdot1{,}67$»), whose explanations do not come from a real mistake; `244`, two wrong options worth 20; the
+«El resultat té el signe canviat. Revisa quin dels dos termes és més gran en valor absolut.» of `SIGNE_FINAL` outside
+sums of integers.
 
 ## Invariants — do not break these
 

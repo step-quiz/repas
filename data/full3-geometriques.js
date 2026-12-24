@@ -298,10 +298,10 @@ window.FULL = {
    "encapcalament": "En una progressió geomètrica, $a_1=4$ i $a_2=3$. Busca'n el terme general i $a_{20}$.",
    "enunciat": "Terme general i $a_{20}$ d'una progressió geomètrica amb $a_1=4$ i $a_2=3$",
    "opcions": [
-    "$a_n=4\\cdot\\left(\\dfrac43\\right)^{n-1}\\;\\;\\;\\;\\dfrac{1099511627776}{1162261467}$",
-    "$a_n=4\\cdot\\left(\\dfrac34\\right)^{n-1}\\;\\;\\;\\;\\dfrac{1162261467}{68719476736}$",
-    "$a_n=3\\cdot\\left(\\dfrac34\\right)^{n-1}\\;\\;\\;\\;\\dfrac{3486784401}{274877906944}$",
-    "$a_n=4\\cdot\\left(\\dfrac34\\right)^{n}\\;\\;\\;\\;\\dfrac{3486784401}{274877906944}$"
+    "$a_n=4\\cdot\\left(\\dfrac43\\right)^{n-1}\\;\\;\\;\\;a_{20}=\\dfrac{1099511627776}{1162261467}$",
+    "$a_n=4\\cdot\\left(\\dfrac34\\right)^{n-1}\\;\\;\\;\\;a_{20}=\\dfrac{1162261467}{68719476736}$",
+    "$a_n=3\\cdot\\left(\\dfrac34\\right)^{n-1}\\;\\;\\;\\;a_{20}=\\dfrac{3486784401}{274877906944}$",
+    "$a_n=4\\cdot\\left(\\dfrac34\\right)^{n}\\;\\;\\;\\;a_{20}=\\dfrac{3486784401}{274877906944}$"
    ],
    "pistes": [
     "La raó és el segon terme entre el primer: $r=\\dfrac{a_2}{a_1}$.",

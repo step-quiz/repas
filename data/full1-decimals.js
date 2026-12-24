@@ -1330,7 +1330,7 @@ window.FULL = {
    "encapcalament": "Fent servir les fraccions generatrius, comprova si les igualtats són certes o falses.",
    "enunciat": "$1{,}\\overline{3} : 3 = 0{,}\\overline{4}$",
    "opcions": [
-    "Fals: $1{,}\\overline{3} = \\dfrac{13}{9}$, i dividit entre $3$ no dóna $\\dfrac{4}{9}$.",
+    "Fals: $1{,}\\overline{3} = \\dfrac{13}{9}$, i dividit entre $3$ no dona $\\dfrac{4}{9}$.",
     "Fals: $1{,}3 : 3 = 0{,}4\\overline{3}$, que no és $0{,}\\overline{4}$.",
     "Cert: totes dues bandes valen $\\dfrac{4}{9}$.",
     "Fals: $\\dfrac{4}{3} : 3 = \\dfrac{4}{3}\\cdot 3 = 4$."
@@ -1362,7 +1362,7 @@ window.FULL = {
     "No arrodoneixis: $0{,}1\\overline{1}$ no és $0{,}1$. Passa cada decimal a fracció i suma amb denominador comú."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJBbCBudW1lcmFkb3IgY2FsIFJFU1RBUiBsYSBwYXJ0IHF1ZSBubyBlcyByZXBldGVpeDogdG90IGVsIG5vbWJyZSBzZW5zZSBjb21hLCBtZW55cyBsYSBwYXJ0IGFudGVyaW9yIGFsIHBlcsOtb2RlLiIsICIiLCAiSGFzIGFycm9kb25pdCBlbHMgZG9zIGRlY2ltYWxzLiAkMXssfThcXG92ZXJsaW5lezl9JCBzw60gcXVlIHZhbCAkMXssfTkkLCBwZXLDsiAkMHssfTFcXG92ZXJsaW5lezF9JCB2YWwgJFxcZGZyYWN7MX17OX0kLCBubyAkMHssfTEkLiIsICJDb21wcm92YSBsYSBzdW1hOiBkw7NuYSAkXFxkZnJhY3sxODF9ezkwfSQsIG5vICRcXGRmcmFjezE4MH17OTB9JC4iXSwgImVyciI6IFsiTk9fUkVTVEFfQU5URVBFUklPREUiLCAiIiwgIlRSQUNUQVRfQ09NX0VYQUNURSIsICJDQUxDVUxfRk9Sw4dBVCJdLCAicmVzIjogWyIkMXssfThcXG92ZXJsaW5lezl9ID0gXFxkZnJhY3sxODktMTh9ezkwfSA9IFxcZGZyYWN7MTl9ezEwfSQiLCAiJDB7LH0xXFxvdmVybGluZXsxfSA9IFxcZGZyYWN7MTEtMX17OTB9ID0gXFxkZnJhY3sxfXs5fSQiLCAiJFxcZGZyYWN7MTl9ezEwfSArIFxcZGZyYWN7MX17OX0gPSBcXGRmcmFjezE3MSsxMH17OTB9ID0gXFxkZnJhY3sxODF9ezkwfSQiLCAiJFxcZGZyYWN7MTgxfXs5MH0gXFxuZSAyID0gXFxkZnJhY3sxODB9ezkwfSQ6IGxhIGlndWFsdGF0IMOpcyBGQUxTQSAocGVyIHBvYykuIl19"
+   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJBbCBudW1lcmFkb3IgY2FsIFJFU1RBUiBsYSBwYXJ0IHF1ZSBubyBlcyByZXBldGVpeDogdG90IGVsIG5vbWJyZSBzZW5zZSBjb21hLCBtZW55cyBsYSBwYXJ0IGFudGVyaW9yIGFsIHBlcsOtb2RlLiIsICIiLCAiSGFzIGFycm9kb25pdCBlbHMgZG9zIGRlY2ltYWxzLiAkMXssfThcXG92ZXJsaW5lezl9JCBzw60gcXVlIHZhbCAkMXssfTkkLCBwZXLDsiAkMHssfTFcXG92ZXJsaW5lezF9JCB2YWwgJFxcZGZyYWN7MX17OX0kLCBubyAkMHssfTEkLiIsICJDb21wcm92YSBsYSBzdW1hOiBkb25hICRcXGRmcmFjezE4MX17OTB9JCwgbm8gJFxcZGZyYWN7MTgwfXs5MH0kLiJdLCAiZXJyIjogWyJOT19SRVNUQV9BTlRFUEVSSU9ERSIsICIiLCAiVFJBQ1RBVF9DT01fRVhBQ1RFIiwgIkNBTENVTF9GT1LDh0FUIl0sICJyZXMiOiBbIiQxeyx9OFxcb3ZlcmxpbmV7OX0gPSBcXGRmcmFjezE4OS0xOH17OTB9ID0gXFxkZnJhY3sxOX17MTB9JCIsICIkMHssfTFcXG92ZXJsaW5lezF9ID0gXFxkZnJhY3sxMS0xfXs5MH0gPSBcXGRmcmFjezF9ezl9JCIsICIkXFxkZnJhY3sxOX17MTB9ICsgXFxkZnJhY3sxfXs5fSA9IFxcZGZyYWN7MTcxKzEwfXs5MH0gPSBcXGRmcmFjezE4MX17OTB9JCIsICIkXFxkZnJhY3sxODF9ezkwfSBcXG5lIDIgPSBcXGRmcmFjezE4MH17OTB9JDogbGEgaWd1YWx0YXQgw6lzIEZBTFNBIChwZXIgcG9jKS4iXX0="
   },
   {
    "id": "33d",
@@ -1398,8 +1398,8 @@ window.FULL = {
    "opcions": [
     "Fals: $\\dfrac{3}{9} + \\dfrac{6}{9} = \\dfrac{9}{18}$.",
     "Cert: totes dues bandes valen $1$.",
-    "Fals: dóna $0{,}9$.",
-    "Fals: dóna $0{,}\\overline{9}$, que no arriba a $1$."
+    "Fals: dona $0{,}9$.",
+    "Fals: dona $0{,}\\overline{9}$, que no arriba a $1$."
    ],
    "pistes": [
     "Passa cada decimal a fracció generatriu i compara les dues bandes.",
@@ -1428,7 +1428,7 @@ window.FULL = {
     "$\\dfrac{128}{9999} = 0{,}\\overline{0128}$: el període té $4$ xifres. Divideix $26$ entre $4$ i mira el residu."
    ],
    "nota": "Aquest exercici demana raonament: fixa't que $\\dfrac{1}{9999}$ genera sempre períodes de $4$ xifres.",
-   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJFbCAkOCQgw6lzIGwnw7psdGltYSB4aWZyYSBkZWwgcGVyw61vZGU6IG9jdXBhIGxlcyBwb3NpY2lvbnMgbcO6bHRpcGxlcyBkZSAkNCQuIEVsICQyNiQgbm8gaG8gw6lzLiIsICIiLCAiRWwgJDIkIG9jdXBhIGxlcyBwb3NpY2lvbnMgcXVlIGRvbmVuIHJlc2lkdSAkMyQgZW4gZGl2aWRpciBlbnRyZSAkNCQ7ICQyNiA6IDQkIGTDs25hIHJlc2lkdSAkMiQuIiwgIkVsICQwJCBvY3VwYSBsZXMgcG9zaWNpb25zICQxLCA1LCA5LFxcZG90cyQgKGxlcyBxdWUgZG9uZW4gcmVzaWR1ICQxJCkuIExhICQyNiQgZMOzbmEgcmVzaWR1ICQyJC4iXSwgImVyciI6IFsiVUxUSU1BX1hJRlJBIiwgIiIsICJERVNQTEFDQU1FTlQiLCAiREVTUExBQ0FNRU5UIl0sICJyZXMiOiBbIiRcXGRmcmFjezEyOH17OTk5OX0gPSAweyx9MDEyOFxcLDAxMjhcXCwwMTI4XFxkb3RzID0gMHssfVxcb3ZlcmxpbmV7MDEyOH0kIiwgIkVsIHBlcsOtb2RlICQwMTI4JCB0w6kgJDQkIHhpZnJlcywgbyBzaWd1aSBxdWUgbGEgeGlmcmEgZXMgcmVwZXRlaXggY2FkYSAkNCQgcG9zaWNpb25zLiIsICIkMjYgPSA0XFxjZG90IDYgKyAyJDogbGEgeGlmcmEgJDI2JCDDqXMgbGEgbWF0ZWl4YSBxdWUgbGEgJDIkYSBkZWwgcGVyw61vZGUuIiwgIkxhICQyJGEgeGlmcmEgZGUgJDAxMjgkIMOpcyAkXFxtYXRoYmZ7MX0kLiJdfQ=="
+   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJFbCAkOCQgw6lzIGwnw7psdGltYSB4aWZyYSBkZWwgcGVyw61vZGU6IG9jdXBhIGxlcyBwb3NpY2lvbnMgbcO6bHRpcGxlcyBkZSAkNCQuIEVsICQyNiQgbm8gaG8gw6lzLiIsICIiLCAiRWwgJDIkIG9jdXBhIGxlcyBwb3NpY2lvbnMgcXVlIGRvbmVuIHJlc2lkdSAkMyQgZW4gZGl2aWRpciBlbnRyZSAkNCQ7ICQyNiA6IDQkIGRvbmEgcmVzaWR1ICQyJC4iLCAiRWwgJDAkIG9jdXBhIGxlcyBwb3NpY2lvbnMgJDEsIDUsIDksXFxkb3RzJCAobGVzIHF1ZSBkb25lbiByZXNpZHUgJDEkKS4gTGEgJDI2JCBkb25hIHJlc2lkdSAkMiQuIl0sICJlcnIiOiBbIlVMVElNQV9YSUZSQSIsICIiLCAiREVTUExBQ0FNRU5UIiwgIkRFU1BMQUNBTUVOVCJdLCAicmVzIjogWyIkXFxkZnJhY3sxMjh9ezk5OTl9ID0gMHssfTAxMjhcXCwwMTI4XFwsMDEyOFxcZG90cyA9IDB7LH1cXG92ZXJsaW5lezAxMjh9JCIsICJFbCBwZXLDrW9kZSAkMDEyOCQgdMOpICQ0JCB4aWZyZXMsIG8gc2lndWkgcXVlIGxhIHhpZnJhIGVzIHJlcGV0ZWl4IGNhZGEgJDQkIHBvc2ljaW9ucy4iLCAiJDI2ID0gNFxcY2RvdCA2ICsgMiQ6IGxhIHhpZnJhICQyNiQgw6lzIGxhIG1hdGVpeGEgcXVlIGxhICQyJGEgZGVsIHBlcsOtb2RlLiIsICJMYSAkMiRhIHhpZnJhIGRlICQwMTI4JCDDqXMgJFxcbWF0aGJmezF9JC4iXX0="
   }
  ]
 };

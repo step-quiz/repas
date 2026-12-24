@@ -312,13 +312,14 @@ E49 = ("Troba la diferència i el terme general d'aquestes progressions "
 Q("49a", 49, "a", B1, tipus="A",
   enunciat=r"$10,\;7,\;4,\;1,\dots$",
   correcta=r"$d=-3,\;\;a_n=10-(n-1)\cdot3$",
-  distractors=[DT(r"$d=3,\;\;a_n=10+(n-1)\cdot3$", "SIGNE_FINAL"),
-   D(r"$d=-3,\;\;a_n=10-3n$", "DESPLACAMENT_INDEX",
-     "El terme general d'una PA és $a_n=a_1+(n-1)d$, no $a_1+nd$: "
-     "revisa l'exponent de $(n-1)$."),
-   D(r"$d=7,\;\;a_n=10-(n-1)\cdot7$", "COMPARA_TERMES",
-     "La diferència és el que se suma d'un terme AL SEGÜENT ($7-10$), "
-     "no el primer terme en si.")],
+  distractors=[D("$d=3,\\;\\;a_n=10+(n-1)\\cdot3$", "SIGNE_FINAL",
+     "La diferència és $7-10=-3$, negativa: la successió va baixant."),
+   D("$d=-3,\\;\\;a_n=10-3n$", "DESPLACAMENT_INDEX",
+     "El terme general és $a_1+(n-1)d$, no $a_1+nd$. Comprova-ho amb $n=1$: ha "
+     "de donar $10$, el primer terme, i et dona $7$."),
+   D("$d=7,\\;\\;a_n=10-(n-1)\\cdot7$", "COMPARA_TERMES",
+     "$7$ és el segon terme, no la diferència. La diferència és el que se suma "
+     "d'un terme al següent: $7-10$.")],
   pistes=["La diferència és qualsevol terme menys l'anterior: $7-10$.",
    "$d=7-10=-3$. El terme general és $a_n=a_1+(n-1)d=10+(n-1)\\cdot(-3)$."],
   resolucio=["$d=7-10=-3$ (es manté igual a la resta: $4-7=-3$, $1-4=-3$)",
@@ -349,13 +350,14 @@ Q("49b", 49, "b", B1, tipus="A",
 Q("49c", 49, "c", B1, tipus="A",
   enunciat=r"$7,\;2,\;-3,\;-8,\dots$",
   correcta=r"$d=-5,\;\;a_n=7-(n-1)\cdot5$",
-  distractors=[DT(r"$d=5,\;\;a_n=7+(n-1)\cdot5$", "SIGNE_FINAL"),
-   D(r"$d=-5,\;\;a_n=7-5n$", "DESPLACAMENT_INDEX",
-     "El terme general és $a_1+(n-1)d$, no $a_1+nd$: revisa l'exponent "
-     "de $(n-1)$."),
-   D(r"$d=-9,\;\;a_n=7-(n-1)\cdot9$", "COMPARA_TERMES",
-     "Has restat $2-11$ o un altre parell no consecutiu: la diferència "
-     "es calcula entre termes seguits, $2-7$.")],
+  distractors=[D("$d=5,\\;\\;a_n=7+(n-1)\\cdot5$", "SIGNE_FINAL",
+     "La diferència és $2-7=-5$, negativa: la successió va baixant."),
+   D("$d=-5,\\;\\;a_n=7-5n$", "DESPLACAMENT_INDEX",
+     "El terme general és $a_1+(n-1)d$, no $a_1+nd$. Comprova-ho amb $n=1$: ha "
+     "de donar $7$, el primer terme, i et dona $2$."),
+   D("$d=-9,\\;\\;a_n=7-(n-1)\\cdot9$", "SIGNE_FINAL",
+     "Sembla que has sumat $7+2$ i has canviat el signe. La diferència és un "
+     "terme menys l'anterior: $2-7$.")],
   pistes=["La diferència és un terme menys l'anterior: $2-7$.",
    "$d=2-7=-5$. El terme general és $a_n=7+(n-1)\\cdot(-5)$."],
   resolucio=["$d=2-7=-5$ (es manté igual: $-3-2=-5$, $-8-(-3)=-5$)",
@@ -365,14 +367,14 @@ Q("49c", 49, "c", B1, tipus="A",
 Q("49d", 49, "d", B1, tipus="A",
   enunciat=r"$16,\;8,\;0,\;-8,\dots$",
   correcta=r"$d=-8,\;\;a_n=16-(n-1)\cdot8$",
-  distractors=[D(r"$d=\dfrac12,\;\;a_n=16\cdot\left(\dfrac12\right)^{n-1}$", "PROGRESSIO_INVENTADA",
-     "Encara que els primers termes es dividien per $2$, la successió "
-     "completa no ho compleix: $0:8$ no dona $-8$. Comprova-ho restant "
-     "termes consecutius, no dividint-los."),
-   DT(r"$d=8,\;\;a_n=16+(n-1)\cdot8$", "SIGNE_FINAL"),
-   D(r"$d=-8,\;\;a_n=16-8n$", "DESPLACAMENT_INDEX",
-     "El terme general és $a_1+(n-1)d$, no $a_1+nd$: revisa l'exponent "
-     "de $(n-1)$.")],
+  distractors=[D("$d=\\dfrac12,\\;\\;a_n=16\\cdot\\left(\\dfrac12\\right)^{n-1}$", "PROGRESSIO_INVENTADA",
+     "De $16$ a $8$ es divideix per $2$, però de $8$ a $0$ ja no. El que es "
+     "repeteix sempre és la resta: $8-16=-8$, $0-8=-8$."),
+   D("$d=8,\\;\\;a_n=16+(n-1)\\cdot8$", "SIGNE_FINAL",
+     "La diferència és $8-16=-8$, negativa: la successió va baixant."),
+   D("$d=-8,\\;\\;a_n=16-8n$", "DESPLACAMENT_INDEX",
+     "El terme general és $a_1+(n-1)d$, no $a_1+nd$. Comprova-ho amb $n=1$: ha "
+     "de donar $16$, el primer terme, i et dona $8$.")],
   pistes=["La diferència és un terme menys l'anterior: $8-16$.",
    "$d=8-16=-8$. El terme general és $a_n=16+(n-1)\\cdot(-8)$."],
   resolucio=["$d=8-16=-8$ (es manté igual: $0-8=-8$, $-8-0=-8$)",
@@ -476,10 +478,12 @@ Q("51b", 51, "b", B1, tipus="A",
   enunciat=r"Terme general de $\dfrac53,\;\dfrac43,\;1,\;\dfrac23,\;\dfrac13,"
   r"\dots$",
   correcta=r"$a_n=\dfrac53-(n-1)\cdot\dfrac13$",
-  distractors=[DT(r"$a_n=\dfrac53+(n-1)\cdot\dfrac13$", "SIGNE_FINAL"),
-   D(r"$a_n=\dfrac53-\dfrac{n}{3}$", "DESPLACAMENT_INDEX",
-     "El terme general és $a_1+(n-1)d$, no $a_1+nd$: revisa l'exponent "
-     "de $(n-1)$."),
+  distractors=[D("$a_n=\\dfrac53+(n-1)\\cdot\\dfrac13$", "SIGNE_FINAL",
+     "La diferència és $\\dfrac43-\\dfrac53=-\\dfrac13$, negativa: la "
+     "successió va baixant."),
+   D("$a_n=\\dfrac53-\\dfrac{n}{3}$", "DESPLACAMENT_INDEX",
+     "El terme general és $a_1+(n-1)d$, no $a_1+nd$. Comprova-ho amb $n=1$: ha "
+     "de donar $\\dfrac53$, el primer terme, i et dona $\\dfrac43$."),
    D(r"$a_n=\dfrac53-(n-1)\cdot3$", "INVERTIDA",
      "La diferència és $-\\dfrac13$, no $-3$: has invertit la fracció "
      "en calcular $d$.")],
@@ -500,11 +504,12 @@ E52 = "Troba el terme general de les progressions aritmètiques següents."
 Q("52a", 52, "a", B2, tipus="A",
   enunciat=r"$1{,}73;\;1{,}77;\;1{,}81;\;1{,}85;\dots$",
   correcta=r"$a_n=1{,}73+(n-1)\cdot0{,}04$",
-  distractors=[DT(r"$a_n=1{,}73+(n-1)\cdot0{,}4$", "DESPLACAMENT_INDEX",
-      extra="En realitat l'error és de posició decimal, no d'índex:"),
-   D(r"$a_n=1{,}73+n\cdot0{,}04$", "DESPLACAMENT_INDEX",
-     "El terme general és $a_1+(n-1)d$, no $a_1+nd$: revisa l'exponent "
-     "de $(n-1)$."),
+  distractors=[D("$a_n=1{,}73+(n-1)\\cdot0{,}4$", "ARITMETICA_PAS_INTERMEDI",
+     "La diferència és $1{,}77-1{,}73=0{,}04$, no $0{,}4$: has mogut la coma "
+     "un lloc."),
+   D("$a_n=1{,}73+n\\cdot0{,}04$", "DESPLACAMENT_INDEX",
+     "El terme general és $a_1+(n-1)d$, no $a_1+nd$. Comprova-ho amb $n=1$: ha "
+     "de donar $1{,}73$, el primer terme, i et dona $1{,}77$."),
    D(r"$a_n=1{,}77+(n-1)\cdot0{,}04$", "COMPARA_TERMES",
      "El primer terme de la successió és $1{,}73$, no $1{,}77$ (aquest "
      "és el segon terme).")],
@@ -517,10 +522,11 @@ Q("52a", 52, "a", B2, tipus="A",
 Q("52b", 52, "b", B2, tipus="A",
   enunciat=r"$5,\;2,\;-1,\;-4,\;-7,\dots$",
   correcta=r"$a_n=5-(n-1)\cdot3$",
-  distractors=[DT(r"$a_n=5+(n-1)\cdot3$", "SIGNE_FINAL"),
-   D(r"$a_n=5-3n$", "DESPLACAMENT_INDEX",
-     "El terme general és $a_1+(n-1)d$, no $a_1+nd$: revisa l'exponent "
-     "de $(n-1)$."),
+  distractors=[D("$a_n=5+(n-1)\\cdot3$", "SIGNE_FINAL",
+     "La diferència és $2-5=-3$, negativa: la successió va baixant."),
+   D("$a_n=5-3n$", "DESPLACAMENT_INDEX",
+     "El terme general és $a_1+(n-1)d$, no $a_1+nd$. Comprova-ho amb $n=1$: ha "
+     "de donar $5$, el primer terme, i et dona $2$."),
    D(r"$a_n=2-(n-1)\cdot3$", "COMPARA_TERMES",
      "El primer terme de la successió és $5$, no $2$ (aquest és el "
      "segon terme).")],
@@ -566,9 +572,9 @@ Q("52d", 52, "d", B2, tipus="A",
    D(r"$a_n=\dfrac3a+(n-1)\cdot\dfrac2a$", "COMPARA_TERMES",
      "El primer terme de la successió és $\\dfrac1a$, no $\\dfrac3a$ "
      "(aquest és el segon terme)."),
-   D(r"$a_n=\dfrac{1}{a}+n\cdot\dfrac2a$", "DESPLACAMENT_INDEX",
-     "El terme general és $a_1+(n-1)d$, no $a_1+nd$: revisa l'exponent "
-     "de $(n-1)$.")],
+   D("$a_n=\\dfrac{1}{a}+n\\cdot\\dfrac2a$", "DESPLACAMENT_INDEX",
+     "El terme general és $a_1+(n-1)d$, no $a_1+nd$. Comprova-ho amb $n=1$: ha "
+     "de donar $\\dfrac1a$, el primer terme, i et dona $\\dfrac3a$.")],
   pistes=["La diferència és un terme menys l'anterior: $\\dfrac3a-\\dfrac1a$.",
    "$d=\\dfrac3a-\\dfrac1a=\\dfrac2a$. El primer terme és "
    "$a_1=\\dfrac1a$."],
@@ -695,10 +701,11 @@ Q("54b", 54, "b", B2, tipus="A",
      "El quocient entre termes consecutius no és constant "
      "($4:7\\ne7:10$): no és una progressió GEOMÈTRICA. Ho és "
      "aritmètica, perquè la diferència sí que és constant."),
-   DT(r"$d=3,\;\;a_n=10+(n-1)\cdot3$", "SIGNE_FINAL"),
-   D(r"$d=-3,\;\;a_n=10-3n$", "DESPLACAMENT_INDEX",
-     "El terme general és $a_1+(n-1)d$, no $a_1+nd$: revisa l'exponent "
-     "de $(n-1)$.")],
+   D("$d=3,\\;\\;a_n=10+(n-1)\\cdot3$", "SIGNE_FINAL",
+     "La diferència és $7-10=-3$, negativa: la successió va baixant."),
+   D("$d=-3,\\;\\;a_n=10-3n$", "DESPLACAMENT_INDEX",
+     "El terme general és $a_1+(n-1)d$, no $a_1+nd$. Comprova-ho amb $n=1$: ha "
+     "de donar $10$, el primer terme, i et dona $7$.")],
   pistes=["Comprova primer si la diferència entre termes consecutius és "
    "constant.",
    "$7-10=-3$, $4-7=-3$, $1-4=-3$: diferència constant, $d=-3$, és "
@@ -761,10 +768,11 @@ Q("54e", 54, "e", B2, tipus="A",
      "($0:8=0$, però $8:16=\\dfrac12$): no és una progressió "
      "GEOMÈTRICA. Ho és aritmètica, perquè la diferència sí que és "
      "constant."),
-   DT(r"$d=8,\;\;a_n=16+(n-1)\cdot8$", "SIGNE_FINAL"),
-   D(r"$d=-8,\;\;a_n=16-8n$", "DESPLACAMENT_INDEX",
-     "El terme general és $a_1+(n-1)d$, no $a_1+nd$: revisa l'exponent "
-     "de $(n-1)$.")],
+   D("$d=8,\\;\\;a_n=16+(n-1)\\cdot8$", "SIGNE_FINAL",
+     "La diferència és $8-16=-8$, negativa: la successió va baixant."),
+   D("$d=-8,\\;\\;a_n=16-8n$", "DESPLACAMENT_INDEX",
+     "El terme general és $a_1+(n-1)d$, no $a_1+nd$. Comprova-ho amb $n=1$: ha "
+     "de donar $16$, el primer terme, i et dona $8$.")],
   pistes=["Comprova primer si la diferència entre termes consecutius és "
    "constant.",
    "$8-16=-8$, $0-8=-8$, $-8-0=-8$: diferència constant, $d=-8$, és "
@@ -781,10 +789,11 @@ Q("54f", 54, "f", B2, tipus="A",
      "quocient no és constant, així que no és una progressió "
      "GEOMÈTRICA. Ho és aritmètica, perquè la diferència sí que és "
      "constant."),
-   DT(r"$d=-6,\;\;a_n=3-(n-1)\cdot6$", "SIGNE_FINAL"),
-   D(r"$d=6,\;\;a_n=3+6n$", "DESPLACAMENT_INDEX",
-     "El terme general és $a_1+(n-1)d$, no $a_1+nd$: revisa l'exponent "
-     "de $(n-1)$.")],
+   D("$d=-6,\\;\\;a_n=3-(n-1)\\cdot6$", "SIGNE_FINAL",
+     "La diferència és $9-3=6$, positiva: la successió va pujant."),
+   D("$d=6,\\;\\;a_n=3+6n$", "DESPLACAMENT_INDEX",
+     "El terme general és $a_1+(n-1)d$, no $a_1+nd$. Comprova-ho amb $n=1$: ha "
+     "de donar $3$, el primer terme, i et dona $9$.")],
   pistes=["Comprova primer si la diferència entre termes consecutius és "
    "constant.",
    "$9-3=6$, $15-9=6$, $21-15=6$: diferència constant, $d=6$, és una "
@@ -802,20 +811,20 @@ Q("55", 55, "", B3, tipus="A",
   enunciat=r"Terme general i $a_{20}$ d'una progressió geomètrica amb $a_1=4$ i "
   r"$a_2=3$",
   correcta=llista_tex([r"a_n=4\cdot\left(\dfrac34\right)^{n-1}",
-              tex(F(1162261467, 68719476736))]),
+              "a_{20}=" + tex(F(1162261467, 68719476736))]),
   distractors=[D(llista_tex([r"a_n=4\cdot\left(\dfrac43\right)^{n-1}",
-                 tex(F(4, 1) * F(4, 3) ** 19)]),
+                 "a_{20}=" + tex(F(4, 1) * F(4, 3) ** 19)]),
      "INVERTIDA",
      "La raó és $r=\\dfrac{a_2}{a_1}=\\dfrac34$, no $\\dfrac43$: has "
      "invertit el quocient en els dos càlculs."),
    D(llista_tex([r"a_n=4\cdot\left(\dfrac34\right)^{n}",
-                 tex(F(4, 1) * F(3, 4) ** 20)]),
+                 "a_{20}=" + tex(F(4, 1) * F(3, 4) ** 20)]),
      "DESPLACAMENT_INDEX",
      "L'exponent del terme general és $n-1$, no $n$: per $n=1$ "
      "l'exponent ha de ser $0$, i per a $a_{20}$ l'exponent ha de "
      "ser $19$, no $20$."),
    D(llista_tex([r"a_n=3\cdot\left(\dfrac34\right)^{n-1}",
-                 tex(F(3, 1) * F(3, 4) ** 19)]),
+                 "a_{20}=" + tex(F(3, 1) * F(3, 4) ** 19)]),
      "COMPARA_TERMES",
      "El primer terme de la progressió és $a_1=4$, no $3$ (aquest és "
      "$a_2$): el factor que va davant de la potència ha de ser $4$.")],
@@ -1217,8 +1226,7 @@ Q("59d", 59, "d", B4, tipus="B",
   distractors=[D("Cert: com que $3,6,12,24$ no és ni una progressió aritmètica "
      "ni geomètrica, no té terme general.", "VEREDICTE_INVERTIT",
      "Sí que és una progressió geomètrica: el quocient entre termes "
-     "consecutius és constant, $r=2$ ($6:3=2$, $12:6=2$, "
-     "$12:24=2$)."),
+     "consecutius és constant, $r=2$ ($6:3=2$, $12:6=2$, $24:12=2$)."),
    D("Cert: calen més de quatre termes per determinar el terme "
      "general amb seguretat.", "VEREDICTE_INVERTIT",
      "Amb quatre termes ja n'hi ha prou per comprovar que la raó és "

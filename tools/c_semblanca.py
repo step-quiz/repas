@@ -138,10 +138,10 @@ Q("152a", 152, "a", B1, tipus="A",
    D("$7{,}5$ cm", "TERME_OBLIDAT_OPERACIO",
      "Aquest valor surt de $2{,}5\\cdot3$ sense dividir per $2$: "
      "$x=\\dfrac{2{,}5\\cdot3}{2}$, no només el numerador."),
-   D("$1{,}67$ cm", "DIVISIO_QUOCIENT_RESIDU_CANVIATS",
-     "Sembla que has calculat $2:2{,}5\\cdot3$ amb els termes "
-     "intercanviats: revisa quin segment fa de numerador a cada "
-     "secant.")],
+   D("$1{,}67$ cm", "PRODUCTES_MAL_CREUATS",
+     "Aquest valor surt de $\\dfrac{2{,}5\\cdot2}{3}$: has multiplicat els dos "
+     "segments de la mateixa secant. Planteja "
+     "$\\dfrac{2{,}5}{2}=\\dfrac{x}{3}$ i aïlla la $x$.")],
   pistes=["Els segments es corresponen en ordre: el primer d'una secant amb el "
    "primer de l'altra, i el segon amb el segon. Aquí el $2{,}5$ va amb la $x$, i el $2$ amb el $3$.",
    "Per Tales, totes dues secants queden dividides en la mateixa "
@@ -188,10 +188,10 @@ Q("152c", 152, "c", B1, tipus="A",
    D("$48$ cm", "TERME_OBLIDAT_OPERACIO",
      "Aquest valor surt de $8\\cdot6$ sense dividir per $4$: "
      "$x=\\dfrac{8\\cdot6}{4}$, no només el numerador."),
-   D("$4{,}5$ cm", "DIVISIO_QUOCIENT_RESIDU_CANVIATS",
-     "Sembla que has calculat $6\\cdot4:8$ amb un altre aparellament "
-     "de segments: revisa quins dos segments són corresponents entre "
-     "les dues secants.")],
+   D("$5{,}33$ cm", "PRODUCTES_MAL_CREUATS",
+     "Aquest valor surt de $\\dfrac{8\\cdot4}{6}$: has multiplicat els dos "
+     "segments de la mateixa secant. Planteja $\\dfrac{8}{4}=\\dfrac{x}{6}$ i "
+     "aïlla la $x$.")],
   pistes=["Els segments es corresponen en ordre: el primer d'una secant amb el "
    "primer de l'altra, i el segon amb el segon. Aquí el $8$ va amb la $x$, i el $4$ amb el $6$.",
    "Per Tales, totes dues secants queden dividides en la mateixa "
@@ -582,10 +582,9 @@ Q("156a", 156, "a", B3, tipus="A",
      "Falta convertir els $2$ km a centímetres perquè les dues "
      "mesures de l'escala estiguin en la mateixa unitat: "
      "$2\\text{ km}=200\\,000$ cm."),
-   D("$1:20\\,000$", "PRODUCTE_MAL",
-     "Aquest valor surt de convertir $2$ km a metres ($200$ m) en "
-     "comptes de a centímetres: cal $2\\text{ km}=200\\,000$ cm, no "
-     "$20\\,000$."),
+   D("$1:20\\,000$", "UNITATS_NO_CONVERTIDES",
+     "T'has deixat un zero: $1\\text{ km}=100\\,000$ cm, no $10\\,000$ cm. Per "
+     "tant, $2\\text{ km}=200\\,000$ cm."),
    D("$200\\,000:1$", "INVERTIDA",
      "L'escala numèrica s'escriu amb el dibuix primer i la realitat "
      "després: $1:n$, no $n:1$.")],
@@ -606,10 +605,9 @@ Q("156b", 156, "b", B3, tipus="A",
      "Falta convertir els $50$ km a centímetres perquè les dues "
      "mesures de l'escala estiguin en la mateixa unitat: "
      "$50\\text{ km}=5\\,000\\,000$ cm."),
-   D("$1:500\\,000$", "PRODUCTE_MAL",
-     "Aquest valor surt de convertir $50$ km a metres ($50\\,000$ "
-     "m) en comptes de a centímetres: cal "
-     "$50\\text{ km}=5\\,000\\,000$ cm, no $500\\,000$."),
+   D("$1:500\\,000$", "UNITATS_NO_CONVERTIDES",
+     "T'has deixat un zero: $1\\text{ km}=100\\,000$ cm, no $10\\,000$ cm. Per "
+     "tant, $50\\text{ km}=5\\,000\\,000$ cm."),
    D("$5\\,000\\,000:1$", "INVERTIDA",
      "L'escala numèrica s'escriu amb el dibuix primer i la "
      "realitat després: $1:n$, no $n:1$.")],
@@ -658,18 +656,16 @@ Q("159", 159, "", B3, tipus="A",
   correcta="$50$ cm",
   distractors=[D("$0{,}72$ cm", "CREUAMENT_INVERTIT",
      "Aquest valor surt d'aplicar la raó de les escales invertida "
-     "($60\\,000/500\\,000$ enlloc de $500\\,000/60\\,000$): a una "
-     "escala amb un nombre MÉS PETIT (més detallada) li correspon "
-     "una longitud dibuixada MÉS GRAN, no més petita."),
+     "($60\\,000/500\\,000$ en lloc de $500\\,000/60\\,000$): a una escala amb "
+     "un nombre MÉS PETIT (més detallada) li correspon una longitud dibuixada "
+     "MÉS GRAN, no més petita."),
    D("$0{,}00072$ cm", "PRODUCTE_MAL",
      "Aquest resultat és massa petit per a una escala més "
      "detallada: torna a calcular primer la distància real "
      "($6\\cdot500\\,000$ cm) i després divideix-la per "
      "$60\\,000$."),
-   D("$720$ cm", "TERME_OBLIDAT_OPERACIO",
-     "Aquest valor té un factor $10$ de més: revisa el càlcul de "
-     "la distància real ($6\\cdot500\\,000=3\\,000\\,000$ cm) abans "
-     "de dividir-la per $60\\,000$.")],
+   D("$500$ cm", "ARITMETICA_PAS_INTERMEDI",
+     "Aquest valor té un zero de més: $3\\,000\\,000:60\\,000=300:6$.")],
   pistes=["Calcula primer la distància real: "
    "$6\\text{ cm}\\cdot500\\,000=3\\,000\\,000$ cm.",
    "Divideix aquesta distància real per la segona escala: "
@@ -765,31 +761,34 @@ Q("161", 161, "", B4, tipus="A",
 
 # ---- exercici 162: antena amb dos cables perpendiculars (Pitàgores) ----
 Q("162", 162, "", B4, tipus="A",
-  enunciat="Una antena està subjectada amb dos cables que formen entre ells "
-  "un angle de $90^\\circ$ i mesuren $8$ i $5$ m, respectivament. A "
-  "quina altura s'enganxen a l'antena?",
-  correcta="$9{,}43$ m (aproximadament)",
-  distractors=[D("$13$ m", "SUMA_EN_LLOC_RESTA",
-     "Has sumat les dues longituds ($8+5$) enlloc d'aplicar el "
-     "teorema de Pitàgores: com que els cables formen un angle "
-     "recte, són els catets d'un triangle rectangle, i cal "
-     "$h=\\sqrt{8^2+5^2}$."),
-   D("$6{,}24$ m", "CATET_HIPOTENUSA_CONFOSOS",
-     "Aquest valor surt de $\\sqrt{8^2-5^2}$, com si $8$ fos la "
-     "hipotenusa i $5$ un catet; aquí els DOS cables són catets "
-     "(formen l'angle recte entre ells), i l'antena és la "
-     "hipotenusa: cal sumar els quadrats, no restar-los."),
-   D("$40$ m", "PRODUCTE_MAL",
-     "Aquest valor surt de multiplicar $8\\cdot5$: el teorema de "
-     "Pitàgores relaciona els QUADRATS dels catets, no el seu "
-     "producte directe.")],
-  pistes=["Com que els dos cables formen un angle de $90^\\circ$ entre "
-   "ells, són els catets d'un triangle rectangle, i el tram "
-   "d'antena entre els dos punts d'ancoratge n'és la hipotenusa.",
-   "Aplica el teorema de Pitàgores: $h=\\sqrt{8^2+5^2}$."],
-  resolucio=[r"$h=\sqrt{8^2+5^2}=\sqrt{64+25}=\sqrt{89}$",
-   "$h\\approx9{,}43$ m"],
-  ex_text="")
+  enunciat="Una antena vertical se subjecta amb dos cables, un a cada costat, "
+  "que van del mateix punt de l'antena fins a terra. Els cables mesuren $8$ m "
+  "i $5$ m, i formen entre ells un angle de $90^\\circ$. A quina altura "
+  "s'enganxen a l'antena?",
+  correcta="$4{,}24$ m (aproximadament)",
+  distractors=[D("$9{,}43$ m (aproximadament)", "PAS_INTERMEDI_PER_RESPOSTA",
+     "Aquesta és la distància a terra entre els dos cables, $\\sqrt{8^2+5^2}$. "
+     "L'altura no pot ser més gran que el cable més curt, que fa $5$ m."),
+   D("$6{,}24$ m (aproximadament)", "CATET_HIPOTENUSA_CONFOSOS",
+     "Aquest valor surt de $\\sqrt{8^2-5^2}$, com si el cable de $8$ m fos la "
+     "hipotenusa. L'angle recte és entre els dos cables: tots dos són catets."),
+   D("$4{,}72$ m (aproximadament)", "CRITERI_FALS",
+     "Aquest valor és la meitat de $9{,}43$ m, la distància a terra entre els "
+     "dos cables. L'altura només en seria la meitat si els dos cables "
+     "mesuressin el mateix.")],
+  pistes=["Els dos cables i el terra formen un triangle rectangle. Els cables "
+   "en són els catets, i la distància a terra entre tots dos, la hipotenusa.",
+   "L'altura que busques va de l'angle recte a la hipotenusa. Calcula l'àrea "
+   "del triangle de dues maneres: amb els dos catets, i amb la hipotenusa i "
+   "l'altura."],
+  resolucio=["Distància a terra entre els dos cables: "
+   "$\\sqrt{8^2+5^2}=\\sqrt{89}\\approx9{,}43$ m",
+   "L'àrea del triangle, de dues maneres: "
+   "$\\dfrac{8\\cdot5}{2}=\\dfrac{\\sqrt{89}\\cdot h}{2}$",
+   "$h=\\dfrac{8\\cdot5}{\\sqrt{89}}\\approx4{,}24$ m"],
+  ex_text="",
+  comentari="L'altura sobre la hipotenusa sempre és més petita que els dos "
+  "catets. Aquí, un resultat de més de $5$ m no pot ser bo.")
 
 
 # ---- exercici 163: ombra arbre -> ombra edifici ----
@@ -867,18 +866,13 @@ Q("165", 165, "", B4, tipus="A",
   "llançament fins a la cistella, a quina altura està la pilota "
   "quan va per la meitat del recorregut?",
   correcta="$2{,}475$ m",
-  distractors=[D("$1{,}575$ m", "ARITMETICA_PAS_INTERMEDI",
-     "Aquest valor surt de $\\frac{3{,}05}{2}-\\frac{1{,}9}{2}$: "
-     "cal partir de l'altura inicial ($1{,}9$ m) i sumar-hi la "
-     "MEITAT de la diferència d'altures, no calcular la meitat de "
-     "cada altura per separat."),
-   D("$4{,}95$ m", "SUMA_EN_LLOC_RESTA",
-     "Aquest valor surt de sumar les dues altures i dividir-les "
-     "entre $2$: com que la pilota puja des d'$1{,}9$ m, cal "
-     "sumar-hi NOMÉS la meitat de la diferència, no fer la mitjana "
-     "aritmètica directa (que per aquest cas dona el mateix "
-     "resultat però pel motiu equivocat; comprova-ho amb la "
-     "diferència d'altures)."),
+  distractors=[D("$0{,}575$ m", "PAS_INTERMEDI_PER_RESPOSTA",
+     "Això és el que ha pujat la pilota a mig recorregut, "
+     "$\\dfrac{3{,}05-1{,}9}{2}$. La pilota no surt de terra: cal sumar-hi "
+     "l'altura de sortida, $1{,}9$ m."),
+   D("$4{,}95$ m", "PAS_INTERMEDI_PER_RESPOSTA",
+     "$4{,}95$ és la suma de les dues altures, $1{,}9+3{,}05$. L'altura a mig "
+     "recorregut és la mitjana de totes dues: encara falta dividir per $2$."),
    D("$1{,}525$ m", "PROGRESSIO_INVENTADA",
      "Aquest valor és la meitat de $3{,}05$ m: no té en compte "
      "que la pilota ja parteix d'una altura inicial d'$1{,}9$ m, "
@@ -1001,10 +995,10 @@ Q("169", 169, "", B4, tipus="A",
   "de $52{,}5$ m sobre un bassal d'aigua que hi ha a $4$ m d'ell. "
   "A quina distància del bassal es troba l'edifici?",
   correcta="$120$ m",
-  distractors=[D("$1{,}75$ m", "CREUAMENT_INVERTIT",
-     "Aquest valor surt d'invertir la proporció: planteja "
-     "$\\frac{1{,}75}{4}=\\frac{52{,}5}{x}$, amb l'alçada de "
-     "l'home corresponent a la seva pròpia distància al bassal."),
+  distractors=[D("$22{,}97$ m", "CREUAMENT_INVERTIT",
+     "Has invertit una de les dues raons: "
+     "$\\dfrac{1{,}75}{4}=\\dfrac{x}{52{,}5}$. Si a dalt hi va l'alçada de "
+     "l'home, a dalt també hi va la de l'edifici."),
    D("$210$ m", "TERME_OBLIDAT_OPERACIO",
      "Aquest valor surt de $4\\cdot52{,}5$ sense dividir per "
      "$1{,}75$: $x=\\frac{4\\cdot52{,}5}{1{,}75}$, no només el "
@@ -1039,12 +1033,11 @@ Q("155c", 155, "c", B2, tipus="B",
      "dels tres criteris de semblança: calen els tres costats "
      "(criteri costat-costat-costat) o l'angle comprès (criteri "
      "costat-angle-costat)."),
-   D("No, perquè les raons $1{,}6$ i $1{,}829$ no coincideixen",
-     "CRITERI_SEMBLANCA_INSUFICIENT",
-     "Amb només dos costats de cada triangle i sense l'angle "
-     "comprès no es pot aplicar el criteri costat-angle-costat "
-     "amb seguretat: falta informació per afirmar-ho O negar-ho "
-     "amb aquest criteri."),
+   D("No, perquè les raons $1{,}6$ i $1{,}829$ no coincideixen", "CRITERI_SEMBLANCA_INSUFICIENT",
+     "Això només seria cert si sabessis quins costats es corresponen. Per "
+     "exemple, els triangles de costats $5$, $7$ i $8$ cm i de costats $8$, "
+     "$11{,}2$ i $12{,}8$ cm compleixen les dades i són semblants: la raó és "
+     "$1{,}6$."),
    D("Sí, perquè les raons $1{,}6$ i $1{,}829$ són semblants "
      "numèricament", "CRITERI_SEMBLANCA_INSUFICIENT",
      "$1{,}6$ i $1{,}829$ no coincideixen, i per aplicar un "
