@@ -282,7 +282,7 @@ RC2 SSS DDD HH MMM  [per sheet: G + groups of 4]  [DIAG]  EEEEEEEEE  KK
 | `MMM` | 3 | Bitmask: bits 0–11 sheets present, bit 12 diagnostic present |
 | `G` | 1 | Number of 7-item groups for this sheet |
 | `····` | 4 | One group = 7 exercises in base 6 |
-| `DIAG` | 10 | 15 initial-test skills, base 8, two chunks |
+| `DIAG` | 10 | 15 initial-test skills, base 8, two chunks (declared state × 2 + correct). Never emitted between the test's storage version 2 and 2026-12-24: `recull()` read the old field name; see `CODIS.md` |
 | `EEEE` | 9 | Top 3 error tags (2-char index + 1-char count) |
 | `KK` | 2 | Two check characters |
 

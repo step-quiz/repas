@@ -36,7 +36,8 @@ HH    hora (minuts/2 des de mitjanit)
 MMM   màscara: fulls presents + diagnòstic + META + DATES
 G     nombre de grups d'aquest full
 ····  un grup = 7 exercicis en base 7 (base 6 fins a RC3)
-DIAG  les 15 destreses del test inicial (si n'hi ha)
+DIAG  les 15 destreses del test inicial (si s'ha fet): què en diu l'alumne i
+      si encerta; 10 caràcters
 EEEE  les 3 etiquetes d'error més repetides, amb el compte
 META  com s'ha fet la feina: minuts actius, importacions, exercicis que en
       venen, repeticions, fulls reiniciats i —si hi ha hagut importació—
@@ -70,6 +71,25 @@ pistes o més. El registre del navegador segueix desant `pista` en tots dos
 casos; el `6` surt del comptador de pistes obertes en fer el codi. Un `pista`
 d'un codi RC3 es llegeix com a una sola pista. Un encert al segon intent és
 sempre `2`, encara que s'hagin obert pistes.
+
+**El test inicial (DIAG).** Per a cada destresa, en l'ordre de
+`js/proves-inicials.js`: `0` ho domina · `1` ho té oblidat · `2` no ho va
+entendre · `3` no ho ha fet mai, i si va encertar la pregunta. A qui diu «no ho
+he fet mai» no se li pregunta res, i l'analitzador hi posa «—». **Fins al
+24/12/2026 cap codi no el portava**, tot i que aquí ja ho deia: el test havia
+canviat el nom del camp que desa i `recull()` llegia l'antic. Els codis
+d'abans es llegeixen igual, sense test. Què se'n fa en recuperar un codi:
+
+- **Afegint** («Afegeix el que em falti», «Sí, ajunta-ho tot»), s'hi posa el
+  test del codi només si aquí no se n'ha fet cap.
+- **Substituint** («Substitueix-ho tot», «No, esborra-la i posa-hi la meva»), el
+  d'aquí se'n va sempre, amb l'itinerari que n'havia sortit, encara que el codi
+  no en porti cap: en un ordinador compartit seria el d'un altre alumne.
+- **«Eliminar tots els codis»** no el toca: buida els 12 fulls, i el test és el
+  punt de partida de l'alumne, que continua valent al tram següent.
+
+La finestra del codi ho diu a l'alumne: «El codi recull tota la teva feina fins
+ara, exercici per exercici, i també el test inicial.»
 
 **Llargada real.** Un full de 71 exercicis fet a mitges: **46 caràcters**.
 Amb els 951 exercicis que tenia el banc el 17/10/2026, els dotze fulls més el

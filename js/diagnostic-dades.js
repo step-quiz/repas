@@ -258,11 +258,21 @@ window.RE_DIAG = (function () {
     try { localStorage.removeItem(CLAU_MIG); } catch (e) { /* no fem res */ }
   }
 
+  /* El test, el que hi hagi a mitges i l'itinerari que n'ha sortit. La clau de
+     l'itinerari s'escriu aquí perquè no totes les pàgines amb el botó Codi
+     carreguen js/itinerari-dades.js. */
+  function esborraTot() {
+    esborra();
+    esborraMig();
+    try { localStorage.removeItem("repas-eso:itinerari"); } catch (e) { /* no fem res */ }
+  }
+
   return {
     SITUACIONS: SITUACIONS, MAX_TEMES: MAX_TEMES,
     analitza: analitza, recomanacio: recomanacio, resum: resum,
     blocsDisponibles: blocsDisponibles,
     desa: desa, llegeix: llegeix, esborra: esborra,
-    desaMig: desaMig, llegeixMig: llegeixMig, esborraMig: esborraMig
+    desaMig: desaMig, llegeixMig: llegeixMig, esborraMig: esborraMig,
+    esborraTot: esborraTot
   };
 })();

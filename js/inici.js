@@ -199,7 +199,7 @@
     };
   }
   pintaRecuperats();
-  window.RE_INICI = { pintaRecuperats: pintaRecuperats };
+  window.RE_INICI = { pintaRecuperats: pintaRecuperats, pintaTutor: pintaTutor };
 
   /* ---- exercicis a mitges i cercador per codi (js/amitges.js) ---- */
   if (window.RE_MITGES) {

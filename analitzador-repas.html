@@ -772,6 +772,9 @@ window.RE_CODI = (function () {
   var MAX_ITEMS = GRUPS_MAX * 7;        /* 217 */
   var MAX_FULLS = 12;
   var ESTATS = ["", "net", "segon", "pista", "fallat", "vist", "pistes"];
+  /* El que diu l'alumne de cada destresa al test inicial, en l'ordre del bloc
+     DIAG (js/diagnostic.js desa el nom; el codi, la posició). */
+  var ESTATS_TEST = ["domino", "oblidat", "no_entes", "mai"];
   /* `pista` val MÉS que `segon`, no menys. Amb 6 la taula premiava
      endevinar per damunt de demanar ajuda: amb quatre opcions i dos intents,
      provar a l'atzar acaba en `segon` la meitat de les vegades (7 punts),
@@ -1168,6 +1171,39 @@ window.RE_CODI = (function () {
     };
   }
 
+  /* ── el test inicial ──────────────────────────────────────────────────────
+
+     `js/diagnostic-dades.js` en desa les respostes, {prova, estat, encert}; el
+     codi en porta l'estat i l'encert, en l'ordre de RE_TAULES.proves. Fins al
+     24/12/2026 aquí es llegia un camp que el test ja no desava des de la seva
+     versió 2 (`situacions`), i cap codi no portava el test: per això les proves
+     hi passen ara amb les respostes tal com les desa la pàgina. */
+
+  /* El test d'aquest navegador, com el porta el codi, o null si no s'ha fet. */
+  function testActual() {
+    var d = window.RE_DIAG && window.RE_DIAG.llegeix();
+    if (!d || !Array.isArray(d.respostes) || !d.respostes.length) return null;
+    return window.RE_TAULES.proves.map(function (pr) {
+      var r = d.respostes.filter(function (x) { return x.prova === pr.id; })[0];
+      var e = r ? ESTATS_TEST.indexOf(r.estat) : -1;
+      return { estat: e < 0 ? 3 : e, encert: !!(r && r.encert) };
+    });
+  }
+
+  /* A la inversa: les respostes que desa el test, a partir d'un codi llegit. A
+     qui diu «no ho he fet mai» no se li pregunta res: `encert` és null. */
+  function respostesTest(diag) {
+    return diag.map(function (d) {
+      var e = ESTATS_TEST[d.estat];
+      return { prova: d.prova, estat: e, encert: e === "mai" ? null : d.encert };
+    });
+  }
+
+  /* El test en una ratlla, per comparar-ne dos; "" si no n'hi ha cap. */
+  function xifresTest(diag) {
+    return (diag || []).map(function (d) { return d.estat * 2 + (d.encert ? 1 : 0); }).join("");
+  }
+
   function recull(quins) {
     var T = window.RE_TAULES, fulls = [], compte = {};
     var llista = quins || Object.keys(T.fulls).map(Number).sort(function (a, b) { return a - b; });
@@ -1203,17 +1239,6 @@ window.RE_CODI = (function () {
       .sort(function (a, b) { return b[1] - a[1] || a[0].localeCompare(b[0]); })
       .slice(0, 3);
 
-    var diag = null;
-    if (window.RE_DIAG && typeof window.RE_DIAG.llegeix === "function") {
-      var d = window.RE_DIAG.llegeix();
-      if (d && d.situacions) {
-        var ordre = { domino: 0, oblidat: 1, no_entes: 2, mai: 3 };
-        diag = T.proves.map(function (pr) {
-          var s = d.situacions.filter(function (x) { return x.prova === pr.id; })[0];
-          return s ? { estat: ordre[s.estat] || 0, encert: !!s.encert } : { estat: 3, encert: false };
-        });
-      }
-    }
     var g = (window.RE.meta && window.RE.meta()) || {};
     var meta = {
       minuts: g.min || Math.floor((g.seg || 0) / 60),
@@ -1224,11 +1249,12 @@ window.RE_CODI = (function () {
       origen: g.orig || null
     };
 
-    return { fulls: fulls, errs: errs, diag: diag, meta: meta };
+    return { fulls: fulls, errs: errs, diag: testActual(), meta: meta };
   }
 
   return {
     genera: genera, llegeix: llegeix, recull: recull, empremta: empremta,
+    testActual: testActual, respostesTest: respostesTest, xifresTest: xifresTest,
     neteja: neteja, formata: formata, ESTATS: ESTATS, PES: PES,
     notaTram: notaTram, FINESTRA_DATES: FINESTRA_DATES, dataDeDia: dataDeDia,
     /* Els sostres del format, exportats perquè el build i les proves els
@@ -1938,8 +1964,10 @@ window.RE_CODI = (function () {
       p.diag.forEach(function (d) {
         var xoc = (d.estat === 0 && !d.encert) ? ' <span class="xip">ho donava per sabut</span>'
                 : (d.estat > 0 && d.encert) ? ' <span class="xip ambre">ho sabia més del que es pensava</span>' : "";
+        /* A qui diu «no ho he fet mai», el test no li pregunta res. */
         h += "<tr><td>" + d.tema + '</td><td class="apagat">' + noms[d.estat] + "</td><td>"
-          + (d.encert ? '<span class="ok">encert</span>' : '<span class="mal">error</span>') + xoc + "</td></tr>";
+          + (d.estat === 3 ? '<span class="apagat">—</span>'
+            : d.encert ? '<span class="ok">encert</span>' : '<span class="mal">error</span>') + xoc + "</td></tr>";
       });
       h += "</table></div>";
     }

@@ -287,11 +287,17 @@ progrés (li demana confirmació, perquè no es pot desfer) i el codi torna a
 zero. És el que els demanes l'endemà de cada examen. El que ja t'havia enviat
 no es perd, perquè és als codis anteriors; el que no hagués enviat encara, sí.
 La confirmació ho diu amb totes les lletres: «Vols esborrar tota la feina feta en
-aquest ordinador, la dels 12 fulls? No es pot desfer.»
+aquest ordinador, la dels 12 fulls? No es pot desfer.» El test inicial no
+s'esborra.
+
+**On veus el test inicial.** A **Full de respostes**, taula **Enviaments**: clica
+la fila de l'alumne i és al final del detall, amb el que diu de cada una de les
+15 destreses i si va encertar la pregunta. També surt a «Un sol codi». Els codis
+fets abans del 24 de desembre de 2026 no el porten.
 
 **«En aquest ordinador ja hi ha feina feta. És teva?»** Surt en carregar un
-fitxer amb el codi si aquí hi ha exercicis que el fitxer no porta: en un ordinador
-compartit poden ser d'un altre alumne. Si no són seus, ha de triar «No, esborra-la
+fitxer amb el codi si aquí hi ha exercicis, o el test inicial, que el fitxer no
+porta: en un ordinador compartit poden ser d'un altre alumne. Si no són seus, ha de triar «No, esborra-la
 i posa-hi la meva»; si no, el seu codi portaria també la feina de l'altre.
 
 **«Ha esborrat el progrés 2 vegades… se n'espera una».** (Full de respostes)

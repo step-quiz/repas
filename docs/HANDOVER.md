@@ -530,7 +530,17 @@ RE_DIAG.recomanacio(analisi) // -> fins a MAX_TEMES (3) temes amb prioritat
 RE_DIAG.resum(analisi)       // -> recompte per situació
 RE_DIAG.blocsDisponibles(cb) // carrega el banc real (per a l'itinerari)
 RE_DIAG.desa(respostes) / .llegeix() / .esborra()
+RE_DIAG.esborraTot()         // el test, el que hi hagi a mitges i l'itinerari
 ```
+
+El codi de l'alumne porta el test (`docs/CODIS.md`, DIAG). Qui el passa d'un
+format a l'altre és `js/codi.js`: `RE_CODI.testActual()` (del navegador al codi),
+`respostesTest(diag)` (a la inversa) i `xifresTest(diag)` (una ratlla per
+comparar-ne dos). **Si canvia el que desa `desa()`, cal canviar `testActual()`**:
+en passar a la versió 2 no es va fer, i fins al 24/12/2026 cap codi no el va
+portar, sense que cap prova ho digués. Ara ho comproven `tests/codi.test.js`
+(anada i tornada amb les respostes tal com les desa la pàgina) i
+`tests/pagines.test.js` (fent el test de debò i demanant el codi a cada pàgina).
 
 `FULLS_AMB_BANC = [1..12]` no té res a veure amb el test: és quins fulls es
 carreguen per construir l'itinerari.

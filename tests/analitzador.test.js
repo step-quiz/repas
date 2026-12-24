@@ -1318,6 +1318,28 @@ seccio("«Un sol codi» no toca el full de respostes carregat");
 }
 
 // ─────────────────────────────────────────────────────────────────────────
+seccio("El test inicial surt al detall d'un codi");
+{
+  const { w, d } = obre();
+  const T = w.RE_TAULES, q = new Date(2026, 9, 20, 18, 0);
+  const estats = T.fulls[4].items.map((_, i) => (i < 12 ? "net" : ""));
+  /* Una destresa de cada: la domina i encerta; la domina i falla; l'havia oblidat i encerta; no l'ha vist mai. */
+  const diag = T.proves.map((_, i) => [{ estat: 0, encert: true }, { estat: 0, encert: false },
+    { estat: 1, encert: true }, { estat: 3, encert: false }][Math.min(i, 3)]);
+  d.getElementById("codi-un").value = w.RE_CODI.genera({ fulls: [{ n: 4, estats }], diag, ara: q });
+  d.getElementById("btn-un").click();
+  const files = [...d.querySelectorAll("#un-resultat table tr")].map(tr => [...tr.cells].map(c => c.textContent.trim()))
+    .filter(f => T.proves.some(p => p.tema === f[0]));
+  prova("les 15 destreses, amb el que diu l'alumne i com li surt", () => {
+    assert.strictEqual(files.length, 15);
+    assert.deepStrictEqual(files.slice(0, 3).map(f => f.slice(1).join(" | ")), [
+      "ho domino | encert", "ho domino | error ho donava per sabut", "ho tinc oblidat | encert ho sabia més del que es pensava"]);
+  });
+  prova("«no ho he fet mai» no és cap error: el test no li pregunta res", () =>
+    assert.strictEqual(files[3].slice(1).join(" | "), "no ho he fet mai | —"));
+}
+
+// ─────────────────────────────────────────────────────────────────────────
 seccio("Les proves són curtes per defecte (2 preguntes)");
 
 {

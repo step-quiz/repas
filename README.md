@@ -340,7 +340,9 @@ s'encalla la classe i si el codi és autèntic.
     teva?»** (24/12/2026): en un ordinador compartit s'ajuntava la de dos
     alumnes sense dir-ho, i el codi nou la portava com si fos tota del segon.
     «Sí, ajunta-ho tot» fa el de sempre; «No, esborra-la i posa-hi la meva»
-    buida els 12 fulls (compta com un esborrat) i hi posa la del fitxer.
+    buida els 12 fulls (compta com un esborrat) i hi posa la del fitxer. El
+    test inicial també és feina: el codi el porta, i es tracta igual
+    (`docs/CODIS.md`, «El test inicial»).
   - **Copia el codi** (portapapers): copia el codi; la icona es posa verda i
     diu **«Codi copiat»** uns segons.
   - **Avís en tancar.** Si hi ha feina que no s'ha desat, baixat o copiat des

@@ -84,6 +84,13 @@ const TIPUS = { ".html": "text/html", ".js": "text/javascript", ".css": "text/cs
     await pg.reload(); await pg.waitForURL("**/resultat.html");
     const desat = await pg.evaluate(() => [JSON.parse(localStorage["repas-eso:diagnostic"]).respostes.length, localStorage["repas-eso:diagnostic-a-mitges"]]);
     prova("recarregant després de l'última, surt el resultat amb les 15", () => assert.deepStrictEqual(desat, [15, undefined]));
+    await pg.evaluate(() => RE.apunta(5, "75a", { estat: "net", tancat: 1 }));    // sense cap exercici fet no hi ha codi
+    const ambTest = [];
+    for (const u of ["index.html", "full.html?full=5", "practica.html?full=5&q=75a", "resultat.html", "itinerari.html"]) {
+      await pg.goto(BASE + u); await pg.waitForTimeout(200);
+      ambTest.push(await pg.evaluate(() => { const x = RE_CODI.llegeix(RE_CODI_UI.codiActual()); return x.integre && (x.diag || []).length; }));
+    }
+    prova("el codi porta el test des de totes les pàgines que en donen", () => assert.deepStrictEqual(ambTest, [15, 15, 15, 15, 15]));
     await pg.context().close();
   }
 

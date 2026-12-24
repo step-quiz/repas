@@ -34,10 +34,15 @@ function obreLloc() {
     '<!doctype html><html><body><main class="embolcall"></main></body></html>',
     { url: "https://repas.exemple/", runScripts: "outside-only" });
   /* El mateix ordre que a les pàgines. */
-  ["calendari.js", "nucli.js", "codi-taules.js", "codi.js", "codi-ui.js"].forEach(f => {
+  ["calendari.js", "nucli.js", "proves-inicials.js", "diagnostic-dades.js", "codi-taules.js", "codi.js", "codi-ui.js"].forEach(f => {
     dom.window.eval(fs.readFileSync(path.join(ARREL, "js", f), "utf8"));
   });
   return { w: dom.window, d: dom.window.document };
+}
+
+/* Deixa fet el test inicial, amb la mateixa resposta a les 15 destreses. */
+function fesTest(w, estat, encert) {
+  w.RE_DIAG.desa(w.RE_PROVES.PROVES.map(p => ({ prova: p.id, estat: estat, encert: encert })));
 }
 
 /* Deixa `n` exercicis del Full 4 fets a la primera. */
@@ -84,6 +89,9 @@ seccio("El botó Codi diu la feina, sense trams");
   prova("després d'esborrar els codis, compta des de l'últim esborrat", () => {
     assert.ok(/Hi portes 3 exercicis des de l'últim esborrat\./.test(p3.text), p3.text);
     assert.ok(!/des de l'últim esborrat/.test(p12.text), "abans d'esborrar no n'ha de parlar");
+  });
+  prova("diu què porta el codi: la feina, exercici per exercici, i també el test inicial", () => {
+    assert.ok(panell(w, d).text.includes("El codi recull tota la teva feina fins ara, exercici per exercici, i també el test inicial. Cada codi nou substitueix l'anterior"));
   });
   prova("no parla de trams, ni de dates de tancament, ni de setmanes de descans", () => {
     [p5, p12, p25, p3].forEach(p =>
@@ -198,6 +206,46 @@ seccio("Recuperar un codi: els «vist» no són feina, però es poden localitzar
     recupera(o.w, o.d, false);
     assert.strictEqual(o.w.RE.llegeix(7).items["119a"].estat, "net");
     assert.strictEqual(o.w.RE.meta().esb, undefined);
+  });
+
+  /* El test inicial també viatja al codi: el que hi ha aquí i el que porta el codi es tracten com els exercicis. */
+  const queHiHa = w2 => { const t = w2.RE_DIAG.llegeix(); return t && t.respostes[0].estat + " " + t.respostes[0].encert + " ×" + t.respostes.length; };
+  const codiAmbTest = () => { const o = obreLloc(); fes(o.w, 3); fesTest(o.w, "oblidat", true); return o.w.RE_CODI_UI.codiActual(); };
+  const posa = (o, codi, nomesBuits) => o.w.RE_CODI_UI.recupera(codi, nomesBuits, () => {}, true);
+  prova("afegint, el test del codi s'hi posa si aquí no se n'ha fet cap", () => {
+    const o = obreLloc();
+    posa(o, codiAmbTest(), true);
+    assert.strictEqual(queHiHa(o.w), "oblidat true ×15");
+    assert.strictEqual(o.w.RE_CODI.llegeix(o.w.RE_CODI_UI.codiActual()).diag.length, 15, "i el codi següent el torna a portar");
+  });
+  prova("…i si aquí ja n'hi ha un, es queda", () => {
+    const o = obreLloc();
+    fesTest(o.w, "domino", false);
+    posa(o, codiAmbTest(), true);
+    assert.strictEqual(queHiHa(o.w), "domino false ×15");
+  });
+  prova("«Substitueix-ho tot»: el d'aquí se'n va, amb l'itinerari, i s'hi posa el del codi", () => {
+    const o = obreLloc();
+    fesTest(o.w, "domino", false);
+    o.w.RE_DIAG.desaMig([{ prova: "signes", estat: "mai", encert: null }]);
+    o.w.localStorage.setItem("repas-eso:itinerari", '{"ruta":[{"full":1,"id":"1a"}]}');
+    posa(o, codiAmbTest(), false);
+    assert.strictEqual(queHiHa(o.w), "oblidat true ×15");
+    assert.strictEqual(o.w.localStorage.getItem("repas-eso:diagnostic-a-mitges"), null);
+    assert.strictEqual(o.w.localStorage.getItem("repas-eso:itinerari"), null);
+  });
+  prova("…encara que el codi no en porti cap: podria ser el d'un altre alumne", () => {
+    const o = obreLloc();
+    fesTest(o.w, "domino", false);
+    posa(o, CODI, false);
+    assert.strictEqual(queHiHa(o.w), null);
+    assert.strictEqual(o.w.RE_CODI.llegeix(o.w.RE_CODI_UI.codiActual()).diag, null);
+  });
+  prova("«Eliminar tots els codis» buida els fulls i deixa el test, que és el punt de partida de l'alumne", () => {
+    const o = obreLloc();
+    fes(o.w, 3); fesTest(o.w, "domino", true);
+    o.w.RE_CODI_UI.eliminaTot();
+    assert.strictEqual(queHiHa(o.w), "domino true ×15");
   });
   prova("«Eliminar tots els codis» diu què s'esborra: la feina dels 12 fulls", () => {
     const o = obreLloc();
@@ -323,6 +371,15 @@ seccio("La portada (index.html) avisa dels exercicis oberts d'un codi recuperat"
     [...html.matchAll(/<script src="([^"]+)"/g)].forEach(m =>
       dom2.window.eval(fs.readFileSync(path.join(ARREL, m[1]), "utf8")));
     assert.strictEqual(dom2.window.document.getElementById("recuperats").hidden, true);
+  });
+  prova("recuperant des de la portada un codi amb el test, «Test inicial» ja porta al resultat", () => {
+    const o = obreLloc();
+    fes(o.w, 3); fesTest(o.w, "oblidat", true);
+    const codi = o.w.RE_CODI_UI.codiActual(), p = portada();
+    const on = () => p.d.querySelector("#tutor a").getAttribute("href");
+    assert.strictEqual(on(), "diagnostic.html");
+    p.w.RE_CODI_UI.recupera(codi, true, () => {}, true);
+    assert.strictEqual(on(), "resultat.html");
   });
   prova("recuperant des de la portada, l'avís i el botó surten sense recarregar", () => {
     const o = portada();

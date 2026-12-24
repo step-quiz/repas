@@ -155,8 +155,8 @@ window.RE_CODI_UI = (function () {
         '<p class="' + (feina.poc ? "re-avis" : "re-petit") + '" style="margin-top:.75rem">'
           + feina.html + "</p>" +
         '<p class="re-petit" style="margin-top:.75rem">El codi recull tota la ' +
-        "teva feina fins ara, exercici per exercici. Cada codi nou substitueix " +
-        "l'anterior: si n'has enviat un abans, no passa res.</p>" +
+        "teva feina fins ara, exercici per exercici, i tamb\u00e9 el test inicial. Cada " +
+        "codi nou substitueix l'anterior: si n'has enviat un abans, no passa res.</p>" +
         '<p class="re-petit" id="re-codi-avis"></p>' +
         '<details id="re-codi-rec"><summary>Canvies d\'ordinador? Recupera la teva feina</summary>' +
         '<p class="re-petit">El progrés es desa en aquest navegador, no al núvol: en un ' +
@@ -243,6 +243,17 @@ window.RE_CODI_UI = (function () {
     window.RE.sumaMeta("esb");
   }
 
+  /* El test inicial quan es recupera un codi. Afegint, el del codi s'hi posa
+     només si aquí no se n'ha fet cap. Substituint, el d'aquí se'n va sempre,
+     amb el que en surt (l'itinerari) i el que hi hagi a mitges: en un ordinador
+     compartit seria el d'un altre alumne, i el codi següent el portaria. */
+  function posaTest(p, nomesBuits) {
+    var D = window.RE_DIAG;
+    if (!D || (nomesBuits && D.llegeix())) return;
+    if (!nomesBuits) D.esborraTot();
+    if (p.diag) D.desa(window.RE_CODI.respostesTest(p.diag));
+  }
+
   function refrescaBoto() {
     var b = document.getElementById("re-codi-btn");
     if (b && b.parentNode) b.parentNode.removeChild(b);
@@ -314,6 +325,7 @@ window.RE_CODI_UI = (function () {
       + "posar\u00e0 el del codi. Vols continuar?")) return { ok: false };
 
     if (!nomesBuits) eliminaTot();
+    posaTest(p, nomesBuits);
     var posats = 0, saltats = 0, oberts = 0, llistaOberts = [];
     p.fulls.forEach(function (f) {
       var actual = window.RE.llegeix(f.n).items || {};
@@ -393,7 +405,10 @@ window.RE_CODI_UI = (function () {
        recarregar, i només llavors es diu. */
     refrescaBoto();
     var aPortada = !!(window.RE_INICI && window.RE_INICI.pintaRecuperats);
-    if (aPortada) window.RE_INICI.pintaRecuperats();
+    if (aPortada) {
+      window.RE_INICI.pintaRecuperats();
+      window.RE_INICI.pintaTutor();      /* «Test inicial» porta al resultat, si el codi portava el test */
+    }
     var recarrega = aPortada ? ""
       : "<br>Recarrega la p\u00e0gina per veure-ho a la llista d'exercicis.";
 

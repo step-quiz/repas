@@ -1206,8 +1206,10 @@ tr.clic{cursor:pointer} tr.clic:hover{background:var(--blau-suau)}
       p.diag.forEach(function (d) {
         var xoc = (d.estat === 0 && !d.encert) ? ' <span class="xip">ho donava per sabut</span>'
                 : (d.estat > 0 && d.encert) ? ' <span class="xip ambre">ho sabia més del que es pensava</span>' : "";
+        /* A qui diu «no ho he fet mai», el test no li pregunta res. */
         h += "<tr><td>" + d.tema + '</td><td class="apagat">' + noms[d.estat] + "</td><td>"
-          + (d.encert ? '<span class="ok">encert</span>' : '<span class="mal">error</span>') + xoc + "</td></tr>";
+          + (d.estat === 3 ? '<span class="apagat">—</span>'
+            : d.encert ? '<span class="ok">encert</span>' : '<span class="mal">error</span>') + xoc + "</td></tr>";
       });
       h += "</table></div>";
     }

@@ -38,7 +38,7 @@ async function obreLloc(pagina) {
   w.HTMLAnchorElement.prototype.click = function () { w.__nomBaixat = this.download; };
   Object.defineProperty(w.navigator, "clipboard", {
     value: { writeText: t => { w.__porta = t; return Promise.resolve(); } }, configurable: true });
-  ["calendari.js", "nucli.js", "codi-taules.js", "codi.js", "codi-ui.js", "desa-local.js"].forEach(f =>
+  ["calendari.js", "nucli.js", "proves-inicials.js", "diagnostic-dades.js", "codi-taules.js", "codi.js", "codi-ui.js", "desa-local.js"].forEach(f =>
     w.eval(fs.readFileSync(path.join(ARREL, "js", f), "utf8")));
   await espera(5);                       // DOMContentLoaded: els botons ja tenen el seu onclick
   return { w, d: w.document };
@@ -50,6 +50,8 @@ function fes(w, n, full) {
   for (let i = 0; i < n; i++) items[ids[i]] = { estat: "net", tf: ara, ts: ara };
   w.RE.desa(full, { v: 1, items: items, tfv: 1 });
 }
+/* Deixa fet el test inicial, amb la mateixa resposta a les 15 destreses. */
+const fesTest = (w, estat, encert) => w.RE_DIAG.desa(w.RE_PROVES.PROVES.map(p => ({ prova: p.id, estat, encert })));
 const llegeixBlob = (w, b) => new Promise(r => { const f = new w.FileReader(); f.onload = () => r(f.result); f.readAsText(b); });
 var espera = ms => new Promise(r => setTimeout(r, ms));
 const sortida = (w) => { const e = new w.Event("beforeunload", { cancelable: true }); w.dispatchEvent(e); return e.defaultPrevented; };
@@ -203,6 +205,31 @@ const sortida = (w) => { const e = new w.Event("beforeunload", { cancelable: tru
       assert.strictEqual(fets(w3, 4), 3);
       assert.strictEqual(w3.RE_DESA.senseDesar(), false);
     });
+
+    /* El test inicial també viatja al codi: el d'un altre alumne no s'hi ha de quedar sense preguntar. */
+    const { w: w5, d: d5 } = await obreLloc();
+    fesTest(w5, "domino", true);                                  // A només va fer el test: cap exercici
+    await tria(w5, d5, codiB);
+    prova("si aquí només hi ha el test inicial i el fitxer no el porta, també pregunta", () =>
+      assert.ok(d5.getElementById("desa-ajunta")));
+    await senseSoroll(async () => { d5.getElementById("desa-substitueix").click(); });
+    prova("«No…» també en treu el test: el codi nou no el porta", () => {
+      assert.strictEqual(w5.RE_DIAG.llegeix(), null);
+      assert.strictEqual(w5.RE_CODI.llegeix(w5.RE_CODI_UI.codiActual()).diag, null);
+    });
+    fesTest(wB, "oblidat", false);                                // ara B també l'ha fet, i torna a desar
+    const codiB2 = wB.RE_CODI_UI.codiActual();
+    const { w: w6, d: d6 } = await obreLloc();                    // un ordinador net, com cada matí
+    await senseSoroll(() => tria(w6, d6, codiB2));
+    prova("en un ordinador net, el fitxer torna els exercicis i el test, sense preguntar res", () => {
+      assert.strictEqual(d6.getElementById("desa-ajunta"), null);
+      assert.strictEqual(fets(w6, 4), 3);
+      assert.strictEqual(JSON.stringify(w6.RE_DIAG.llegeix().respostes), JSON.stringify(wB.RE_DIAG.llegeix().respostes));
+      assert.strictEqual(w6.RE_DESA.senseDesar(), false);
+    });
+    await senseSoroll(() => tria(w6, d6, codiB2));
+    prova("i tornar-lo a carregar tampoc no pregunta res", () => assert.strictEqual(d6.getElementById("desa-ajunta"), null));
+
     const { w: w4, d: d4 } = await obreLloc();
     fes(w4, 7, 5);
     await tria(w4, d4, "això no és un codi");
@@ -251,6 +278,9 @@ const sortida = (w) => { const e = new w.Event("beforeunload", { cancelable: tru
     await espera(20);
     w.Date.now = () => ara0 + 10000;
     prova("…i després de copiar no avisa", () => assert.strictEqual(sortida(w), false));
+    fesTest(w, "mai", null);
+    w.Date.now = () => ara0 + 15000;
+    prova("el test inicial fet després de desar també és feina sense desar", () => assert.strictEqual(sortida(w), true));
     fes(w, 9);
     prova("seguir un enllaç del lloc (clic just abans) no avisa", () => {
       d.body.dispatchEvent(new w.Event("click", { bubbles: true }));

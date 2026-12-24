@@ -46,12 +46,15 @@ window.RE_DESA = (function () {
         if (e && e !== "vist") { s += k + ":" + id + "=" + e + ";"; n++; }
       });
     });
+    /* El codi també porta el test inicial: fet després de desar, el fitxer no el té. */
+    s += test();
     var h = 5381;
     for (var i = 0; i < s.length; i++) h = ((h * 33) ^ s.charCodeAt(i)) >>> 0;
     return n + "." + h.toString(36);
   }
 
   function feines() { return ui().comptes().fets; }
+  function test() { return window.RE_CODI.xifresTest(window.RE_CODI.testActual()); }
 
   function marcaDesat() {
     try { localStorage.setItem(CLAU_DESAT, signatura()); } catch (e) { /* sense localStorage no hi ha res a recordar */ }
@@ -108,14 +111,16 @@ window.RE_DESA = (function () {
     return true;
   }
 
-  /* Si en aquest navegador hi ha algun exercici fet que el codi de `text` no
-     porta (o que hi consta d'una altra manera). Si el codi ja ho porta tot,
-     ajuntar-ho i substituir-ho donen el mateix: no cal preguntar res. */
+  /* Si en aquest navegador hi ha algun exercici fet, o el test inicial, que el
+     codi de `text` no porta (o que hi consta d'una altra manera). Si el codi ja
+     ho porta tot, ajuntar-ho i substituir-ho donen el mateix: no cal preguntar
+     res. */
   function feinaDeMes(text) {
     var T = window.RE_TAULES, alCodi = {};
-    if (!feines()) return false;
+    if (!feines() && !test()) return false;
     var p = window.RE_CODI.llegeix(String(text || "").trim());
     if (!p.ok || !p.integre) return false;      /* l'error, el diu carrega() */
+    if (test() && test() !== window.RE_CODI.xifresTest(p.diag)) return true;
     p.fulls.forEach(function (f) {
       f.items.forEach(function (it) { alCodi[f.n + ":" + it.id] = it.estat === "pistes" ? "pista" : it.estat; });
     });

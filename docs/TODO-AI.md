@@ -31,7 +31,7 @@ did not intend, stop and find out why before continuing.
 **Test:** `sh tests/executa.sh`. **Run `npm install --no-save jsdom` first**
 — see task 9, this is not optional advice.
 
-Current baseline (2026-12-24): 197 Python tests + ~520 JS checks, all green. 1029 items
+Current baseline (2026-12-24): 197 Python tests + ~535 JS checks, all green. 1029 items
 across 12 sheets: 136 trivial, 257 direct, 398 chained, 238 complete.
 
 ---

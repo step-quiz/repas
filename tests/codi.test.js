@@ -101,6 +101,24 @@ prova("el diagnòstic del test inicial torna exactament igual", () => {
   });
 });
 
+prova("el codi porta el test inicial tal com el desa la pàgina, i en tornen les mateixes respostes", () => {
+  /* Fins al 24/12/2026 no el portava mai: aquí es llegia un camp que el test ja no desava. */
+  ["proves-inicials.js", "diagnostic-dades.js"].forEach(f => eval(fs.readFileSync(path.join(ARREL, "js", f), "utf8")));
+  const D = global.RE_DIAG, ids = global.RE_PROVES.PROVES.map(p => p.id);
+  assert.deepStrictEqual(T.proves.map(p => p.id), ids, "les 15 destreses del codi són les del test, i en el mateix ordre");
+  assert.strictEqual(RE.recull(null).diag, null, "sense test, el codi no en diu res");
+  const respostes = ids.map((id, i) => {
+    const estat = ["domino", "oblidat", "no_entes", "mai"][i % 4];
+    return { prova: id, estat, encert: estat === "mai" ? null : i % 3 === 0 };
+  });
+  D.desa(respostes);
+  const p = RE.llegeix(RE.genera(RE.recull(null)));
+  assert.ok(p.integre);
+  assert.deepStrictEqual(RE.respostesTest(p.diag), respostes);
+  assert.strictEqual(RE.xifresTest(p.diag), RE.xifresTest(RE.testActual()));
+  D.esborra();
+});
+
 prova("les etiquetes d'error més repetides tornen igual", () => {
   const errs = [["SIGNE_FINAL", 9], ["ARREL_OBLIDADA", 4], ["ES_POT_DETERMINAR", 2]];
   const p = RE.llegeix(RE.genera({ fulls: fullsAleatoris([7]), errs }));
