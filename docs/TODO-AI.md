@@ -400,7 +400,13 @@ never said that the remainder changes sign too. Check every value by computing t
 (`81c`, `81e`), and swapped messages (`86e`). Also: the filler «right answer + 1» of the `76` generator; «divided by $a$ instead of
 $2a$» explained as an unsimplified fraction or a badly divided common factor (`80d`, `84f`, all of `82`); systems where the wrong
 sign is in $y$ but the message explained $x$ (`85`, `88`). When reading, compare the options with each other as answers, not as text.
-**Next:** sheets 7 and 8, then in order (9–12; sheet 12's options are already clean, its messages are not read in full).
+**Round 4 (2026-12-24): sheets 7 and 8 read in full**: 51 items changed. Worst find: `124b` offered `\sqrt{48+4^2}` with a false
+«≈8,25» as a wrong option, and it is exactly 8, the right answer. After it, every numeric option of the bank was evaluated against
+its right option and every «≈» recomputed (one-off script, 1,491 options): nothing else left, only non-reduced forms that are wrong
+on purpose (`340`, `5`, `20a`). Also: «Aquest valor no coincideix…» texts that never named the error (perimeters, trapezia), areas
+of polygons whose option did not match the named slip, `POTENCIA_10` of the `286` generator a thousand times off (now «forgot one
+zero»), options in km or m that the calculation gives in cm (`160a`, `286`), and `$1:4{,}00$` (`288`).
+**Next:** sheets 9 and 10, then in order (11–12; sheet 12's options are already clean, its messages are not read in full).
 
 ## Invariants — do not break these
 

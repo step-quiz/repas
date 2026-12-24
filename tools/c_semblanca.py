@@ -163,10 +163,9 @@ Q("152b", 152, "b", B1, tipus="A",
    D("$12$ cm", "TERME_OBLIDAT_OPERACIO",
      "Aquest valor surt de $4\\cdot3$ sense dividir per $2$: "
      "$x=\\dfrac{4\\cdot3}{2}$, no només el numerador."),
-   D("$4$ cm", "PROGRESSIO_INVENTADA",
-     "Aquest valor no surt de la proporció: comprova "
-     "$x=\\dfrac{4\\cdot3}{2}$ pas a pas en lloc de repetir un "
-     "segment que ja apareixia a l'enunciat.")],
+   D("$5$ cm", "RAONAMENT_ADDITIU",
+     "Has sumat $2$, perquè $4-2=2$. Els segments són proporcionals: si $4$ és "
+     "el doble de $2$, la $x$ és el doble de $3$.")],
   pistes=["Els segments es corresponen en ordre: el primer d'una secant amb el "
    "primer de l'altra, i el segon amb el segon. Aquí el $2$ va amb el $3$, i el $4$ amb la $x$.",
    "Per Tales, totes dues secants queden dividides en la mateixa "
@@ -210,9 +209,9 @@ Q("152e", 152, "e", B1, tipus="A",
      "Has intercanviat quina fracció és quina: planteja "
      "$\\dfrac{x}{10}=\\dfrac{5}{8}$, amb $x$ corresponent al segment "
      "de $5$ cm, no al de $8$ cm."),
-   D("$4$ cm", "PRODUCTE_MAL",
-     "Aquest valor surt de $\\dfrac{5\\cdot8}{10}$: revisa quin "
-     "segment és el que multiplica per $10$ i quin hi divideix."),
+   D("$4$ cm", "PRODUCTES_MAL_CREUATS",
+     "Has multiplicat els dos segments de la mateixa secant, "
+     "$\\dfrac{5\\cdot8}{10}$. Planteja $\\dfrac{x}{10}=\\dfrac{5}{8}$."),
    D("$50$ cm", "TERME_OBLIDAT_OPERACIO",
      "Aquest valor surt de $10\\cdot5$ sense dividir per $8$: "
      "$x=\\dfrac{10\\cdot5}{8}$, no només el numerador.")],
@@ -237,10 +236,9 @@ Q("152f", 152, "f", B1, tipus="A",
    D("$14{,}4$ cm", "TERME_OBLIDAT_OPERACIO",
      "Aquest valor surt de $4{,}8\\cdot3$ sense dividir per $2$: "
      "$x=\\dfrac{4{,}8\\cdot3}{2}$, no només el numerador."),
-   D("$0{,}83$ cm", "DIVISIO_QUOCIENT_RESIDU_CANVIATS",
-     "Sembla que has dividit $2:4{,}8\\cdot3$ amb els termes "
-     "intercanviats: revisa quin segment fa de numerador a cada "
-     "secant.")],
+   D("$3{,}2$ cm", "PRODUCTES_MAL_CREUATS",
+     "Has multiplicat els dos segments de la mateixa secant, "
+     "$\\dfrac{4{,}8\\cdot2}{3}$. Planteja $\\dfrac{4{,}8}{2}=\\dfrac{x}{3}$.")],
   pistes=["Els segments es corresponen en ordre: el primer d'una secant amb el "
    "primer de l'altra, i el segon amb el segon. Aquí el $4{,}8$ va amb la $x$, i el $2$ amb el $3$.",
    "Per Tales, totes dues secants queden dividides en la mateixa "
@@ -263,16 +261,14 @@ Q("153a", 153, "a", B1, tipus="A",
   enunciat="Si $OA=2$ cm, $OB=5$ cm, $OA'=2{,}6$ cm i $OC'=11{,}7$ cm, "
   "quant val $BC$?",
   correcta="$4$ cm",
-  distractors=[D("$9$ cm", "PROGRESSIO_INVENTADA",
-     "$9$ cm és el valor de $OC$, no de $BC=OC-OB$: un cop tinguis "
-     "$OC$, encara has de restar-hi $OB$."),
+  distractors=[D("$9$ cm", "PAS_INTERMEDI_PER_RESPOSTA",
+     "$9$ cm és el valor de $OC$, no de $BC=OC-OB$: un cop tinguis $OC$, "
+     "encara has de restar-hi $OB$."),
    D("$6{,}5$ cm", "PROGRESSIO_INVENTADA",
      "$6{,}5$ cm és el valor de $OB'$, no de $BC$: torna a mirar "
      "quina distància et demana l'enunciat."),
-   D("$3{,}25$ cm", "CREUAMENT_INVERTIT",
-     "Aquest valor surt d'aplicar la raó de semblança "
-     "$k=\\frac{OA'}{OA}$ a $OB$ en lloc de calcular primer $OC$ i "
-     "després restar-hi $OB$: $BC=OC-OB$, i $OC=\\frac{OC'}{k}$.")],
+   D("$5{,}2$ cm", "DADES_MAL_TRIADES",
+     "$B'C'=OC'-OB'$ és de l'altra recta. Aquí es demana $BC$.")],
   pistes=["La raó entre els dos triangles és $k=\\dfrac{OA'}{OA}="
    "\\dfrac{2{,}6}{2}=1{,}3$.",
    "Amb aquesta raó, $OC=\\dfrac{OC'}{k}$, i després "
@@ -302,16 +298,14 @@ Q("153b", 153, "b", B1, tipus="A",
   enunciat="Si $OB=9$ cm, $OA'=4$ cm, $OB'=12$ cm i $OC'=18$ cm, quant val "
   "$AB$?",
   correcta="$6$ cm",
-  distractors=[D("$3$ cm", "PROGRESSIO_INVENTADA",
-     "$3$ cm és el valor de $OA$, no de $AB=OB-OA$: un cop tinguis "
-     "$OA$, encara has de restar-la de $OB$."),
+  distractors=[D("$3$ cm", "PAS_INTERMEDI_PER_RESPOSTA",
+     "$3$ cm és el valor de $OA$, no de $AB=OB-OA$: un cop tinguis $OA$, "
+     "encara has de restar-la de $OB$."),
    D("$13{,}5$ cm", "PROGRESSIO_INVENTADA",
      "$13{,}5$ cm és el valor de $OC$, no de $AB$: torna a mirar "
      "quina distància et demana l'enunciat."),
-   D("$9{,}75$ cm", "CREUAMENT_INVERTIT",
-     "Aquest valor surt d'aplicar la raó $k$ directament a $OB$ en "
-     "comptes de calcular primer $OA$ amb $k=\\frac{OB'}{OB}$ i "
-     "després restar-la de $OB$: $AB=OB-OA$.")],
+   D("$8$ cm", "DADES_MAL_TRIADES",
+     "$A'B'=OB'-OA'$ és de l'altra recta. Aquí es demana $AB$.")],
   pistes=["La raó entre els dos triangles és $k=\\dfrac{OB'}{OB}="
    "\\dfrac{12}{9}=1{,}33\\overline{3}$.",
    "Amb aquesta raó, $OA=\\dfrac{OA'}{k}$, i després "
@@ -337,13 +331,11 @@ Q("153c", 153, "c", B1, tipus="A",
   distractors=[D("$8$ cm", "PROGRESSIO_INVENTADA",
      "$8$ cm és el valor de $OA'$, no de $AB=OB-OA$: un cop tinguis "
      "$OB$, encara l'has de comparar amb $OA$, no amb $OA'$."),
-   D("$15$ cm", "PROGRESSIO_INVENTADA",
-     "$15$ cm és el valor de $OB$, no de $AB$: encara has de "
-     "restar-hi $OA=5$ cm."),
-   D("$6{,}25$ cm", "CREUAMENT_INVERTIT",
-     "Aquest valor surt d'aplicar la raó $k$ a $OA$ en comptes "
-     "d'usar-la per trobar $OB$ a partir de $OB'$: "
-     "$OB=\\frac{OB'}{k}$, i després $AB=OB-OA$.")],
+   D("$15$ cm", "PAS_INTERMEDI_PER_RESPOSTA",
+     "$15$ cm és el valor de $OB$, no de $AB$: encara has de restar-hi $OA=5$ "
+     "cm."),
+   D("$16$ cm", "DADES_MAL_TRIADES",
+     "$A'B'=OB'-OA'$ és de l'altra recta. Aquí es demana $AB$.")],
   pistes=["La raó entre els dos triangles és $k=\\dfrac{OC'}{OC}="
    "\\dfrac{36}{22{,}5}=1{,}6$.",
    "Amb aquesta raó, $OB=\\dfrac{OB'}{k}$, i després "
@@ -386,10 +378,9 @@ Q("154a", 154, "a", B2, tipus="A",
      "$k=\\frac{3}{4}$ al costat de $5$ cm; la raó és "
      "$k=\\frac{4}{3}$ (del costat gran conegut al petit conegut), "
      "no la inversa."),
-   D("$6$ cm", "PROGRESSIO_INVENTADA",
-     "Aquest valor no surt de la proporció correcta: calcula "
-     "$5\\cdot\\frac{4}{3}$ pas a pas en lloc d'arrodonir "
-     "$\\frac{20}{3}$ a un nombre enter."),
+   D("$6$ cm", "RAONAMENT_ADDITIU",
+     "Has sumat $1$, perquè $4-3=1$. Els costats es multipliquen per la raó: "
+     "$5\\cdot\\dfrac{4}{3}$."),
    D("$20$ cm", "TERME_OBLIDAT_OPERACIO",
      "Aquest valor surt de $5\\cdot4$ sense dividir per $3$: "
      "la raó de semblança és $\\frac{4}{3}$, i cal multiplicar-la "
@@ -413,10 +404,9 @@ Q("154b", 154, "b", B2, tipus="A",
      "$k=\\frac{8}{6}$ als costats de $10$ i $7$ cm; la raó és "
      "$k=\\frac{6}{8}=0{,}75$ (del costat petit conegut al gran "
      "conegut), no la inversa."),
-   D("$8$ cm i $5$ cm", "PROGRESSIO_INVENTADA",
-     "Aquests valors no surten de la proporció: calcula "
-     "$10\\cdot0{,}75$ i $7\\cdot0{,}75$ pas a pas en lloc "
-     "d'arrodonir a nombres enters propers."),
+   D("$8$ cm i $5$ cm", "RAONAMENT_ADDITIU",
+     "Has restat $2$, perquè $8-6=2$. Els costats es multipliquen per la raó: "
+     "$\\dfrac{6}{8}=0{,}75$."),
    D("$60$ cm i $42$ cm", "TERME_OBLIDAT_OPERACIO",
      "Aquests valors surten de $10\\cdot6$ i $7\\cdot6$ sense "
      "dividir per $8$: la raó de semblança és $\\frac{6}{8}$, no "
@@ -536,12 +526,9 @@ Q("155b", 155, "b", B2, tipus="B",
   "comprès de $65^\\circ$. Són semblants?",
   correcta="No, perquè les raons $\\frac{9}{11}\\approx0{,}818$ i "
   "$\\frac{7}{9{,}1}\\approx0{,}769$ no coincideixen",
-  distractors=[D("Sí, perquè els dos triangles tenen un angle de $65^\\circ$",
-     "CRITERI_SEMBLANCA_INSUFICIENT",
-     "Que l'angle comprès coincideixi no basta pel criteri "
-     "costat-angle-costat: cal, a més, que els costats que "
-     "l'envolten siguin proporcionals, i aquí no ho són prou "
-     "aproximadament."),
+  distractors=[D("Sí, perquè els dos triangles tenen un angle de $65^\\circ$", "CRITERI_SEMBLANCA_INSUFICIENT",
+     "Tenir un angle igual no és prou. Els costats que el formen han de ser "
+     "proporcionals, i aquí no ho són."),
    D("Sí, perquè els costats es corresponen en ordre decreixent "
      "de mida", "CRITERI_SEMBLANCA_INSUFICIENT",
      "L'ordre de mida dels costats no és cap criteri de "
@@ -635,10 +622,9 @@ Q("158", 158, "", B3, tipus="A",
      "Aquest valor té un factor $10$ de menys: revisa la conversió "
      "$450\\text{ km}=45\\,000\\,000$ cm abans de dividir per "
      "$1\\,500\\,000$."),
-   D("$675\\,000\\,000\\,000$ cm", "CREUAMENT_INVERTIT",
-     "Aquest valor surt de multiplicar la distància real per "
-     "l'escala en comptes de dividir-hi: en una escala $1:n$, la "
-     "distància al mapa és la distància real DIVIDIDA per $n$.")],
+   D("$67\\,500\\,000\\,000\\,000$ cm", "CREUAMENT_INVERTIT",
+     "Has multiplicat per $1\\,500\\,000$. Per anar de la realitat al mapa, es "
+     "divideix.")],
   pistes=["Converteix la distància real a centímetres: "
    "$450\\text{ km}=45\\,000\\,000$ cm.",
    "Divideix-la per l'escala: $45\\,000\\,000:1\\,500\\,000$."],
@@ -659,11 +645,9 @@ Q("159", 159, "", B3, tipus="A",
      "($60\\,000/500\\,000$ en lloc de $500\\,000/60\\,000$): a una escala amb "
      "un nombre MÉS PETIT (més detallada) li correspon una longitud dibuixada "
      "MÉS GRAN, no més petita."),
-   D("$0{,}00072$ cm", "PRODUCTE_MAL",
-     "Aquest resultat és massa petit per a una escala més "
-     "detallada: torna a calcular primer la distància real "
-     "($6\\cdot500\\,000$ cm) i després divideix-la per "
-     "$60\\,000$."),
+   D("$3\\,000\\,000$ cm", "PAS_INTERMEDI_PER_RESPOSTA",
+     "Aquesta és la distància real, $6\\cdot500\\,000$ cm. Falta dividir-la "
+     "entre $60\\,000$."),
    D("$500$ cm", "ARITMETICA_PAS_INTERMEDI",
      "Aquest valor té un zero de més: $3\\,000\\,000:60\\,000=300:6$.")],
   pistes=["Calcula primer la distància real: "
@@ -686,13 +670,13 @@ Q("160a", 160, "a", B3, tipus="A",
      "Aquests valors tenen un factor $100$ de més: $4\\cdot60="
      "240$ cm, que cal convertir a metres dividint per $100$, no "
      "deixar-ho tal qual."),
-   D("$0{,}067$ m d'ample i $0{,}117$ m de llarg", "CREUAMENT_INVERTIT",
+   D("$0{,}067$ cm d'ample i $0{,}117$ cm de llarg", "CREUAMENT_INVERTIT",
      "Aquest valor surt de dividir per $60$ en comptes de "
      "multiplicar: a l'escala $1:60$, la mesura REAL és $60$ "
      "vegades la mesura al plànol, no una seixantena part."),
    D("$4$ m d'ample i $7$ m de llarg", "ESCALA_NO_APLICADA",
-     "No has fet servir l'escala: les mesures del plànol i les "
-     "reals no coincideixen a menys que l'escala fos $1:1$.")],
+     "No has fet servir l'escala. La mesura real és $60$ vegades la del "
+     "plànol.")],
   pistes=["A l'escala $1:60$, cada centímetre del plànol correspon a "
    "$60$ cm reals.",
    "Multiplica les dues mesures del plànol per $60$ i converteix "
@@ -714,8 +698,7 @@ Q("160b", 160, "b", B3, tipus="A",
      "conversió $7{,}5\\text{ m}=750$ cm abans de dividir per "
      "$60$."),
    D("$7{,}5$ cm", "ESCALA_NO_APLICADA",
-     "No has fet servir l'escala: les mesures del plànol i les "
-     "reals no coincideixen a menys que l'escala fos $1:1$.")],
+     "No has fet servir l'escala. Al plànol, tot és $60$ vegades més petit.")],
   pistes=["Converteix els $7{,}5$ m a centímetres: $750$ cm.",
    "Divideix-los per $60$ per passar de la mesura real a la del "
    "plànol."],
@@ -894,7 +877,7 @@ Q("166", 166, "", B4, tipus="A",
      "quilòmetres: $1\\,020$ m equival a $1{,}02$ km, no a "
      "$1{,}02$ m; revisa la conversió de $3$ km a metres abans de "
      "dividir."),
-   D("$8{,}82$ m", "CREUAMENT_INVERTIT",
+   D("$8\\,823{,}53$ m", "CREUAMENT_INVERTIT",
      "Aquest valor surt d'invertir la proporció: planteja "
      "$\\frac{1{,}70}{5}=\\frac{x}{3\\,000}$, amb l'altura de "
      "l'Anna corresponent a la seva pròpia distància a la vora."),
@@ -922,17 +905,13 @@ Q("167", 167, "", B4, tipus="A",
   "terra. Si la distància entre els extrems de les dues ombres és "
   "de $6{,}67$ m, calcula l'altura de l'edifici.",
   correcta="$5{,}78$ m (aproximadament)",
-  distractors=[D("$11{,}55$ m", "PRODUCTE_MAL",
-     "Aquest valor surt de $6{,}67\\cdot\\left(\\tan60^\\circ-"
-     "\\tan30^\\circ\\right)$: la diferència d'ombres es planteja "
-     "amb els INVERSOS de les tangents "
-     "($\\frac{1}{\\tan30^\\circ}-\\frac{1}{\\tan60^\\circ}$), no "
-     "amb les tangents directament."),
+  distractors=[D("$7{,}70$ m", "PRODUCTE_MAL",
+     "Has multiplicat $6{,}67$ per $\\tan60^\\circ-\\tan30^\\circ$. L'ombra és "
+     "$\\dfrac{h}{\\tan\\alpha}$: el que es resta són els inversos, "
+     "$\\dfrac{1}{\\tan30^\\circ}-\\dfrac{1}{\\tan60^\\circ}$."),
    D("$3{,}85$ m", "CATET_HIPOTENUSA_CONFOSOS",
-     "Aquest valor surt de considerar només l'ombra amb angle de "
-     "$60^\\circ$ com si fos tota la diferència: cal restar les "
-     "DUES ombres ($\\frac{h}{\\tan30^\\circ}-"
-     "\\frac{h}{\\tan60^\\circ}$), no fer-ne servir només una."),
+     "Has pres els $6{,}67$ m com si fossin l'ombra de $30^\\circ$. Són la "
+     "diferència entre les dues ombres."),
    D("$13{,}34$ m", "PRODUCTE_MAL",
      "Aquest valor surt de $6{,}67\\cdot2$: comprova el "
      "plantejament complet amb les tangents dels dos angles "

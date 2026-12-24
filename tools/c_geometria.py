@@ -211,9 +211,9 @@ Q("119", 119, "", B1, tipus="A",
      "Sembla que has repartit els $50^\\circ$ de l'angle desigual entre "
      "dos, en lloc de repartir el que queda dels $180^\\circ$ totals "
      "un cop tret l'angle desigual."),
-   D("$115^\\circ$ cadascun", "SUMA_ANGLES_MAL",
-     "Aquest valor no surt de $180^\\circ-50^\\circ$ repartit entre dos: "
-     "revisa la resta abans de dividir-la per $2$.")],
+   D("$115^\\circ$ cadascun", "SUMA_EN_LLOC_RESTA",
+     "Has sumat els $50^\\circ$ en comptes de restar-los: "
+     "$(180^\\circ+50^\\circ):2=115^\\circ$.")],
   pistes=["La suma dels tres angles d'un triangle sempre val $180^\\circ$.",
    "Resta l'angle desigual dels $180^\\circ$ i reparteix el que quedi "
    "entre els dos angles iguals."],
@@ -230,19 +230,15 @@ Q("120a", 120, "a", B1, tipus="A",
   enunciat="$a=8$ cm, $b=7$ cm, $c=1$ cm",
   correcta="No es pot formar cap triangle",
   distractors=[D("Sí que es pot formar un triangle", "DESIGUALTAT_NO_ESTRICTA",
-     "Els dos costats més curts sumen exactament $7+1=8$, el mateix "
-     "que el costat més llarg: la desigualtat triangular exigeix que "
-     "la suma sigui ESTRICTAMENT més gran, no igual. Amb $7+1=8$ el "
-     "\"triangle\" quedaria completament pla."),
+     "Els dos costats curts sumen $7+1=8$, el mateix que el llarg. El triangle "
+     "quedaria pla."),
    D("No es pot saber sense conèixer els angles", "ES_POT_DETERMINAR",
      "La desigualtat triangular es comprova només amb les tres "
      "longituds, sense necessitat de cap angle: la suma dels dos "
      "costats més curts ha de superar el més llarg."),
-   D("Sí, perquè cap costat és més llarg que la suma dels altres dos",
-     "DESIGUALTAT_NO_ESTRICTA",
-     "$8$ SÍ que és igual (no menor) a la suma dels altres dos, "
-     "$7+1=8$: la condició ha de complir-se en estricte, i aquí just "
-     "falla per igualtat.")],
+   D("Sí, perquè cap costat és més llarg que la suma dels altres dos", "DESIGUALTAT_NO_ESTRICTA",
+     "Això és cert, però no n'hi ha prou. $7+1$ és igual que $8$, i hauria de "
+     "ser més gran.")],
   pistes=["La condició per formar un triangle és que la suma dels dos costats "
    "més curts sigui ESTRICTAMENT més gran que el costat més llarg.",
    "Compara $7+1$ amb $8$."],
@@ -392,10 +388,10 @@ Q("122", 122, "", B1, tipus="A",
      "Compara $10^2=100$ amb $5^2+8^2=89$: com que $100>89$, l'angle "
      "oposat al costat més llarg és més obert que un angle recte, així "
      "que el triangle és obtusangle, no acutangle."),
-   D("Triangle rectangle", "PARITAT_EXPONENT",
-     r"$10^2=100$ i $5^2+8^2=89$ NO coincideixen (si coincidissin "
-     "seria rectangle): com que $100$ és més gran que $89$, l'angle és "
-     "més obert que un angle recte, és a dir, obtusangle."),
+   D("Triangle rectangle", "VEREDICTE_INVERTIT",
+     "$10^2=100$ i $5^2+8^2=89$ NO coincideixen (si coincidissin seria "
+     "rectangle): com que $100$ és més gran que $89$, l'angle és més obert que "
+     "un angle recte, és a dir, obtusangle."),
    D("No es pot classificar sense mesurar els angles directament",
      "ES_POT_DETERMINAR",
      "Comparant el quadrat del costat més llarg amb la suma dels "
@@ -487,8 +483,7 @@ Q("123d", 123, "d", B1, tipus="A",
      r"l'arrel quadrada final: l'altre costat és $\sqrt{36}=6$ cm, "
      "no $36$ cm."),
    D("$\\sqrt{81}=9$ cm", "CATET_MAL_IDENTIFICAT",
-     "Aquest costat no pot coincidir amb el costat ja donat ($9$ cm): "
-     "cal aïllar-lo de $117-9^2$, no repetir el costat conegut.")],
+     "$9$ cm és el costat que ja et donen. L'altre és $\\sqrt{117-9^2}$.")],
   pistes=["La diagonal és la hipotenusa: coneixent-la i un costat, l'altre "
    "s'aïlla restant, no sumant.",
    "Aïlla l'altre costat: $x=\\sqrt{117-9^2}$."],
@@ -529,12 +524,9 @@ Q("124b", 124, "b", B1, tipus="A",
   enunciat=r"Triangle isòsceles de base 8 cm i alçada $\sqrt{48}$ cm; $x$ és la "
   "longitud dels costats iguals.",
   correcta="$8$ cm",
-  distractors=[D(r"$\sqrt{48+4^2}\approx8{,}25$ cm", "SIGNE_PITAGORES",
-     "El costat igual és la hipotenusa: s'obté SUMANT els quadrats de "
-     "la semibase i l'alçada, i això sí és correcte aquí (no és una "
-     "resta); comprova que has fet servir la semibase ($4$ cm, la "
-     "meitat de $8$), no la base sencera."),
-   D(r"$\sqrt{48+8^2}\approx10{,}77$ cm", "CATET_MAL_IDENTIFICAT",
+  distractors=[D("$\\sqrt{48-4^2}\\approx5{,}66$ cm", "SIGNE_PITAGORES",
+     "El costat igual és la hipotenusa: els quadrats se sumen, no es resten."),
+   D(r"$\sqrt{48+8^2}\approx10{,}58$ cm", "CATET_MAL_IDENTIFICAT",
      "Has fet servir la base sencera ($8$ cm) com a catet, en lloc de "
      "la SEMIBASE ($4$ cm, la meitat de la base, ja que l'alçada cau "
      "al punt mitjà)."),
@@ -607,14 +599,11 @@ Q("126a", 126, "a", B1, tipus="A",
   enunciat="Quadrilàter irregular de costats 25 cm, 28 cm, 18 cm i 10 cm.",
   correcta="$81$ cm",
   distractors=[D("$71$ cm", "TERME_OBLIDAT_OPERACIO",
-     "Aquest valor no inclou algun dels quatre costats: suma'ls tots "
-     "quatre un per un."),
-   D("$630$ cm", "SUMA_EN_LLOC_RESTA",
-     "El perímetre és la SUMA dels costats, no el seu producte: "
-     "$25\\cdot28\\cdot18\\cdot10$ no té sentit aquí."),
+     "T'has deixat el costat de $10$ cm."),
+   D("$126\\,000$ cm", "SUMA_EN_LLOC_RESTA",
+     "El perímetre és la suma dels costats, no el producte."),
    D("$91$ cm", "TERME_OBLIDAT_OPERACIO",
-     "Aquest valor no coincideix amb la suma dels quatre costats "
-     "donats: torna a sumar-los amb calma.")],
+     "Has comptat dues vegades el costat de $10$ cm.")],
   pistes=["El perímetre d'un polígon és la suma de les longituds de tots els "
    "seus costats.",
    "Suma els quatre costats: $25+28+18+10$."],
@@ -626,11 +615,9 @@ Q("126b", 126, "b", B1, tipus="A",
   "7 cm, 16 cm i 5 cm.",
   correcta="$82$ cm",
   distractors=[D("$77$ cm", "TERME_OBLIDAT_OPERACIO",
-     "Aquest valor no inclou algun dels sis costats: suma'ls tots sis "
-     "un per un."),
+     "T'has deixat el costat de $5$ cm."),
    D("$70$ cm", "TERME_OBLIDAT_OPERACIO",
-     "Aquest valor no coincideix amb la suma dels sis costats donats: "
-     "torna a sumar-los amb calma."),
+     "T'has deixat el costat de $12$ cm."),
    D("$41$ cm", "PART_PEL_TOT",
      "Aquest valor sembla la meitat del perímetre real: el perímetre "
      "inclou els sis costats sencers, no la meitat de la suma.")],
@@ -654,10 +641,8 @@ Q("127a", 127, "a", B1, tipus="A",
      "Aquest és el catet corresponent a la meitat del costat, però "
      "encara falta multiplicar per $\\sqrt{3}$: l'apotema és "
      "$\\dfrac{L\\sqrt3}{2}$, no només $\\dfrac{L}{2}$."),
-   D("$%s$ cm" % tex(10 * 3), "POTENCIA_DE_SUMA",
-     "Aquest valor no surt de la fórmula $\\dfrac{L\\sqrt3}{2}$: "
-     "revisa que has multiplicat per $\\sqrt3$ (no per $3$) i has "
-     "dividit per $2$.")],
+   D("$15$ cm", "ARREL_OBLIDADA",
+     "Has multiplicat per $3$ en comptes de per $\\sqrt3$.")],
   pistes=["L'apotema d'un hexàgon regular és l'alçada d'un dels sis triangles "
    "equilàters de costat $L$ en què el centre el divideix.",
    "Fes servir la fórmula $a=\\dfrac{L\\sqrt3}{2}$, amb $L=10$ cm."],
@@ -674,10 +659,8 @@ Q("127b", 127, "b", B1, tipus="A",
    D("$8$ cm", "ARREL_FACTOR_OBLIDAT",
      "Aquest és $\\dfrac{L}{2}$, però encara falta multiplicar per "
      "$\\sqrt{3}$."),
-   D("$%s$ cm" % tex(16 * 3), "POTENCIA_DE_SUMA",
-     "Aquest valor no surt de la fórmula $\\dfrac{L\\sqrt3}{2}$: "
-     "revisa que has multiplicat per $\\sqrt3$ (no per $3$) i has "
-     "dividit per $2$.")],
+   D("$24$ cm", "ARREL_OBLIDADA",
+     "Has multiplicat per $3$ en comptes de per $\\sqrt3$.")],
   pistes=["Fes servir la fórmula $a=\\dfrac{L\\sqrt3}{2}$.",
    "Amb $L=16$ cm: $a=\\dfrac{16\\sqrt3}{2}$."],
   resolucio=[r"$a=\dfrac{16\sqrt3}{2}=8\sqrt3=%s$" % arrel_tex_raw(192, aprox=True)],
@@ -851,9 +834,8 @@ Q("132", 132, "", B2, tipus="A",
      "Aquest és el costat del triangle ($90:3$), no l'àrea: encara "
      "cal aplicar la fórmula de l'àrea del triangle equilàter."),
    D("$900$ cm$^2$", "POTENCIA_DE_SUMA",
-     "Aquest valor no surt de la fórmula $A=\\dfrac{L^2\\sqrt3}{4}$: "
-     "revisa que has elevat el costat al quadrat, multiplicat per "
-     "$\\sqrt3$ i dividit per $4$."),
+     "Has calculat $30^2$, que és l'àrea d'un quadrat. La del triangle "
+     "equilàter és $\\dfrac{L^2\\sqrt3}{4}$."),
    D("$450$ cm$^2$", "ARREL_FACTOR_OBLIDAT",
      "Aquest valor no inclou el factor $\\sqrt3$ de la fórmula "
      "$A=\\dfrac{L^2\\sqrt3}{4}$: sembla que has calculat "
@@ -904,9 +886,8 @@ Q("134", 134, "", B2, tipus="A",
      "l'àrea d'un triangle és $\\dfrac{\\text{base}\\cdot\\text{alçada}}{2}"
      "$, no el producte sencer."),
    D("$32{,}5$ cm$^2$", "CATET_MAL_IDENTIFICAT",
-     "Aquest valor sembla fet servir la hipotenusa ($13$) com si fos "
-     "un catet: el segon catet s'ha d'obtenir amb Pitàgores a partir "
-     "de la hipotenusa i el catet donat, $\\sqrt{13^2-5^2}$.")],
+     "Has fet servir la hipotenusa, $13$ cm, com si fos un catet. L'altre "
+     "catet es troba amb Pitàgores.")],
   pistes=["Troba primer l'altre catet amb Pitàgores: "
    "$\\sqrt{13^2-5^2}$.",
    "L'àrea d'un triangle rectangle és "
@@ -996,11 +977,9 @@ Q("138", 138, "", B2, tipus="A",
   distractors=[D("$5$ cm$^2$", "PAS_INTERMEDI_PER_RESPOSTA",
      "Aquesta és l'alçada (obtinguda del perímetre), no l'àrea: "
      "encara falta multiplicar-la per la base."),
-   D("$8{,}5$ cm$^2$", "INVERTIDA",
-     "Aquest valor surt de $\\dfrac{24}{2}-7$ malament calculat, o de "
-     "no restar la base abans de dividir: el perímetre és "
-     "$2(\\text{base}+\\text{alçada})$, així que "
-     "$\\text{alçada}=\\dfrac{24}{2}-7$."),
+   D("$59{,}5$ cm$^2$", "TERME_OBLIDAT_OPERACIO",
+     "Has restat la base una sola vegada: $(24-7):2=8{,}5$. El perímetre té "
+     "dues bases i dues altures: l'altura és $24:2-7$."),
    D("$168$ cm$^2$", "SUMA_EN_LLOC_RESTA",
      "Aquest valor surt de multiplicar la base pel perímetre sencer "
      "($7\\cdot24$), no per l'alçada: primer cal aïllar l'alçada del "
@@ -1032,11 +1011,9 @@ Q("140a", 140, "a", B3, tipus="A",
   distractors=[D("$78$ cm$^2$", "ARREL_FACTOR_OBLIDAT",
      "Aquest valor no divideix per $2$: l'àrea d'un trapezi és "
      "$\\dfrac{(B+b)\\cdot h}{2}$, no $(B+b)\\cdot h$ sencer."),
-   D("$19$ cm$^2$", "DIVISIO_REPETIDA",
-     "Aquest valor sembla dividir per $2$ dues vegades: revisa que "
-     "has calculat $(3+10)\\cdot6$ abans de dividir per $2$, no "
-     "$(3+10)$ dividit per $2$ i després multiplicat per $6$ dividit "
-     "per $2$."),
+   D("$19{,}5$ cm$^2$", "DIVISIO_REPETIDA",
+     "Has dividit per $2$ dues vegades. Només es fa una vegada: "
+     "$\\dfrac{(3+10)\\cdot6}{2}$."),
    D("$60$ cm$^2$", "SUMA_EN_LLOC_RESTA",
      "Aquest valor surt de multiplicar només la base gran per "
      "l'alçada ($10\\cdot6$), sense tenir en compte la base petita.")],
@@ -1050,11 +1027,9 @@ Q("140a", 140, "a", B3, tipus="A",
 Q("140b", 140, "b", B3, tipus="A",
   enunciat=r"Bases de $16$ m i $24$ m, alçada de $\sqrt{164}$ m.",
   correcta="$40\\sqrt{41}\\approx256{,}12$ m$^2$",
-  distractors=[D("$20\\sqrt{41}\\approx128{,}06$ m$^2$", "ARREL_FACTOR_OBLIDAT",
-     "Aquest valor divideix per $2$ una vegada de més: l'àrea és "
-     "$\\dfrac{(16+24)\\cdot\\sqrt{164}}{2}$, i $\\dfrac{40}{2}=20$ ja "
-     "és el resultat correcte de la primera divisió, no cal tornar-la "
-     "a dividir."),
+  distractors=[D("$20\\sqrt{41}\\approx128{,}06$ m$^2$", "DIVISIO_REPETIDA",
+     "Has dividit per $2$ dues vegades. Només es fa una vegada: "
+     "$\\dfrac{(16+24)\\cdot\\sqrt{164}}{2}$."),
    D("$\\sqrt{164}$ m$^2$", "PAS_INTERMEDI_PER_RESPOSTA",
      "Aquesta és només l'alçada, no l'àrea: encara falta multiplicar "
      "per la suma de les bases i dividir per $2$."),
@@ -1077,14 +1052,12 @@ Q("140c", 140, "c", B3, tipus="A",
   distractors=[D("$53{,}41$ m$^2$", "ARREL_FACTOR_OBLIDAT",
      "Aquest valor no divideix per $2$: l'àrea d'un trapezi és "
      "$\\dfrac{(B+b)\\cdot h}{2}$."),
-   D("$29{,}75$ m$^2$", "TERME_OBLIDAT_OPERACIO",
-     "Aquest valor sembla fet servir només una de les dues bases "
-     "(la gran) amb l'alçada, i després dividit per $2$: cal sumar "
-     "les DUES bases abans de multiplicar per l'alçada."),
-   D("$5{,}345$ m$^2$", "FORMULA_INVERTIDA",
-     "Aquest valor sembla la suma de les bases dividida per l'alçada, "
-     "en lloc de multiplicada: revisa la fórmula "
-     "$\\dfrac{(B+b)\\cdot h}{2}$.")],
+   D("$14{,}455$ m$^2$", "TERME_OBLIDAT_OPERACIO",
+     "Has fet servir només la base gran, $\\dfrac{4{,}13\\cdot7}{2}$. Primer "
+     "se sumen les dues bases."),
+   D("$1{,}09$ m$^2$", "FORMULA_INVERTIDA",
+     "Has dividit la suma de les bases entre l'altura. S'hi multiplica, i "
+     "després es divideix per $2$.")],
   pistes=["L'àrea d'un trapezi és $\\dfrac{(B+b)\\cdot h}{2}$.",
    "Calcula $\\dfrac{(3{,}5+4{,}13)\\cdot7}{2}$."],
   resolucio=["$A=\\dfrac{(3{,}5+4{,}13)\\cdot7}{2}=\\dfrac{53{,}41}{2}"
@@ -1099,8 +1072,8 @@ Q("140d", 140, "d", B3, tipus="A",
      "Aquest valor no divideix per $2$: l'àrea d'un trapezi és "
      "$\\dfrac{(B+b)\\cdot h}{2}$."),
    D("$21$ m$^2$", "TERME_OBLIDAT_OPERACIO",
-     "Aquest valor no coincideix amb $\\dfrac{(4+14)\\cdot3}{2}$: "
-     "torna a comprovar la suma de les bases abans de multiplicar."),
+     "Has fet servir només la base gran, $\\dfrac{14\\cdot3}{2}$. Primer se "
+     "sumen les dues bases."),
    D("$42$ m$^2$", "SUMA_EN_LLOC_RESTA",
      "Aquest valor surt de multiplicar només la base gran per "
      "l'alçada ($14\\cdot3$), sense tenir en compte la base petita "
@@ -1116,15 +1089,13 @@ E141 = "Calcula l'àrea de:"
 Q("141a", 141, "a", B3, tipus="A",
   enunciat="Un hexàgon regular de costat $2$ cm.",
   correcta="$6\\sqrt3\\approx10{,}39$ cm$^2$",
-  distractors=[D("$2\\sqrt3\\approx3{,}46$ cm$^2$", "PAS_INTERMEDI_PER_RESPOSTA",
-     "Aquest valor és l'apotema, no l'àrea: encara falta multiplicar "
-     "pel perímetre i dividir per $2$."),
-   D("$12$ cm$^2$", "ARREL_FACTOR_OBLIDAT",
-     "Aquest valor no inclou el factor $\\sqrt3$ que dona l'apotema: "
-     "l'àrea d'un hexàgon regular és "
-     "$\\dfrac{\\text{perímetre}\\cdot\\text{apotema}}{2}$, i "
-     "l'apotema aquí val $\\sqrt3$, no $1$."),
-   D("$24\\sqrt3\\approx41{,}57$ cm$^2$", "POTENCIA_DE_SUMA",
+  distractors=[D("$\\sqrt3\\approx1{,}73$ cm$^2$", "PAS_INTERMEDI_PER_RESPOSTA",
+     "Aquesta és l'apotema. Falta multiplicar-la pel perímetre i dividir per "
+     "$2$."),
+   D("$12$ cm$^2$", "APOTEMA_COSTAT_CONFOS",
+     "Has fet servir el costat, $2$ cm, com si fos l'apotema. L'apotema és "
+     "$\\sqrt3$ cm."),
+   D("$12\\sqrt3\\approx20{,}78$ cm$^2$", "POTENCIA_DE_SUMA",
      "Aquest valor no divideix per $2$: revisa la fórmula "
      "$\\dfrac{\\text{perímetre}\\cdot\\text{apotema}}{2}$.")],
   pistes=["Calcula primer l'apotema: $a=\\dfrac{L\\sqrt3}{2}=\\sqrt3$ cm "
@@ -1144,11 +1115,10 @@ Q("141b", 141, "b", B3, tipus="A",
   distractors=[D("$6$ cm", "PAS_INTERMEDI_PER_RESPOSTA",
      "Aquest és el costat de l'octàgon ($48:8$), no l'àrea: encara "
      "cal calcular l'apotema i aplicar la fórmula de l'àrea."),
-   D("$288$ cm$^2$", "ARREL_FACTOR_OBLIDAT",
-     "Aquest valor sembla fet $\\dfrac{48\\cdot12}{2}$ amb una "
-     "apotema inventada de $12$: l'apotema d'un octàgon regular de "
-     "costat $6$ cm és $3(1+\\sqrt2)\\approx7{,}24$ cm, no $12$ cm."),
-   D("$144(1+\\sqrt2)\\approx347{,}64$ cm$^2$", "POTENCIA_DE_SUMA",
+   D("$144$ cm$^2$", "APOTEMA_COSTAT_CONFOS",
+     "Has fet servir el costat, $6$ cm, com si fos l'apotema. L'apotema és "
+     "$3(1+\\sqrt2)\\approx7{,}24$ cm."),
+   D("$144(1+\\sqrt2)\\approx347{,}65$ cm$^2$", "POTENCIA_DE_SUMA",
      "Aquest valor no divideix per $2$: revisa la fórmula "
      "$\\dfrac{\\text{perímetre}\\cdot\\text{apotema}}{2}$.")],
   pistes=["Calcula primer el costat: $\\dfrac{48}{8}=6$ cm.",
@@ -1199,9 +1169,9 @@ Q("143a", 143, "a", B3, tipus="A",
   distractors=[D("$25$ cm$^2$", "PART_PEL_TOT",
      "Aquesta és l'àrea del QUADRAT sencer, no d'un dels dos triangles "
      "(la meitat): encara falta dividir per $2$."),
-   D("$5$ cm$^2$", "ARREL_FACTOR_OBLIDAT",
-     "Aquest valor no eleva el costat al quadrat: l'àrea del quadrat "
-     "és $5^2=25$ cm$^2$, i el triangle n'és la meitat."),
+   D("$5$ cm$^2$", "POTENCIA_COM_PRODUCTE",
+     "Has calculat $5^2$ com si fos $5\\cdot2$. L'àrea del quadrat és "
+     "$5\\cdot5=25$, i el triangle n'és la meitat."),
    D("$50$ cm$^2$", "POTENCIA_DE_SUMA",
      "Aquest valor duplica l'àrea del quadrat en lloc de dividir-la "
      "per $2$: el triangle és la MEITAT del quadrat, no el doble.")],
@@ -1226,10 +1196,9 @@ Q("143b", 143, "b", B3, tipus="A",
      "Aquest valor no divideix per $2$: l'àrea d'un dels triangles és "
      "$\\dfrac{\\text{costat}\\cdot\\text{apotema}}{2}$, no el "
      "producte sencer."),
-   D("$1{,}375$ cm$^2$", "DIVISIO_REPETIDA",
-     "Aquest valor sembla dividir per $2$ dues vegades: comprova que "
-     "has calculat $4\\cdot2{,}75$ abans de dividir per $2$, no "
-     "$2\\cdot1{,}375$.")],
+   D("$2{,}75$ cm$^2$", "DIVISIO_REPETIDA",
+     "Has dividit per $2$ dues vegades. Només es fa una vegada: "
+     "$\\dfrac{4\\cdot2{,}75}{2}$.")],
   pistes=["Cada triangle té com a base el costat del pentàgon i com a "
    "alçada l'apotema.",
    "Àrea del triangle: $\\dfrac{4\\cdot2{,}75}{2}$."],
@@ -1274,8 +1243,8 @@ Q("143d", 143, "d", B3, tipus="A",
      "$\\dfrac{\\text{costat}\\cdot\\text{apotema}}{2}$, no el "
      "producte sencer."),
    D("$2{,}715$ cm$^2$", "DIVISIO_REPETIDA",
-     "Aquest valor sembla dividir per $2$ dues vegades: comprova que "
-     "has calculat $3\\cdot3{,}62$ abans de dividir per $2$.")],
+     "Has dividit per $2$ dues vegades. Només es fa una vegada: "
+     "$\\dfrac{3\\cdot3{,}62}{2}$.")],
   pistes=["Cada triangle té com a base el costat de l'octàgon i com a "
    "alçada l'apotema.",
    "Àrea del triangle: $\\dfrac{3\\cdot3{,}62}{2}$."],
@@ -1290,19 +1259,15 @@ Q("144a", 144, "a", B3, tipus="A",
   "semicercle de $12$ cm de diàmetre i un semicercle interior de "
   "$6$ cm de diàmetre. Quina és la seva àrea?",
   correcta="$\\dfrac{27\\pi}{2}\\approx42{,}41$ cm$^2$",
-  distractors=[D("$18\\pi\\approx56{,}55$ cm$^2$", "FRACCIO_DE_CERCLE_MAL",
-     "Aquest valor no divideix per $2$: cal calcular l'àrea de "
-     "CADASCUN dels dos semicercles (ja dividida per $2$ respecte "
-     "del cercle complet), no la diferència dels cercles complets."),
-   D("$45\\pi\\approx141{,}37$ cm$^2$", "SUMA_EN_LLOC_RESTA",
+  distractors=[D("$27\\pi\\approx84{,}82$ cm$^2$", "FRACCIO_DE_CERCLE_MAL",
+     "Has restat els cercles sencers. La figura es fa amb semicercles: falta "
+     "dividir per $2$."),
+   D("$22{,}5\\pi\\approx70{,}69$ cm$^2$", "SUMA_EN_LLOC_RESTA",
      "Aquest valor SUMA les àrees dels dos semicercles en lloc de "
      "restar-les: la mitja lluna és la diferència entre el "
      "semicercle gran i el petit, no la suma."),
-   D("$4{,}5\\pi\\approx14{,}14$ cm$^2$", "ARREL_FACTOR_OBLIDAT",
-     "Aquest valor no fa servir els radis correctes: comprova que "
-     "has usat radi $6$ cm (semicercle gran, diàmetre $12$) i radi "
-     "$3$ cm (semicercle petit, diàmetre $6$), no els diàmetres "
-     "directament.")],
+   D("$4{,}5\\pi\\approx14{,}14$ cm$^2$", "PAS_INTERMEDI_PER_RESPOSTA",
+     "Aquesta és l'àrea del semicercle petit. Cal restar-la de la del gran.")],
   pistes=["L'àrea d'un semicercle de radi $r$ és $\\dfrac{\\pi r^2}{2}$.",
    "Resta l'àrea del semicercle petit (radi $3$ cm) de la del gran "
    "(radi $6$ cm)."],
@@ -1366,21 +1331,16 @@ Q("145c", 145, "c", B3, tipus="A",
   enunciat="Un quadrat de costat $5$ cm té un forat circular de $2$ cm de "
   "diàmetre. Quina és l'àrea que queda un cop tret el forat?",
   correcta="$25-\\pi\\approx21{,}86$ cm$^2$",
-  distractors=[D("$25-2\\pi\\approx18{,}72$ cm$^2$", "CATET_MAL_IDENTIFICAT",
-     "Has fet servir el diàmetre ($2$ cm) com si fos el radi a "
-     "l'hora de calcular l'àrea del forat: el radi és la MEITAT del "
-     "diàmetre, és a dir, $1$ cm, i l'àrea del cercle és "
-     "$\\pi\\cdot1^2=\\pi$, no $\\pi\\cdot2$."),
+  distractors=[D("$25-2\\pi\\approx18{,}72$ cm$^2$", "PERIMETRE_PER_AREA",
+     "Has restat la longitud de la circumferència, $2\\pi r$. L'àrea del forat "
+     "és $\\pi r^2=\\pi$."),
    D("$25-4\\pi\\approx12{,}43$ cm$^2$", "CATET_MAL_IDENTIFICAT",
      "Has fet servir el diàmetre ($2$ cm) directament com a radi al "
      "quadrat: l'àrea del cercle és $\\pi\\cdot r^2$ amb "
      "$r=1$ cm (la meitat del diàmetre), és a dir, $\\pi$, no "
      "$\\pi\\cdot2^2$."),
    D("$23$ cm$^2$", "ARREL_FACTOR_OBLIDAT",
-     "Aquest valor sembla restar el diàmetre directament ($5^2-2$) "
-     "en lloc de restar l'àrea del cercle: cal calcular primer "
-     "l'àrea del forat circular ($\\pi\\cdot r^2$), no restar-ne "
-     "només la longitud del diàmetre.")],
+     "Has restat el diàmetre, $25-2$. Cal restar l'àrea del forat, $\\pi r^2$.")],
   pistes=["L'àrea de la figura és l'àrea del quadrat menys l'àrea del cercle "
    "del forat.",
    "El radi del forat és la meitat del diàmetre: $\\dfrac{2}{2}=1$ "
@@ -1498,20 +1458,15 @@ Q("149", 149, "", B4, tipus="A",
   "altura de 90 cm (distància entre costats oposats) i un costat de "
   "37 cm. Quina és la seva àrea?",
   correcta="$6\\,660$ cm$^2$",
-  distractors=[D("$3\\,330$ cm$^2$", "ARREL_FACTOR_OBLIDAT",
-     "Aquest valor divideix per $2$ una vegada de més: un cop tens "
-     "el perímetre i l'apotema, l'àrea és "
-     "$\\dfrac{\\text{perímetre}\\cdot\\text{apotema}}{2}$, i ja has "
-     "aplicat aquesta divisió si has fet $\\dfrac{296\\cdot45}{2}$ "
-     "correctament — comprova que no l'has tornat a dividir per $2$."),
-   D("$16\\,650$ cm$^2$", "CATET_MAL_IDENTIFICAT",
-     "Aquest valor sembla fet servir l'alçada sencera ($90$ cm) com "
-     "si fos l'apotema, en lloc de la seva meitat ($45$ cm): en un "
-     "octàgon regular, l'alçada (distància entre costats oposats) és "
-     "el DOBLE de l'apotema."),
-   D("$1\\,665$ cm$^2$", "DIVISIO_REPETIDA",
-     "Aquest valor sembla dividir per $2$ dues vegades més del "
-     "compte: revisa el càlcul $\\dfrac{296\\cdot45}{2}$ pas a pas.")],
+  distractors=[D("$3\\,330$ cm$^2$", "DIVISIO_REPETIDA",
+     "Has dividit per $2$ dues vegades. Només es fa una vegada: "
+     "$\\dfrac{296\\cdot45}{2}$."),
+   D("$13\\,320$ cm$^2$", "MEITAT_OBLIDADA",
+     "Has fet servir l'altura sencera, $90$ cm, com si fos l'apotema. "
+     "L'apotema n'és la meitat, $45$ cm."),
+   D("$1\\,665$ cm$^2$", "TERME_OBLIDAT_OPERACIO",
+     "Has multiplicat el costat per l'apotema, $37\\cdot45$. Hi va el "
+     "perímetre, $8\\cdot37=296$, i després es divideix per $2$.")],
   pistes=["L'apotema d'un octàgon regular és la meitat de l'alçada (la "
    "distància entre dos costats oposats): $\\dfrac{90}{2}=45$ cm.",
    "Perímetre: $8\\times37$; àrea: "
@@ -1535,9 +1490,8 @@ Q("150", 150, "", B4, tipus="A",
      "Aquest valor és l'àrea (en m$^2$) d'un sol pis, sense "
      "multiplicar-la ni pel preu del m$^2$ ni pels $50$ pisos."),
    D("$116\\,913{,}43$ €", "TERME_OBLIDAT_OPERACIO",
-     "Aquest valor és el cost total de la moqueta d'un SOL pis "
-     "($20$ €/m$^2$ inclosos), sense multiplicar pels $50$ pisos de "
-     "l'edifici.")],
+     "Has multiplicat l'àrea pels $50$ pisos: són m$^2$, no euros. Falta "
+     "multiplicar pel preu, $20$ €.")],
   pistes=["Calcula primer l'àrea d'un pis (hexàgon regular de costat 30 m): "
    "$A=\\dfrac{3L^2\\sqrt3}{2}$.",
    "Multiplica l'àrea d'un pis pel preu del m$^2$ i pels $50$ pisos "
@@ -1664,8 +1618,8 @@ E333 = "Calcula l'àrea d'aquestes figures, segons les dades següents."
 Q("333a", 333, "a", B3, tipus="A",
   enunciat=r"Rectangle de $7$ cm de base i $4$ cm d'altura.",
   correcta=r"$28$ cm$^2$",
-  distractors=[DT(r"$22$ cm$^2$", "PERIMETRE_PER_AREA",
-      extra="$7+4+7+4=22$ és la vora, no la superfície."),
+  distractors=[D(r"$22$ cm$^2$", "PERIMETRE_PER_AREA",
+     "$7+4+7+4=22$ és la vora, no la superfície."),
    D("$14$ cm$^2$", "FORMULA_INVERTIDA",
      "Has dividit per $2$. El mig és de la fórmula del triangle; la del "
      "rectangle no en porta."),
@@ -1681,13 +1635,14 @@ Q("333a", 333, "a", B3, tipus="A",
 Q("333b", 333, "b", B3, tipus="A",
   enunciat=r"Quadrat de $9$ m de costat.",
   correcta=r"$81$ m$^2$",
-  distractors=[DT(r"$36$ m$^2$", "PERIMETRE_PER_AREA",
-      extra="$4\\cdot 9=36$ és el perímetre."),
-   DT(r"$18$ m$^2$", "DIMENSIO_EXPONENT_MAL",
-      extra="Has calculat $2\\cdot 9$. El quadrat del costat és "
-            "$9\\cdot 9$, no $9+9$."),
-   DT(r"$40{,}5$ m$^2$", "FORMULA_INVERTIDA",
-      extra="Has dividit per $2$, i la fórmula del quadrat no ho porta.")],
+  distractors=[D(r"$36$ m$^2$", "PERIMETRE_PER_AREA",
+     "$4\\cdot9=36$ és el perímetre. L'àrea és la superfície de dins: "
+     "$9\\cdot9$."),
+   D(r"$18$ m$^2$", "DIMENSIO_EXPONENT_MAL",
+     "Has calculat $2\\cdot 9$. El quadrat del costat és $9\\cdot 9$, no "
+     "$9+9$."),
+   D(r"$40{,}5$ m$^2$", "FORMULA_INVERTIDA",
+     "Has dividit per $2$, i la fórmula del quadrat no ho porta.")],
   pistes=["Un quadrat és un rectangle amb la base i l'altura iguals.",
    "$A=9\\cdot 9=9^2$."],
   resolucio=[r"$A=L^2=9^2=81$ m$^2$"],
@@ -1755,11 +1710,11 @@ Q("357a", 357, "a", B1, tipus="A",
   enunciat=r"Catets de $6$ cm i $8$ cm.",
   correcta="$10$ cm",
   distractors=[DT("$14$ cm", "SUMA_CATETS_SENSE_QUADRAT"),
-   DT("$100$ cm", "ARREL_OBLIDADA",
-      extra="$100$ és $h^2$."),
-   DT(r"$\sqrt{28}\approx5{,}29$ cm", "CATET_HIPOTENUSA_CONFOSOS",
-      extra="Has restat els quadrats, que és el que es fa per trobar un "
-            "CATET. Aquí es busca la hipotenusa: se sumen.")],
+   D("$100$ cm", "ARREL_OBLIDADA",
+     "$100$ és $h^2$. Encara falta fer l'arrel."),
+   D(r"$\sqrt{28}\approx5{,}29$ cm", "CATET_HIPOTENUSA_CONFOSOS",
+     "Has restat els quadrats, i això es fa per trobar un catet. Per trobar la "
+     "hipotenusa, se sumen.")],
   pistes=["Eleva cada catet al quadrat i suma: $6^2+8^2$.",
    "$36+64=100$. Falta l'arrel."],
   resolucio=[r"$h^2=6^2+8^2=36+64=100$", r"$h=\sqrt{100}=10$ cm"],
@@ -1770,11 +1725,11 @@ Q("357b", 357, "b", B1, tipus="A",
   enunciat=r"Catets de $3$ m i $4$ m.",
   correcta="$5$ m",
   distractors=[DT("$7$ m", "SUMA_CATETS_SENSE_QUADRAT"),
-   DT("$25$ m", "ARREL_OBLIDADA",
-      extra="$25$ és $h^2$."),
-   DT(r"$\sqrt{7}\approx2{,}65$ m", "CATET_HIPOTENUSA_CONFOSOS",
-      extra="Has restat els quadrats, que és el que es fa per trobar un "
-            "CATET. Aquí es busca la hipotenusa: se sumen.")],
+   D("$25$ m", "ARREL_OBLIDADA",
+     "$25$ és $h^2$. Encara falta fer l'arrel."),
+   D(r"$\sqrt{7}\approx2{,}65$ m", "CATET_HIPOTENUSA_CONFOSOS",
+     "Has restat els quadrats, i això es fa per trobar un catet. Per trobar la "
+     "hipotenusa, se sumen.")],
   pistes=["Eleva cada catet al quadrat i suma: $3^2+4^2$.",
    "$9+16=25$. Falta l'arrel."],
   resolucio=[r"$h^2=3^2+4^2=9+16=25$", r"$h=\sqrt{25}=5$ m"],

@@ -123,6 +123,7 @@ window.FULL = {
   "ESCALA_INVERTIDA": "Has fet servir l'escala del revés. A l'escala $a:b$, el primer nombre és el DIBUIX i el segon la REALITAT: si és una reducció, la mesura real sempre surt més gran que la del plànol.",
   "ESCALA_NO_APLICADA": "Has donat la mesura tal com surt al plànol (o a la realitat) sense passar-la per l'escala. Les dues mesures només coincideixen si l'escala és $1:1$.",
   "INVERTIDA": "Has invertit la fracció. Simplificar no canvia quin terme és a dalt i quin a baix.",
+  "PAS_INTERMEDI_PER_RESPOSTA": "El valor que has triat és correcte, però és un pas intermedi, no el que et demanen. Torna a llegir la pregunta i mira quina magnitud has d'acabar donant: sovint només falta una operació més.",
   "POTENCIA_10": "El denominador d'un decimal exacte és una potència de $10$ amb tants zeros com xifres decimals hi ha. Torna-les a comptar.",
   "PRODUCTE_MAL": "Has multiplicat els dos nombres que et donaven en comptes d'aïllar la incògnita amb els productes creuats.",
   "TERME_OBLIDAT_OPERACIO": "T'has deixat algun terme pel camí en combinar els polinomis: revisa'ls tots un per un, grau a grau.",
@@ -231,7 +232,7 @@ window.FULL = {
    "opcions": [
     "$3$ cm",
     "$30$ cm",
-    "$675\\,000\\,000\\,000$ cm",
+    "$67\\,500\\,000\\,000\\,000$ cm",
     "$0{,}3$ cm"
    ],
    "pistes": [
@@ -239,7 +240,7 @@ window.FULL = {
     "Divideix-la per l'escala: $45\\,000\\,000:1\\,500\\,000$."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJBcXVlc3QgdmFsb3IgdMOpIHVuIGZhY3RvciAkMTAkIGRlIG1lbnlzOiByZXZpc2EgbGEgY29udmVyc2nDsyAkNDUwXFx0ZXh0eyBrbX09NDVcXCwwMDBcXCwwMDAkIGNtIGFiYW5zIGRlIGRpdmlkaXIgcGVyICQxXFwsNTAwXFwsMDAwJC4iLCAiIiwgIkFxdWVzdCB2YWxvciBzdXJ0IGRlIG11bHRpcGxpY2FyIGxhIGRpc3TDoG5jaWEgcmVhbCBwZXIgbCdlc2NhbGEgZW4gY29tcHRlcyBkZSBkaXZpZGlyLWhpOiBlbiB1bmEgZXNjYWxhICQxOm4kLCBsYSBkaXN0w6BuY2lhIGFsIG1hcGEgw6lzIGxhIGRpc3TDoG5jaWEgcmVhbCBESVZJRElEQSBwZXIgJG4kLiIsICJTZW1ibGEgcXVlIGhhcyBjb252ZXJ0aXQgZWxzICQ0NTAkIGttIGEgbWV0cmVzICgkNDUwXFwsMDAwJCBtKSBpIG5vIGEgY2VudMOtbWV0cmVzOiBjYWwgJDQ1MFxcdGV4dHsga219PTQ1XFwsMDAwXFwsMDAwJCBjbSBhYmFucyBkZSBkaXZpZGlyIHBlciBsJ2VzY2FsYS4iXSwgImVyciI6IFsiVEVSTUVfT0JMSURBVF9PUEVSQUNJTyIsICIiLCAiQ1JFVUFNRU5UX0lOVkVSVElUIiwgIlBST0RVQ1RFX01BTCJdLCAicmVzIjogWyIkNDUwXFx0ZXh0eyBrbX09NDVcXCwwMDBcXCwwMDAkIGNtIiwgIiQ0NVxcLDAwMFxcLDAwMDoxXFwsNTAwXFwsMDAwPTMwJCBjbSJdfQ=="
+   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJBcXVlc3QgdmFsb3IgdMOpIHVuIGZhY3RvciAkMTAkIGRlIG1lbnlzOiByZXZpc2EgbGEgY29udmVyc2nDsyAkNDUwXFx0ZXh0eyBrbX09NDVcXCwwMDBcXCwwMDAkIGNtIGFiYW5zIGRlIGRpdmlkaXIgcGVyICQxXFwsNTAwXFwsMDAwJC4iLCAiIiwgIkhhcyBtdWx0aXBsaWNhdCBwZXIgJDFcXCw1MDBcXCwwMDAkLiBQZXIgYW5hciBkZSBsYSByZWFsaXRhdCBhbCBtYXBhLCBlcyBkaXZpZGVpeC4iLCAiU2VtYmxhIHF1ZSBoYXMgY29udmVydGl0IGVscyAkNDUwJCBrbSBhIG1ldHJlcyAoJDQ1MFxcLDAwMCQgbSkgaSBubyBhIGNlbnTDrW1ldHJlczogY2FsICQ0NTBcXHRleHR7IGttfT00NVxcLDAwMFxcLDAwMCQgY20gYWJhbnMgZGUgZGl2aWRpciBwZXIgbCdlc2NhbGEuIl0sICJlcnIiOiBbIlRFUk1FX09CTElEQVRfT1BFUkFDSU8iLCAiIiwgIkNSRVVBTUVOVF9JTlZFUlRJVCIsICJQUk9EVUNURV9NQUwiXSwgInJlcyI6IFsiJDQ1MFxcdGV4dHsga219PTQ1XFwsMDAwXFwsMDAwJCBjbSIsICIkNDVcXCwwMDBcXCwwMDA6MVxcLDUwMFxcLDAwMD0zMCQgY20iXX0="
   },
   {
    "id": "159",
@@ -252,7 +253,7 @@ window.FULL = {
    "enunciat": "En representar la carretera que uneix dos pobles en un mapa d'escala $1:500\\,000$, té una longitud de $6$ cm. Quina seria la longitud de la carretera si la representem en un plànol d'escala $1:60\\,000$?",
    "opcions": [
     "$0{,}72$ cm",
-    "$0{,}00072$ cm",
+    "$3\\,000\\,000$ cm",
     "$50$ cm",
     "$500$ cm"
    ],
@@ -261,7 +262,7 @@ window.FULL = {
     "Divideix aquesta distància real per la segona escala: $3\\,000\\,000:60\\,000$."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJBcXVlc3QgdmFsb3Igc3VydCBkJ2FwbGljYXIgbGEgcmHDsyBkZSBsZXMgZXNjYWxlcyBpbnZlcnRpZGEgKCQ2MFxcLDAwMC81MDBcXCwwMDAkIGVuIGxsb2MgZGUgJDUwMFxcLDAwMC82MFxcLDAwMCQpOiBhIHVuYSBlc2NhbGEgYW1iIHVuIG5vbWJyZSBNw4lTIFBFVElUIChtw6lzIGRldGFsbGFkYSkgbGkgY29ycmVzcG9uIHVuYSBsb25naXR1ZCBkaWJ1aXhhZGEgTcOJUyBHUkFOLCBubyBtw6lzIHBldGl0YS4iLCAiQXF1ZXN0IHJlc3VsdGF0IMOpcyBtYXNzYSBwZXRpdCBwZXIgYSB1bmEgZXNjYWxhIG3DqXMgZGV0YWxsYWRhOiB0b3JuYSBhIGNhbGN1bGFyIHByaW1lciBsYSBkaXN0w6BuY2lhIHJlYWwgKCQ2XFxjZG90NTAwXFwsMDAwJCBjbSkgaSBkZXNwcsOpcyBkaXZpZGVpeC1sYSBwZXIgJDYwXFwsMDAwJC4iLCAiIiwgIkFxdWVzdCB2YWxvciB0w6kgdW4gemVybyBkZSBtw6lzOiAkM1xcLDAwMFxcLDAwMDo2MFxcLDAwMD0zMDA6NiQuIl0sICJlcnIiOiBbIkNSRVVBTUVOVF9JTlZFUlRJVCIsICJQUk9EVUNURV9NQUwiLCAiIiwgIkFSSVRNRVRJQ0FfUEFTX0lOVEVSTUVESSJdLCAicmVzIjogWyJEaXN0w6BuY2lhIHJlYWw6ICQ2XFxjZG90NTAwXFwsMDAwPTNcXCwwMDBcXCwwMDAkIGNtIiwgIkFsIG5vdSBwbMOgbm9sOiAkM1xcLDAwMFxcLDAwMDo2MFxcLDAwMD01MCQgY20iXX0="
+   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJBcXVlc3QgdmFsb3Igc3VydCBkJ2FwbGljYXIgbGEgcmHDsyBkZSBsZXMgZXNjYWxlcyBpbnZlcnRpZGEgKCQ2MFxcLDAwMC81MDBcXCwwMDAkIGVuIGxsb2MgZGUgJDUwMFxcLDAwMC82MFxcLDAwMCQpOiBhIHVuYSBlc2NhbGEgYW1iIHVuIG5vbWJyZSBNw4lTIFBFVElUIChtw6lzIGRldGFsbGFkYSkgbGkgY29ycmVzcG9uIHVuYSBsb25naXR1ZCBkaWJ1aXhhZGEgTcOJUyBHUkFOLCBubyBtw6lzIHBldGl0YS4iLCAiQXF1ZXN0YSDDqXMgbGEgZGlzdMOgbmNpYSByZWFsLCAkNlxcY2RvdDUwMFxcLDAwMCQgY20uIEZhbHRhIGRpdmlkaXItbGEgZW50cmUgJDYwXFwsMDAwJC4iLCAiIiwgIkFxdWVzdCB2YWxvciB0w6kgdW4gemVybyBkZSBtw6lzOiAkM1xcLDAwMFxcLDAwMDo2MFxcLDAwMD0zMDA6NiQuIl0sICJlcnIiOiBbIkNSRVVBTUVOVF9JTlZFUlRJVCIsICJQQVNfSU5URVJNRURJX1BFUl9SRVNQT1NUQSIsICIiLCAiQVJJVE1FVElDQV9QQVNfSU5URVJNRURJIl0sICJyZXMiOiBbIkRpc3TDoG5jaWEgcmVhbDogJDZcXGNkb3Q1MDBcXCwwMDA9M1xcLDAwMFxcLDAwMCQgY20iLCAiQWwgbm91IHBsw6Bub2w6ICQzXFwsMDAwXFwsMDAwOjYwXFwsMDAwPTUwJCBjbSJdfQ=="
   },
   {
    "id": "160a",
@@ -273,7 +274,7 @@ window.FULL = {
    "encapcalament": "El plànol d'un habitatge està dibuixat a escala $1:60$.",
    "enunciat": "Quines dimensions reals té la cuina si en el plànol fa $4$ cm d'ample i $7$ cm de llarg?",
    "opcions": [
-    "$0{,}067$ m d'ample i $0{,}117$ m de llarg",
+    "$0{,}067$ cm d'ample i $0{,}117$ cm de llarg",
     "$4$ m d'ample i $7$ m de llarg",
     "$2{,}4$ m d'ample i $4{,}2$ m de llarg",
     "$240$ m d'ample i $420$ m de llarg"
@@ -283,7 +284,7 @@ window.FULL = {
     "Multiplica les dues mesures del plànol per $60$ i converteix el resultat a metres."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJBcXVlc3QgdmFsb3Igc3VydCBkZSBkaXZpZGlyIHBlciAkNjAkIGVuIGNvbXB0ZXMgZGUgbXVsdGlwbGljYXI6IGEgbCdlc2NhbGEgJDE6NjAkLCBsYSBtZXN1cmEgUkVBTCDDqXMgJDYwJCB2ZWdhZGVzIGxhIG1lc3VyYSBhbCBwbMOgbm9sLCBubyB1bmEgc2VpeGFudGVuYSBwYXJ0LiIsICJObyBoYXMgZmV0IHNlcnZpciBsJ2VzY2FsYTogbGVzIG1lc3VyZXMgZGVsIHBsw6Bub2wgaSBsZXMgcmVhbHMgbm8gY29pbmNpZGVpeGVuIGEgbWVueXMgcXVlIGwnZXNjYWxhIGZvcyAkMToxJC4iLCAiIiwgIkFxdWVzdHMgdmFsb3JzIHRlbmVuIHVuIGZhY3RvciAkMTAwJCBkZSBtw6lzOiAkNFxcY2RvdDYwPTI0MCQgY20sIHF1ZSBjYWwgY29udmVydGlyIGEgbWV0cmVzIGRpdmlkaW50IHBlciAkMTAwJCwgbm8gZGVpeGFyLWhvIHRhbCBxdWFsLiJdLCAiZXJyIjogWyJDUkVVQU1FTlRfSU5WRVJUSVQiLCAiRVNDQUxBX05PX0FQTElDQURBIiwgIiIsICJQUk9EVUNURV9NQUwiXSwgInJlcyI6IFsiQW1wbGU6ICQ0XFxjZG90NjA9MjQwJCBjbSAkPTJ7LH00JCBtIiwgIkxsYXJnOiAkN1xcY2RvdDYwPTQyMCQgY20gJD00eyx9MiQgbSJdfQ=="
+   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJBcXVlc3QgdmFsb3Igc3VydCBkZSBkaXZpZGlyIHBlciAkNjAkIGVuIGNvbXB0ZXMgZGUgbXVsdGlwbGljYXI6IGEgbCdlc2NhbGEgJDE6NjAkLCBsYSBtZXN1cmEgUkVBTCDDqXMgJDYwJCB2ZWdhZGVzIGxhIG1lc3VyYSBhbCBwbMOgbm9sLCBubyB1bmEgc2VpeGFudGVuYSBwYXJ0LiIsICJObyBoYXMgZmV0IHNlcnZpciBsJ2VzY2FsYS4gTGEgbWVzdXJhIHJlYWwgw6lzICQ2MCQgdmVnYWRlcyBsYSBkZWwgcGzDoG5vbC4iLCAiIiwgIkFxdWVzdHMgdmFsb3JzIHRlbmVuIHVuIGZhY3RvciAkMTAwJCBkZSBtw6lzOiAkNFxcY2RvdDYwPTI0MCQgY20sIHF1ZSBjYWwgY29udmVydGlyIGEgbWV0cmVzIGRpdmlkaW50IHBlciAkMTAwJCwgbm8gZGVpeGFyLWhvIHRhbCBxdWFsLiJdLCAiZXJyIjogWyJDUkVVQU1FTlRfSU5WRVJUSVQiLCAiRVNDQUxBX05PX0FQTElDQURBIiwgIiIsICJQUk9EVUNURV9NQUwiXSwgInJlcyI6IFsiQW1wbGU6ICQ0XFxjZG90NjA9MjQwJCBjbSAkPTJ7LH00JCBtIiwgIkxsYXJnOiAkN1xcY2RvdDYwPTQyMCQgY20gJD00eyx9MiQgbSJdfQ=="
   },
   {
    "id": "160b",
@@ -305,7 +306,7 @@ window.FULL = {
     "Divideix-los per $60$ per passar de la mesura real a la del plànol."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJObyBoYXMgZmV0IHNlcnZpciBsJ2VzY2FsYTogbGVzIG1lc3VyZXMgZGVsIHBsw6Bub2wgaSBsZXMgcmVhbHMgbm8gY29pbmNpZGVpeGVuIGEgbWVueXMgcXVlIGwnZXNjYWxhIGZvcyAkMToxJC4iLCAiIiwgIkFxdWVzdCB2YWxvciB0w6kgdW4gZmFjdG9yICQxMCQgZGUgbWVueXM6IHJldmlzYSBsYSBjb252ZXJzacOzICQ3eyx9NVxcdGV4dHsgbX09NzUwJCBjbSBhYmFucyBkZSBkaXZpZGlyIHBlciAkNjAkLiIsICJBcXVlc3QgdmFsb3Igc3VydCBkZSBtdWx0aXBsaWNhciBwZXIgJDYwJCBlbiBjb21wdGVzIGRlIGRpdmlkaXItaGk6IGEgbCdlc2NhbGEgJDE6NjAkLCBsYSBtZXN1cmEgQUwgUEzDgE5PTCDDqXMgbGEgbWVzdXJhIHJlYWwgRElWSURJREEgcGVyICQ2MCQsIG5vIG11bHRpcGxpY2FkYS4iXSwgImVyciI6IFsiRVNDQUxBX05PX0FQTElDQURBIiwgIiIsICJQUk9EVUNURV9NQUwiLCAiQ1JFVUFNRU5UX0lOVkVSVElUIl0sICJyZXMiOiBbIiQ3eyx9NVxcdGV4dHsgbX09NzUwJCBjbSIsICIkNzUwOjYwPTEyeyx9NSQgY20iXX0="
+   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJObyBoYXMgZmV0IHNlcnZpciBsJ2VzY2FsYS4gQWwgcGzDoG5vbCwgdG90IMOpcyAkNjAkIHZlZ2FkZXMgbcOpcyBwZXRpdC4iLCAiIiwgIkFxdWVzdCB2YWxvciB0w6kgdW4gZmFjdG9yICQxMCQgZGUgbWVueXM6IHJldmlzYSBsYSBjb252ZXJzacOzICQ3eyx9NVxcdGV4dHsgbX09NzUwJCBjbSBhYmFucyBkZSBkaXZpZGlyIHBlciAkNjAkLiIsICJBcXVlc3QgdmFsb3Igc3VydCBkZSBtdWx0aXBsaWNhciBwZXIgJDYwJCBlbiBjb21wdGVzIGRlIGRpdmlkaXItaGk6IGEgbCdlc2NhbGEgJDE6NjAkLCBsYSBtZXN1cmEgQUwgUEzDgE5PTCDDqXMgbGEgbWVzdXJhIHJlYWwgRElWSURJREEgcGVyICQ2MCQsIG5vIG11bHRpcGxpY2FkYS4iXSwgImVyciI6IFsiRVNDQUxBX05PX0FQTElDQURBIiwgIiIsICJQUk9EVUNURV9NQUwiLCAiQ1JFVUFNRU5UX0lOVkVSVElUIl0sICJyZXMiOiBbIiQ3eyx9NVxcdGV4dHsgbX09NzUwJCBjbSIsICIkNzUwOjYwPTEyeyx9NSQgY20iXX0="
   }
  ]
 };

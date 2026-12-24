@@ -251,8 +251,8 @@ window.FULL = {
    "encapcalament": "Un plànol està fet a escala $1:25\\,000$. Quina distància real correspon a cada mesura del plànol?",
    "enunciat": "$4$ cm al plànol.",
    "opcions": [
-    "$0{,}00016$ km",
-    "$0{,}001$ km",
+    "$0{,}00016$ cm",
+    "$10$ km",
     "$100000$ m",
     "$1$ km"
    ],
@@ -261,7 +261,7 @@ window.FULL = {
     "Per passar de centímetres a quilòmetres, divideix entre $100\\,000$, perquè $1$ km $=100\\,000$ cm."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDMsICJkaWFnIjogWyJIYXMgZGl2aWRpdCBwZXIgbCdlc2NhbGEgZW4gY29tcHRlcyBkZSBtdWx0aXBsaWNhci4gQ29tIHF1ZSBlbCBwbMOgbm9sIMOpcyB1bmEgcmVkdWNjacOzLCBsYSBkaXN0w6BuY2lhIHJlYWwgaGEgZGUgc2VyIE3DiVMgZ3JhbiBxdWUgbGEgZGVsIHBsw6Bub2wuIiwgIkhhcyBkZXNwbGHDp2F0IG1hbGFtZW50IGxhIGNvbWEgZW4gcGFzc2FyIGRlIGNlbnTDrW1ldHJlcyBhIHF1aWzDsm1ldHJlcy4gUmVjb3JkYTogJDEkIGttICQ9MTAwXFwsMDAwJCBjbS4iLCAiQXF1ZXN0IG5vbWJyZSBzw7NuIGNlbnTDrW1ldHJlcywgbm8gbWV0cmVzOiAkMTAwMDAwJCBjbSBzw7NuICQxMDAwJCBtLCBpIGFpeMOyIHPDs24gJDEkIGttLiIsICIiXSwgImVyciI6IFsiRVNDQUxBX0lOVkVSVElEQSIsICJQT1RFTkNJQV8xMCIsICJVTklUQVRTX05PX0NPTlZFUlRJREVTIiwgIiJdLCAicmVzIjogWyIkNFxcY2RvdDI1MDAwPTEwMDAwMCQgY20iLCAiJFxcZGZyYWN7MTAwMDAwfXsxMDAwMDB9PTEkIGttIl19"
+   "clau": "eyJvayI6IDMsICJkaWFnIjogWyJIYXMgZGl2aWRpdCBwZXIgbCdlc2NhbGEgZW4gY29tcHRlcyBkZSBtdWx0aXBsaWNhci4gQ29tIHF1ZSBlbCBwbMOgbm9sIMOpcyB1bmEgcmVkdWNjacOzLCBsYSBkaXN0w6BuY2lhIHJlYWwgaGEgZGUgc2VyIE3DiVMgZ3JhbiBxdWUgbGEgZGVsIHBsw6Bub2wuIiwgIlQnaGFzIGRlaXhhdCB1biB6ZXJvOiAkMSQga20gc8OzbiAkMTAwXFwsMDAwJCBjbSwgbm8gJDEwXFwsMDAwJC4iLCAiQXF1ZXN0IG5vbWJyZSBzw7NuIGNlbnTDrW1ldHJlcywgbm8gbWV0cmVzOiAkMTAwMDAwJCBjbSBzw7NuICQxMDAwJCBtLCBpIGFpeMOyIHPDs24gJDEkIGttLiIsICIiXSwgImVyciI6IFsiRVNDQUxBX0lOVkVSVElEQSIsICJQT1RFTkNJQV8xMCIsICJVTklUQVRTX05PX0NPTlZFUlRJREVTIiwgIiJdLCAicmVzIjogWyIkNFxcY2RvdDI1MDAwPTEwMDAwMCQgY20iLCAiJFxcZGZyYWN7MTAwMDAwfXsxMDAwMDB9PTEkIGttIl19"
   },
   {
    "id": "286b",
@@ -273,17 +273,17 @@ window.FULL = {
    "encapcalament": "Un plànol està fet a escala $1:25\\,000$. Quina distància real correspon a cada mesura del plànol?",
    "enunciat": "$12$ cm al plànol.",
    "opcions": [
-    "$0{,}003$ km",
+    "$30$ km",
     "$3$ km",
     "$300000$ m",
-    "$0{,}00048$ km"
+    "$0{,}00048$ cm"
    ],
    "pistes": [
     "Multiplica la mesura del plànol, $12$ cm, per $25\\,000$: dona centímetres reals.",
     "Per passar de centímetres a quilòmetres, divideix entre $100\\,000$, perquè $1$ km $=100\\,000$ cm."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJIYXMgZGVzcGxhw6dhdCBtYWxhbWVudCBsYSBjb21hIGVuIHBhc3NhciBkZSBjZW50w61tZXRyZXMgYSBxdWlsw7JtZXRyZXMuIFJlY29yZGE6ICQxJCBrbSAkPTEwMFxcLDAwMCQgY20uIiwgIiIsICJBcXVlc3Qgbm9tYnJlIHPDs24gY2VudMOtbWV0cmVzLCBubyBtZXRyZXM6ICQzMDAwMDAkIGNtIHPDs24gJDMwMDAkIG0sIGkgYWl4w7Igc8OzbiAkMyQga20uIiwgIkhhcyBkaXZpZGl0IHBlciBsJ2VzY2FsYSBlbiBjb21wdGVzIGRlIG11bHRpcGxpY2FyLiBDb20gcXVlIGVsIHBsw6Bub2wgw6lzIHVuYSByZWR1Y2Npw7MsIGxhIGRpc3TDoG5jaWEgcmVhbCBoYSBkZSBzZXIgTcOJUyBncmFuIHF1ZSBsYSBkZWwgcGzDoG5vbC4iXSwgImVyciI6IFsiUE9URU5DSUFfMTAiLCAiIiwgIlVOSVRBVFNfTk9fQ09OVkVSVElERVMiLCAiRVNDQUxBX0lOVkVSVElEQSJdLCAicmVzIjogWyIkMTJcXGNkb3QyNTAwMD0zMDAwMDAkIGNtIiwgIiRcXGRmcmFjezMwMDAwMH17MTAwMDAwfT0zJCBrbSJdfQ=="
+   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJUJ2hhcyBkZWl4YXQgdW4gemVybzogJDEkIGttIHPDs24gJDEwMFxcLDAwMCQgY20sIG5vICQxMFxcLDAwMCQuIiwgIiIsICJBcXVlc3Qgbm9tYnJlIHPDs24gY2VudMOtbWV0cmVzLCBubyBtZXRyZXM6ICQzMDAwMDAkIGNtIHPDs24gJDMwMDAkIG0sIGkgYWl4w7Igc8OzbiAkMyQga20uIiwgIkhhcyBkaXZpZGl0IHBlciBsJ2VzY2FsYSBlbiBjb21wdGVzIGRlIG11bHRpcGxpY2FyLiBDb20gcXVlIGVsIHBsw6Bub2wgw6lzIHVuYSByZWR1Y2Npw7MsIGxhIGRpc3TDoG5jaWEgcmVhbCBoYSBkZSBzZXIgTcOJUyBncmFuIHF1ZSBsYSBkZWwgcGzDoG5vbC4iXSwgImVyciI6IFsiUE9URU5DSUFfMTAiLCAiIiwgIlVOSVRBVFNfTk9fQ09OVkVSVElERVMiLCAiRVNDQUxBX0lOVkVSVElEQSJdLCAicmVzIjogWyIkMTJcXGNkb3QyNTAwMD0zMDAwMDAkIGNtIiwgIiRcXGRmcmFjezMwMDAwMH17MTAwMDAwfT0zJCBrbSJdfQ=="
   },
   {
    "id": "286c",
@@ -297,15 +297,15 @@ window.FULL = {
    "opcions": [
     "$62500$ m",
     "$0{,}625$ km",
-    "$0{,}000625$ km",
-    "$0{,}0001$ km"
+    "$6{,}25$ km",
+    "$0{,}0001$ cm"
    ],
    "pistes": [
     "Multiplica la mesura del plànol, $2{,}5$ cm, per $25\\,000$: dona centímetres reals.",
     "Per passar de centímetres a quilòmetres, divideix entre $100\\,000$, perquè $1$ km $=100\\,000$ cm."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJBcXVlc3Qgbm9tYnJlIHPDs24gY2VudMOtbWV0cmVzLCBubyBtZXRyZXM6ICQ2MjUwMCQgY20gc8OzbiAkNjI1JCBtLCBpIGFpeMOyIHPDs24gJDB7LH02MjUkIGttLiIsICIiLCAiSGFzIGRlc3BsYcOnYXQgbWFsYW1lbnQgbGEgY29tYSBlbiBwYXNzYXIgZGUgY2VudMOtbWV0cmVzIGEgcXVpbMOybWV0cmVzLiBSZWNvcmRhOiAkMSQga20gJD0xMDBcXCwwMDAkIGNtLiIsICJIYXMgZGl2aWRpdCBwZXIgbCdlc2NhbGEgZW4gY29tcHRlcyBkZSBtdWx0aXBsaWNhci4gQ29tIHF1ZSBlbCBwbMOgbm9sIMOpcyB1bmEgcmVkdWNjacOzLCBsYSBkaXN0w6BuY2lhIHJlYWwgaGEgZGUgc2VyIE3DiVMgZ3JhbiBxdWUgbGEgZGVsIHBsw6Bub2wuIl0sICJlcnIiOiBbIlVOSVRBVFNfTk9fQ09OVkVSVElERVMiLCAiIiwgIlBPVEVOQ0lBXzEwIiwgIkVTQ0FMQV9JTlZFUlRJREEiXSwgInJlcyI6IFsiJDJ7LH01XFxjZG90MjUwMDA9NjI1MDAkIGNtIiwgIiRcXGRmcmFjezYyNTAwfXsxMDAwMDB9PTB7LH02MjUkIGttIl19"
+   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJBcXVlc3Qgbm9tYnJlIHPDs24gY2VudMOtbWV0cmVzLCBubyBtZXRyZXM6ICQ2MjUwMCQgY20gc8OzbiAkNjI1JCBtLCBpIGFpeMOyIHPDs24gJDB7LH02MjUkIGttLiIsICIiLCAiVCdoYXMgZGVpeGF0IHVuIHplcm86ICQxJCBrbSBzw7NuICQxMDBcXCwwMDAkIGNtLCBubyAkMTBcXCwwMDAkLiIsICJIYXMgZGl2aWRpdCBwZXIgbCdlc2NhbGEgZW4gY29tcHRlcyBkZSBtdWx0aXBsaWNhci4gQ29tIHF1ZSBlbCBwbMOgbm9sIMOpcyB1bmEgcmVkdWNjacOzLCBsYSBkaXN0w6BuY2lhIHJlYWwgaGEgZGUgc2VyIE3DiVMgZ3JhbiBxdWUgbGEgZGVsIHBsw6Bub2wuIl0sICJlcnIiOiBbIlVOSVRBVFNfTk9fQ09OVkVSVElERVMiLCAiIiwgIlBPVEVOQ0lBXzEwIiwgIkVTQ0FMQV9JTlZFUlRJREEiXSwgInJlcyI6IFsiJDJ7LH01XFxjZG90MjUwMDA9NjI1MDAkIGNtIiwgIiRcXGRmcmFjezYyNTAwfXsxMDAwMDB9PTB7LH02MjUkIGttIl19"
   },
   {
    "id": "286d",
@@ -317,8 +317,8 @@ window.FULL = {
    "encapcalament": "Un plànol està fet a escala $1:25\\,000$. Quina distància real correspon a cada mesura del plànol?",
    "enunciat": "$30$ cm al plànol.",
    "opcions": [
-    "$0{,}0075$ km",
-    "$0{,}0012$ km",
+    "$75$ km",
+    "$0{,}0012$ cm",
     "$750000$ m",
     "$7{,}5$ km"
    ],
@@ -327,7 +327,7 @@ window.FULL = {
     "Per passar de centímetres a quilòmetres, divideix entre $100\\,000$, perquè $1$ km $=100\\,000$ cm."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDMsICJkaWFnIjogWyJIYXMgZGVzcGxhw6dhdCBtYWxhbWVudCBsYSBjb21hIGVuIHBhc3NhciBkZSBjZW50w61tZXRyZXMgYSBxdWlsw7JtZXRyZXMuIFJlY29yZGE6ICQxJCBrbSAkPTEwMFxcLDAwMCQgY20uIiwgIkhhcyBkaXZpZGl0IHBlciBsJ2VzY2FsYSBlbiBjb21wdGVzIGRlIG11bHRpcGxpY2FyLiBDb20gcXVlIGVsIHBsw6Bub2wgw6lzIHVuYSByZWR1Y2Npw7MsIGxhIGRpc3TDoG5jaWEgcmVhbCBoYSBkZSBzZXIgTcOJUyBncmFuIHF1ZSBsYSBkZWwgcGzDoG5vbC4iLCAiQXF1ZXN0IG5vbWJyZSBzw7NuIGNlbnTDrW1ldHJlcywgbm8gbWV0cmVzOiAkNzUwMDAwJCBjbSBzw7NuICQ3NTAwJCBtLCBpIGFpeMOyIHPDs24gJDd7LH01JCBrbS4iLCAiIl0sICJlcnIiOiBbIlBPVEVOQ0lBXzEwIiwgIkVTQ0FMQV9JTlZFUlRJREEiLCAiVU5JVEFUU19OT19DT05WRVJUSURFUyIsICIiXSwgInJlcyI6IFsiJDMwXFxjZG90MjUwMDA9NzUwMDAwJCBjbSIsICIkXFxkZnJhY3s3NTAwMDB9ezEwMDAwMH09N3ssfTUkIGttIl19"
+   "clau": "eyJvayI6IDMsICJkaWFnIjogWyJUJ2hhcyBkZWl4YXQgdW4gemVybzogJDEkIGttIHPDs24gJDEwMFxcLDAwMCQgY20sIG5vICQxMFxcLDAwMCQuIiwgIkhhcyBkaXZpZGl0IHBlciBsJ2VzY2FsYSBlbiBjb21wdGVzIGRlIG11bHRpcGxpY2FyLiBDb20gcXVlIGVsIHBsw6Bub2wgw6lzIHVuYSByZWR1Y2Npw7MsIGxhIGRpc3TDoG5jaWEgcmVhbCBoYSBkZSBzZXIgTcOJUyBncmFuIHF1ZSBsYSBkZWwgcGzDoG5vbC4iLCAiQXF1ZXN0IG5vbWJyZSBzw7NuIGNlbnTDrW1ldHJlcywgbm8gbWV0cmVzOiAkNzUwMDAwJCBjbSBzw7NuICQ3NTAwJCBtLCBpIGFpeMOyIHPDs24gJDd7LH01JCBrbS4iLCAiIl0sICJlcnIiOiBbIlBPVEVOQ0lBXzEwIiwgIkVTQ0FMQV9JTlZFUlRJREEiLCAiVU5JVEFUU19OT19DT05WRVJUSURFUyIsICIiXSwgInJlcyI6IFsiJDMwXFxjZG90MjUwMDA9NzUwMDAwJCBjbSIsICIkXFxkZnJhY3s3NTAwMDB9ezEwMDAwMH09N3ssfTUkIGttIl19"
   },
   {
    "id": "287a",
@@ -408,7 +408,7 @@ window.FULL = {
     "$1:50$",
     "$1:200$",
     "$50:1$",
-    "$1:0{,}50$"
+    "$1:0{,}5$"
    ],
    "pistes": [
     "Passa els $2$ m a centímetres, la mateixa unitat que els $4$ cm del dibuix.",
@@ -431,7 +431,7 @@ window.FULL = {
     "$1:1200$",
     "$400:1$",
     "$1:400$",
-    "$1:4{,}00$"
+    "$1:4$"
    ],
    "pistes": [
     "Passa els $12$ m a centímetres, la mateixa unitat que els $3$ cm del dibuix.",
@@ -453,7 +453,7 @@ window.FULL = {
    "opcions": [
     "$1:50000$",
     "$50000:1$",
-    "$1:0{,}50$",
+    "$1:0{,}5$",
     "$1:400000$"
    ],
    "pistes": [

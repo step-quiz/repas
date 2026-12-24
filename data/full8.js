@@ -227,7 +227,7 @@ window.FULL = {
    "enunciat": "Una secant té segments de $2$ cm i $4$ cm; l'altra, $3$ cm i $x$ cm (segments corresponents en el mateix ordre).",
    "opcions": [
     "$1{,}5$ cm",
-    "$4$ cm",
+    "$5$ cm",
     "$6$ cm",
     "$12$ cm"
    ],
@@ -236,7 +236,7 @@ window.FULL = {
     "Per Tales, totes dues secants queden dividides en la mateixa proporció: $\\dfrac{4}{2}=\\dfrac{x}{3}$. Aïlla $x$."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJIYXMgaW50ZXJjYW52aWF0IHF1aW4gc2VnbWVudCBjb3JyZXNwb24gYSBxdWluOiBwbGFudGVqYSAkXFxkZnJhY3s0fXsyfT1cXGRmcmFje3h9ezN9JCwgYW1iIGVsIHNlZ21lbnQgTcOJUyBncmFuIGRlIGxhIHByaW1lcmEgc2VjYW50ICgkNCQpIGNvcnJlc3BvbmVudCBhICR4JC4iLCAiQXF1ZXN0IHZhbG9yIG5vIHN1cnQgZGUgbGEgcHJvcG9yY2nDszogY29tcHJvdmEgJHg9XFxkZnJhY3s0XFxjZG90M317Mn0kIHBhcyBhIHBhcyBlbiBsbG9jIGRlIHJlcGV0aXIgdW4gc2VnbWVudCBxdWUgamEgYXBhcmVpeGlhIGEgbCdlbnVuY2lhdC4iLCAiIiwgIkFxdWVzdCB2YWxvciBzdXJ0IGRlICQ0XFxjZG90MyQgc2Vuc2UgZGl2aWRpciBwZXIgJDIkOiAkeD1cXGRmcmFjezRcXGNkb3QzfXsyfSQsIG5vIG5vbcOpcyBlbCBudW1lcmFkb3IuIl0sICJlcnIiOiBbIkNSRVVBTUVOVF9JTlZFUlRJVCIsICJQUk9HUkVTU0lPX0lOVkVOVEFEQSIsICIiLCAiVEVSTUVfT0JMSURBVF9PUEVSQUNJTyJdLCAicmVzIjogWyIkXFxkZnJhY3s0fXsyfT1cXGRmcmFje3h9ezN9IFxcO1xcTG9uZ3JpZ2h0YXJyb3dcXDsgeD1cXGRmcmFjezRcXGNkb3QzfXsyfSQiLCAiJHg9NiQgY20iXX0=",
+   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJIYXMgaW50ZXJjYW52aWF0IHF1aW4gc2VnbWVudCBjb3JyZXNwb24gYSBxdWluOiBwbGFudGVqYSAkXFxkZnJhY3s0fXsyfT1cXGRmcmFje3h9ezN9JCwgYW1iIGVsIHNlZ21lbnQgTcOJUyBncmFuIGRlIGxhIHByaW1lcmEgc2VjYW50ICgkNCQpIGNvcnJlc3BvbmVudCBhICR4JC4iLCAiSGFzIHN1bWF0ICQyJCwgcGVycXXDqCAkNC0yPTIkLiBFbHMgc2VnbWVudHMgc8OzbiBwcm9wb3JjaW9uYWxzOiBzaSAkNCQgw6lzIGVsIGRvYmxlIGRlICQyJCwgbGEgJHgkIMOpcyBlbCBkb2JsZSBkZSAkMyQuIiwgIiIsICJBcXVlc3QgdmFsb3Igc3VydCBkZSAkNFxcY2RvdDMkIHNlbnNlIGRpdmlkaXIgcGVyICQyJDogJHg9XFxkZnJhY3s0XFxjZG90M317Mn0kLCBubyBub23DqXMgZWwgbnVtZXJhZG9yLiJdLCAiZXJyIjogWyJDUkVVQU1FTlRfSU5WRVJUSVQiLCAiUkFPTkFNRU5UX0FERElUSVUiLCAiIiwgIlRFUk1FX09CTElEQVRfT1BFUkFDSU8iXSwgInJlcyI6IFsiJFxcZGZyYWN7NH17Mn09XFxkZnJhY3t4fXszfSBcXDtcXExvbmdyaWdodGFycm93XFw7IHg9XFxkZnJhY3s0XFxjZG90M317Mn0kIiwgIiR4PTYkIGNtIl19",
    "figura": "<svg class=\"figura\" viewBox=\"0 0 219 143\" role=\"img\" xmlns=\"http://www.w3.org/2000/svg\"><title>Dues rectes secants que surten d'un mateix punt O, tallades per un joc de rectes paral·leles, amb els punts x marcats.</title><g transform=\"translate(14.0,75.7)\"><line x1=\"0.0\" y1=\"0.0\" x2=\"126.9\" y2=\"28.1\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"0.0\" y1=\"0.0\" x2=\"190.4\" y2=\"-42.2\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"42.3\" y1=\"9.4\" x2=\"63.5\" y2=\"-14.1\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"126.9\" y1=\"28.1\" x2=\"190.4\" y2=\"-42.2\" stroke=\"var(--fig-marca, #B3453C)\" stroke-width=\"2\"/><line class=\"fig-cota\" x1=\"-0.5\" y1=\"2.4\" x2=\"-4.7\" y2=\"21.0\" stroke=\"currentColor\" stroke-width=\"0.9\" stroke-opacity=\"0.65\"/><line class=\"fig-cota\" x1=\"41.8\" y1=\"11.8\" x2=\"37.7\" y2=\"30.4\" stroke=\"currentColor\" stroke-width=\"0.9\" stroke-opacity=\"0.65\"/><line class=\"fig-cota\" x1=\"-3.9\" y1=\"17.6\" x2=\"38.4\" y2=\"27.0\" stroke=\"currentColor\" stroke-width=\"1.1\"/><line class=\"fig-cota\" x1=\"-6.9\" y1=\"12.8\" x2=\"-0.9\" y2=\"22.3\" stroke=\"currentColor\" stroke-width=\"1.1\"/><line class=\"fig-cota\" x1=\"35.4\" y1=\"22.2\" x2=\"41.4\" y2=\"31.7\" stroke=\"currentColor\" stroke-width=\"1.1\"/><line class=\"fig-cota\" x1=\"41.8\" y1=\"11.8\" x2=\"37.7\" y2=\"30.4\" stroke=\"currentColor\" stroke-width=\"0.9\" stroke-opacity=\"0.65\"/><line class=\"fig-cota\" x1=\"126.4\" y1=\"30.6\" x2=\"122.3\" y2=\"49.1\" stroke=\"currentColor\" stroke-width=\"0.9\" stroke-opacity=\"0.65\"/><line class=\"fig-cota\" x1=\"38.4\" y1=\"27.0\" x2=\"123.0\" y2=\"45.7\" stroke=\"currentColor\" stroke-width=\"1.1\"/><line class=\"fig-cota\" x1=\"35.4\" y1=\"22.2\" x2=\"41.4\" y2=\"31.7\" stroke=\"currentColor\" stroke-width=\"1.1\"/><line class=\"fig-cota\" x1=\"120.0\" y1=\"40.9\" x2=\"126.1\" y2=\"50.5\" stroke=\"currentColor\" stroke-width=\"1.1\"/><line class=\"fig-cota\" x1=\"-0.5\" y1=\"-2.4\" x2=\"-4.7\" y2=\"-21.0\" stroke=\"currentColor\" stroke-width=\"0.9\" stroke-opacity=\"0.65\"/><line class=\"fig-cota\" x1=\"62.9\" y1=\"-16.5\" x2=\"58.8\" y2=\"-35.1\" stroke=\"currentColor\" stroke-width=\"0.9\" stroke-opacity=\"0.65\"/><line class=\"fig-cota\" x1=\"-3.9\" y1=\"-17.6\" x2=\"59.6\" y2=\"-31.6\" stroke=\"currentColor\" stroke-width=\"1.1\"/><line class=\"fig-cota\" x1=\"-6.9\" y1=\"-12.8\" x2=\"-0.9\" y2=\"-22.3\" stroke=\"currentColor\" stroke-width=\"1.1\"/><line class=\"fig-cota\" x1=\"56.5\" y1=\"-26.9\" x2=\"62.6\" y2=\"-36.4\" stroke=\"currentColor\" stroke-width=\"1.1\"/><line class=\"fig-cota\" x1=\"62.9\" y1=\"-16.5\" x2=\"58.8\" y2=\"-35.1\" stroke=\"currentColor\" stroke-width=\"0.9\" stroke-opacity=\"0.65\"/><line class=\"fig-cota\" x1=\"189.8\" y1=\"-44.6\" x2=\"185.7\" y2=\"-63.2\" stroke=\"currentColor\" stroke-width=\"0.9\" stroke-opacity=\"0.65\"/><line class=\"fig-cota\" x1=\"59.6\" y1=\"-31.6\" x2=\"186.5\" y2=\"-59.8\" stroke=\"currentColor\" stroke-width=\"1.1\"/><line class=\"fig-cota\" x1=\"56.5\" y1=\"-26.9\" x2=\"62.6\" y2=\"-36.4\" stroke=\"currentColor\" stroke-width=\"1.1\"/><line class=\"fig-cota\" x1=\"183.4\" y1=\"-55.0\" x2=\"189.5\" y2=\"-64.5\" stroke=\"currentColor\" stroke-width=\"1.1\"/><text x=\"14.9\" y=\"35.9\" text-anchor=\"middle\" class=\"fig-etq petita\">2 cm</text><text x=\"78.3\" y=\"50\" text-anchor=\"middle\" class=\"fig-etq petita\">4 cm</text><text x=\"25.5\" y=\"-32.4\" text-anchor=\"middle\" class=\"fig-etq petita\">3 cm</text><text x=\"120.6\" y=\"-53.5\" text-anchor=\"middle\" class=\"fig-etq petita\">x</text></g></svg>"
   },
   {
@@ -282,7 +282,7 @@ window.FULL = {
     "Per Tales, totes dues secants queden dividides en la mateixa proporció: $\\dfrac{x}{10}=\\dfrac{5}{8}$. Aïlla $x$."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJIYXMgaW50ZXJjYW52aWF0IHF1aW5hIGZyYWNjacOzIMOpcyBxdWluYTogcGxhbnRlamEgJFxcZGZyYWN7eH17MTB9PVxcZGZyYWN7NX17OH0kLCBhbWIgJHgkIGNvcnJlc3BvbmVudCBhbCBzZWdtZW50IGRlICQ1JCBjbSwgbm8gYWwgZGUgJDgkIGNtLiIsICIiLCAiQXF1ZXN0IHZhbG9yIHN1cnQgZGUgJDEwXFxjZG90NSQgc2Vuc2UgZGl2aWRpciBwZXIgJDgkOiAkeD1cXGRmcmFjezEwXFxjZG90NX17OH0kLCBubyBub23DqXMgZWwgbnVtZXJhZG9yLiIsICJBcXVlc3QgdmFsb3Igc3VydCBkZSAkXFxkZnJhY3s1XFxjZG90OH17MTB9JDogcmV2aXNhIHF1aW4gc2VnbWVudCDDqXMgZWwgcXVlIG11bHRpcGxpY2EgcGVyICQxMCQgaSBxdWluIGhpIGRpdmlkZWl4LiJdLCAiZXJyIjogWyJDUkVVQU1FTlRfSU5WRVJUSVQiLCAiIiwgIlRFUk1FX09CTElEQVRfT1BFUkFDSU8iLCAiUFJPRFVDVEVfTUFMIl0sICJyZXMiOiBbIiRcXGRmcmFje3h9ezEwfT1cXGRmcmFjezV9ezh9IFxcO1xcTG9uZ3JpZ2h0YXJyb3dcXDsgeD1cXGRmcmFjezEwXFxjZG90NX17OH0kIiwgIiR4PTZ7LH0yNSQgY20iXX0=",
+   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJIYXMgaW50ZXJjYW52aWF0IHF1aW5hIGZyYWNjacOzIMOpcyBxdWluYTogcGxhbnRlamEgJFxcZGZyYWN7eH17MTB9PVxcZGZyYWN7NX17OH0kLCBhbWIgJHgkIGNvcnJlc3BvbmVudCBhbCBzZWdtZW50IGRlICQ1JCBjbSwgbm8gYWwgZGUgJDgkIGNtLiIsICIiLCAiQXF1ZXN0IHZhbG9yIHN1cnQgZGUgJDEwXFxjZG90NSQgc2Vuc2UgZGl2aWRpciBwZXIgJDgkOiAkeD1cXGRmcmFjezEwXFxjZG90NX17OH0kLCBubyBub23DqXMgZWwgbnVtZXJhZG9yLiIsICJIYXMgbXVsdGlwbGljYXQgZWxzIGRvcyBzZWdtZW50cyBkZSBsYSBtYXRlaXhhIHNlY2FudCwgJFxcZGZyYWN7NVxcY2RvdDh9ezEwfSQuIFBsYW50ZWphICRcXGRmcmFje3h9ezEwfT1cXGRmcmFjezV9ezh9JC4iXSwgImVyciI6IFsiQ1JFVUFNRU5UX0lOVkVSVElUIiwgIiIsICJURVJNRV9PQkxJREFUX09QRVJBQ0lPIiwgIlBST0RVQ1RFU19NQUxfQ1JFVUFUUyJdLCAicmVzIjogWyIkXFxkZnJhY3t4fXsxMH09XFxkZnJhY3s1fXs4fSBcXDtcXExvbmdyaWdodGFycm93XFw7IHg9XFxkZnJhY3sxMFxcY2RvdDV9ezh9JCIsICIkeD02eyx9MjUkIGNtIl19",
    "figura": "<svg class=\"figura\" viewBox=\"0 0 235 153\" role=\"img\" xmlns=\"http://www.w3.org/2000/svg\"><title>Dues rectes secants que surten d'un mateix punt O, tallades per un joc de rectes paral·leles, amb els punts x marcats.</title><g transform=\"translate(14.0,72.9)\"><line x1=\"0.0\" y1=\"0.0\" x2=\"206.2\" y2=\"45.7\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"0.0\" y1=\"0.0\" x2=\"165.0\" y2=\"-36.6\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"79.3\" y1=\"17.6\" x2=\"63.5\" y2=\"-14.1\" stroke=\"var(--fig-marca, #B3453C)\" stroke-width=\"2\"/><line x1=\"206.2\" y1=\"45.7\" x2=\"165.0\" y2=\"-36.6\" stroke=\"currentColor\" stroke-width=\"2\"/><line class=\"fig-cota\" x1=\"-0.5\" y1=\"2.4\" x2=\"-4.7\" y2=\"21.0\" stroke=\"currentColor\" stroke-width=\"0.9\" stroke-opacity=\"0.65\"/><line class=\"fig-cota\" x1=\"78.8\" y1=\"20.0\" x2=\"74.7\" y2=\"38.6\" stroke=\"currentColor\" stroke-width=\"0.9\" stroke-opacity=\"0.65\"/><line class=\"fig-cota\" x1=\"-3.9\" y1=\"17.6\" x2=\"75.4\" y2=\"35.2\" stroke=\"currentColor\" stroke-width=\"1.1\"/><line class=\"fig-cota\" x1=\"-6.9\" y1=\"12.8\" x2=\"-0.9\" y2=\"22.3\" stroke=\"currentColor\" stroke-width=\"1.1\"/><line class=\"fig-cota\" x1=\"72.4\" y1=\"30.4\" x2=\"78.5\" y2=\"39.9\" stroke=\"currentColor\" stroke-width=\"1.1\"/><line class=\"fig-cota\" x1=\"78.8\" y1=\"20.0\" x2=\"74.7\" y2=\"38.6\" stroke=\"currentColor\" stroke-width=\"0.9\" stroke-opacity=\"0.65\"/><line class=\"fig-cota\" x1=\"205.7\" y1=\"48.2\" x2=\"201.6\" y2=\"66.7\" stroke=\"currentColor\" stroke-width=\"0.9\" stroke-opacity=\"0.65\"/><line class=\"fig-cota\" x1=\"75.4\" y1=\"35.2\" x2=\"202.3\" y2=\"63.3\" stroke=\"currentColor\" stroke-width=\"1.1\"/><line class=\"fig-cota\" x1=\"72.4\" y1=\"30.4\" x2=\"78.5\" y2=\"39.9\" stroke=\"currentColor\" stroke-width=\"1.1\"/><line class=\"fig-cota\" x1=\"199.3\" y1=\"58.5\" x2=\"205.4\" y2=\"68.1\" stroke=\"currentColor\" stroke-width=\"1.1\"/><line class=\"fig-cota\" x1=\"-0.5\" y1=\"-2.4\" x2=\"-4.7\" y2=\"-21.0\" stroke=\"currentColor\" stroke-width=\"0.9\" stroke-opacity=\"0.65\"/><line class=\"fig-cota\" x1=\"62.9\" y1=\"-16.5\" x2=\"58.8\" y2=\"-35.1\" stroke=\"currentColor\" stroke-width=\"0.9\" stroke-opacity=\"0.65\"/><line class=\"fig-cota\" x1=\"-3.9\" y1=\"-17.6\" x2=\"59.6\" y2=\"-31.6\" stroke=\"currentColor\" stroke-width=\"1.1\"/><line class=\"fig-cota\" x1=\"-6.9\" y1=\"-12.8\" x2=\"-0.9\" y2=\"-22.3\" stroke=\"currentColor\" stroke-width=\"1.1\"/><line class=\"fig-cota\" x1=\"56.5\" y1=\"-26.9\" x2=\"62.6\" y2=\"-36.4\" stroke=\"currentColor\" stroke-width=\"1.1\"/><line class=\"fig-cota\" x1=\"62.9\" y1=\"-16.5\" x2=\"58.8\" y2=\"-35.1\" stroke=\"currentColor\" stroke-width=\"0.9\" stroke-opacity=\"0.65\"/><line class=\"fig-cota\" x1=\"164.5\" y1=\"-39.0\" x2=\"160.3\" y2=\"-57.6\" stroke=\"currentColor\" stroke-width=\"0.9\" stroke-opacity=\"0.65\"/><line class=\"fig-cota\" x1=\"59.6\" y1=\"-31.6\" x2=\"161.1\" y2=\"-54.2\" stroke=\"currentColor\" stroke-width=\"1.1\"/><line class=\"fig-cota\" x1=\"56.5\" y1=\"-26.9\" x2=\"62.6\" y2=\"-36.4\" stroke=\"currentColor\" stroke-width=\"1.1\"/><line class=\"fig-cota\" x1=\"158.1\" y1=\"-49.4\" x2=\"164.1\" y2=\"-58.9\" stroke=\"currentColor\" stroke-width=\"1.1\"/><text x=\"33.4\" y=\"40\" text-anchor=\"middle\" class=\"fig-etq petita\">x</text><text x=\"136.5\" y=\"62.9\" text-anchor=\"middle\" class=\"fig-etq petita\">10 cm</text><text x=\"25.5\" y=\"-32.4\" text-anchor=\"middle\" class=\"fig-etq petita\">5 cm</text><text x=\"107.9\" y=\"-50.7\" text-anchor=\"middle\" class=\"fig-etq petita\">8 cm</text></g></svg>"
   },
   {
@@ -295,7 +295,7 @@ window.FULL = {
    "encapcalament": "Calcula el valor de $x$ en aquestes figures de rectes paral·leles tallades per dues rectes secants.",
    "enunciat": "Una secant té segments de $4{,}8$ cm i $2$ cm; l'altra, $x$ i $3$ cm (segments corresponents en el mateix ordre).",
    "opcions": [
-    "$0{,}83$ cm",
+    "$3{,}2$ cm",
     "$14{,}4$ cm",
     "$7{,}2$ cm",
     "$1{,}25$ cm"
@@ -305,7 +305,7 @@ window.FULL = {
     "Per Tales, totes dues secants queden dividides en la mateixa proporció: $\\dfrac{4{,}8}{2}=\\dfrac{x}{3}$. Aïlla $x$."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJTZW1ibGEgcXVlIGhhcyBkaXZpZGl0ICQyOjR7LH04XFxjZG90MyQgYW1iIGVscyB0ZXJtZXMgaW50ZXJjYW52aWF0czogcmV2aXNhIHF1aW4gc2VnbWVudCBmYSBkZSBudW1lcmFkb3IgYSBjYWRhIHNlY2FudC4iLCAiQXF1ZXN0IHZhbG9yIHN1cnQgZGUgJDR7LH04XFxjZG90MyQgc2Vuc2UgZGl2aWRpciBwZXIgJDIkOiAkeD1cXGRmcmFjezR7LH04XFxjZG90M317Mn0kLCBubyBub23DqXMgZWwgbnVtZXJhZG9yLiIsICIiLCAiSGFzIG11bnRhdCBsYSBwcm9wb3JjacOzIGFtYiBlbHMgc2VnbWVudHMgZGUgY2FkYSBzZWNhbnQgaW50ZXJjYW52aWF0cy4gUGxhbnRlamEgJFxcZGZyYWN7NHssfTh9ezJ9PVxcZGZyYWN7eH17M30kLCBubyBsYSBwcm9wb3JjacOzIGludmVyc2EuIl0sICJlcnIiOiBbIkRJVklTSU9fUVVPQ0lFTlRfUkVTSURVX0NBTlZJQVRTIiwgIlRFUk1FX09CTElEQVRfT1BFUkFDSU8iLCAiIiwgIkNSRVVBTUVOVF9JTlZFUlRJVCJdLCAicmVzIjogWyIkXFxkZnJhY3s0eyx9OH17Mn09XFxkZnJhY3t4fXszfSBcXDtcXExvbmdyaWdodGFycm93XFw7IHg9XFxkZnJhY3s0eyx9OFxcY2RvdDN9ezJ9JCIsICIkeD03eyx9MiQgY20iXX0=",
+   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJIYXMgbXVsdGlwbGljYXQgZWxzIGRvcyBzZWdtZW50cyBkZSBsYSBtYXRlaXhhIHNlY2FudCwgJFxcZGZyYWN7NHssfThcXGNkb3QyfXszfSQuIFBsYW50ZWphICRcXGRmcmFjezR7LH04fXsyfT1cXGRmcmFje3h9ezN9JC4iLCAiQXF1ZXN0IHZhbG9yIHN1cnQgZGUgJDR7LH04XFxjZG90MyQgc2Vuc2UgZGl2aWRpciBwZXIgJDIkOiAkeD1cXGRmcmFjezR7LH04XFxjZG90M317Mn0kLCBubyBub23DqXMgZWwgbnVtZXJhZG9yLiIsICIiLCAiSGFzIG11bnRhdCBsYSBwcm9wb3JjacOzIGFtYiBlbHMgc2VnbWVudHMgZGUgY2FkYSBzZWNhbnQgaW50ZXJjYW52aWF0cy4gUGxhbnRlamEgJFxcZGZyYWN7NHssfTh9ezJ9PVxcZGZyYWN7eH17M30kLCBubyBsYSBwcm9wb3JjacOzIGludmVyc2EuIl0sICJlcnIiOiBbIlBST0RVQ1RFU19NQUxfQ1JFVUFUUyIsICJURVJNRV9PQkxJREFUX09QRVJBQ0lPIiwgIiIsICJDUkVVQU1FTlRfSU5WRVJUSVQiXSwgInJlcyI6IFsiJFxcZGZyYWN7NHssfTh9ezJ9PVxcZGZyYWN7eH17M30gXFw7XFxMb25ncmlnaHRhcnJvd1xcOyB4PVxcZGZyYWN7NHssfThcXGNkb3QzfXsyfSQiLCAiJHg9N3ssfTIkIGNtIl19",
    "figura": "<svg class=\"figura\" viewBox=\"0 0 208 152\" role=\"img\" xmlns=\"http://www.w3.org/2000/svg\"><title>Dues rectes secants que surten d'un mateix punt O, tallades per un joc de rectes paral·leles, amb els punts x marcats.</title><g transform=\"translate(14.0,81.6)\"><line x1=\"0.0\" y1=\"0.0\" x2=\"119.9\" y2=\"26.6\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"0.0\" y1=\"0.0\" x2=\"179.8\" y2=\"-39.9\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"84.6\" y1=\"18.8\" x2=\"126.9\" y2=\"-28.1\" stroke=\"var(--fig-marca, #B3453C)\" stroke-width=\"2\"/><line x1=\"119.9\" y1=\"26.6\" x2=\"179.8\" y2=\"-39.9\" stroke=\"currentColor\" stroke-width=\"2\"/><line class=\"fig-cota\" x1=\"-0.5\" y1=\"2.4\" x2=\"-4.7\" y2=\"21.0\" stroke=\"currentColor\" stroke-width=\"0.9\" stroke-opacity=\"0.65\"/><line class=\"fig-cota\" x1=\"84.1\" y1=\"21.2\" x2=\"80.0\" y2=\"39.7\" stroke=\"currentColor\" stroke-width=\"0.9\" stroke-opacity=\"0.65\"/><line class=\"fig-cota\" x1=\"-3.9\" y1=\"17.6\" x2=\"80.7\" y2=\"36.3\" stroke=\"currentColor\" stroke-width=\"1.1\"/><line class=\"fig-cota\" x1=\"-6.9\" y1=\"12.8\" x2=\"-0.9\" y2=\"22.3\" stroke=\"currentColor\" stroke-width=\"1.1\"/><line class=\"fig-cota\" x1=\"77.7\" y1=\"31.6\" x2=\"83.8\" y2=\"41.1\" stroke=\"currentColor\" stroke-width=\"1.1\"/><line class=\"fig-cota\" x1=\"84.1\" y1=\"21.2\" x2=\"80.0\" y2=\"39.7\" stroke=\"currentColor\" stroke-width=\"0.9\" stroke-opacity=\"0.65\"/><line class=\"fig-cota\" x1=\"119.3\" y1=\"29.0\" x2=\"115.2\" y2=\"47.6\" stroke=\"currentColor\" stroke-width=\"0.9\" stroke-opacity=\"0.65\"/><line class=\"fig-cota\" x1=\"80.7\" y1=\"36.3\" x2=\"116.0\" y2=\"44.1\" stroke=\"currentColor\" stroke-width=\"1.1\"/><line class=\"fig-cota\" x1=\"77.7\" y1=\"31.6\" x2=\"83.8\" y2=\"41.1\" stroke=\"currentColor\" stroke-width=\"1.1\"/><line class=\"fig-cota\" x1=\"112.9\" y1=\"39.4\" x2=\"119.0\" y2=\"48.9\" stroke=\"currentColor\" stroke-width=\"1.1\"/><line class=\"fig-cota\" x1=\"-0.5\" y1=\"-2.4\" x2=\"-4.7\" y2=\"-21.0\" stroke=\"currentColor\" stroke-width=\"0.9\" stroke-opacity=\"0.65\"/><line class=\"fig-cota\" x1=\"126.4\" y1=\"-30.6\" x2=\"122.3\" y2=\"-49.1\" stroke=\"currentColor\" stroke-width=\"0.9\" stroke-opacity=\"0.65\"/><line class=\"fig-cota\" x1=\"-3.9\" y1=\"-17.6\" x2=\"123.0\" y2=\"-45.7\" stroke=\"currentColor\" stroke-width=\"1.1\"/><line class=\"fig-cota\" x1=\"-6.9\" y1=\"-12.8\" x2=\"-0.9\" y2=\"-22.3\" stroke=\"currentColor\" stroke-width=\"1.1\"/><line class=\"fig-cota\" x1=\"120.0\" y1=\"-40.9\" x2=\"126.1\" y2=\"-50.5\" stroke=\"currentColor\" stroke-width=\"1.1\"/><line class=\"fig-cota\" x1=\"126.4\" y1=\"-30.6\" x2=\"122.3\" y2=\"-49.1\" stroke=\"currentColor\" stroke-width=\"0.9\" stroke-opacity=\"0.65\"/><line class=\"fig-cota\" x1=\"179.3\" y1=\"-42.3\" x2=\"175.1\" y2=\"-60.9\" stroke=\"currentColor\" stroke-width=\"0.9\" stroke-opacity=\"0.65\"/><line class=\"fig-cota\" x1=\"123.0\" y1=\"-45.7\" x2=\"175.9\" y2=\"-57.4\" stroke=\"currentColor\" stroke-width=\"1.1\"/><line class=\"fig-cota\" x1=\"120.0\" y1=\"-40.9\" x2=\"126.1\" y2=\"-50.5\" stroke=\"currentColor\" stroke-width=\"1.1\"/><line class=\"fig-cota\" x1=\"172.9\" y1=\"-52.7\" x2=\"178.9\" y2=\"-62.2\" stroke=\"currentColor\" stroke-width=\"1.1\"/><text x=\"25.9\" y=\"38.4\" text-anchor=\"middle\" class=\"fig-etq petita\">4,8 cm</text><text x=\"96\" y=\"53.9\" text-anchor=\"middle\" class=\"fig-etq petita\">2 cm</text><text x=\"57.2\" y=\"-39.4\" text-anchor=\"middle\" class=\"fig-etq petita\">x</text><text x=\"147.1\" y=\"-59.4\" text-anchor=\"middle\" class=\"fig-etq petita\">3 cm</text></g></svg>"
   },
   {
@@ -321,14 +321,14 @@ window.FULL = {
     "$4$ cm",
     "$9$ cm",
     "$6{,}5$ cm",
-    "$3{,}25$ cm"
+    "$5{,}2$ cm"
    ],
    "pistes": [
     "La raó entre els dos triangles és $k=\\dfrac{OA'}{OA}=\\dfrac{2{,}6}{2}=1{,}3$.",
     "Amb aquesta raó, $OC=\\dfrac{OC'}{k}$, i després $BC=OC-OB$."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDAsICJkaWFnIjogWyIiLCAiJDkkIGNtIMOpcyBlbCB2YWxvciBkZSAkT0MkLCBubyBkZSAkQkM9T0MtT0IkOiB1biBjb3AgdGluZ3VpcyAkT0MkLCBlbmNhcmEgaGFzIGRlIHJlc3Rhci1oaSAkT0IkLiIsICIkNnssfTUkIGNtIMOpcyBlbCB2YWxvciBkZSAkT0InJCwgbm8gZGUgJEJDJDogdG9ybmEgYSBtaXJhciBxdWluYSBkaXN0w6BuY2lhIGV0IGRlbWFuYSBsJ2VudW5jaWF0LiIsICJBcXVlc3QgdmFsb3Igc3VydCBkJ2FwbGljYXIgbGEgcmHDsyBkZSBzZW1ibGFuw6dhICRrPVxcZnJhY3tPQSd9e09BfSQgYSAkT0IkIGVuIGxsb2MgZGUgY2FsY3VsYXIgcHJpbWVyICRPQyQgaSBkZXNwcsOpcyByZXN0YXItaGkgJE9CJDogJEJDPU9DLU9CJCwgaSAkT0M9XFxmcmFje09DJ317a30kLiJdLCAiZXJyIjogWyIiLCAiUFJPR1JFU1NJT19JTlZFTlRBREEiLCAiUFJPR1JFU1NJT19JTlZFTlRBREEiLCAiQ1JFVUFNRU5UX0lOVkVSVElUIl0sICJyZXMiOiBbIiRrPVxcZGZyYWN7T0EnfXtPQX09XFxkZnJhY3syeyx9Nn17Mn09MXssfTMkIiwgIiRPQz1cXGRmcmFje09DJ317a309XFxkZnJhY3sxMXssfTd9ezF7LH0zfT05JCBjbSIsICIkQkM9T0MtT0I9OS01PTQkIGNtIl19",
+   "clau": "eyJvayI6IDAsICJkaWFnIjogWyIiLCAiJDkkIGNtIMOpcyBlbCB2YWxvciBkZSAkT0MkLCBubyBkZSAkQkM9T0MtT0IkOiB1biBjb3AgdGluZ3VpcyAkT0MkLCBlbmNhcmEgaGFzIGRlIHJlc3Rhci1oaSAkT0IkLiIsICIkNnssfTUkIGNtIMOpcyBlbCB2YWxvciBkZSAkT0InJCwgbm8gZGUgJEJDJDogdG9ybmEgYSBtaXJhciBxdWluYSBkaXN0w6BuY2lhIGV0IGRlbWFuYSBsJ2VudW5jaWF0LiIsICIkQidDJz1PQyctT0InJCDDqXMgZGUgbCdhbHRyYSByZWN0YS4gQXF1w60gZXMgZGVtYW5hICRCQyQuIl0sICJlcnIiOiBbIiIsICJQQVNfSU5URVJNRURJX1BFUl9SRVNQT1NUQSIsICJQUk9HUkVTU0lPX0lOVkVOVEFEQSIsICJEQURFU19NQUxfVFJJQURFUyJdLCAicmVzIjogWyIkaz1cXGRmcmFje09BJ317T0F9PVxcZGZyYWN7MnssfTZ9ezJ9PTF7LH0zJCIsICIkT0M9XFxkZnJhY3tPQyd9e2t9PVxcZGZyYWN7MTF7LH03fXsxeyx9M309OSQgY20iLCAiJEJDPU9DLU9CPTktNT00JCBjbSJdfQ==",
    "figura": "<svg class=\"figura\" viewBox=\"0 0 179 107\" role=\"img\" xmlns=\"http://www.w3.org/2000/svg\"><title>Dues rectes secants que surten d'un mateix punt O, tallades per un joc de rectes paral·leles, amb els punts BC marcats.</title><g transform=\"translate(27.7,56.6)\"><line x1=\"0.0\" y1=\"0.0\" x2=\"97.6\" y2=\"21.6\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"0.0\" y1=\"0.0\" x2=\"126.9\" y2=\"-28.1\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"21.7\" y1=\"4.8\" x2=\"28.2\" y2=\"-6.3\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"54.2\" y1=\"12.0\" x2=\"70.5\" y2=\"-15.6\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"97.6\" y1=\"21.6\" x2=\"126.9\" y2=\"-28.1\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"-10\" y=\"3.4\" text-anchor=\"middle\" class=\"fig-etq fig-etq-nom\">O</text><text x=\"26.9\" y=\"19.7\" text-anchor=\"middle\" class=\"fig-etq fig-etq-nom petita\">A</text><text x=\"59.4\" y=\"26.9\" text-anchor=\"middle\" class=\"fig-etq fig-etq-nom petita\">B</text><text x=\"101.6\" y=\"33.8\" text-anchor=\"middle\" class=\"fig-etq fig-etq-nom petita\">C</text><text x=\"33.4\" y=\"-15.2\" text-anchor=\"middle\" class=\"fig-etq fig-etq-nom petita\">A'</text><text x=\"75.7\" y=\"-24.6\" text-anchor=\"middle\" class=\"fig-etq fig-etq-nom petita\">B'</text><text x=\"130.9\" y=\"-34.4\" text-anchor=\"middle\" class=\"fig-etq fig-etq-nom petita\">C'</text></g></svg>"
   },
   {
@@ -344,14 +344,14 @@ window.FULL = {
     "$6$ cm",
     "$13{,}5$ cm",
     "$3$ cm",
-    "$9{,}75$ cm"
+    "$8$ cm"
    ],
    "pistes": [
     "La raó entre els dos triangles és $k=\\dfrac{OB'}{OB}=\\dfrac{12}{9}=1{,}33\\overline{3}$.",
     "Amb aquesta raó, $OA=\\dfrac{OA'}{k}$, i després $AB=OB-OA$."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDAsICJkaWFnIjogWyIiLCAiJDEzeyx9NSQgY20gw6lzIGVsIHZhbG9yIGRlICRPQyQsIG5vIGRlICRBQiQ6IHRvcm5hIGEgbWlyYXIgcXVpbmEgZGlzdMOgbmNpYSBldCBkZW1hbmEgbCdlbnVuY2lhdC4iLCAiJDMkIGNtIMOpcyBlbCB2YWxvciBkZSAkT0EkLCBubyBkZSAkQUI9T0ItT0EkOiB1biBjb3AgdGluZ3VpcyAkT0EkLCBlbmNhcmEgaGFzIGRlIHJlc3Rhci1sYSBkZSAkT0IkLiIsICJBcXVlc3QgdmFsb3Igc3VydCBkJ2FwbGljYXIgbGEgcmHDsyAkayQgZGlyZWN0YW1lbnQgYSAkT0IkIGVuIGNvbXB0ZXMgZGUgY2FsY3VsYXIgcHJpbWVyICRPQSQgYW1iICRrPVxcZnJhY3tPQid9e09CfSQgaSBkZXNwcsOpcyByZXN0YXItbGEgZGUgJE9CJDogJEFCPU9CLU9BJC4iXSwgImVyciI6IFsiIiwgIlBST0dSRVNTSU9fSU5WRU5UQURBIiwgIlBST0dSRVNTSU9fSU5WRU5UQURBIiwgIkNSRVVBTUVOVF9JTlZFUlRJVCJdLCAicmVzIjogWyIkaz1cXGRmcmFje09CJ317T0J9PVxcZGZyYWN7MTJ9ezl9PVxcZGZyYWN7NH17M30kIiwgIiRPQT1cXGRmcmFje09BJ317a309NFxcY2RvdFxcZGZyYWN7M317NH09MyQgY20iLCAiJEFCPU9CLU9BPTktMz02JCBjbSJdfQ==",
+   "clau": "eyJvayI6IDAsICJkaWFnIjogWyIiLCAiJDEzeyx9NSQgY20gw6lzIGVsIHZhbG9yIGRlICRPQyQsIG5vIGRlICRBQiQ6IHRvcm5hIGEgbWlyYXIgcXVpbmEgZGlzdMOgbmNpYSBldCBkZW1hbmEgbCdlbnVuY2lhdC4iLCAiJDMkIGNtIMOpcyBlbCB2YWxvciBkZSAkT0EkLCBubyBkZSAkQUI9T0ItT0EkOiB1biBjb3AgdGluZ3VpcyAkT0EkLCBlbmNhcmEgaGFzIGRlIHJlc3Rhci1sYSBkZSAkT0IkLiIsICIkQSdCJz1PQictT0EnJCDDqXMgZGUgbCdhbHRyYSByZWN0YS4gQXF1w60gZXMgZGVtYW5hICRBQiQuIl0sICJlcnIiOiBbIiIsICJQUk9HUkVTU0lPX0lOVkVOVEFEQSIsICJQQVNfSU5URVJNRURJX1BFUl9SRVNQT1NUQSIsICJEQURFU19NQUxfVFJJQURFUyJdLCAicmVzIjogWyIkaz1cXGRmcmFje09CJ317T0J9PVxcZGZyYWN7MTJ9ezl9PVxcZGZyYWN7NH17M30kIiwgIiRPQT1cXGRmcmFje09BJ317a309NFxcY2RvdFxcZGZyYWN7M317NH09MyQgY20iLCAiJEFCPU9CLU9BPTktMz02JCBjbSJdfQ==",
    "figura": "<svg class=\"figura\" viewBox=\"0 0 179 107\" role=\"img\" xmlns=\"http://www.w3.org/2000/svg\"><title>Dues rectes secants que surten d'un mateix punt O, tallades per un joc de rectes paral·leles, amb els punts AB marcats.</title><g transform=\"translate(27.7,56.6)\"><line x1=\"0.0\" y1=\"0.0\" x2=\"95.2\" y2=\"21.1\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"0.0\" y1=\"0.0\" x2=\"126.9\" y2=\"-28.1\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"21.2\" y1=\"4.7\" x2=\"28.2\" y2=\"-6.3\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"63.5\" y1=\"14.1\" x2=\"84.6\" y2=\"-18.8\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"95.2\" y1=\"21.1\" x2=\"126.9\" y2=\"-28.1\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"-10\" y=\"3.4\" text-anchor=\"middle\" class=\"fig-etq fig-etq-nom\">O</text><text x=\"26.3\" y=\"19.6\" text-anchor=\"middle\" class=\"fig-etq fig-etq-nom petita\">A</text><text x=\"68.6\" y=\"28.9\" text-anchor=\"middle\" class=\"fig-etq fig-etq-nom petita\">B</text><text x=\"99.2\" y=\"33.2\" text-anchor=\"middle\" class=\"fig-etq fig-etq-nom petita\">C</text><text x=\"33.4\" y=\"-15.2\" text-anchor=\"middle\" class=\"fig-etq fig-etq-nom petita\">A'</text><text x=\"89.8\" y=\"-27.7\" text-anchor=\"middle\" class=\"fig-etq fig-etq-nom petita\">B'</text><text x=\"130.9\" y=\"-34.4\" text-anchor=\"middle\" class=\"fig-etq fig-etq-nom petita\">C'</text></g></svg>"
   },
   {
@@ -365,7 +365,7 @@ window.FULL = {
    "enunciat": "Si $OA=5$ cm, $OC=22{,}5$ cm, $OC'=36$ cm i $OB'=24$ cm, quant val $AB$?",
    "opcions": [
     "$15$ cm",
-    "$6{,}25$ cm",
+    "$16$ cm",
     "$10$ cm",
     "$8$ cm"
    ],
@@ -374,7 +374,7 @@ window.FULL = {
     "Amb aquesta raó, $OB=\\dfrac{OB'}{k}$, i després $AB=OB-OA$."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDIsICJkaWFnIjogWyIkMTUkIGNtIMOpcyBlbCB2YWxvciBkZSAkT0IkLCBubyBkZSAkQUIkOiBlbmNhcmEgaGFzIGRlIHJlc3Rhci1oaSAkT0E9NSQgY20uIiwgIkFxdWVzdCB2YWxvciBzdXJ0IGQnYXBsaWNhciBsYSByYcOzICRrJCBhICRPQSQgZW4gY29tcHRlcyBkJ3VzYXItbGEgcGVyIHRyb2JhciAkT0IkIGEgcGFydGlyIGRlICRPQickOiAkT0I9XFxmcmFje09CJ317a30kLCBpIGRlc3Byw6lzICRBQj1PQi1PQSQuIiwgIiIsICIkOCQgY20gw6lzIGVsIHZhbG9yIGRlICRPQSckLCBubyBkZSAkQUI9T0ItT0EkOiB1biBjb3AgdGluZ3VpcyAkT0IkLCBlbmNhcmEgbCdoYXMgZGUgY29tcGFyYXIgYW1iICRPQSQsIG5vIGFtYiAkT0EnJC4iXSwgImVyciI6IFsiUFJPR1JFU1NJT19JTlZFTlRBREEiLCAiQ1JFVUFNRU5UX0lOVkVSVElUIiwgIiIsICJQUk9HUkVTU0lPX0lOVkVOVEFEQSJdLCAicmVzIjogWyIkaz1cXGRmcmFje09DJ317T0N9PVxcZGZyYWN7MzZ9ezIyeyx9NX09MXssfTYkIiwgIiRPQj1cXGRmcmFje09CJ317a309XFxkZnJhY3syNH17MXssfTZ9PTE1JCBjbSIsICIkQUI9T0ItT0E9MTUtNT0xMCQgY20iXX0=",
+   "clau": "eyJvayI6IDIsICJkaWFnIjogWyIkMTUkIGNtIMOpcyBlbCB2YWxvciBkZSAkT0IkLCBubyBkZSAkQUIkOiBlbmNhcmEgaGFzIGRlIHJlc3Rhci1oaSAkT0E9NSQgY20uIiwgIiRBJ0InPU9CJy1PQSckIMOpcyBkZSBsJ2FsdHJhIHJlY3RhLiBBcXXDrSBlcyBkZW1hbmEgJEFCJC4iLCAiIiwgIiQ4JCBjbSDDqXMgZWwgdmFsb3IgZGUgJE9BJyQsIG5vIGRlICRBQj1PQi1PQSQ6IHVuIGNvcCB0aW5ndWlzICRPQiQsIGVuY2FyYSBsJ2hhcyBkZSBjb21wYXJhciBhbWIgJE9BJCwgbm8gYW1iICRPQSckLiJdLCAiZXJyIjogWyJQQVNfSU5URVJNRURJX1BFUl9SRVNQT1NUQSIsICJEQURFU19NQUxfVFJJQURFUyIsICIiLCAiUFJPR1JFU1NJT19JTlZFTlRBREEiXSwgInJlcyI6IFsiJGs9XFxkZnJhY3tPQyd9e09DfT1cXGRmcmFjezM2fXsyMnssfTV9PTF7LH02JCIsICIkT0I9XFxkZnJhY3tPQid9e2t9PVxcZGZyYWN7MjR9ezF7LH02fT0xNSQgY20iLCAiJEFCPU9CLU9BPTE1LTU9MTAkIGNtIl19",
    "figura": "<svg class=\"figura\" viewBox=\"0 0 179 103\" role=\"img\" xmlns=\"http://www.w3.org/2000/svg\"><title>Dues rectes secants que surten d'un mateix punt O, tallades per un joc de rectes paral·leles, amb els punts AB marcats.</title><g transform=\"translate(27.7,56.6)\"><line x1=\"0.0\" y1=\"0.0\" x2=\"79.3\" y2=\"17.6\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"0.0\" y1=\"0.0\" x2=\"126.9\" y2=\"-28.1\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"17.6\" y1=\"3.9\" x2=\"28.2\" y2=\"-6.3\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"52.9\" y1=\"11.7\" x2=\"84.6\" y2=\"-18.8\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"79.3\" y1=\"17.6\" x2=\"126.9\" y2=\"-28.1\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"-10\" y=\"3.4\" text-anchor=\"middle\" class=\"fig-etq fig-etq-nom\">O</text><text x=\"22.8\" y=\"18.8\" text-anchor=\"middle\" class=\"fig-etq fig-etq-nom petita\">A</text><text x=\"58.1\" y=\"26.6\" text-anchor=\"middle\" class=\"fig-etq fig-etq-nom petita\">B</text><text x=\"83.3\" y=\"29.7\" text-anchor=\"middle\" class=\"fig-etq fig-etq-nom petita\">C</text><text x=\"33.4\" y=\"-15.2\" text-anchor=\"middle\" class=\"fig-etq fig-etq-nom petita\">A'</text><text x=\"89.8\" y=\"-27.7\" text-anchor=\"middle\" class=\"fig-etq fig-etq-nom petita\">B'</text><text x=\"130.9\" y=\"-34.4\" text-anchor=\"middle\" class=\"fig-etq fig-etq-nom petita\">C'</text></g></svg>"
   },
   {
@@ -442,7 +442,7 @@ window.FULL = {
     "Aplica aquesta raó al costat de $5$ cm: $x=5\\cdot k$."
    ],
    "nota": "La correspondència entre costats del triangle petit i el gran s'ha establert seguint la indicació explícita del propi enunciat, que ja diu quins costats es corresponen entre si.",
-   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJBcXVlc3QgdmFsb3Igbm8gc3VydCBkZSBsYSBwcm9wb3JjacOzIGNvcnJlY3RhOiBjYWxjdWxhICQ1XFxjZG90XFxmcmFjezR9ezN9JCBwYXMgYSBwYXMgZW4gbGxvYyBkJ2Fycm9kb25pciAkXFxmcmFjezIwfXszfSQgYSB1biBub21icmUgZW50ZXIuIiwgIkFxdWVzdCB2YWxvciBzdXJ0IGRlICQ1XFxjZG90NCQgc2Vuc2UgZGl2aWRpciBwZXIgJDMkOiBsYSByYcOzIGRlIHNlbWJsYW7Dp2Egw6lzICRcXGZyYWN7NH17M30kLCBpIGNhbCBtdWx0aXBsaWNhci1sYSBwZWwgY29zdGF0LCBubyBub23DqXMgbXVsdGlwbGljYXIgcGVsIG51bWVyYWRvci4iLCAiIiwgIkFxdWVzdCB2YWxvciBzdXJ0IGQnYXBsaWNhciBsYSByYcOzIGludmVydGlkYSAkaz1cXGZyYWN7M317NH0kIGFsIGNvc3RhdCBkZSAkNSQgY207IGxhIHJhw7Mgw6lzICRrPVxcZnJhY3s0fXszfSQgKGRlbCBjb3N0YXQgZ3JhbiBjb25lZ3V0IGFsIHBldGl0IGNvbmVndXQpLCBubyBsYSBpbnZlcnNhLiJdLCAiZXJyIjogWyJQUk9HUkVTU0lPX0lOVkVOVEFEQSIsICJURVJNRV9PQkxJREFUX09QRVJBQ0lPIiwgIiIsICJDUkVVQU1FTlRfSU5WRVJUSVQiXSwgInJlcyI6IFsiJGs9XFxkZnJhY3s0fXszfSQiLCAiJHg9NVxcY2RvdFxcZGZyYWN7NH17M309XFxkZnJhY3syMH17M31cXGFwcHJveDZ7LH02NyQgY20iXX0=",
+   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJIYXMgc3VtYXQgJDEkLCBwZXJxdcOoICQ0LTM9MSQuIEVscyBjb3N0YXRzIGVzIG11bHRpcGxpcXVlbiBwZXIgbGEgcmHDszogJDVcXGNkb3RcXGRmcmFjezR9ezN9JC4iLCAiQXF1ZXN0IHZhbG9yIHN1cnQgZGUgJDVcXGNkb3Q0JCBzZW5zZSBkaXZpZGlyIHBlciAkMyQ6IGxhIHJhw7MgZGUgc2VtYmxhbsOnYSDDqXMgJFxcZnJhY3s0fXszfSQsIGkgY2FsIG11bHRpcGxpY2FyLWxhIHBlbCBjb3N0YXQsIG5vIG5vbcOpcyBtdWx0aXBsaWNhciBwZWwgbnVtZXJhZG9yLiIsICIiLCAiQXF1ZXN0IHZhbG9yIHN1cnQgZCdhcGxpY2FyIGxhIHJhw7MgaW52ZXJ0aWRhICRrPVxcZnJhY3szfXs0fSQgYWwgY29zdGF0IGRlICQ1JCBjbTsgbGEgcmHDsyDDqXMgJGs9XFxmcmFjezR9ezN9JCAoZGVsIGNvc3RhdCBncmFuIGNvbmVndXQgYWwgcGV0aXQgY29uZWd1dCksIG5vIGxhIGludmVyc2EuIl0sICJlcnIiOiBbIlJBT05BTUVOVF9BRERJVElVIiwgIlRFUk1FX09CTElEQVRfT1BFUkFDSU8iLCAiIiwgIkNSRVVBTUVOVF9JTlZFUlRJVCJdLCAicmVzIjogWyIkaz1cXGRmcmFjezR9ezN9JCIsICIkeD01XFxjZG90XFxkZnJhY3s0fXszfT1cXGRmcmFjezIwfXszfVxcYXBwcm94NnssfTY3JCBjbSJdfQ==",
    "figura": "<svg class=\"figura\" viewBox=\"0 0 281 115\" role=\"img\" xmlns=\"http://www.w3.org/2000/svg\"><title>Dos triangles amb els costats corresponents marcats.</title><g transform=\"translate(14.0,84.2)\"><polygon points=\"0.0,0.0 90.0,0.0 37.8,-70.2\" fill=\"var(--fig-plena, #E9F0F6)\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"163.0,0.0 253.0,0.0 200.8,-70.2\" fill=\"var(--fig-plena, #E9F0F6)\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"45\" y=\"13.9\" text-anchor=\"middle\" class=\"fig-etq petita\">3 cm</text><text x=\"36.5\" y=\"-22.7\" text-anchor=\"middle\" class=\"fig-etq petita\">5 cm</text><text x=\"208\" y=\"13.9\" text-anchor=\"middle\" class=\"fig-etq petita\">4 cm</text><text x=\"191.6\" y=\"-26.9\" text-anchor=\"middle\" class=\"fig-etq petita\">x</text></g></svg>"
   },
   {
@@ -465,7 +465,7 @@ window.FULL = {
     "Aplica aquesta raó als costats de $10$ cm i $7$ cm."
    ],
    "nota": "La correspondència entre costats del triangle petit i el gran s'ha establert seguint la indicació explícita del propi enunciat, que ja diu quins costats es corresponen entre si.",
-   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJBcXVlc3RzIHZhbG9ycyBubyBzdXJ0ZW4gZGUgbGEgcHJvcG9yY2nDszogY2FsY3VsYSAkMTBcXGNkb3Qweyx9NzUkIGkgJDdcXGNkb3Qweyx9NzUkIHBhcyBhIHBhcyBlbiBsbG9jIGQnYXJyb2RvbmlyIGEgbm9tYnJlcyBlbnRlcnMgcHJvcGVycy4iLCAiIiwgIkFxdWVzdHMgdmFsb3JzIHN1cnRlbiBkZSAkMTBcXGNkb3Q2JCBpICQ3XFxjZG90NiQgc2Vuc2UgZGl2aWRpciBwZXIgJDgkOiBsYSByYcOzIGRlIHNlbWJsYW7Dp2Egw6lzICRcXGZyYWN7Nn17OH0kLCBubyBub23DqXMgZWwgJDYkLiIsICJBcXVlc3QgdmFsb3Igc3VydCBkJ2FwbGljYXIgbGEgcmHDsyBpbnZlcnRpZGEgJGs9XFxmcmFjezh9ezZ9JCBhbHMgY29zdGF0cyBkZSAkMTAkIGkgJDckIGNtOyBsYSByYcOzIMOpcyAkaz1cXGZyYWN7Nn17OH09MHssfTc1JCAoZGVsIGNvc3RhdCBwZXRpdCBjb25lZ3V0IGFsIGdyYW4gY29uZWd1dCksIG5vIGxhIGludmVyc2EuIl0sICJlcnIiOiBbIlBST0dSRVNTSU9fSU5WRU5UQURBIiwgIiIsICJURVJNRV9PQkxJREFUX09QRVJBQ0lPIiwgIkNSRVVBTUVOVF9JTlZFUlRJVCJdLCAicmVzIjogWyIkaz1cXGRmcmFjezZ9ezh9PTB7LH03NSQiLCAiJDEwXFxjZG90MHssfTc1PTd7LH01JCBjbSRcXHFxdWFkIDdcXGNkb3Qweyx9NzU9NXssfTI1JCBjbSJdfQ==",
+   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJIYXMgcmVzdGF0ICQyJCwgcGVycXXDqCAkOC02PTIkLiBFbHMgY29zdGF0cyBlcyBtdWx0aXBsaXF1ZW4gcGVyIGxhIHJhw7M6ICRcXGRmcmFjezZ9ezh9PTB7LH03NSQuIiwgIiIsICJBcXVlc3RzIHZhbG9ycyBzdXJ0ZW4gZGUgJDEwXFxjZG90NiQgaSAkN1xcY2RvdDYkIHNlbnNlIGRpdmlkaXIgcGVyICQ4JDogbGEgcmHDsyBkZSBzZW1ibGFuw6dhIMOpcyAkXFxmcmFjezZ9ezh9JCwgbm8gbm9tw6lzIGVsICQ2JC4iLCAiQXF1ZXN0IHZhbG9yIHN1cnQgZCdhcGxpY2FyIGxhIHJhw7MgaW52ZXJ0aWRhICRrPVxcZnJhY3s4fXs2fSQgYWxzIGNvc3RhdHMgZGUgJDEwJCBpICQ3JCBjbTsgbGEgcmHDsyDDqXMgJGs9XFxmcmFjezZ9ezh9PTB7LH03NSQgKGRlbCBjb3N0YXQgcGV0aXQgY29uZWd1dCBhbCBncmFuIGNvbmVndXQpLCBubyBsYSBpbnZlcnNhLiJdLCAiZXJyIjogWyJSQU9OQU1FTlRfQURESVRJVSIsICIiLCAiVEVSTUVfT0JMSURBVF9PUEVSQUNJTyIsICJDUkVVQU1FTlRfSU5WRVJUSVQiXSwgInJlcyI6IFsiJGs9XFxkZnJhY3s2fXs4fT0weyx9NzUkIiwgIiQxMFxcY2RvdDB7LH03NT03eyx9NSQgY20kXFxxcXVhZCA3XFxjZG90MHssfTc1PTV7LH0yNSQgY20iXX0=",
    "figura": "<svg class=\"figura\" viewBox=\"0 0 253 119\" role=\"img\" xmlns=\"http://www.w3.org/2000/svg\"><title>Dos triangles amb els costats corresponents marcats.</title><g transform=\"translate(14.0,88.6)\"><polygon points=\"0.0,0.0 90.0,0.0 78.0,-74.6\" fill=\"var(--fig-plena, #E9F0F6)\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"159.2,0.0 224.0,0.0 186.4,-50.5\" fill=\"var(--fig-plena, #E9F0F6)\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"45\" y=\"13.9\" text-anchor=\"middle\" class=\"fig-etq petita\">8 cm</text><text x=\"52.8\" y=\"-19.9\" text-anchor=\"middle\" class=\"fig-etq petita\">10 cm</text><text x=\"103.8\" y=\"-37.5\" text-anchor=\"middle\" class=\"fig-etq petita\">7 cm</text><text x=\"191.6\" y=\"13.9\" text-anchor=\"middle\" class=\"fig-etq petita\">6 cm</text><text x=\"182.5\" y=\"-17.1\" text-anchor=\"middle\" class=\"fig-etq petita\">x</text><text x=\"214.1\" y=\"-28.9\" text-anchor=\"middle\" class=\"fig-etq petita\">x</text></g></svg>"
   },
   {
@@ -557,7 +557,7 @@ window.FULL = {
     "Calcula $\\frac{9}{11}$ i $\\frac{7}{9{,}1}$ i compara-les."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDAsICJkaWFnIjogWyIiLCAiQW1iIGRvcyBjb3N0YXRzIGkgbCdhbmdsZSBjb21wcsOocyBjb25lZ3V0IGphIG4naGkgaGEgcHJvdSBwZXIgYXBsaWNhciBlbCBjcml0ZXJpIGNvc3RhdC1hbmdsZS1jb3N0YXQ6IG5vIGNhbCBlbCB0ZXJjZXIgY29zdGF0IHBlciBkZXNjYXJ0YXIgbGEgc2VtYmxhbsOnYS4iLCAiTCdvcmRyZSBkZSBtaWRhIGRlbHMgY29zdGF0cyBubyDDqXMgY2FwIGNyaXRlcmkgZGUgc2VtYmxhbsOnYTogY2FsIGNvbXBhcmFyIGxlcyByYW9ucyBudW3DqHJpcXVlcyBleGFjdGVzIGRlbHMgY29zdGF0cyBjb3JyZXNwb25lbnRzLiIsICJRdWUgbCdhbmdsZSBjb21wcsOocyBjb2luY2lkZWl4aSBubyBiYXN0YSBwZWwgY3JpdGVyaSBjb3N0YXQtYW5nbGUtY29zdGF0OiBjYWwsIGEgbcOpcywgcXVlIGVscyBjb3N0YXRzIHF1ZSBsJ2Vudm9sdGVuIHNpZ3VpbiBwcm9wb3JjaW9uYWxzLCBpIGFxdcOtIG5vIGhvIHPDs24gcHJvdSBhcHJveGltYWRhbWVudC4iXSwgImVyciI6IFsiIiwgIkNSSVRFUklfU0VNQkxBTkNBX0lOU1VGSUNJRU5UIiwgIkNSSVRFUklfU0VNQkxBTkNBX0lOU1VGSUNJRU5UIiwgIkNSSVRFUklfU0VNQkxBTkNBX0lOU1VGSUNJRU5UIl0sICJyZXMiOiBbIiRcXGRmcmFjezl9ezExfVxcYXBwcm94MHssfTgxOCBcXHFxdWFkIFxcZGZyYWN7N317OXssfTF9XFxhcHByb3gweyx9NzY5JCIsICJDb20gcXVlICQweyx9ODE4XFxuZTB7LH03NjkkLCBlbHMgdHJpYW5nbGVzIE5PIHPDs24gc2VtYmxhbnRzIHBlbCBjcml0ZXJpIGNvc3RhdC1hbmdsZS1jb3N0YXQuIl19",
+   "clau": "eyJvayI6IDAsICJkaWFnIjogWyIiLCAiQW1iIGRvcyBjb3N0YXRzIGkgbCdhbmdsZSBjb21wcsOocyBjb25lZ3V0IGphIG4naGkgaGEgcHJvdSBwZXIgYXBsaWNhciBlbCBjcml0ZXJpIGNvc3RhdC1hbmdsZS1jb3N0YXQ6IG5vIGNhbCBlbCB0ZXJjZXIgY29zdGF0IHBlciBkZXNjYXJ0YXIgbGEgc2VtYmxhbsOnYS4iLCAiTCdvcmRyZSBkZSBtaWRhIGRlbHMgY29zdGF0cyBubyDDqXMgY2FwIGNyaXRlcmkgZGUgc2VtYmxhbsOnYTogY2FsIGNvbXBhcmFyIGxlcyByYW9ucyBudW3DqHJpcXVlcyBleGFjdGVzIGRlbHMgY29zdGF0cyBjb3JyZXNwb25lbnRzLiIsICJUZW5pciB1biBhbmdsZSBpZ3VhbCBubyDDqXMgcHJvdS4gRWxzIGNvc3RhdHMgcXVlIGVsIGZvcm1lbiBoYW4gZGUgc2VyIHByb3BvcmNpb25hbHMsIGkgYXF1w60gbm8gaG8gc8Ozbi4iXSwgImVyciI6IFsiIiwgIkNSSVRFUklfU0VNQkxBTkNBX0lOU1VGSUNJRU5UIiwgIkNSSVRFUklfU0VNQkxBTkNBX0lOU1VGSUNJRU5UIiwgIkNSSVRFUklfU0VNQkxBTkNBX0lOU1VGSUNJRU5UIl0sICJyZXMiOiBbIiRcXGRmcmFjezl9ezExfVxcYXBwcm94MHssfTgxOCBcXHFxdWFkIFxcZGZyYWN7N317OXssfTF9XFxhcHByb3gweyx9NzY5JCIsICJDb20gcXVlICQweyx9ODE4XFxuZTB7LH03NjkkLCBlbHMgdHJpYW5nbGVzIE5PIHPDs24gc2VtYmxhbnRzIHBlbCBjcml0ZXJpIGNvc3RhdC1hbmdsZS1jb3N0YXQuIl19",
    "figura": "<svg class=\"figura\" viewBox=\"0 0 284 115\" role=\"img\" xmlns=\"http://www.w3.org/2000/svg\"><title>Dos triangles amb els costats corresponents marcats.</title><g transform=\"translate(37.2,84.2)\"><polygon points=\"0.0,0.0 90.0,0.0 37.8,-70.2\" fill=\"var(--fig-plena, #E9F0F6)\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"160.2,0.0 231.9,0.0 190.3,-55.9\" fill=\"var(--fig-plena, #E9F0F6)\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M 15.00 0.00 A 15.00 15.00 0 0 1 7.11 -13.21\" fill=\"none\" stroke=\"var(--fig-marca, #B3453C)\" stroke-width=\"2\"/><path d=\"M 175.25 0.00 A 15.00 15.00 0 0 1 167.36 -13.21\" fill=\"none\" stroke=\"var(--fig-marca, #B3453C)\" stroke-width=\"2\"/><text x=\"45\" y=\"13.9\" text-anchor=\"middle\" class=\"fig-etq petita\">11 cm</text><text x=\"-4\" y=\"-44.5\" text-anchor=\"middle\" class=\"fig-etq petita\">9,1 cm</text><text x=\"196.1\" y=\"13.9\" text-anchor=\"middle\" class=\"fig-etq petita\">9 cm</text><text x=\"157.7\" y=\"-34.5\" text-anchor=\"middle\" class=\"fig-etq petita\">7 cm</text></g></svg>"
   },
   {
@@ -730,7 +730,7 @@ window.FULL = {
    "opcions": [
     "$3$ cm",
     "$30$ cm",
-    "$675\\,000\\,000\\,000$ cm",
+    "$67\\,500\\,000\\,000\\,000$ cm",
     "$0{,}3$ cm"
    ],
    "pistes": [
@@ -738,7 +738,7 @@ window.FULL = {
     "Divideix-la per l'escala: $45\\,000\\,000:1\\,500\\,000$."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJBcXVlc3QgdmFsb3IgdMOpIHVuIGZhY3RvciAkMTAkIGRlIG1lbnlzOiByZXZpc2EgbGEgY29udmVyc2nDsyAkNDUwXFx0ZXh0eyBrbX09NDVcXCwwMDBcXCwwMDAkIGNtIGFiYW5zIGRlIGRpdmlkaXIgcGVyICQxXFwsNTAwXFwsMDAwJC4iLCAiIiwgIkFxdWVzdCB2YWxvciBzdXJ0IGRlIG11bHRpcGxpY2FyIGxhIGRpc3TDoG5jaWEgcmVhbCBwZXIgbCdlc2NhbGEgZW4gY29tcHRlcyBkZSBkaXZpZGlyLWhpOiBlbiB1bmEgZXNjYWxhICQxOm4kLCBsYSBkaXN0w6BuY2lhIGFsIG1hcGEgw6lzIGxhIGRpc3TDoG5jaWEgcmVhbCBESVZJRElEQSBwZXIgJG4kLiIsICJTZW1ibGEgcXVlIGhhcyBjb252ZXJ0aXQgZWxzICQ0NTAkIGttIGEgbWV0cmVzICgkNDUwXFwsMDAwJCBtKSBpIG5vIGEgY2VudMOtbWV0cmVzOiBjYWwgJDQ1MFxcdGV4dHsga219PTQ1XFwsMDAwXFwsMDAwJCBjbSBhYmFucyBkZSBkaXZpZGlyIHBlciBsJ2VzY2FsYS4iXSwgImVyciI6IFsiVEVSTUVfT0JMSURBVF9PUEVSQUNJTyIsICIiLCAiQ1JFVUFNRU5UX0lOVkVSVElUIiwgIlBST0RVQ1RFX01BTCJdLCAicmVzIjogWyIkNDUwXFx0ZXh0eyBrbX09NDVcXCwwMDBcXCwwMDAkIGNtIiwgIiQ0NVxcLDAwMFxcLDAwMDoxXFwsNTAwXFwsMDAwPTMwJCBjbSJdfQ=="
+   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJBcXVlc3QgdmFsb3IgdMOpIHVuIGZhY3RvciAkMTAkIGRlIG1lbnlzOiByZXZpc2EgbGEgY29udmVyc2nDsyAkNDUwXFx0ZXh0eyBrbX09NDVcXCwwMDBcXCwwMDAkIGNtIGFiYW5zIGRlIGRpdmlkaXIgcGVyICQxXFwsNTAwXFwsMDAwJC4iLCAiIiwgIkhhcyBtdWx0aXBsaWNhdCBwZXIgJDFcXCw1MDBcXCwwMDAkLiBQZXIgYW5hciBkZSBsYSByZWFsaXRhdCBhbCBtYXBhLCBlcyBkaXZpZGVpeC4iLCAiU2VtYmxhIHF1ZSBoYXMgY29udmVydGl0IGVscyAkNDUwJCBrbSBhIG1ldHJlcyAoJDQ1MFxcLDAwMCQgbSkgaSBubyBhIGNlbnTDrW1ldHJlczogY2FsICQ0NTBcXHRleHR7IGttfT00NVxcLDAwMFxcLDAwMCQgY20gYWJhbnMgZGUgZGl2aWRpciBwZXIgbCdlc2NhbGEuIl0sICJlcnIiOiBbIlRFUk1FX09CTElEQVRfT1BFUkFDSU8iLCAiIiwgIkNSRVVBTUVOVF9JTlZFUlRJVCIsICJQUk9EVUNURV9NQUwiXSwgInJlcyI6IFsiJDQ1MFxcdGV4dHsga219PTQ1XFwsMDAwXFwsMDAwJCBjbSIsICIkNDVcXCwwMDBcXCwwMDA6MVxcLDUwMFxcLDAwMD0zMCQgY20iXX0="
   },
   {
    "id": "159",
@@ -751,7 +751,7 @@ window.FULL = {
    "enunciat": "En representar la carretera que uneix dos pobles en un mapa d'escala $1:500\\,000$, té una longitud de $6$ cm. Quina seria la longitud de la carretera si la representem en un plànol d'escala $1:60\\,000$?",
    "opcions": [
     "$0{,}72$ cm",
-    "$0{,}00072$ cm",
+    "$3\\,000\\,000$ cm",
     "$50$ cm",
     "$500$ cm"
    ],
@@ -760,7 +760,7 @@ window.FULL = {
     "Divideix aquesta distància real per la segona escala: $3\\,000\\,000:60\\,000$."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJBcXVlc3QgdmFsb3Igc3VydCBkJ2FwbGljYXIgbGEgcmHDsyBkZSBsZXMgZXNjYWxlcyBpbnZlcnRpZGEgKCQ2MFxcLDAwMC81MDBcXCwwMDAkIGVuIGxsb2MgZGUgJDUwMFxcLDAwMC82MFxcLDAwMCQpOiBhIHVuYSBlc2NhbGEgYW1iIHVuIG5vbWJyZSBNw4lTIFBFVElUIChtw6lzIGRldGFsbGFkYSkgbGkgY29ycmVzcG9uIHVuYSBsb25naXR1ZCBkaWJ1aXhhZGEgTcOJUyBHUkFOLCBubyBtw6lzIHBldGl0YS4iLCAiQXF1ZXN0IHJlc3VsdGF0IMOpcyBtYXNzYSBwZXRpdCBwZXIgYSB1bmEgZXNjYWxhIG3DqXMgZGV0YWxsYWRhOiB0b3JuYSBhIGNhbGN1bGFyIHByaW1lciBsYSBkaXN0w6BuY2lhIHJlYWwgKCQ2XFxjZG90NTAwXFwsMDAwJCBjbSkgaSBkZXNwcsOpcyBkaXZpZGVpeC1sYSBwZXIgJDYwXFwsMDAwJC4iLCAiIiwgIkFxdWVzdCB2YWxvciB0w6kgdW4gemVybyBkZSBtw6lzOiAkM1xcLDAwMFxcLDAwMDo2MFxcLDAwMD0zMDA6NiQuIl0sICJlcnIiOiBbIkNSRVVBTUVOVF9JTlZFUlRJVCIsICJQUk9EVUNURV9NQUwiLCAiIiwgIkFSSVRNRVRJQ0FfUEFTX0lOVEVSTUVESSJdLCAicmVzIjogWyJEaXN0w6BuY2lhIHJlYWw6ICQ2XFxjZG90NTAwXFwsMDAwPTNcXCwwMDBcXCwwMDAkIGNtIiwgIkFsIG5vdSBwbMOgbm9sOiAkM1xcLDAwMFxcLDAwMDo2MFxcLDAwMD01MCQgY20iXX0="
+   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJBcXVlc3QgdmFsb3Igc3VydCBkJ2FwbGljYXIgbGEgcmHDsyBkZSBsZXMgZXNjYWxlcyBpbnZlcnRpZGEgKCQ2MFxcLDAwMC81MDBcXCwwMDAkIGVuIGxsb2MgZGUgJDUwMFxcLDAwMC82MFxcLDAwMCQpOiBhIHVuYSBlc2NhbGEgYW1iIHVuIG5vbWJyZSBNw4lTIFBFVElUIChtw6lzIGRldGFsbGFkYSkgbGkgY29ycmVzcG9uIHVuYSBsb25naXR1ZCBkaWJ1aXhhZGEgTcOJUyBHUkFOLCBubyBtw6lzIHBldGl0YS4iLCAiQXF1ZXN0YSDDqXMgbGEgZGlzdMOgbmNpYSByZWFsLCAkNlxcY2RvdDUwMFxcLDAwMCQgY20uIEZhbHRhIGRpdmlkaXItbGEgZW50cmUgJDYwXFwsMDAwJC4iLCAiIiwgIkFxdWVzdCB2YWxvciB0w6kgdW4gemVybyBkZSBtw6lzOiAkM1xcLDAwMFxcLDAwMDo2MFxcLDAwMD0zMDA6NiQuIl0sICJlcnIiOiBbIkNSRVVBTUVOVF9JTlZFUlRJVCIsICJQQVNfSU5URVJNRURJX1BFUl9SRVNQT1NUQSIsICIiLCAiQVJJVE1FVElDQV9QQVNfSU5URVJNRURJIl0sICJyZXMiOiBbIkRpc3TDoG5jaWEgcmVhbDogJDZcXGNkb3Q1MDBcXCwwMDA9M1xcLDAwMFxcLDAwMCQgY20iLCAiQWwgbm91IHBsw6Bub2w6ICQzXFwsMDAwXFwsMDAwOjYwXFwsMDAwPTUwJCBjbSJdfQ=="
   },
   {
    "id": "160a",
@@ -772,7 +772,7 @@ window.FULL = {
    "encapcalament": "El plànol d'un habitatge està dibuixat a escala $1:60$.",
    "enunciat": "Quines dimensions reals té la cuina si en el plànol fa $4$ cm d'ample i $7$ cm de llarg?",
    "opcions": [
-    "$0{,}067$ m d'ample i $0{,}117$ m de llarg",
+    "$0{,}067$ cm d'ample i $0{,}117$ cm de llarg",
     "$4$ m d'ample i $7$ m de llarg",
     "$2{,}4$ m d'ample i $4{,}2$ m de llarg",
     "$240$ m d'ample i $420$ m de llarg"
@@ -782,7 +782,7 @@ window.FULL = {
     "Multiplica les dues mesures del plànol per $60$ i converteix el resultat a metres."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJBcXVlc3QgdmFsb3Igc3VydCBkZSBkaXZpZGlyIHBlciAkNjAkIGVuIGNvbXB0ZXMgZGUgbXVsdGlwbGljYXI6IGEgbCdlc2NhbGEgJDE6NjAkLCBsYSBtZXN1cmEgUkVBTCDDqXMgJDYwJCB2ZWdhZGVzIGxhIG1lc3VyYSBhbCBwbMOgbm9sLCBubyB1bmEgc2VpeGFudGVuYSBwYXJ0LiIsICJObyBoYXMgZmV0IHNlcnZpciBsJ2VzY2FsYTogbGVzIG1lc3VyZXMgZGVsIHBsw6Bub2wgaSBsZXMgcmVhbHMgbm8gY29pbmNpZGVpeGVuIGEgbWVueXMgcXVlIGwnZXNjYWxhIGZvcyAkMToxJC4iLCAiIiwgIkFxdWVzdHMgdmFsb3JzIHRlbmVuIHVuIGZhY3RvciAkMTAwJCBkZSBtw6lzOiAkNFxcY2RvdDYwPTI0MCQgY20sIHF1ZSBjYWwgY29udmVydGlyIGEgbWV0cmVzIGRpdmlkaW50IHBlciAkMTAwJCwgbm8gZGVpeGFyLWhvIHRhbCBxdWFsLiJdLCAiZXJyIjogWyJDUkVVQU1FTlRfSU5WRVJUSVQiLCAiRVNDQUxBX05PX0FQTElDQURBIiwgIiIsICJQUk9EVUNURV9NQUwiXSwgInJlcyI6IFsiQW1wbGU6ICQ0XFxjZG90NjA9MjQwJCBjbSAkPTJ7LH00JCBtIiwgIkxsYXJnOiAkN1xcY2RvdDYwPTQyMCQgY20gJD00eyx9MiQgbSJdfQ=="
+   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJBcXVlc3QgdmFsb3Igc3VydCBkZSBkaXZpZGlyIHBlciAkNjAkIGVuIGNvbXB0ZXMgZGUgbXVsdGlwbGljYXI6IGEgbCdlc2NhbGEgJDE6NjAkLCBsYSBtZXN1cmEgUkVBTCDDqXMgJDYwJCB2ZWdhZGVzIGxhIG1lc3VyYSBhbCBwbMOgbm9sLCBubyB1bmEgc2VpeGFudGVuYSBwYXJ0LiIsICJObyBoYXMgZmV0IHNlcnZpciBsJ2VzY2FsYS4gTGEgbWVzdXJhIHJlYWwgw6lzICQ2MCQgdmVnYWRlcyBsYSBkZWwgcGzDoG5vbC4iLCAiIiwgIkFxdWVzdHMgdmFsb3JzIHRlbmVuIHVuIGZhY3RvciAkMTAwJCBkZSBtw6lzOiAkNFxcY2RvdDYwPTI0MCQgY20sIHF1ZSBjYWwgY29udmVydGlyIGEgbWV0cmVzIGRpdmlkaW50IHBlciAkMTAwJCwgbm8gZGVpeGFyLWhvIHRhbCBxdWFsLiJdLCAiZXJyIjogWyJDUkVVQU1FTlRfSU5WRVJUSVQiLCAiRVNDQUxBX05PX0FQTElDQURBIiwgIiIsICJQUk9EVUNURV9NQUwiXSwgInJlcyI6IFsiQW1wbGU6ICQ0XFxjZG90NjA9MjQwJCBjbSAkPTJ7LH00JCBtIiwgIkxsYXJnOiAkN1xcY2RvdDYwPTQyMCQgY20gJD00eyx9MiQgbSJdfQ=="
   },
   {
    "id": "160b",
@@ -804,7 +804,7 @@ window.FULL = {
     "Divideix-los per $60$ per passar de la mesura real a la del plànol."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJObyBoYXMgZmV0IHNlcnZpciBsJ2VzY2FsYTogbGVzIG1lc3VyZXMgZGVsIHBsw6Bub2wgaSBsZXMgcmVhbHMgbm8gY29pbmNpZGVpeGVuIGEgbWVueXMgcXVlIGwnZXNjYWxhIGZvcyAkMToxJC4iLCAiIiwgIkFxdWVzdCB2YWxvciB0w6kgdW4gZmFjdG9yICQxMCQgZGUgbWVueXM6IHJldmlzYSBsYSBjb252ZXJzacOzICQ3eyx9NVxcdGV4dHsgbX09NzUwJCBjbSBhYmFucyBkZSBkaXZpZGlyIHBlciAkNjAkLiIsICJBcXVlc3QgdmFsb3Igc3VydCBkZSBtdWx0aXBsaWNhciBwZXIgJDYwJCBlbiBjb21wdGVzIGRlIGRpdmlkaXItaGk6IGEgbCdlc2NhbGEgJDE6NjAkLCBsYSBtZXN1cmEgQUwgUEzDgE5PTCDDqXMgbGEgbWVzdXJhIHJlYWwgRElWSURJREEgcGVyICQ2MCQsIG5vIG11bHRpcGxpY2FkYS4iXSwgImVyciI6IFsiRVNDQUxBX05PX0FQTElDQURBIiwgIiIsICJQUk9EVUNURV9NQUwiLCAiQ1JFVUFNRU5UX0lOVkVSVElUIl0sICJyZXMiOiBbIiQ3eyx9NVxcdGV4dHsgbX09NzUwJCBjbSIsICIkNzUwOjYwPTEyeyx9NSQgY20iXX0="
+   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJObyBoYXMgZmV0IHNlcnZpciBsJ2VzY2FsYS4gQWwgcGzDoG5vbCwgdG90IMOpcyAkNjAkIHZlZ2FkZXMgbcOpcyBwZXRpdC4iLCAiIiwgIkFxdWVzdCB2YWxvciB0w6kgdW4gZmFjdG9yICQxMCQgZGUgbWVueXM6IHJldmlzYSBsYSBjb252ZXJzacOzICQ3eyx9NVxcdGV4dHsgbX09NzUwJCBjbSBhYmFucyBkZSBkaXZpZGlyIHBlciAkNjAkLiIsICJBcXVlc3QgdmFsb3Igc3VydCBkZSBtdWx0aXBsaWNhciBwZXIgJDYwJCBlbiBjb21wdGVzIGRlIGRpdmlkaXItaGk6IGEgbCdlc2NhbGEgJDE6NjAkLCBsYSBtZXN1cmEgQUwgUEzDgE5PTCDDqXMgbGEgbWVzdXJhIHJlYWwgRElWSURJREEgcGVyICQ2MCQsIG5vIG11bHRpcGxpY2FkYS4iXSwgImVyciI6IFsiRVNDQUxBX05PX0FQTElDQURBIiwgIiIsICJQUk9EVUNURV9NQUwiLCAiQ1JFVUFNRU5UX0lOVkVSVElUIl0sICJyZXMiOiBbIiQ3eyx9NVxcdGV4dHsgbX09NzUwJCBjbSIsICIkNzUwOjYwPTEyeyx9NSQgY20iXX0="
   },
   {
    "id": "361a",
@@ -929,8 +929,8 @@ window.FULL = {
    "encapcalament": "Un plànol està fet a escala $1:25\\,000$. Quina distància real correspon a cada mesura del plànol?",
    "enunciat": "$4$ cm al plànol.",
    "opcions": [
-    "$0{,}00016$ km",
-    "$0{,}001$ km",
+    "$0{,}00016$ cm",
+    "$10$ km",
     "$100000$ m",
     "$1$ km"
    ],
@@ -939,7 +939,7 @@ window.FULL = {
     "Per passar de centímetres a quilòmetres, divideix entre $100\\,000$, perquè $1$ km $=100\\,000$ cm."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDMsICJkaWFnIjogWyJIYXMgZGl2aWRpdCBwZXIgbCdlc2NhbGEgZW4gY29tcHRlcyBkZSBtdWx0aXBsaWNhci4gQ29tIHF1ZSBlbCBwbMOgbm9sIMOpcyB1bmEgcmVkdWNjacOzLCBsYSBkaXN0w6BuY2lhIHJlYWwgaGEgZGUgc2VyIE3DiVMgZ3JhbiBxdWUgbGEgZGVsIHBsw6Bub2wuIiwgIkhhcyBkZXNwbGHDp2F0IG1hbGFtZW50IGxhIGNvbWEgZW4gcGFzc2FyIGRlIGNlbnTDrW1ldHJlcyBhIHF1aWzDsm1ldHJlcy4gUmVjb3JkYTogJDEkIGttICQ9MTAwXFwsMDAwJCBjbS4iLCAiQXF1ZXN0IG5vbWJyZSBzw7NuIGNlbnTDrW1ldHJlcywgbm8gbWV0cmVzOiAkMTAwMDAwJCBjbSBzw7NuICQxMDAwJCBtLCBpIGFpeMOyIHPDs24gJDEkIGttLiIsICIiXSwgImVyciI6IFsiRVNDQUxBX0lOVkVSVElEQSIsICJQT1RFTkNJQV8xMCIsICJVTklUQVRTX05PX0NPTlZFUlRJREVTIiwgIiJdLCAicmVzIjogWyIkNFxcY2RvdDI1MDAwPTEwMDAwMCQgY20iLCAiJFxcZGZyYWN7MTAwMDAwfXsxMDAwMDB9PTEkIGttIl19"
+   "clau": "eyJvayI6IDMsICJkaWFnIjogWyJIYXMgZGl2aWRpdCBwZXIgbCdlc2NhbGEgZW4gY29tcHRlcyBkZSBtdWx0aXBsaWNhci4gQ29tIHF1ZSBlbCBwbMOgbm9sIMOpcyB1bmEgcmVkdWNjacOzLCBsYSBkaXN0w6BuY2lhIHJlYWwgaGEgZGUgc2VyIE3DiVMgZ3JhbiBxdWUgbGEgZGVsIHBsw6Bub2wuIiwgIlQnaGFzIGRlaXhhdCB1biB6ZXJvOiAkMSQga20gc8OzbiAkMTAwXFwsMDAwJCBjbSwgbm8gJDEwXFwsMDAwJC4iLCAiQXF1ZXN0IG5vbWJyZSBzw7NuIGNlbnTDrW1ldHJlcywgbm8gbWV0cmVzOiAkMTAwMDAwJCBjbSBzw7NuICQxMDAwJCBtLCBpIGFpeMOyIHPDs24gJDEkIGttLiIsICIiXSwgImVyciI6IFsiRVNDQUxBX0lOVkVSVElEQSIsICJQT1RFTkNJQV8xMCIsICJVTklUQVRTX05PX0NPTlZFUlRJREVTIiwgIiJdLCAicmVzIjogWyIkNFxcY2RvdDI1MDAwPTEwMDAwMCQgY20iLCAiJFxcZGZyYWN7MTAwMDAwfXsxMDAwMDB9PTEkIGttIl19"
   },
   {
    "id": "286b",
@@ -951,17 +951,17 @@ window.FULL = {
    "encapcalament": "Un plànol està fet a escala $1:25\\,000$. Quina distància real correspon a cada mesura del plànol?",
    "enunciat": "$12$ cm al plànol.",
    "opcions": [
-    "$0{,}003$ km",
+    "$30$ km",
     "$3$ km",
     "$300000$ m",
-    "$0{,}00048$ km"
+    "$0{,}00048$ cm"
    ],
    "pistes": [
     "Multiplica la mesura del plànol, $12$ cm, per $25\\,000$: dona centímetres reals.",
     "Per passar de centímetres a quilòmetres, divideix entre $100\\,000$, perquè $1$ km $=100\\,000$ cm."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJIYXMgZGVzcGxhw6dhdCBtYWxhbWVudCBsYSBjb21hIGVuIHBhc3NhciBkZSBjZW50w61tZXRyZXMgYSBxdWlsw7JtZXRyZXMuIFJlY29yZGE6ICQxJCBrbSAkPTEwMFxcLDAwMCQgY20uIiwgIiIsICJBcXVlc3Qgbm9tYnJlIHPDs24gY2VudMOtbWV0cmVzLCBubyBtZXRyZXM6ICQzMDAwMDAkIGNtIHPDs24gJDMwMDAkIG0sIGkgYWl4w7Igc8OzbiAkMyQga20uIiwgIkhhcyBkaXZpZGl0IHBlciBsJ2VzY2FsYSBlbiBjb21wdGVzIGRlIG11bHRpcGxpY2FyLiBDb20gcXVlIGVsIHBsw6Bub2wgw6lzIHVuYSByZWR1Y2Npw7MsIGxhIGRpc3TDoG5jaWEgcmVhbCBoYSBkZSBzZXIgTcOJUyBncmFuIHF1ZSBsYSBkZWwgcGzDoG5vbC4iXSwgImVyciI6IFsiUE9URU5DSUFfMTAiLCAiIiwgIlVOSVRBVFNfTk9fQ09OVkVSVElERVMiLCAiRVNDQUxBX0lOVkVSVElEQSJdLCAicmVzIjogWyIkMTJcXGNkb3QyNTAwMD0zMDAwMDAkIGNtIiwgIiRcXGRmcmFjezMwMDAwMH17MTAwMDAwfT0zJCBrbSJdfQ=="
+   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJUJ2hhcyBkZWl4YXQgdW4gemVybzogJDEkIGttIHPDs24gJDEwMFxcLDAwMCQgY20sIG5vICQxMFxcLDAwMCQuIiwgIiIsICJBcXVlc3Qgbm9tYnJlIHPDs24gY2VudMOtbWV0cmVzLCBubyBtZXRyZXM6ICQzMDAwMDAkIGNtIHPDs24gJDMwMDAkIG0sIGkgYWl4w7Igc8OzbiAkMyQga20uIiwgIkhhcyBkaXZpZGl0IHBlciBsJ2VzY2FsYSBlbiBjb21wdGVzIGRlIG11bHRpcGxpY2FyLiBDb20gcXVlIGVsIHBsw6Bub2wgw6lzIHVuYSByZWR1Y2Npw7MsIGxhIGRpc3TDoG5jaWEgcmVhbCBoYSBkZSBzZXIgTcOJUyBncmFuIHF1ZSBsYSBkZWwgcGzDoG5vbC4iXSwgImVyciI6IFsiUE9URU5DSUFfMTAiLCAiIiwgIlVOSVRBVFNfTk9fQ09OVkVSVElERVMiLCAiRVNDQUxBX0lOVkVSVElEQSJdLCAicmVzIjogWyIkMTJcXGNkb3QyNTAwMD0zMDAwMDAkIGNtIiwgIiRcXGRmcmFjezMwMDAwMH17MTAwMDAwfT0zJCBrbSJdfQ=="
   },
   {
    "id": "286c",
@@ -975,15 +975,15 @@ window.FULL = {
    "opcions": [
     "$62500$ m",
     "$0{,}625$ km",
-    "$0{,}000625$ km",
-    "$0{,}0001$ km"
+    "$6{,}25$ km",
+    "$0{,}0001$ cm"
    ],
    "pistes": [
     "Multiplica la mesura del plànol, $2{,}5$ cm, per $25\\,000$: dona centímetres reals.",
     "Per passar de centímetres a quilòmetres, divideix entre $100\\,000$, perquè $1$ km $=100\\,000$ cm."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJBcXVlc3Qgbm9tYnJlIHPDs24gY2VudMOtbWV0cmVzLCBubyBtZXRyZXM6ICQ2MjUwMCQgY20gc8OzbiAkNjI1JCBtLCBpIGFpeMOyIHPDs24gJDB7LH02MjUkIGttLiIsICIiLCAiSGFzIGRlc3BsYcOnYXQgbWFsYW1lbnQgbGEgY29tYSBlbiBwYXNzYXIgZGUgY2VudMOtbWV0cmVzIGEgcXVpbMOybWV0cmVzLiBSZWNvcmRhOiAkMSQga20gJD0xMDBcXCwwMDAkIGNtLiIsICJIYXMgZGl2aWRpdCBwZXIgbCdlc2NhbGEgZW4gY29tcHRlcyBkZSBtdWx0aXBsaWNhci4gQ29tIHF1ZSBlbCBwbMOgbm9sIMOpcyB1bmEgcmVkdWNjacOzLCBsYSBkaXN0w6BuY2lhIHJlYWwgaGEgZGUgc2VyIE3DiVMgZ3JhbiBxdWUgbGEgZGVsIHBsw6Bub2wuIl0sICJlcnIiOiBbIlVOSVRBVFNfTk9fQ09OVkVSVElERVMiLCAiIiwgIlBPVEVOQ0lBXzEwIiwgIkVTQ0FMQV9JTlZFUlRJREEiXSwgInJlcyI6IFsiJDJ7LH01XFxjZG90MjUwMDA9NjI1MDAkIGNtIiwgIiRcXGRmcmFjezYyNTAwfXsxMDAwMDB9PTB7LH02MjUkIGttIl19"
+   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJBcXVlc3Qgbm9tYnJlIHPDs24gY2VudMOtbWV0cmVzLCBubyBtZXRyZXM6ICQ2MjUwMCQgY20gc8OzbiAkNjI1JCBtLCBpIGFpeMOyIHPDs24gJDB7LH02MjUkIGttLiIsICIiLCAiVCdoYXMgZGVpeGF0IHVuIHplcm86ICQxJCBrbSBzw7NuICQxMDBcXCwwMDAkIGNtLCBubyAkMTBcXCwwMDAkLiIsICJIYXMgZGl2aWRpdCBwZXIgbCdlc2NhbGEgZW4gY29tcHRlcyBkZSBtdWx0aXBsaWNhci4gQ29tIHF1ZSBlbCBwbMOgbm9sIMOpcyB1bmEgcmVkdWNjacOzLCBsYSBkaXN0w6BuY2lhIHJlYWwgaGEgZGUgc2VyIE3DiVMgZ3JhbiBxdWUgbGEgZGVsIHBsw6Bub2wuIl0sICJlcnIiOiBbIlVOSVRBVFNfTk9fQ09OVkVSVElERVMiLCAiIiwgIlBPVEVOQ0lBXzEwIiwgIkVTQ0FMQV9JTlZFUlRJREEiXSwgInJlcyI6IFsiJDJ7LH01XFxjZG90MjUwMDA9NjI1MDAkIGNtIiwgIiRcXGRmcmFjezYyNTAwfXsxMDAwMDB9PTB7LH02MjUkIGttIl19"
   },
   {
    "id": "286d",
@@ -995,8 +995,8 @@ window.FULL = {
    "encapcalament": "Un plànol està fet a escala $1:25\\,000$. Quina distància real correspon a cada mesura del plànol?",
    "enunciat": "$30$ cm al plànol.",
    "opcions": [
-    "$0{,}0075$ km",
-    "$0{,}0012$ km",
+    "$75$ km",
+    "$0{,}0012$ cm",
     "$750000$ m",
     "$7{,}5$ km"
    ],
@@ -1005,7 +1005,7 @@ window.FULL = {
     "Per passar de centímetres a quilòmetres, divideix entre $100\\,000$, perquè $1$ km $=100\\,000$ cm."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDMsICJkaWFnIjogWyJIYXMgZGVzcGxhw6dhdCBtYWxhbWVudCBsYSBjb21hIGVuIHBhc3NhciBkZSBjZW50w61tZXRyZXMgYSBxdWlsw7JtZXRyZXMuIFJlY29yZGE6ICQxJCBrbSAkPTEwMFxcLDAwMCQgY20uIiwgIkhhcyBkaXZpZGl0IHBlciBsJ2VzY2FsYSBlbiBjb21wdGVzIGRlIG11bHRpcGxpY2FyLiBDb20gcXVlIGVsIHBsw6Bub2wgw6lzIHVuYSByZWR1Y2Npw7MsIGxhIGRpc3TDoG5jaWEgcmVhbCBoYSBkZSBzZXIgTcOJUyBncmFuIHF1ZSBsYSBkZWwgcGzDoG5vbC4iLCAiQXF1ZXN0IG5vbWJyZSBzw7NuIGNlbnTDrW1ldHJlcywgbm8gbWV0cmVzOiAkNzUwMDAwJCBjbSBzw7NuICQ3NTAwJCBtLCBpIGFpeMOyIHPDs24gJDd7LH01JCBrbS4iLCAiIl0sICJlcnIiOiBbIlBPVEVOQ0lBXzEwIiwgIkVTQ0FMQV9JTlZFUlRJREEiLCAiVU5JVEFUU19OT19DT05WRVJUSURFUyIsICIiXSwgInJlcyI6IFsiJDMwXFxjZG90MjUwMDA9NzUwMDAwJCBjbSIsICIkXFxkZnJhY3s3NTAwMDB9ezEwMDAwMH09N3ssfTUkIGttIl19"
+   "clau": "eyJvayI6IDMsICJkaWFnIjogWyJUJ2hhcyBkZWl4YXQgdW4gemVybzogJDEkIGttIHPDs24gJDEwMFxcLDAwMCQgY20sIG5vICQxMFxcLDAwMCQuIiwgIkhhcyBkaXZpZGl0IHBlciBsJ2VzY2FsYSBlbiBjb21wdGVzIGRlIG11bHRpcGxpY2FyLiBDb20gcXVlIGVsIHBsw6Bub2wgw6lzIHVuYSByZWR1Y2Npw7MsIGxhIGRpc3TDoG5jaWEgcmVhbCBoYSBkZSBzZXIgTcOJUyBncmFuIHF1ZSBsYSBkZWwgcGzDoG5vbC4iLCAiQXF1ZXN0IG5vbWJyZSBzw7NuIGNlbnTDrW1ldHJlcywgbm8gbWV0cmVzOiAkNzUwMDAwJCBjbSBzw7NuICQ3NTAwJCBtLCBpIGFpeMOyIHPDs24gJDd7LH01JCBrbS4iLCAiIl0sICJlcnIiOiBbIlBPVEVOQ0lBXzEwIiwgIkVTQ0FMQV9JTlZFUlRJREEiLCAiVU5JVEFUU19OT19DT05WRVJUSURFUyIsICIiXSwgInJlcyI6IFsiJDMwXFxjZG90MjUwMDA9NzUwMDAwJCBjbSIsICIkXFxkZnJhY3s3NTAwMDB9ezEwMDAwMH09N3ssfTUkIGttIl19"
   },
   {
    "id": "287a",
@@ -1086,7 +1086,7 @@ window.FULL = {
     "$1:50$",
     "$1:200$",
     "$50:1$",
-    "$1:0{,}50$"
+    "$1:0{,}5$"
    ],
    "pistes": [
     "Passa els $2$ m a centímetres, la mateixa unitat que els $4$ cm del dibuix.",
@@ -1109,7 +1109,7 @@ window.FULL = {
     "$1:1200$",
     "$400:1$",
     "$1:400$",
-    "$1:4{,}00$"
+    "$1:4$"
    ],
    "pistes": [
     "Passa els $12$ m a centímetres, la mateixa unitat que els $3$ cm del dibuix.",
@@ -1131,7 +1131,7 @@ window.FULL = {
    "opcions": [
     "$1:50000$",
     "$50000:1$",
-    "$1:0{,}50$",
+    "$1:0{,}5$",
     "$1:400000$"
    ],
    "pistes": [
@@ -1630,7 +1630,7 @@ window.FULL = {
    "encapcalament": "",
    "enunciat": "L'Anna està situada a $5$ m de la vora d'un riu i veu reflectida una muntanya a l'aigua. Si l'Anna mesura $1{,}70$ m i el riu està a $3$ km de la muntanya, quina altura té la muntanya?",
    "opcions": [
-    "$8{,}82$ m",
+    "$8\\,823{,}53$ m",
     "$5\\,100$ m",
     "$1{,}02$ m",
     "$1\\,020$ m"
@@ -1656,14 +1656,14 @@ window.FULL = {
     "$5{,}78$ m (aproximadament)",
     "$3{,}85$ m",
     "$13{,}34$ m",
-    "$11{,}55$ m"
+    "$7{,}70$ m"
    ],
    "pistes": [
     "L'ombra amb el sol a $60^\\circ$ val $\\frac{h}{\\tan60^\\circ}$ i, amb el sol a $30^\\circ$ (més baix, ombra més llarga), val $\\frac{h}{\\tan30^\\circ}$.",
     "La diferència entre totes dues ombres és $6{,}67$ m: $\\frac{h}{\\tan30^\\circ}-\\frac{h}{\\tan60^\\circ}=6{,}67$."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDAsICJkaWFnIjogWyIiLCAiQXF1ZXN0IHZhbG9yIHN1cnQgZGUgY29uc2lkZXJhciBub23DqXMgbCdvbWJyYSBhbWIgYW5nbGUgZGUgJDYwXlxcY2lyYyQgY29tIHNpIGZvcyB0b3RhIGxhIGRpZmVyw6huY2lhOiBjYWwgcmVzdGFyIGxlcyBEVUVTIG9tYnJlcyAoJFxcZnJhY3tofXtcXHRhbjMwXlxcY2lyY30tXFxmcmFje2h9e1xcdGFuNjBeXFxjaXJjfSQpLCBubyBmZXItbmUgc2VydmlyIG5vbcOpcyB1bmEuIiwgIkFxdWVzdCB2YWxvciBzdXJ0IGRlICQ2eyx9NjdcXGNkb3QyJDogY29tcHJvdmEgZWwgcGxhbnRlamFtZW50IGNvbXBsZXQgYW1iIGxlcyB0YW5nZW50cyBkZWxzIGRvcyBhbmdsZXMgZCdlbGV2YWNpw7MsIG5vIHVuYSBzaW1wbGUgcmVsYWNpw7MgZGlyZWN0YSBhbWIgbGEgZGlzdMOgbmNpYSBlbnRyZSBvbWJyZXMuIiwgIkFxdWVzdCB2YWxvciBzdXJ0IGRlICQ2eyx9NjdcXGNkb3RcXGxlZnQoXFx0YW42MF5cXGNpcmMtXFx0YW4zMF5cXGNpcmNcXHJpZ2h0KSQ6IGxhIGRpZmVyw6huY2lhIGQnb21icmVzIGVzIHBsYW50ZWphIGFtYiBlbHMgSU5WRVJTT1MgZGUgbGVzIHRhbmdlbnRzICgkXFxmcmFjezF9e1xcdGFuMzBeXFxjaXJjfS1cXGZyYWN7MX17XFx0YW42MF5cXGNpcmN9JCksIG5vIGFtYiBsZXMgdGFuZ2VudHMgZGlyZWN0YW1lbnQuIl0sICJlcnIiOiBbIiIsICJDQVRFVF9ISVBPVEVOVVNBX0NPTkZPU09TIiwgIlBST0RVQ1RFX01BTCIsICJQUk9EVUNURV9NQUwiXSwgInJlcyI6IFsiJGhcXGxlZnQoXFxkZnJhY3sxfXtcXHRhbjMwXlxcY2lyY30tXFxkZnJhY3sxfXtcXHRhbjYwXlxcY2lyY31cXHJpZ2h0KT02eyx9NjckIiwgIiRoXFwsKDF7LH03MzIxLTB7LH01Nzc0KT02eyx9NjcgXFw7XFxMb25ncmlnaHRhcnJvd1xcOyBoXFxjZG90MXssfTE1NDc9NnssfTY3JCIsICIkaFxcYXBwcm94NXssfTc4JCBtIl19"
+   "clau": "eyJvayI6IDAsICJkaWFnIjogWyIiLCAiSGFzIHByZXMgZWxzICQ2eyx9NjckIG0gY29tIHNpIGZvc3NpbiBsJ29tYnJhIGRlICQzMF5cXGNpcmMkLiBTw7NuIGxhIGRpZmVyw6huY2lhIGVudHJlIGxlcyBkdWVzIG9tYnJlcy4iLCAiQXF1ZXN0IHZhbG9yIHN1cnQgZGUgJDZ7LH02N1xcY2RvdDIkOiBjb21wcm92YSBlbCBwbGFudGVqYW1lbnQgY29tcGxldCBhbWIgbGVzIHRhbmdlbnRzIGRlbHMgZG9zIGFuZ2xlcyBkJ2VsZXZhY2nDsywgbm8gdW5hIHNpbXBsZSByZWxhY2nDsyBkaXJlY3RhIGFtYiBsYSBkaXN0w6BuY2lhIGVudHJlIG9tYnJlcy4iLCAiSGFzIG11bHRpcGxpY2F0ICQ2eyx9NjckIHBlciAkXFx0YW42MF5cXGNpcmMtXFx0YW4zMF5cXGNpcmMkLiBMJ29tYnJhIMOpcyAkXFxkZnJhY3tofXtcXHRhblxcYWxwaGF9JDogZWwgcXVlIGVzIHJlc3RhIHPDs24gZWxzIGludmVyc29zLCAkXFxkZnJhY3sxfXtcXHRhbjMwXlxcY2lyY30tXFxkZnJhY3sxfXtcXHRhbjYwXlxcY2lyY30kLiJdLCAiZXJyIjogWyIiLCAiQ0FURVRfSElQT1RFTlVTQV9DT05GT1NPUyIsICJQUk9EVUNURV9NQUwiLCAiUFJPRFVDVEVfTUFMIl0sICJyZXMiOiBbIiRoXFxsZWZ0KFxcZGZyYWN7MX17XFx0YW4zMF5cXGNpcmN9LVxcZGZyYWN7MX17XFx0YW42MF5cXGNpcmN9XFxyaWdodCk9NnssfTY3JCIsICIkaFxcLCgxeyx9NzMyMS0weyx9NTc3NCk9NnssfTY3IFxcO1xcTG9uZ3JpZ2h0YXJyb3dcXDsgaFxcY2RvdDF7LH0xNTQ3PTZ7LH02NyQiLCAiJGhcXGFwcHJveDV7LH03OCQgbSJdfQ=="
   },
   {
    "id": "168",

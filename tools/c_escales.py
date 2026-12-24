@@ -117,11 +117,11 @@ for _ap, _cm in _286:
          "Aquest nombre són centímetres, no metres: $%s$ cm són $%s$ m, i "
          "això són $%s$ km."
          % (texd(_real, 0), _num(F(_real, 100), 1), _num(F(_real, 100000), 3))),
-       D("$%s$ km" % _num(F(_real, 100000) / 1000, 7),
+       D("$%s$ km" % _num(F(_real, 10000), 3),
          "POTENCIA_10",
-         "Has desplaçat malament la coma en passar de centímetres a "
-         "quilòmetres. Recorda: $1$ km $=100\\,000$ cm."),
-       D("$%s$ km" % _num(F(F(_cm).limit_denominator(), 25000), 7),
+         "T'has deixat un zero: $1$ km són $100\\,000$ cm, no "
+         "$10\\,000$."),
+       D("$%s$ cm" % _num(F(F(_cm).limit_denominator(), 25000), 7),
          "ESCALA_INVERTIDA",
          "Has dividit per l'escala en comptes de multiplicar. Com que el "
          "plànol és una reducció, la distància real ha de ser MÉS gran que "
@@ -183,7 +183,7 @@ for _ap, _dib, _real, _ud, _ur in _288:
     Q("288%s" % _ap, 288, _ap, B1, tipus="A",
       enunciat="$%g$ %s al dibuix corresponen a $%g$ %s de debò." % (_dib, _ud, _real, _ur),
       correcta="$1:%s$" % texd(_k, 0),
-      distractors=[D("$1:%g$" % (_real / _dib) if _ur == "cm" else "$1:%s$" % texd(F(_real, _dib), 2),
+      distractors=[D("$1:%g$" % (_real / _dib) if _ur == "cm" else "$1:%s$" % _num(F(_real, _dib), 2),
          "UNITATS_NO_CONVERTIDES",
          "Has comparat $%g$ amb $%g$ sense passar-ho tot a la mateixa unitat. "
          "$%g$ %s són $%s$ cm." % (_dib, _real, _real, _ur, texd(_cm, 0))),

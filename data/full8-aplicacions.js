@@ -251,7 +251,7 @@ window.FULL = {
    "encapcalament": "",
    "enunciat": "L'Anna està situada a $5$ m de la vora d'un riu i veu reflectida una muntanya a l'aigua. Si l'Anna mesura $1{,}70$ m i el riu està a $3$ km de la muntanya, quina altura té la muntanya?",
    "opcions": [
-    "$8{,}82$ m",
+    "$8\\,823{,}53$ m",
     "$5\\,100$ m",
     "$1{,}02$ m",
     "$1\\,020$ m"
@@ -277,14 +277,14 @@ window.FULL = {
     "$5{,}78$ m (aproximadament)",
     "$3{,}85$ m",
     "$13{,}34$ m",
-    "$11{,}55$ m"
+    "$7{,}70$ m"
    ],
    "pistes": [
     "L'ombra amb el sol a $60^\\circ$ val $\\frac{h}{\\tan60^\\circ}$ i, amb el sol a $30^\\circ$ (més baix, ombra més llarga), val $\\frac{h}{\\tan30^\\circ}$.",
     "La diferència entre totes dues ombres és $6{,}67$ m: $\\frac{h}{\\tan30^\\circ}-\\frac{h}{\\tan60^\\circ}=6{,}67$."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDAsICJkaWFnIjogWyIiLCAiQXF1ZXN0IHZhbG9yIHN1cnQgZGUgY29uc2lkZXJhciBub23DqXMgbCdvbWJyYSBhbWIgYW5nbGUgZGUgJDYwXlxcY2lyYyQgY29tIHNpIGZvcyB0b3RhIGxhIGRpZmVyw6huY2lhOiBjYWwgcmVzdGFyIGxlcyBEVUVTIG9tYnJlcyAoJFxcZnJhY3tofXtcXHRhbjMwXlxcY2lyY30tXFxmcmFje2h9e1xcdGFuNjBeXFxjaXJjfSQpLCBubyBmZXItbmUgc2VydmlyIG5vbcOpcyB1bmEuIiwgIkFxdWVzdCB2YWxvciBzdXJ0IGRlICQ2eyx9NjdcXGNkb3QyJDogY29tcHJvdmEgZWwgcGxhbnRlamFtZW50IGNvbXBsZXQgYW1iIGxlcyB0YW5nZW50cyBkZWxzIGRvcyBhbmdsZXMgZCdlbGV2YWNpw7MsIG5vIHVuYSBzaW1wbGUgcmVsYWNpw7MgZGlyZWN0YSBhbWIgbGEgZGlzdMOgbmNpYSBlbnRyZSBvbWJyZXMuIiwgIkFxdWVzdCB2YWxvciBzdXJ0IGRlICQ2eyx9NjdcXGNkb3RcXGxlZnQoXFx0YW42MF5cXGNpcmMtXFx0YW4zMF5cXGNpcmNcXHJpZ2h0KSQ6IGxhIGRpZmVyw6huY2lhIGQnb21icmVzIGVzIHBsYW50ZWphIGFtYiBlbHMgSU5WRVJTT1MgZGUgbGVzIHRhbmdlbnRzICgkXFxmcmFjezF9e1xcdGFuMzBeXFxjaXJjfS1cXGZyYWN7MX17XFx0YW42MF5cXGNpcmN9JCksIG5vIGFtYiBsZXMgdGFuZ2VudHMgZGlyZWN0YW1lbnQuIl0sICJlcnIiOiBbIiIsICJDQVRFVF9ISVBPVEVOVVNBX0NPTkZPU09TIiwgIlBST0RVQ1RFX01BTCIsICJQUk9EVUNURV9NQUwiXSwgInJlcyI6IFsiJGhcXGxlZnQoXFxkZnJhY3sxfXtcXHRhbjMwXlxcY2lyY30tXFxkZnJhY3sxfXtcXHRhbjYwXlxcY2lyY31cXHJpZ2h0KT02eyx9NjckIiwgIiRoXFwsKDF7LH03MzIxLTB7LH01Nzc0KT02eyx9NjcgXFw7XFxMb25ncmlnaHRhcnJvd1xcOyBoXFxjZG90MXssfTE1NDc9NnssfTY3JCIsICIkaFxcYXBwcm94NXssfTc4JCBtIl19"
+   "clau": "eyJvayI6IDAsICJkaWFnIjogWyIiLCAiSGFzIHByZXMgZWxzICQ2eyx9NjckIG0gY29tIHNpIGZvc3NpbiBsJ29tYnJhIGRlICQzMF5cXGNpcmMkLiBTw7NuIGxhIGRpZmVyw6huY2lhIGVudHJlIGxlcyBkdWVzIG9tYnJlcy4iLCAiQXF1ZXN0IHZhbG9yIHN1cnQgZGUgJDZ7LH02N1xcY2RvdDIkOiBjb21wcm92YSBlbCBwbGFudGVqYW1lbnQgY29tcGxldCBhbWIgbGVzIHRhbmdlbnRzIGRlbHMgZG9zIGFuZ2xlcyBkJ2VsZXZhY2nDsywgbm8gdW5hIHNpbXBsZSByZWxhY2nDsyBkaXJlY3RhIGFtYiBsYSBkaXN0w6BuY2lhIGVudHJlIG9tYnJlcy4iLCAiSGFzIG11bHRpcGxpY2F0ICQ2eyx9NjckIHBlciAkXFx0YW42MF5cXGNpcmMtXFx0YW4zMF5cXGNpcmMkLiBMJ29tYnJhIMOpcyAkXFxkZnJhY3tofXtcXHRhblxcYWxwaGF9JDogZWwgcXVlIGVzIHJlc3RhIHPDs24gZWxzIGludmVyc29zLCAkXFxkZnJhY3sxfXtcXHRhbjMwXlxcY2lyY30tXFxkZnJhY3sxfXtcXHRhbjYwXlxcY2lyY30kLiJdLCAiZXJyIjogWyIiLCAiQ0FURVRfSElQT1RFTlVTQV9DT05GT1NPUyIsICJQUk9EVUNURV9NQUwiLCAiUFJPRFVDVEVfTUFMIl0sICJyZXMiOiBbIiRoXFxsZWZ0KFxcZGZyYWN7MX17XFx0YW4zMF5cXGNpcmN9LVxcZGZyYWN7MX17XFx0YW42MF5cXGNpcmN9XFxyaWdodCk9NnssfTY3JCIsICIkaFxcLCgxeyx9NzMyMS0weyx9NTc3NCk9NnssfTY3IFxcO1xcTG9uZ3JpZ2h0YXJyb3dcXDsgaFxcY2RvdDF7LH0xNTQ3PTZ7LH02NyQiLCAiJGhcXGFwcHJveDV7LH03OCQgbSJdfQ=="
   },
   {
    "id": "168",
