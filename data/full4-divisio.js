@@ -189,7 +189,7 @@ window.FULL = {
     "Calcula $P(1)=1^2-3\\cdot 1+2$."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJMJyQxJCDDqXMgZWwgdmFsb3IgZGUgJGEkLCBubyBlbCByZXNpZHUuIEVsIHJlc2lkdSDDqXMgJFAoMSkkLiIsICIiLCAiSGFzIGRvbmF0IGVsIHRlcm1lIGluZGVwZW5kZW50IGRlbCBwb2xpbm9taSBzZW5zZSBhdmFsdWFyLWxvLiBUJ2hhcyBkZWl4YXQgZWwgdGVybWUgaW5kZXBlbmRlbnQuIEVuY2FyYSBxdWUgdmFnaSBzb2wsIGZvcm1hIHBhcnQgZGUgbGEgZnVuY2nDsy4iLCAiSGFzIGF2YWx1YXQgYSAkeD0tMSQuIEVsIGRpdmlzb3Igw6lzICR4LTEkLCBvIHNpZ3VpICRhPSsxJC4gQSBsYSByZWdsYSBkZSBSdWZmaW5pIGVzIGZhIHNlcnZpciBsJ29wb3NhdCBkZWwgdGVybWUgaW5kZXBlbmRlbnQgZGVsIGRpdmlzb3I6IHNpIGVsIGRpdmlzb3Igw6lzICR4LWEkLCBlcyBiYWl4YSBtdWx0aXBsaWNhbnQgcGVyICRhJCwgbm8gcGVyICQtYSQuIl0sICJlcnIiOiBbIlJVRkZJTklfUkVTSURVX0NPTV9RVU9DSUVOVCIsICIiLCAiVEVSTUVfSU5ERVBFTkRFTlRfSUdOT1JBVCIsICJSVUZGSU5JX1NJR05FX0FSUkVMIl0sICJyZXMiOiBbIiRQKDEpPTEtMysyPTAkOyBlbCByZXNpZHUgw6lzICQwJCwgbyBzaWd1aSBxdWUgbGEgZGl2aXNpw7Mgw6lzIGV4YWN0YSJdfQ=="
+   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJMJyQxJCDDqXMgZWwgdmFsb3IgZGUgJGEkLCBubyBlbCByZXNpZHUuIEVsIHJlc2lkdSDDqXMgJFAoMSkkLiIsICIiLCAiSGFzIGRvbmF0IGVsIHRlcm1lIGluZGVwZW5kZW50IGRlbCBwb2xpbm9taSBzZW5zZSBhdmFsdWFyLWxvLiIsICJIYXMgYXZhbHVhdCBhICR4PS0xJC4gRWwgZGl2aXNvciDDqXMgJHgtMSQsIG8gc2lndWkgJGE9KzEkLiBBIGxhIHJlZ2xhIGRlIFJ1ZmZpbmkgZXMgZmEgc2VydmlyIGwnb3Bvc2F0IGRlbCB0ZXJtZSBpbmRlcGVuZGVudCBkZWwgZGl2aXNvcjogc2kgZWwgZGl2aXNvciDDqXMgJHgtYSQsIGVzIGJhaXhhIG11bHRpcGxpY2FudCBwZXIgJGEkLCBubyBwZXIgJC1hJC4iXSwgImVyciI6IFsiUlVGRklOSV9SRVNJRFVfQ09NX1FVT0NJRU5UIiwgIiIsICJURVJNRV9JTkRFUEVOREVOVF9JR05PUkFUIiwgIlJVRkZJTklfU0lHTkVfQVJSRUwiXSwgInJlcyI6IFsiJFAoMSk9MS0zKzI9MCQ7IGVsIHJlc2lkdSDDqXMgJDAkLCBvIHNpZ3VpIHF1ZSBsYSBkaXZpc2nDsyDDqXMgZXhhY3RhIl19"
   },
   {
    "id": "330b",
@@ -211,7 +211,7 @@ window.FULL = {
     "Calcula $P(-1)=(-1)^3+1$."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJIYXMgZG9uYXQgZWwgdGVybWUgaW5kZXBlbmRlbnQgc2Vuc2UgYXZhbHVhci4gVCdoYXMgZGVpeGF0IGVsIHRlcm1lIGluZGVwZW5kZW50LiBFbmNhcmEgcXVlIHZhZ2kgc29sLCBmb3JtYSBwYXJ0IGRlIGxhIGZ1bmNpw7MuIiwgIkhhcyBhdmFsdWF0IGEgJHg9MSQuIEVsIGRpdmlzb3Igw6lzICR4KzEkLCBxdWUgw6lzICR4LSgtMSkkOiAkYT0tMSQuIEEgbGEgcmVnbGEgZGUgUnVmZmluaSBlcyBmYSBzZXJ2aXIgbCdvcG9zYXQgZGVsIHRlcm1lIGluZGVwZW5kZW50IGRlbCBkaXZpc29yOiBzaSBlbCBkaXZpc29yIMOpcyAkeC1hJCwgZXMgYmFpeGEgbXVsdGlwbGljYW50IHBlciAkYSQsIG5vIHBlciAkLWEkLiIsICIiLCAiRWwgJC0xJCDDqXMgZWwgdmFsb3IgZGUgJGEkLCBubyBlbCByZXNpZHU6IGVsIHJlc2lkdSDDqXMgJFAoLTEpJC4iXSwgImVyciI6IFsiVEVSTUVfSU5ERVBFTkRFTlRfSUdOT1JBVCIsICJSVUZGSU5JX1NJR05FX0FSUkVMIiwgIiIsICJSVUZGSU5JX1NJR05FX0FSUkVMIl0sICJyZXMiOiBbIiRQKC0xKT0oLTEpXjMrMT0tMSsxPTAkOyBsYSBkaXZpc2nDsyDDqXMgZXhhY3RhIl19"
+   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJIYXMgZG9uYXQgZWwgdGVybWUgaW5kZXBlbmRlbnQgc2Vuc2UgYXZhbHVhci4iLCAiSGFzIGF2YWx1YXQgYSAkeD0xJC4gRWwgZGl2aXNvciDDqXMgJHgrMSQsIHF1ZSDDqXMgJHgtKC0xKSQ6ICRhPS0xJC4gQSBsYSByZWdsYSBkZSBSdWZmaW5pIGVzIGZhIHNlcnZpciBsJ29wb3NhdCBkZWwgdGVybWUgaW5kZXBlbmRlbnQgZGVsIGRpdmlzb3I6IHNpIGVsIGRpdmlzb3Igw6lzICR4LWEkLCBlcyBiYWl4YSBtdWx0aXBsaWNhbnQgcGVyICRhJCwgbm8gcGVyICQtYSQuIiwgIiIsICJFbCAkLTEkIMOpcyBlbCB2YWxvciBkZSAkYSQsIG5vIGVsIHJlc2lkdTogZWwgcmVzaWR1IMOpcyAkUCgtMSkkLiJdLCAiZXJyIjogWyJURVJNRV9JTkRFUEVOREVOVF9JR05PUkFUIiwgIlJVRkZJTklfU0lHTkVfQVJSRUwiLCAiIiwgIlJVRkZJTklfU0lHTkVfQVJSRUwiXSwgInJlcyI6IFsiJFAoLTEpPSgtMSleMysxPS0xKzE9MCQ7IGxhIGRpdmlzacOzIMOpcyBleGFjdGEiXX0="
   },
   {
    "id": "330c",
@@ -233,7 +233,7 @@ window.FULL = {
     "$P(2)=2^2+2+5$."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDAsICJkaWFnIjogWyIiLCAiSGFzIGRvbmF0IGVsIHRlcm1lIGluZGVwZW5kZW50IHNlbnNlIGF2YWx1YXItaGkgcmVzLiBUJ2hhcyBkZWl4YXQgZWwgdGVybWUgaW5kZXBlbmRlbnQuIEVuY2FyYSBxdWUgdmFnaSBzb2wsIGZvcm1hIHBhcnQgZGUgbGEgZnVuY2nDsy4iLCAiSGFzIGF2YWx1YXQgYSAkeD0tMiQ6ICQ0LTIrNT03JC4gRWwgZGl2aXNvciDDqXMgJHgtMiQsIG8gc2lndWkgJGE9KzIkLiBBIGxhIHJlZ2xhIGRlIFJ1ZmZpbmkgZXMgZmEgc2VydmlyIGwnb3Bvc2F0IGRlbCB0ZXJtZSBpbmRlcGVuZGVudCBkZWwgZGl2aXNvcjogc2kgZWwgZGl2aXNvciDDqXMgJHgtYSQsIGVzIGJhaXhhIG11bHRpcGxpY2FudCBwZXIgJGEkLCBubyBwZXIgJC1hJC4iLCAiTm8gdG90ZXMgbGVzIGRpdmlzaW9ucyBzw7NuIGV4YWN0ZXM6IGFxdcOtIGVsIHJlc2lkdSBubyDDqXMgemVyby4gQ2FsY3VsYSAkUCgyKSQgaSBjb21wcm92YS1oby4iXSwgImVyciI6IFsiIiwgIlRFUk1FX0lOREVQRU5ERU5UX0lHTk9SQVQiLCAiUlVGRklOSV9TSUdORV9BUlJFTCIsICJSVUZGSU5JX1JFU0lEVV9DT01fUVVPQ0lFTlQiXSwgInJlcyI6IFsiJFAoMik9NCsyKzU9MTEkOyBlbCByZXNpZHUgw6lzICQxMSQiXX0="
+   "clau": "eyJvayI6IDAsICJkaWFnIjogWyIiLCAiSGFzIGRvbmF0IGVsIHRlcm1lIGluZGVwZW5kZW50IHNlbnNlIGF2YWx1YXItaGkgcmVzLiIsICJIYXMgYXZhbHVhdCBhICR4PS0yJDogJDQtMis1PTckLiBFbCBkaXZpc29yIMOpcyAkeC0yJCwgbyBzaWd1aSAkYT0rMiQuIEEgbGEgcmVnbGEgZGUgUnVmZmluaSBlcyBmYSBzZXJ2aXIgbCdvcG9zYXQgZGVsIHRlcm1lIGluZGVwZW5kZW50IGRlbCBkaXZpc29yOiBzaSBlbCBkaXZpc29yIMOpcyAkeC1hJCwgZXMgYmFpeGEgbXVsdGlwbGljYW50IHBlciAkYSQsIG5vIHBlciAkLWEkLiIsICJObyB0b3RlcyBsZXMgZGl2aXNpb25zIHPDs24gZXhhY3RlczogYXF1w60gZWwgcmVzaWR1IG5vIMOpcyB6ZXJvLiBDYWxjdWxhICRQKDIpJCBpIGNvbXByb3ZhLWhvLiJdLCAiZXJyIjogWyIiLCAiVEVSTUVfSU5ERVBFTkRFTlRfSUdOT1JBVCIsICJSVUZGSU5JX1NJR05FX0FSUkVMIiwgIlJVRkZJTklfUkVTSURVX0NPTV9RVU9DSUVOVCJdLCAicmVzIjogWyIkUCgyKT00KzIrNT0xMSQ7IGVsIHJlc2lkdSDDqXMgJDExJCJdfQ=="
   },
   {
    "id": "331a",
@@ -245,8 +245,8 @@ window.FULL = {
    "encapcalament": "Aplica la regla de Ruffini i digues quin és el polinomi quocient d'aquesta divisió.",
    "enunciat": "$(x^2-3x+2):(x-1)$",
    "opcions": [
-    "$x^2-2$",
-    "$x+2$",
+    "$x^2-2x$",
+    "$x-4$",
     "$x-2$",
     "$x-3$"
    ],
@@ -255,7 +255,7 @@ window.FULL = {
     "Baixa el primer coeficient, multiplica'l per l'arrel i suma'l al següent: $-3+1\\cdot1$. Els números de baix, menys l'últim, són els coeficients del quocient."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJFbCBxdW9jaWVudCB0w6kgdW4gZ3JhdSBNRU5ZUyBxdWUgZWwgZGl2aWRlbmQ6IGRlIGdyYXUgMiBlcyBwYXNzYSBhIGdyYXUgMS4gRWwgcXVvY2llbnQgZCd1bmEgZGl2aXNpw7MgZGUgUnVmZmluaSB0w6kgdW4gZ3JhdSBtZW55cyBxdWUgZWwgZGl2aWRlbmQsIG5vIGVsIG1hdGVpeCBncmF1LiIsICJIYXMgYmFpeGF0IHVuICQtMSQgYSBsYSBjYWl4YSBkZSBSdWZmaW5pLiBBbWIgZGl2aXNvciAkeC0xJCBoaSB2YSAkKzEkLiBBIGxhIHJlZ2xhIGRlIFJ1ZmZpbmkgZXMgZmEgc2VydmlyIGwnb3Bvc2F0IGRlbCB0ZXJtZSBpbmRlcGVuZGVudCBkZWwgZGl2aXNvcjogc2kgZWwgZGl2aXNvciDDqXMgJHgtYSQsIGVzIGJhaXhhIG11bHRpcGxpY2FudCBwZXIgJGEkLCBubyBwZXIgJC1hJC4iLCAiIiwgIkhhcyBjb3BpYXQgZWwgY29lZmljaWVudCAkLTMkIGRlbCBkaXZpZGVuZC4gQSBSdWZmaW5pLCBlbCBzZWdvbiBjb2VmaWNpZW50IGRlbCBxdW9jaWVudCDDqXMgJC0zKzE9LTIkLiJdLCAiZXJyIjogWyJSVUZGSU5JX1FVT0NJRU5UX0dSQVUiLCAiUlVGRklOSV9TSUdORV9BUlJFTCIsICIiLCAiUlVGRklOSV9QQVNfTUFMIl0sICJyZXMiOiBbIlJ1ZmZpbmkgYW1iICRhPTEkOiAkMSQsICQtMysxPS0yJCwgJDIrKC0yKT0wJC4gUXVvY2llbnQgJHgtMiQgaSByZXNpZHUgJDAkLiJdfQ=="
+   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJFbCBxdW9jaWVudCB0w6kgdW4gZ3JhdSBtZW55cyBxdWUgZWwgZGl2aWRlbmQ6IGRlIGdyYXUgJDIkIGVzIHBhc3NhIGEgZ3JhdSAkMSQuIiwgIkhhcyBmZXQgc2VydmlyIGwnYXJyZWwgJC0xJC4gQW1iIGVsIGRpdmlzb3IgJHgtMSQsIGwnYXJyZWwgw6lzICQxJC4iLCAiIiwgIkhhcyBjb3BpYXQgZWwgY29lZmljaWVudCAkLTMkIGRlbCBkaXZpZGVuZC4gQSBSdWZmaW5pLCBlbCBzZWdvbiBjb2VmaWNpZW50IGRlbCBxdW9jaWVudCDDqXMgJC0zKzE9LTIkLiJdLCAiZXJyIjogWyJSVUZGSU5JX1FVT0NJRU5UX0dSQVUiLCAiUlVGRklOSV9TSUdORV9BUlJFTCIsICIiLCAiUlVGRklOSV9QQVNfTUFMIl0sICJyZXMiOiBbIlJ1ZmZpbmkgYW1iICRhPTEkOiAkMSQsICQtMysxPS0yJCwgJDIrKC0yKT0wJC4gUXVvY2llbnQgJHgtMiQgaSByZXNpZHUgJDAkLiJdfQ=="
   },
   {
    "id": "65a",
@@ -313,7 +313,7 @@ window.FULL = {
    "opcions": [
     "$\\text{quocient: }x^{4}+x^{3}+x^{2}+3x+9\\text{; residu: }11$",
     "$\\text{quocient: }x^{4}-3x^{3}+5x^{2}-9x+21\\text{; residu: }-49$",
-    "$\\text{quocient: }2x^{4}+x^{3}+x^{2}+3x+9\\text{; residu: }11$",
+    "$\\text{quocient: }x^{5}+x^{4}+x^{3}+3x^{2}+9x\\text{; residu: }11$",
     "$\\text{quocient: }x^{4}+x^{3}+x^{2}+3x+9\\text{; residu: }-11$"
    ],
    "pistes": [
@@ -333,7 +333,7 @@ window.FULL = {
    "encapcalament": "Calcula, aplicant la regla de Ruffini.",
    "enunciat": "$(x^4+2x^2-x-3):(x+1)$",
    "opcions": [
-    "$\\text{quocient: }2x^{3}-x^{2}+3x-4\\text{; residu: }1$",
+    "$\\text{quocient: }x^{4}-x^{3}+3x^{2}-4x\\text{; residu: }1$",
     "$\\text{quocient: }x^{3}-x^{2}+3x-4\\text{; residu: }-1$",
     "$\\text{quocient: }x^{3}+x^{2}+3x+2\\text{; residu: }-1$",
     "$\\text{quocient: }x^{3}-x^{2}+3x-4\\text{; residu: }1$"
@@ -356,7 +356,7 @@ window.FULL = {
    "enunciat": "$(2x^4-x^3+x+3):(x-3)$",
    "opcions": [
     "$\\text{quocient: }2x^{3}+5x^{2}+15x+46\\text{; residu: }-141$",
-    "$\\text{quocient: }3x^{3}+5x^{2}+15x+46\\text{; residu: }141$",
+    "$\\text{quocient: }2x^{4}+5x^{3}+15x^{2}+46x\\text{; residu: }141$",
     "$\\text{quocient: }2x^{3}-7x^{2}+21x-62\\text{; residu: }189$",
     "$\\text{quocient: }2x^{3}+5x^{2}+15x+46\\text{; residu: }141$"
    ],
@@ -378,7 +378,7 @@ window.FULL = {
    "enunciat": "$(x^3-8x+x^2-7):(x+2)$",
    "opcions": [
     "$\\text{quocient: }x^{2}-x-6\\text{; residu: }5$",
-    "$\\text{quocient: }2x^{2}-x-6\\text{; residu: }5$",
+    "$\\text{quocient: }x^{3}-x^{2}-6x\\text{; residu: }5$",
     "$\\text{quocient: }x^{2}-x-6\\text{; residu: }-5$",
     "$\\text{quocient: }x^{2}+3x-2\\text{; residu: }-11$"
    ],
@@ -400,7 +400,7 @@ window.FULL = {
    "enunciat": "$(x^3-4x^2+6x-9):(x+4)$",
    "opcions": [
     "$\\text{quocient: }x^{2}-8x+38\\text{; residu: }-161$",
-    "$\\text{quocient: }2x^{2}-8x+38\\text{; residu: }-161$",
+    "$\\text{quocient: }x^{3}-8x^{2}+38x\\text{; residu: }-161$",
     "$\\text{quocient: }x^{2}+6\\text{; residu: }15$",
     "$\\text{quocient: }x^{2}-8x+38\\text{; residu: }161$"
    ],
@@ -443,7 +443,7 @@ window.FULL = {
    "encapcalament": "Calcula el quocient i el residu de les divisions de polinomis següents.",
    "enunciat": "$(-3-x^5):(x+2)$",
    "opcions": [
-    "$\\text{quocient: }-x^{4}+3x^{3}-4x^{2}+8x-16\\text{; residu: }29$",
+    "$\\text{quocient: }-x^{5}+2x^{4}-4x^{3}+8x^{2}-16x\\text{; residu: }29$",
     "$\\text{quocient: }-x^{4}+2x^{3}-4x^{2}+8x-16\\text{; residu: }29$",
     "$\\text{quocient: }-x^{4}-2x^{3}-4x^{2}-8x-16\\text{; residu: }-35$",
     "$\\text{quocient: }-x^{4}+2x^{3}-4x^{2}+8x-16\\text{; residu: }-29$"
@@ -453,7 +453,7 @@ window.FULL = {
     "Aplica Ruffini amb l'arrel $-2$."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJFbCBxdW9jaWVudCBubyDDqXMgY29ycmVjdGU6IHJldmlzYSBlbCB0ZXJtZSBkZSBncmF1ICQzJC4iLCAiIiwgIlNpIGVsIGRpdmlzb3Igw6lzICR4KzIkLCBsJ2FycmVsIHBlciBSdWZmaW5pIMOpcyAkLTIkLCBubyAkMiQuIiwgIkVsIHJlc2lkdSB0w6kgZWwgc2lnbmUgY2FudmlhdC4iXSwgImVyciI6IFsiUlVGRklOSV9RVU9DSUVOVF9HUkFVIiwgIiIsICJSVUZGSU5JX1NJR05FX0FSUkVMIiwgIkRJVklTSU9fUVVPQ0lFTlRfUkVTSURVX0NBTlZJQVRTIl0sICJyZXMiOiBbIlF1b2NpZW50ICQteF57NH0rMnheezN9LTR4XnsyfSs4eC0xNiQgaSByZXNpZHUgJDI5JCJdfQ=="
+   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJFbCBxdW9jaWVudCB0w6kgdW4gZ3JhdSBkZSBtw6lzOiBlbCBkaXZpZGVuZCDDqXMgZGUgZ3JhdSAkNSQsIGkgZWwgcXVvY2llbnQgaGEgZGUgc2VyIGRlIGdyYXUgJDQkLiIsICIiLCAiU2kgZWwgZGl2aXNvciDDqXMgJHgrMiQsIGwnYXJyZWwgcGVyIFJ1ZmZpbmkgw6lzICQtMiQsIG5vICQyJC4iLCAiRWwgcmVzaWR1IHTDqSBlbCBzaWduZSBjYW52aWF0LiJdLCAiZXJyIjogWyJSVUZGSU5JX1FVT0NJRU5UX0dSQVUiLCAiIiwgIlJVRkZJTklfU0lHTkVfQVJSRUwiLCAiRElWSVNJT19RVU9DSUVOVF9SRVNJRFVfQ0FOVklBVFMiXSwgInJlcyI6IFsiUXVvY2llbnQgJC14Xns0fSsyeF57M30tNHheezJ9Kzh4LTE2JCBpIHJlc2lkdSAkMjkkIl19"
   },
   {
    "id": "68c",
@@ -472,10 +472,10 @@ window.FULL = {
    ],
    "pistes": [
     "El divisor $-x-1=-(x+1)$ no és de la forma $x-a$ directa: reescriu-lo com $-(x+1)$.",
-    "Divideix $-3x^6+2x^5-x^4$ i $-x-1$ pel mateix factor $-1$: $(3x^6-2x^5+x^4):(x+1)$, i aplica Ruffini amb l'arrel $-1$."
+    "Divideix $-3x^6+2x^5-x^4$ i $-x-1$ pel mateix factor $-1$: $(3x^6-2x^5+x^4):(x+1)$, i aplica Ruffini amb l'arrel $-1$. El quocient ja és el bo; el residu, canvia'l de signe."
    ],
    "nota": "El divisor $-x-1$ té el coeficient de $x$ negatiu: es reescriu com $-(x+1)$, dividint dividend i divisor pel mateix factor $-1$, i s'aplica Ruffini amb l'arrel $-1$.",
-   "clau": "eyJvayI6IDMsICJkaWFnIjogWyJIYXMgYXBsaWNhdCBSdWZmaW5pIGRpcmVjdGFtZW50IGFtYiBsJ2FycmVsICQtMSQgc2Vuc2UgcmVlc2NyaXVyZSBhYmFucyBlbCBkaXZpc29yICQteC0xJCBjb20gJC0oeCsxKSQ6IGNhbCBjYW52aWFyIGRlIHNpZ25lIGVsIGRpdmlkZW5kIGkgZWwgcXVvY2llbnQgZmluYWwuIiwgIkVsIHJlc2lkdSB0w6kgZWwgc2lnbmUgY2FudmlhdC4iLCAiSGFzIGZldCBzZXJ2aXIgbCdhcnJlbCAkMSQgZW4gbGxvYyBkZSAkLTEkOiBlbCBkaXZpc29yICQteC0xJCBlcXVpdmFsIGEgJC0oeCsxKSQsIGFtYiBhcnJlbCAkLTEkLiIsICIiXSwgImVyciI6IFsiRkFDVE9SX0NPTVVfU0lHTkUiLCAiRElWSVNJT19RVU9DSUVOVF9SRVNJRFVfQ0FOVklBVFMiLCAiUlVGRklOSV9TSUdORV9BUlJFTCIsICIiXSwgInJlcyI6IFsiJCgtM3heNisyeF41LXheNCk6KC14LTEpPSgzeF42LTJ4XjUreF40KTooeCsxKSQ7IHBlciBSdWZmaW5pIGFtYiBhcnJlbCAkLTEkOiBxdW9jaWVudCAkM3heezV9LTV4Xns0fSs2eF57M30tNnheezJ9KzZ4LTYkIGkgcmVzaWR1ICQtNiQiXX0="
+   "clau": "eyJvayI6IDMsICJkaWFnIjogWyJIYXMgZGl2aWRpdCBlbnRyZSAkeCsxJC4gRWwgZGl2aXNvciDDqXMgJC14LTE9LSh4KzEpJDogZmFsdGEgY2FudmlhciBlbCBzaWduZSBkZWwgcXVvY2llbnQuIiwgIkFxdWVzdCDDqXMgZWwgcmVzaWR1IGRlICQoM3heNi0yeF41K3heNCk6KHgrMSkkLiBIYXMgY2FudmlhdCBlbCBzaWduZSBkZWwgZGl2aWRlbmQsIGkgZWwgcmVzaWR1IHRhbWLDqSBjYW52aWEgZGUgc2lnbmUuIiwgIkhhcyBmZXQgc2VydmlyIGwnYXJyZWwgJDEkIGVuIGxsb2MgZGUgJC0xJDogZWwgZGl2aXNvciAkLXgtMSQgZXF1aXZhbCBhICQtKHgrMSkkLCBhbWIgYXJyZWwgJC0xJC4iLCAiIl0sICJlcnIiOiBbIkZBQ1RPUl9DT01VX1NJR05FIiwgIkRJVklTSU9fUVVPQ0lFTlRfUkVTSURVX0NBTlZJQVRTIiwgIlJVRkZJTklfU0lHTkVfQVJSRUwiLCAiIl0sICJyZXMiOiBbIiQoLTN4XjYrMnheNS14XjQpOigteC0xKSQgdMOpIGVsIG1hdGVpeCBxdW9jaWVudCBxdWUgJCgzeF42LTJ4XjUreF40KTooeCsxKSQuIFBlciBSdWZmaW5pLCBhbWIgbCdhcnJlbCAkLTEkOiBxdW9jaWVudCAkM3heezV9LTV4Xns0fSs2eF57M30tNnheezJ9KzZ4LTYkIGkgcmVzaWR1ICQ2JC4iLCAiSGVtIGNhbnZpYXQgZWwgc2lnbmUgZGVsIGRpdmlkZW5kOiBlbCByZXNpZHUgZGUgbGEgZGl2aXNpw7MgZGUgbCdlbnVuY2lhdCDDqXMgJC02JC4iXX0="
   },
   {
    "id": "68d",
@@ -494,10 +494,10 @@ window.FULL = {
    ],
    "pistes": [
     "El divisor $3-x=-(x-3)$: reescriu-lo abans d'aplicar Ruffini.",
-    "$(1+3x^3-6x^6-9x^2):(3-x)=(6x^6-3x^3+9x^2-1):(x-3)$ (dividend i divisor multiplicats per $-1$). Aplica Ruffini amb l'arrel $3$."
+    "$(1+3x^3-6x^6-9x^2):(3-x)=(6x^6-3x^3+9x^2-1):(x-3)$ (dividend i divisor multiplicats per $-1$). Aplica Ruffini amb l'arrel $3$. El quocient ja és el bo; el residu, canvia'l de signe."
    ],
-   "nota": "Igual que a l'apartat c) de l'exercici 67, el divisor $3-x$ té el signe de $x$ canviat: cal reescriure'l com $-(x-3)$ abans d'aplicar Ruffini.",
-   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJFbCB0ZXJtZSBkZSBncmF1ICQxJCBkZWwgcXVvY2llbnQgbm8gw6lzIGNvcnJlY3RlOiByZXZpc2EgZWwgcGFzIGNvcnJlc3BvbmVudCBkZSBsYSB0YXVsYSBkZSBSdWZmaW5pLiIsICJFbCBkaXZpc29yICQzLXg9LSh4LTMpJDogaGFzIGRpdmlkaXQgZGlyZWN0YW1lbnQgc2Vuc2UgcmVlc2NyaXVyZSBlbCBkaXZpc29yLCBpIHQnaGFzIGRlaXhhdCBlbCBjYW52aSBkZSBzaWduZSBkZWwgcXVvY2llbnQuIiwgIiIsICJFbCByZXNpZHUgdMOpIGVsIHNpZ25lIGNhbnZpYXQuIl0sICJlcnIiOiBbIlJVRkZJTklfUEFTX01BTCIsICJGQUNUT1JfQ09NVV9TSUdORSIsICIiLCAiRElWSVNJT19RVU9DSUVOVF9SRVNJRFVfQ0FOVklBVFMiXSwgInJlcyI6IFsiUmVlc2NyaXZpbnQgZWwgZGl2aXNvciwgJCgxKzN4XjMtNnheNi05eF4yKTooMy14KSQgZG9uYSBwZXIgUnVmZmluaSBxdW9jaWVudCAkNnheezV9KzE4eF57NH0rNTR4XnszfSsxNTl4XnsyfSs0ODZ4KzE0NTgkIGkgcmVzaWR1ICQtNDM3MyQiXX0="
+   "nota": "Igual que a l'apartat d) de l'exercici 67, el divisor $3-x$ té el signe de $x$ canviat: cal reescriure'l com $-(x-3)$ abans d'aplicar Ruffini.",
+   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJFbCB0ZXJtZSBkZSBncmF1ICQxJCBkZWwgcXVvY2llbnQgbm8gw6lzIGNvcnJlY3RlOiByZXZpc2EgZWwgcGFzIGNvcnJlc3BvbmVudCBkZSBsYSB0YXVsYSBkZSBSdWZmaW5pLiIsICJFbCBkaXZpc29yICQzLXg9LSh4LTMpJDogaGFzIGRpdmlkaXQgZGlyZWN0YW1lbnQgc2Vuc2UgcmVlc2NyaXVyZSBlbCBkaXZpc29yLCBpIHQnaGFzIGRlaXhhdCBlbCBjYW52aSBkZSBzaWduZSBkZWwgcXVvY2llbnQuIiwgIiIsICJBcXVlc3Qgw6lzIGVsIHJlc2lkdSBkZSAkKDZ4XjYtM3heMys5eF4yLTEpOih4LTMpJC4gSGFzIGNhbnZpYXQgZWwgc2lnbmUgZGVsIGRpdmlkZW5kLCBpIGVsIHJlc2lkdSB0YW1iw6kgY2FudmlhIGRlIHNpZ25lLiJdLCAiZXJyIjogWyJSVUZGSU5JX1BBU19NQUwiLCAiRkFDVE9SX0NPTVVfU0lHTkUiLCAiIiwgIkRJVklTSU9fUVVPQ0lFTlRfUkVTSURVX0NBTlZJQVRTIl0sICJyZXMiOiBbIiQoMSszeF4zLTZ4XjYtOXheMik6KDMteCkkIHTDqSBlbCBtYXRlaXggcXVvY2llbnQgcXVlICQoNnheNi0zeF4zKzl4XjItMSk6KHgtMykkLiBQZXIgUnVmZmluaSwgYW1iIGwnYXJyZWwgJDMkOiBxdW9jaWVudCAkNnheezV9KzE4eF57NH0rNTR4XnszfSsxNTl4XnsyfSs0ODZ4KzE0NTgkIGkgcmVzaWR1ICQ0MzczJC4iLCAiSGVtIGNhbnZpYXQgZWwgc2lnbmUgZGVsIGRpdmlkZW5kOiBlbCByZXNpZHUgZGUgbGEgZGl2aXNpw7MgZGUgbCdlbnVuY2lhdCDDqXMgJC00MzczJC4iXX0="
   },
   {
    "id": "67a",
@@ -510,7 +510,7 @@ window.FULL = {
    "enunciat": "$(4x^7-2x^3+x^5):(x+2)$",
    "opcions": [
     "$\\text{quocient: }4x^{6}-8x^{5}+17x^{4}-34x^{3}+66x^{2}-132x+264\\text{; residu: }528$",
-    "$\\text{quocient: }5x^{6}-8x^{5}+17x^{4}-34x^{3}+66x^{2}-132x+264\\text{; residu: }-528$",
+    "$\\text{quocient: }4x^{7}-8x^{6}+17x^{5}-34x^{4}+66x^{3}-132x^{2}+264x\\text{; residu: }-528$",
     "$\\text{quocient: }4x^{6}+8x^{5}+17x^{4}+34x^{3}+66x^{2}+132x+264\\text{; residu: }528$",
     "$\\text{quocient: }4x^{6}-8x^{5}+17x^{4}-34x^{3}+66x^{2}-132x+264\\text{; residu: }-528$"
    ],
@@ -519,7 +519,7 @@ window.FULL = {
     "Aplica Ruffini amb l'arrel $-2$: baixa, multiplica, suma, i repeteix."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDMsICJkaWFnIjogWyJFbCByZXNpZHUgdMOpIGVsIHNpZ25lIGNhbnZpYXQ6IHJldmlzYSBsJ8O6bHRpbWEgc3VtYSBkZSBsYSB0YXVsYS4iLCAiRWwgcXVvY2llbnQgdMOpIHVuIGdyYXUgZGUgbcOpczogZW4gZGl2aWRpciBwZXIgdW4gYmlub21pIGRlIGdyYXUgJDEkLCBlbCBxdW9jaWVudCBoYSBkZSB0ZW5pciB1biBncmF1IG1lbnlzIHF1ZSBlbCBkaXZpZGVuZC4iLCAiU2kgZWwgZGl2aXNvciDDqXMgJHgtKC0yKSQsIGwnYXJyZWwgYW1iIHF1w6ggZXMgbXVsdGlwbGljYSBhIFJ1ZmZpbmkgw6lzICQtMiQsIG5vICQyJC4iLCAiIl0sICJlcnIiOiBbIkRJVklTSU9fUVVPQ0lFTlRfUkVTSURVX0NBTlZJQVRTIiwgIlJVRkZJTklfUVVPQ0lFTlRfR1JBVSIsICJSVUZGSU5JX1NJR05FX0FSUkVMIiwgIiJdLCAicmVzIjogWyJRdW9jaWVudCAkNHheezZ9LTh4Xns1fSsxN3heezR9LTM0eF57M30rNjZ4XnsyfS0xMzJ4KzI2NCQgaSByZXNpZHUgJC01MjgkIl19"
+   "clau": "eyJvayI6IDMsICJkaWFnIjogWyJFbCByZXNpZHUgdMOpIGVsIHNpZ25lIGNhbnZpYXQ6IHJldmlzYSBsJ8O6bHRpbWEgc3VtYSBkZSBsYSB0YXVsYS4iLCAiRWwgcXVvY2llbnQgdMOpIHVuIGdyYXUgZGUgbcOpczogZW4gZGl2aWRpciBwZXIgdW4gYmlub21pIGRlIGdyYXUgJDEkLCBlbCBxdW9jaWVudCBoYSBkZSB0ZW5pciB1biBncmF1IG1lbnlzIHF1ZSBlbCBkaXZpZGVuZC4iLCAiU2kgZWwgZGl2aXNvciDDqXMgJHgrMiQsIGwnYXJyZWwgYW1iIHF1w6ggZXMgbXVsdGlwbGljYSBhIFJ1ZmZpbmkgw6lzICQtMiQsIG5vICQyJC4iLCAiIl0sICJlcnIiOiBbIkRJVklTSU9fUVVPQ0lFTlRfUkVTSURVX0NBTlZJQVRTIiwgIlJVRkZJTklfUVVPQ0lFTlRfR1JBVSIsICJSVUZGSU5JX1NJR05FX0FSUkVMIiwgIiJdLCAicmVzIjogWyJRdW9jaWVudCAkNHheezZ9LTh4Xns1fSsxN3heezR9LTM0eF57M30rNjZ4XnsyfS0xMzJ4KzI2NCQgaSByZXNpZHUgJC01MjgkIl19"
   },
   {
    "id": "67b",
@@ -531,7 +531,7 @@ window.FULL = {
    "encapcalament": "Fes les divisions següents mitjançant la regla de Ruffini.",
    "enunciat": "$(1-x^5):(x-1)$",
    "opcions": [
-    "$\\text{quocient: }-x^{3}-x^{2}-x-1\\text{; residu: }0$",
+    "$\\text{quocient: }-x^{5}-x^{4}-x^{3}-x^{2}-x\\text{; residu: }0$",
     "$\\text{quocient: }-x^{4}-x^{3}-x^{2}-x-1\\text{; residu: }1$",
     "$\\text{quocient: }-x^{4}-x^{3}-x^{2}-x-1\\text{; residu: }0$",
     "$\\text{quocient: }-x^{4}+x^{3}-x^{2}+x-1\\text{; residu: }2$"
@@ -541,7 +541,7 @@ window.FULL = {
     "Aplica Ruffini amb l'arrel $1$: baixa, multiplica, suma, i repeteix."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJFbCBxdW9jaWVudCB0w6kgdW4gZ3JhdSBkZSBtw6lzOiBlbiBkaXZpZGlyIHBlciB1biBiaW5vbWkgZGUgZ3JhdSAkMSQsIGVsIHF1b2NpZW50IGhhIGRlIHRlbmlyIHVuIGdyYXUgbWVueXMgcXVlIGVsIGRpdmlkZW5kLiIsICJMJ8O6bHRpbWEgc3VtYSBkZSBsYSB0YXVsYSBubyDDqXMgY29ycmVjdGE6IHJldmlzYSBlbCBkYXJyZXIgcGFzIGRlIFJ1ZmZpbmkuIiwgIiIsICJTaSBlbCBkaXZpc29yIMOpcyAkeC0oMSkkLCBsJ2FycmVsIGFtYiBxdcOoIGVzIG11bHRpcGxpY2EgYSBSdWZmaW5pIMOpcyAkMSQsIG5vICQtMSQuIl0sICJlcnIiOiBbIlJVRkZJTklfUVVPQ0lFTlRfR1JBVSIsICJSVUZGSU5JX1BBU19NQUwiLCAiIiwgIlJVRkZJTklfU0lHTkVfQVJSRUwiXSwgInJlcyI6IFsiUXVvY2llbnQgJC14Xns0fS14XnszfS14XnsyfS14LTEkIGkgcmVzaWR1ICQwJCJdfQ=="
+   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJFbCBxdW9jaWVudCB0w6kgdW4gZ3JhdSBkZSBtw6lzOiBlbiBkaXZpZGlyIHBlciB1biBiaW5vbWkgZGUgZ3JhdSAkMSQsIGVsIHF1b2NpZW50IGhhIGRlIHRlbmlyIHVuIGdyYXUgbWVueXMgcXVlIGVsIGRpdmlkZW5kLiIsICJMJ8O6bHRpbWEgc3VtYSBkZSBsYSB0YXVsYSBubyDDqXMgY29ycmVjdGE6IHJldmlzYSBlbCBkYXJyZXIgcGFzIGRlIFJ1ZmZpbmkuIiwgIiIsICJTaSBlbCBkaXZpc29yIMOpcyAkeC0xJCwgbCdhcnJlbCBhbWIgcXXDqCBlcyBtdWx0aXBsaWNhIGEgUnVmZmluaSDDqXMgJDEkLCBubyAkLTEkLiJdLCAiZXJyIjogWyJSVUZGSU5JX1FVT0NJRU5UX0dSQVUiLCAiUlVGRklOSV9QQVNfTUFMIiwgIiIsICJSVUZGSU5JX1NJR05FX0FSUkVMIl0sICJyZXMiOiBbIlF1b2NpZW50ICQteF57NH0teF57M30teF57Mn0teC0xJCBpIHJlc2lkdSAkMCQiXX0="
   },
   {
    "id": "67c",
@@ -556,14 +556,14 @@ window.FULL = {
     "$\\text{quocient: }6x^{5}-7x^{4}+7x^{3}-7x^{2}+9x-6\\text{; residu: }-6$",
     "$\\text{quocient: }6x^{5}+5x^{4}+5x^{3}+5x^{2}+7x+10\\text{; residu: }10$",
     "$\\text{quocient: }6x^{5}-7x^{4}+7x^{3}-7x^{2}+9x-6\\text{; residu: }6$",
-    "$\\text{quocient: }7x^{5}-7x^{4}+7x^{3}-7x^{2}+9x-6\\text{; residu: }6$"
+    "$\\text{quocient: }6x^{6}-7x^{5}+7x^{4}-7x^{3}+9x^{2}-6x\\text{; residu: }6$"
    ],
    "pistes": [
     "Escriu primer el dividend ordenat de grau més gran a més petit, amb un $0$ als graus que no hi surten.",
     "Aplica Ruffini amb l'arrel $-1$: baixa, multiplica, suma, i repeteix."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJFbCByZXNpZHUgdMOpIGVsIHNpZ25lIGNhbnZpYXQ6IHJldmlzYSBsJ8O6bHRpbWEgc3VtYSBkZSBsYSB0YXVsYS4iLCAiU2kgZWwgZGl2aXNvciDDqXMgJHgtKC0xKSQsIGwnYXJyZWwgYW1iIHF1w6ggZXMgbXVsdGlwbGljYSBhIFJ1ZmZpbmkgw6lzICQtMSQsIG5vICQxJC4iLCAiIiwgIkVsIHF1b2NpZW50IHTDqSB1biBncmF1IGRlIG3DqXM6IGVuIGRpdmlkaXIgcGVyIHVuIGJpbm9taSBkZSBncmF1ICQxJCwgZWwgcXVvY2llbnQgaGEgZGUgdGVuaXIgdW4gZ3JhdSBtZW55cyBxdWUgZWwgZGl2aWRlbmQuIl0sICJlcnIiOiBbIkRJVklTSU9fUVVPQ0lFTlRfUkVTSURVX0NBTlZJQVRTIiwgIlJVRkZJTklfU0lHTkVfQVJSRUwiLCAiIiwgIlJVRkZJTklfUVVPQ0lFTlRfR1JBVSJdLCAicmVzIjogWyJRdW9jaWVudCAkNnheezV9LTd4Xns0fSs3eF57M30tN3heezJ9Kzl4LTYkIGkgcmVzaWR1ICQ2JCJdfQ=="
+   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJFbCByZXNpZHUgdMOpIGVsIHNpZ25lIGNhbnZpYXQ6IHJldmlzYSBsJ8O6bHRpbWEgc3VtYSBkZSBsYSB0YXVsYS4iLCAiU2kgZWwgZGl2aXNvciDDqXMgJHgrMSQsIGwnYXJyZWwgYW1iIHF1w6ggZXMgbXVsdGlwbGljYSBhIFJ1ZmZpbmkgw6lzICQtMSQsIG5vICQxJC4iLCAiIiwgIkVsIHF1b2NpZW50IHTDqSB1biBncmF1IGRlIG3DqXM6IGVuIGRpdmlkaXIgcGVyIHVuIGJpbm9taSBkZSBncmF1ICQxJCwgZWwgcXVvY2llbnQgaGEgZGUgdGVuaXIgdW4gZ3JhdSBtZW55cyBxdWUgZWwgZGl2aWRlbmQuIl0sICJlcnIiOiBbIkRJVklTSU9fUVVPQ0lFTlRfUkVTSURVX0NBTlZJQVRTIiwgIlJVRkZJTklfU0lHTkVfQVJSRUwiLCAiIiwgIlJVRkZJTklfUVVPQ0lFTlRfR1JBVSJdLCAicmVzIjogWyJRdW9jaWVudCAkNnheezV9LTd4Xns0fSs3eF57M30tN3heezJ9Kzl4LTYkIGkgcmVzaWR1ICQ2JCJdfQ=="
   },
   {
    "id": "67d",
@@ -578,14 +578,14 @@ window.FULL = {
     "$\\text{quocient: }2x+3\\text{; residu: }0$",
     "$\\text{quocient: }-x-3\\text{; residu: }0$",
     "$\\text{quocient: }x+3\\text{; residu: }0$",
-    "$\\text{quocient: }x+4\\text{; residu: }0$"
+    "$\\text{quocient: }x-3\\text{; residu: }0$"
    ],
    "pistes": [
     "El divisor $3-x$ no és de la forma $x-a$ directa: reescriu-lo com $3-x=-(x-3)$.",
     "$(9-x^2):(3-x)=(x^2-9):(x-3)$ (el signe es cancel·la a numerador i denominador). Aplica Ruffini amb l'arrel $3$."
    ],
    "nota": "El divisor $3-x$ té el signe de $x$ canviat respecte a la forma habitual $x-a$: per fer-lo servir amb Ruffini cal reescriure'l primer com $-(x-3)$, dividint $9-x^2$ i $3-x$ pel mateix factor $-1$ (el quocient de la divisió no canvia).",
-   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJFbCB0ZXJtZSBkZSBncmF1ICQxJCBkZWwgcXVvY2llbnQgbm8gw6lzIGNvcnJlY3RlOiByZXZpc2EgbGEgdGF1bGEgZGUgUnVmZmluaSBwYXMgYSBwYXMuIiwgIkVsIGRpdmlzb3Igw6lzICQzLXg9LSh4LTMpJDogY2FsIGFwbGljYXIgUnVmZmluaSBhbWIgbCdhcnJlbCAkMyQgc29icmUgJHheMi05JCAobCdvcG9zYXQgZGVsIGRpdmlkZW5kKSBpIGRlc3Byw6lzIHRvcm5hciBhIGNhbnZpYXIgZWwgc2lnbmUgZGVsIHF1b2NpZW50LiBUJ2hhcyBkZWl4YXQgYXF1ZXN0IHNlZ29uIGNhbnZpIGRlIHNpZ25lLiIsICIiLCAiSGFzIGFwbGljYXQgUnVmZmluaSBhbWIgbCdhcnJlbCAkLTMkIGVuIGxsb2MgZGUgJDMkOiBlbCBkaXZpc29yICQzLXgkIGVxdWl2YWwgYSAkLSh4LTMpJCwgYW1iIGFycmVsICQzJC4iXSwgImVyciI6IFsiUlVGRklOSV9QQVNfTUFMIiwgIkZBQ1RPUl9DT01VX1NJR05FIiwgIiIsICJSVUZGSU5JX1NJR05FX0FSUkVMIl0sICJyZXMiOiBbIiQoOS14XjIpOigzLXgpPSh4XjItOSk6KHgtMykkLCBpIHBlciBSdWZmaW5pIGFtYiBhcnJlbCAkMyQgc3VydCBxdW9jaWVudCAkeCszJCBpIHJlc2lkdSAkMCQiXX0="
+   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJFbCB0ZXJtZSBkZSBncmF1ICQxJCBkZWwgcXVvY2llbnQgbm8gw6lzIGNvcnJlY3RlOiByZXZpc2EgbGEgdGF1bGEgZGUgUnVmZmluaSBwYXMgYSBwYXMuIiwgIkhhcyBkaXZpZGl0IGVudHJlICR4LTMkLiBFbCBkaXZpc29yIMOpcyAkMy14PS0oeC0zKSQ6IGZhbHRhIGNhbnZpYXIgZWwgc2lnbmUgZGVsIHF1b2NpZW50LiIsICIiLCAiSGFzIGFwbGljYXQgUnVmZmluaSBhbWIgbCdhcnJlbCAkLTMkIGVuIGxsb2MgZGUgJDMkOiBlbCBkaXZpc29yICQzLXgkIGVxdWl2YWwgYSAkLSh4LTMpJCwgYW1iIGFycmVsICQzJC4iXSwgImVyciI6IFsiUlVGRklOSV9QQVNfTUFMIiwgIkZBQ1RPUl9DT01VX1NJR05FIiwgIiIsICJSVUZGSU5JX1NJR05FX0FSUkVMIl0sICJyZXMiOiBbIiQoOS14XjIpOigzLXgpPSh4XjItOSk6KHgtMykkLCBpIHBlciBSdWZmaW5pIGFtYiBhcnJlbCAkMyQgc3VydCBxdW9jaWVudCAkeCszJCBpIHJlc2lkdSAkMCQiXX0="
   },
   {
    "id": "67e",
@@ -598,7 +598,7 @@ window.FULL = {
    "enunciat": "$(x^3-2x+6):(2x-2)$",
    "opcions": [
     "$\\text{quocient: }x^{2}+x-1\\text{; residu: }5$",
-    "$\\text{quocient: }-x^{2}-x+1\\text{; residu: }5$",
+    "$\\text{quocient: }\\dfrac{1}{2}x^{2}-\\dfrac{1}{2}x-\\dfrac{1}{2}\\text{; residu: }7$",
     "$\\text{quocient: }\\dfrac{1}{2}x^{2}+\\dfrac{1}{2}x-\\dfrac{1}{2}\\text{; residu: }-5$",
     "$\\text{quocient: }\\dfrac{1}{2}x^{2}+\\dfrac{1}{2}x-\\dfrac{1}{2}\\text{; residu: }5$"
    ],
@@ -606,7 +606,7 @@ window.FULL = {
     "El divisor $2x-2=2(x-1)$ no té coeficient líder $1$: treu-ne el factor $2$ abans d'aplicar Ruffini.",
     "Aplica Ruffini a $(x^3-2x+6):(x-1)$ amb arrel $1$, i divideix després el quocient obtingut entre $2$ (el residu no canvia)."
    ],
-   "nota": "El divisor $2x-2$ té coeficient líder $2$, no $1$: la regla de Ruffini \"pura\" només s'aplica directament a divisors $x-a$. Es resol traient-ne el factor comú, $2x-2=2(x-1)$, aplicant Ruffini amb $(x-1)$, i dividint el quocient resultant entre $2$ (el residu es manté igual).",
+   "nota": "El divisor $2x-2$ té coeficient líder $2$, no $1$: la regla de Ruffini «pura» només s'aplica directament a divisors $x-a$. Es resol traient-ne el factor comú, $2x-2=2(x-1)$, aplicant Ruffini amb $(x-1)$, i dividint el quocient resultant entre $2$ (el residu es manté igual).",
    "clau": "eyJvayI6IDMsICJkaWFnIjogWyJIYXMgYXBsaWNhdCBSdWZmaW5pIGFtYiBsJ2FycmVsICQxJCAoZGUgJHgtMSQpIHBlcsOyIHNlbnNlIHRlbmlyIGVuIGNvbXB0ZSBxdWUgZWwgZGl2aXNvciDDqXMgJDJ4LTI9Mih4LTEpJCwgbm8gJHgtMSQ6IGVsIHF1b2NpZW50IGZpbmFsIHMnaGEgZGUgZGl2aWRpciBwZXIgJDIkLiIsICJIYXMgYXBsaWNhdCBSdWZmaW5pIGFtYiBsJ2FycmVsICQtMSQgZW4gbGxvYyBkZSAkMSQ6IGVsIGZhY3RvciDDqXMgJCh4LTEpJCwgbm8gJCh4KzEpJC4iLCAiRWwgcmVzaWR1IHTDqSBlbCBzaWduZSBjYW52aWF0LiIsICIiXSwgImVyciI6IFsiUlVGRklOSV9ESVZJU09SX05PX01PTklDIiwgIlJVRkZJTklfU0lHTkVfQVJSRUwiLCAiRElWSVNJT19RVU9DSUVOVF9SRVNJRFVfQ0FOVklBVFMiLCAiIl0sICJyZXMiOiBbIiQoeF4zLTJ4KzYpOih4LTEpJCBwZXIgUnVmZmluaSBkb25hIHF1b2NpZW50ICR4XnsyfSt4LTEkIGkgcmVzaWR1ICQ1JDsgY29tIHF1ZSBlbCBkaXZpc29yIHJlYWwgw6lzIGVsIGRvYmxlLCAkMngtMiQsIGVsIHF1b2NpZW50IGZpbmFsIGVzIGRpdmlkZWl4IGVudHJlICQyJDogJFxcZGZyYWN7MX17Mn14XnsyfStcXGRmcmFjezF9ezJ9eC1cXGRmcmFjezF9ezJ9JCwgcmVzaWR1ICQ1JCJdfQ=="
   },
   {
@@ -620,7 +620,7 @@ window.FULL = {
    "enunciat": "$(-x^4+3x^2-x+1):(3x+6)$",
    "opcions": [
     "$\\text{quocient: }-x^{3}+2x^{2}-x+1\\text{; residu: }-1$",
-    "$\\text{quocient: }x^{3}-2x^{2}+x-1\\text{; residu: }-1$",
+    "$\\text{quocient: }-\\dfrac{1}{3}x^{3}-\\dfrac{2}{3}x^{2}-\\dfrac{1}{3}x-1\\text{; residu: }-5$",
     "$\\text{quocient: }-\\dfrac{1}{3}x^{3}+\\dfrac{2}{3}x^{2}-\\dfrac{1}{3}x+\\dfrac{1}{3}\\text{; residu: }-1$",
     "$\\text{quocient: }-\\dfrac{1}{3}x^{3}+\\dfrac{2}{3}x^{2}-\\dfrac{1}{3}x+\\dfrac{1}{3}\\text{; residu: }1$"
    ],
@@ -641,7 +641,7 @@ window.FULL = {
    "encapcalament": "A la taula de Ruffini següent hi manquen algunes dades (marcades amb $\\square$). Completa-la i indica el quocient i el residu de la divisió corresponent.",
    "enunciat": "Dividend $3x^{3}+4x^{2}-1$, divisor $x+1$:",
    "opcions": [
-    "$\\text{quocient: }3x^{2}+4x\\text{; residu: }0$",
+    "$\\text{quocient: }3x^{2}+4x\\text{; residu: }-1$",
     "$\\text{quocient: }3x^{2}+7x+7\\text{; residu: }6$",
     "$\\text{quocient: }3x^{2}+x-1\\text{; residu: }1$",
     "$\\text{quocient: }3x^{2}+x-1\\text{; residu: }0$"
@@ -651,7 +651,7 @@ window.FULL = {
     "L'últim número de la fila inferior és el residu; els altres, en ordre, són els coeficients del quocient."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDMsICJkaWFnIjogWyJBbGd1bmEgc3VtYSBpbnRlcm3DqGRpYSBkZSBsYSB0YXVsYSBubyDDqXMgY29ycmVjdGE6IHJldmlzYSBlbCB0ZXJjZXIgcGFzIChwcm9kdWN0ZSBpIHN1bWEgY29ycmVzcG9uZW50cykuIiwgIkhhcyBtdWx0aXBsaWNhdCBwZXIgJDEkIGEgY2FkYSBwYXMgZW4gbGxvYyBkZSBwZXIgJC0xJDogc2kgZWwgZGl2aXNvciDDqXMgJHgrMT14LSgtMSkkLCBsJ2FycmVsIHBlciBSdWZmaW5pIMOpcyAkLTEkLiIsICJFbCByZXNpZHUgbm8gw6lzICQxJDogbGEgZGl2aXNpw7Mgw6lzIGV4YWN0YSAocmVzaWR1ICQwJCksIGphIHF1ZSBsJ8O6bHRpbSBwYXMgZGUgbGEgdGF1bGEgZG9uYSAkLTFcXGNkb3QoLTEpKygtMSk9MCQuIiwgIiJdLCAiZXJyIjogWyJSVUZGSU5JX1BBU19NQUwiLCAiUlVGRklOSV9TSUdORV9BUlJFTCIsICJSVUZGSU5JX1JFU0lEVV9DT01fUVVPQ0lFTlQiLCAiIl0sICJyZXMiOiBbIkFtYiBhcnJlbCAkLTEkOiBxdW9jaWVudCAkM3heezJ9K3gtMSQgaSByZXNpZHUgJDAkIl19"
+   "clau": "eyJvayI6IDMsICJkaWFnIjogWyJIYXMgY29waWF0IGVscyBjb2VmaWNpZW50cyBkZWwgZGl2aWRlbmQuIEEgY2FkYSBjb2x1bW5hIHMnaGkgaGEgZGUgc3VtYXIgZWwgcHJvZHVjdGU6ICQ0KzNcXGNkb3QoLTEpPTEkLiIsICJIYXMgbXVsdGlwbGljYXQgcGVyICQxJCBhIGNhZGEgcGFzIGVuIGxsb2MgZGUgcGVyICQtMSQ6IHNpIGVsIGRpdmlzb3Igw6lzICR4KzE9eC0oLTEpJCwgbCdhcnJlbCBwZXIgUnVmZmluaSDDqXMgJC0xJC4iLCAiRWwgcmVzaWR1IG5vIMOpcyAkMSQ6IGxhIGRpdmlzacOzIMOpcyBleGFjdGEgKHJlc2lkdSAkMCQpLCBqYSBxdWUgbCfDumx0aW0gcGFzIGRlIGxhIHRhdWxhIGRvbmEgJC0xXFxjZG90KC0xKSsoLTEpPTAkLiIsICIiXSwgImVyciI6IFsiUlVGRklOSV9QQVNfTUFMIiwgIlJVRkZJTklfU0lHTkVfQVJSRUwiLCAiUlVGRklOSV9SRVNJRFVfQ09NX1FVT0NJRU5UIiwgIiJdLCAicmVzIjogWyJBbWIgYXJyZWwgJC0xJDogcXVvY2llbnQgJDN4XnsyfSt4LTEkIGkgcmVzaWR1ICQwJCJdfQ=="
   },
   {
    "id": "69b",
@@ -673,7 +673,7 @@ window.FULL = {
     "Amb $\\square=-1$, completa la resta de la taula de Ruffini com sempre."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJTaSAkNFxcY2RvdFxcc3F1YXJlKzM9LTEkLCBhw69sbGFudCBzdXJ0ICRcXHNxdWFyZT0tMSQsIG5vICQxJDogcmV2aXNhIGVsIHNpZ25lIGVuIHJlc29sZHJlIGwnZXF1YWNpw7MuIiwgIiIsICJFbCB2YWxvciBkZSAkXFxzcXVhcmUkIMOpcyBjb3JyZWN0ZSwgcGVyw7IgZWwgcmVzaWR1IHTDqSBlbCBzaWduZSBjYW52aWF0LiIsICJFbCB2YWxvciBkZSAkXFxzcXVhcmUkIMOpcyBjb3JyZWN0ZSwgcGVyw7IgYWxndW4gcGFzIHBvc3RlcmlvciBkZSBsYSB0YXVsYSBubyBzJ2hhIGNvbXBsZXRhdCBiw6kuIl0sICJlcnIiOiBbIlJVRkZJTklfU0lHTkVfQVJSRUwiLCAiIiwgIkRJVklTSU9fUVVPQ0lFTlRfUkVTSURVX0NBTlZJQVRTIiwgIlJVRkZJTklfUEFTX01BTCJdLCAicmVzIjogWyJEZSAkNFxcY2RvdFxcc3F1YXJlKzM9LTEkIHN1cnQgJFxcc3F1YXJlPS0xJDsgYW1iIGFxdWVzdGEgYXJyZWwsIHF1b2NpZW50ICQ0eF57Mn0teCszJCBpIHJlc2lkdSAkLTIkIl19"
+   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJTaSAkNFxcY2RvdFxcc3F1YXJlKzM9LTEkLCBhw69sbGFudCBzdXJ0ICRcXHNxdWFyZT0tMSQsIG5vICQxJDogcmV2aXNhIGVsIHNpZ25lIGVuIHJlc29sZHJlIGwnZXF1YWNpw7MuIiwgIiIsICJFbCB2YWxvciBkZSAkXFxzcXVhcmUkIMOpcyBjb3JyZWN0ZSwgcGVyw7IgZWwgcmVzaWR1IHTDqSBlbCBzaWduZSBjYW52aWF0LiIsICJMJ2VudW5jaWF0IGphIGRpdSBxdWUgbGEgc2Vnb25hIGNhc2VsbGEgdmFsICQtMSQ6IGFsIHF1b2NpZW50IGhpIHZhICQteCQsIG5vICQreCQuIl0sICJlcnIiOiBbIlJVRkZJTklfU0lHTkVfQVJSRUwiLCAiIiwgIkRJVklTSU9fUVVPQ0lFTlRfUkVTSURVX0NBTlZJQVRTIiwgIlJVRkZJTklfUEFTX01BTCJdLCAicmVzIjogWyJEZSAkNFxcY2RvdFxcc3F1YXJlKzM9LTEkIHN1cnQgJFxcc3F1YXJlPS0xJDsgYW1iIGFxdWVzdGEgYXJyZWwsIHF1b2NpZW50ICQ0eF57Mn0teCszJCBpIHJlc2lkdSAkLTIkIl19"
   },
   {
    "id": "69c",
@@ -717,7 +717,7 @@ window.FULL = {
     "Amb $\\square=-2$, completa la resta de la taula de Ruffini com sempre."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDMsICJkaWFnIjogWyJFbCB2YWxvciBkZSAkXFxzcXVhcmUkIMOpcyBjb3JyZWN0ZSwgcGVyw7IgZWwgcmVzaWR1IHTDqSBlbCBzaWduZSBjYW52aWF0LiIsICJFbCB2YWxvciBkZSAkXFxzcXVhcmUkIMOpcyBjb3JyZWN0ZSwgcGVyw7IgYWxndW4gcGFzIHBvc3RlcmlvciBkZSBsYSB0YXVsYSBubyBzJ2hhIGNvbXBsZXRhdCBiw6kuIiwgIlNpICRcXHNxdWFyZVxcY2RvdCgtNCk9OCQsIGHDr2xsYW50IHN1cnQgJFxcc3F1YXJlPS0yJCwgbm8gJDIkOiByZXZpc2EgZWwgc2lnbmUgZW4gcmVzb2xkcmUgbCdlcXVhY2nDsy4iLCAiIl0sICJlcnIiOiBbIkRJVklTSU9fUVVPQ0lFTlRfUkVTSURVX0NBTlZJQVRTIiwgIlJVRkZJTklfUEFTX01BTCIsICJSVUZGSU5JX1NJR05FX0FSUkVMIiwgIiJdLCAicmVzIjogWyJEZSAkXFxzcXVhcmVcXGNkb3QoLTQpPTgkIHN1cnQgJFxcc3F1YXJlPS0yJDsgYW1iIGFxdWVzdGEgYXJyZWwsIHF1b2NpZW50ICQtMnheezJ9Kzh4LTMyJCBpIHJlc2lkdSAkMTI1JCJdfQ=="
+   "clau": "eyJvayI6IDMsICJkaWFnIjogWyJFbCB2YWxvciBkZSAkXFxzcXVhcmUkIMOpcyBjb3JyZWN0ZSwgcGVyw7IgZWwgcmVzaWR1IHTDqSBlbCBzaWduZSBjYW52aWF0LiIsICJMJ2VudW5jaWF0IGphIGRpdSBxdWUgbGEgc2Vnb25hIGNhc2VsbGEgdmFsICQ4JDogYWwgcXVvY2llbnQgaGkgdmEgJDh4JCwgbm8gJDR4JC4iLCAiU2kgJFxcc3F1YXJlXFxjZG90KC00KT04JCwgYcOvbGxhbnQgc3VydCAkXFxzcXVhcmU9LTIkLCBubyAkMiQ6IHJldmlzYSBlbCBzaWduZSBlbiByZXNvbGRyZSBsJ2VxdWFjacOzLiIsICIiXSwgImVyciI6IFsiRElWSVNJT19RVU9DSUVOVF9SRVNJRFVfQ0FOVklBVFMiLCAiUlVGRklOSV9QQVNfTUFMIiwgIlJVRkZJTklfU0lHTkVfQVJSRUwiLCAiIl0sICJyZXMiOiBbIkRlICRcXHNxdWFyZVxcY2RvdCgtNCk9OCQgc3VydCAkXFxzcXVhcmU9LTIkOyBhbWIgYXF1ZXN0YSBhcnJlbCwgcXVvY2llbnQgJC0yeF57Mn0rOHgtMzIkIGkgcmVzaWR1ICQxMjUkIl19"
   }
  ]
 };

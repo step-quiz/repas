@@ -90,7 +90,7 @@ Q("47a", 47, "a", B1, tipus="A",
   distractors=[D(llista([2, 4, 6, 8, 10]), "EXPONENT_COM_PRODUCTE",
      "Has calculat $2\\cdot n$ en lloc de $2^n$: aquí l'exponent és $n$, no "
      "un factor."),
-   D(llista([1, 2, 3, 4, 5]), "BASE_EXPONENT_INTERCANVIATS",
+   D("$1, 4, 9, 16, 25$", "BASE_EXPONENT_INTERCANVIATS",
      "Has calculat $n^2$ en lloc de $2^n$: la base és $2$ (fixa) i "
      "l'exponent és $n$ (variable), no a l'inrevés."),
    D(llista([4, 8, 16, 32, 64]), "DESPLACAMENT_INDEX",
@@ -105,13 +105,12 @@ Q("47b", 47, "b", B1, tipus="A",
   enunciat=r"$a_n = (-3)^{n+2}$",
   correcta=llista([-27, 81, -243, 729, -2187]),
   distractors=[D(llista([-3, 9, -27, 81, -243]), "EXPONENT_SENSE_DESPLACAR",
-     "Has calculat $(-3)^n$ en lloc de $(-3)^{n+2}$: no t'has quedat "
-     "l'exponent $+2$ de l'enunciat."),
+     "Has calculat $(-3)^n$: t'has deixat el $+2$ de l'exponent."),
    D(llista([27, 81, 243, 729, 2187]), "BASE_SIGNE_PERDUT",
      "El resultat ha de conservar el signe de la base $-3$: com que "
      "l'exponent $n+2$ és a vegades senar, el resultat també ha de ser "
      "negatiu en aquests casos."),
-   D(llista([-9, 81, -729, 6561, -59049]), "EXPONENT_MULTIPLICAT",
+   D("$9, 81, 729, 6561, 59049$", "EXPONENT_MULTIPLICAT",
      "Has calculat $(-3)^{2n}$ en lloc de $(-3)^{n+2}$: l'exponent és "
      "$n+2$ (una suma), no $2n$ (un producte).")],
   pistes=["Per a cada $n$, l'exponent és $n+2$: per $n=1$ és $3$; per $n=2$ és "
@@ -124,15 +123,15 @@ Q("47b", 47, "b", B1, tipus="A",
 Q("47c", 47, "c", B1, tipus="A",
   enunciat=r"$a_n = 5 - 3n$",
   correcta=llista([2, -1, -4, -7, -10]),
-  distractors=[D(llista([2, -1, -3, -4, -5]), "PROGRESSIO_INVENTADA",
-     "Els termes no s'han calculat un per un a partir de $a_n=5-3n$: "
-     "revisa cada substitució per separat."),
-   D(llista([4, 7, 10, 13, 16]), "SIGNE_PRODUCTE",
+  distractors=[D("$2, 4, 6, 8, 10$", "JERARQUIA",
+     "Has fet primer la resta, $(5-3)\\cdot n$. Primer es multiplica $3n$, i "
+     "després es resta."),
+   D("$8, 11, 14, 17, 20$", "SIGNE_PRODUCTE",
      "Has calculat $5+3n$ en lloc de $5-3n$: el terme $3n$ es resta, no "
      "se suma."),
-   D(llista([-2, -5, -8, -11, -14]), "SIGNE_FINAL",
-     "Cada terme té el signe canviat: revisa el càlcul de $5-3n$ per a "
-     "cada $n$, sobretot quan $3n$ supera $5$.")],
+   D("$-2, 1, 4, 7, 10$", "SIGNE_FINAL",
+     "Has calculat $3n-5$ en lloc de $5-3n$: cada terme surt amb el signe "
+     "canviat.")],
   pistes=["Substitueix $n=1,2,3,4,5$ a $5-3n$.",
    "$a_1=5-3=2$, $a_2=5-6=-1$, $a_3=5-9=-4$..."],
   resolucio=["$a_n=5-3n\\Rightarrow a_1=2,\\;a_2=-1,\\;a_3=-4,\\;a_4=-7,\\;a_5=-10$"],
@@ -141,16 +140,15 @@ Q("47c", 47, "c", B1, tipus="A",
 Q("47d", 47, "d", B1, tipus="A",
   enunciat=r"$a_n = 2 + 4(n+1)$",
   correcta=llista([10, 14, 18, 22, 26]),
-  distractors=[DT(llista([7, 11, 15, 19, 23]), "MENYS_PARENTESI",
-      extra="Aquí amb un $+$: has distribuït el $4$ només al primer "
-            "terme de dins del parèntesi ($4n$) i has deixat el $+1$ "
-            "sense multiplicar."),
+  distractors=[D(llista([7, 11, 15, 19, 23]), "DISTRIBUCIO_INCOMPLETA",
+     "Has multiplicat el $4$ només per la $n$. També multiplica l'$1$: "
+     "$4(n+1)=4n+4$."),
    D(llista([6, 10, 14, 18, 22]), "DESPLACAMENT_INDEX",
      "Has calculat $2+4n$ en lloc de $2+4(n+1)$: t'has deixat pel camí "
      "el $+1$ de dins del parèntesi."),
-   D(llista([9, 13, 17, 21, 25]), "JERARQUIA",
-     "Cal multiplicar $4$ per tot el parèntesi $(n+1)$ abans de sumar "
-     "el $2$: repassa l'ordre de les operacions.")],
+   D("$12, 18, 24, 30, 36$", "JERARQUIA",
+     "Has sumat primer $2+4$. Primer es multiplica $4(n+1)$, i després se suma "
+     "el $2$.")],
   pistes=["Primer distribueix: $2+4(n+1)=2+4n+4=4n+6$.",
    "$a_1=4\\cdot1+6=10$, $a_2=4\\cdot2+6=14$, $a_3=4\\cdot3+6=18$..."],
   resolucio=["$a_n=2+4(n+1)=4n+6\\Rightarrow a_1=10,\\;a_2=14,\\;a_3=18,\\;"
@@ -164,7 +162,7 @@ Q("47e", 47, "e", B1, tipus="A",
      "DESPLACAMENT_INDEX",
      "Has començat a $n=2$ en lloc de $n=1$: per $n=1$ l'exponent és "
      "$n-1=0$, i qualsevol base elevada a $0$ val $1$."),
-   D(llista([F(1, 3), F(1, 9), F(1, 27), F(1, 81), F(1, 243)]),
+   D("$1, \\dfrac{1}{3}, \\dfrac{1}{9}, \\dfrac{1}{27}, \\dfrac{1}{81}$",
      "FACTOR_OBLIDAT",
      "T'has deixat pel camí el factor $2$ de davant: cada terme és "
      "$2\\cdot\\left(\\dfrac13\\right)^{n-1}$, no només la potència."),
@@ -182,13 +180,13 @@ Q("47e", 47, "e", B1, tipus="A",
 Q("47f", 47, "f", B1, tipus="A",
   enunciat=r"$a_n = n^2 + 3n - 2$",
   correcta=llista([2, 8, 16, 26, 38]),
-  distractors=[D(llista([2, 5, 10, 17, 26]), "PARENTESI_NO_DISTRIBUIT",
+  distractors=[D("$2, 10, 18, 28, 40$", "PARENTESI_NO_DISTRIBUIT",
      "Has calculat $n^2+3n$ i has restat el $2$ només al primer terme: "
      "el $-2$ s'ha de restar a cada terme, no només al primer."),
-   D(llista([2, 10, 24, 44, 70]), "JERARQUIA",
-     "Revisa l'ordre de les operacions: primer $n^2$, després $3n$, i "
-     "finalment sumes i restes — no multipliquis $n^2$ per $3$."),
-   D(llista([0, 4, 10, 18, 28]), "DESPLACAMENT_INDEX",
+   D("$2, 12, 34, 74, 138$", "JERARQUIA",
+     "Has fet $(n^2+3)\\cdot n-2$. El $3$ només multiplica la $n$: són $n^2$ i "
+     "$3n$ per separat."),
+   D("$-2, 2, 8, 16, 26$", "DESPLACAMENT_INDEX",
      "Has calculat des de $n=0$ en lloc de $n=1$: el primer terme d'una "
      "successió és $a_1$.")],
   pistes=["Substitueix $n=1,2,3,4,5$ a $n^2+3n-2$.",
@@ -204,14 +202,10 @@ Q("47g", 47, "g", B1, tipus="A",
      "SIMPLIFICACIO_INVENTADA",
      "Al cinquè terme, $\\dfrac{8}{25}$ ja està simplificat del tot: "
      "$8$ i $25$ no tenen cap factor comú, no es pot reduir més."),
-   D(llista([F(4, 1), F(5, 2), F(2, 1), F(7, 4), F(8, 5)]),
-     "ENTER_MULTIPLICA_DENOMINADOR",
-     "Has dividit $n^2$ entre $n$ en lloc d'elevar-lo al quadrat: el "
-     "denominador és $n^2$, no $n$."),
-   D(llista([F(4, 1), F(1, 4), F(2, 9), F(7, 16), F(8, 25)]),
-     "SIGNE_FINAL",
-     "Revisa el segon terme: $\\dfrac{2+3}{2^2}=\\dfrac54$, no "
-     "$\\dfrac14$.")],
+   D(llista([F(4, 1), F(5, 2), F(2, 1), F(7, 4), F(8, 5)]), "ENTER_MULTIPLICA_DENOMINADOR",
+     "Has dividit entre $n$ en lloc de dividir entre $n^2$."),
+   D("$2, \\dfrac{5}{4}, 1, \\dfrac{7}{8}, \\dfrac{4}{5}$", "POTENCIA_COM_PRODUCTE",
+     "Has calculat $2n$ en lloc de $n^2$: $3^2=3\\cdot 3$, no $2\\cdot 3$.")],
   pistes=["Calcula per separat numerador ($n+3$) i denominador ($n^2$) per a "
    "cada $n$.",
    "$a_1=\\dfrac{1+3}{1}=4$, $a_2=\\dfrac{2+3}{4}=\\dfrac54$, "
@@ -226,15 +220,15 @@ E48 = "Busca els cinc primers termes de les successions recurrents següents."
 Q("48a", 48, "a", B1, tipus="A",
   enunciat=r"$a_1=1,\;a_2=3,\;a_n=a_{n-2}-a_{n-1}$",
   correcta=llista([1, 3, -2, 5, -7]),
-  distractors=[D(llista([1, 3, 4, 7, 11]), "REGLA_NOMES_QUOCIENT",
+  distractors=[D(llista([1, 3, 4, 7, 11]), "SUMA_EN_LLOC_RESTA",
      "Has sumat els dos termes anteriors ($a_{n-2}+a_{n-1}$) en lloc de "
      "restar-los, tal com diu la fórmula $a_n=a_{n-2}-a_{n-1}$."),
-   D(llista([1, 3, 2, -1, 3]), "ORDRE_RESTA",
+   D("$1, 3, 2, -1, -3$", "ORDRE_RESTA",
      "Has restat en l'ordre equivocat, $a_{n-1}-a_{n-2}$: la fórmula diu "
      "$a_{n-2}-a_{n-1}$ (el terme més antic menys el més recent)."),
-   D(llista([1, 3, -2, -5, -3]), "PROGRESSIO_INVENTADA",
-     "A partir del tercer terme, cada nou terme s'ha de calcular amb "
-     "$a_{n-2}-a_{n-1}$, no seguint cap altre patró.")],
+   D(llista([1, 3, -2, -5, -3]), "ORDRE_RESTA",
+     "El tercer terme és bo, però després has canviat l'ordre de la resta: "
+     "$a_4=a_2-a_3=3-(-2)=5$.")],
   pistes=["Cada terme nou és el terme de fa dues posicions menys el terme "
    "immediatament anterior.",
    "$a_3=a_1-a_2=1-3=-2$. $a_4=a_2-a_3=3-(-2)=5$. "
@@ -247,7 +241,7 @@ Q("48a", 48, "a", B1, tipus="A",
 Q("48b", 48, "b", B1, tipus="A",
   enunciat=r"$b_1=2,\;b_2=4,\;b_n=\dfrac{b_{n-1}}{b_{n-2}}$",
   correcta=llista([2, 4, F(2, 1), F(1, 2), F(1, 4)]),
-  distractors=[D(llista([2, 4, F(1, 2), 2, F(1, 4)]), "ORDRE_RESTA",
+  distractors=[D("$2, 4, \\dfrac{1}{2}, 8, \\dfrac{1}{16}$", "ORDRE_RESTA",
      "Has invertit quin terme va al numerador: la fórmula diu "
      "$\\dfrac{b_{n-1}}{b_{n-2}}$, el més recent a dalt."),
    D(llista([2, 4, 6, 10, 16]), "REGLA_NOMES_QUOCIENT",
@@ -269,16 +263,14 @@ Q("48b", 48, "b", B1, tipus="A",
 Q("48c", 48, "c", B1, tipus="A",
   enunciat=r"$c_1=-1,\;c_2=0,\;c_3=1,\;c_n=c_{n-1}+c_{n-2}+c_{n-3}$",
   correcta=llista([-1, 0, 1, 0, 1]),
-  distractors=[D(llista([-1, 0, 1, -2, 2]), "SIGNE_SUMA",
-     "Revisa els signes en sumar els tres termes anteriors: "
-     "$c_4=c_3+c_2+c_1=1+0+(-1)$."),
-   D(llista([-1, 0, 1, 2, 3]), "FACTOR_OBLIDAT",
+  distractors=[D("$-1, 0, 1, 2, 3$", "SIGNE_SUMA",
+     "El primer terme és $-1$, amb el signe menys: $c_4=1+0+(-1)=0$, no $2$."),
+   D("$-1, 0, 1, 1, 2$", "FACTOR_OBLIDAT",
      "Falta sumar-hi un dels tres termes anteriors: la fórmula suma "
      "TRES termes, $c_{n-1}+c_{n-2}+c_{n-3}$, no només dos."),
-   D(llista([-1, 0, 1, 1, 0]), "ORDRE_RESTA",
-     "Revisa quin terme correspon a cada posició en sumar "
-     "$c_{n-1}+c_{n-2}+c_{n-3}$: l'ordre de la suma no altera el "
-     "resultat, però cal agafar els tres termes correctes.")],
+   D("$-1, 0, 1, 0, 0$", "TERME_MAL_CALCULAT",
+     "Al cinquè terme has sumat tots els anteriors. La fórmula només suma els "
+     "tres últims: $c_5=0+1+0=1$.")],
   pistes=["A partir del quart terme, cada nou terme és la suma dels tres "
    "anteriors.",
    "$c_4=c_3+c_2+c_1=1+0+(-1)=0$. $c_5=c_4+c_3+c_2=0+1+0=1$."],
@@ -330,12 +322,10 @@ Q("49b", 49, "b", B1, tipus="A",
   enunciat=r"$\sqrt2,\;2\sqrt2,\;3\sqrt2,\;4\sqrt2,\dots$",
   correcta=r"$d=\sqrt2,\;\;a_n=n\sqrt2$",
   distractors=[D(r"$d=2,\;\;a_n=\sqrt2+(n-1)\cdot2$", "COMPARA_TERMES",
-     "La diferència entre termes consecutius és $\\sqrt2$ (el factor "
-     "que multiplica cada vegada), no el nombre $2$ que acompanya "
-     "$\\sqrt2$."),
+     "La diferència és $2\\sqrt2-\\sqrt2=\\sqrt2$, no $2$."),
    D(r"$d=\sqrt2,\;\;a_n=\sqrt2+(n-1)$", "ENTER_AL_NUMERADOR",
-     "Al terme general, la diferència $\\sqrt2$ ha de multiplicar tot "
-     "el $(n-1)$, no sumar-s'hi soles."),
+     "T'has deixat de multiplicar per la diferència: se suma "
+     "$(n-1)\\cdot\\sqrt2$, no $n-1$."),
    D(r"$d=2\sqrt2,\;\;a_n=n\cdot2\sqrt2$", "DESPLACAMENT_INDEX",
      "$2\\sqrt2-\\sqrt2=\\sqrt2$, no $2\\sqrt2$: revisa la resta de dos "
      "termes consecutius.")],
@@ -430,8 +420,7 @@ Q("50c", 50, "c", B1, tipus="A",
      "Has calculat $2\\cdot(30-1)$ en lloc de $2\\cdot30$: amb "
      "$a_n=2n$ no cal restar $1$ a l'índex."),
    D(tex(ev("2+30*2")), "ENTER_AL_NUMERADOR",
-     "Has sumat el primer terme dues vegades: amb $a_n=2n$ només cal "
-     "substituir $n=30$."),
+     "Has calculat $2+30\\cdot 2$. Amb $a_n=2n$ només cal substituir $n=30$."),
    D(tex(ev("30**2")), "BASE_EXPONENT_INTERCANVIATS",
      "Has calculat $n^2$ en lloc de $2n$: el terme general d'aquesta "
      "PA és $a_n=2n$, no una potència.")],
@@ -543,9 +532,8 @@ Q("52c", 52, "c", B2, tipus="A",
      "La diferència és $\\dfrac12$, no $2$: has invertit la fracció en "
      "calcular $d$."),
    D(r"$a_n=\dfrac12+n\cdot\dfrac12$", "DESPLACAMENT_INDEX",
-     "Falta el $-1$ de l'exponent d'ordre: aquesta fórmula dona "
-     "$1,\\dfrac32,2\\dots$, un lloc avançada. Comprova-la sempre amb "
-     "$n=1$, que ha de tornar el primer terme ($\\dfrac12$)."),
+     "El terme general és $a_1+(n-1)d$, no $a_1+nd$. Comprova-ho amb $n=1$: ha "
+     "de donar $\\dfrac12$, el primer terme, i et dona $1$."),
    D(r"$a_n=1+(n-1)\cdot\dfrac12$", "COMPARA_TERMES",
      "El primer terme de la successió és $\\dfrac12$, no $1$ (aquest "
      "és el segon terme).")],
@@ -589,10 +577,9 @@ E53 = ("Sabent que aquestes són progressions aritmètiques, completa a la "
 Q("53a", 53, "a", B2, tipus="A",
   enunciat=r"$\square,\;\dfrac12,\;\square,\;\dfrac56,\;\square,\;\square$",
   correcta=llista([F(1, 3), F(1, 2), F(2, 3), F(5, 6), F(1, 1), F(7, 6)]),
-  distractors=[D(llista([F(1, 6), F(1, 2), F(2, 3), F(5, 6), F(1, 1), F(7, 6)]),
-     "ENTER_AL_NUMERADOR",
-     "El primer terme s'obté restant $d$ al segon terme, "
-     "$\\dfrac12-\\dfrac16$, no dividint-lo."),
+  distractors=[D(llista([F(1, 6), F(1, 2), F(2, 3), F(5, 6), F(1, 1), F(7, 6)]), "PAS_INTERMEDI_PER_RESPOSTA",
+     "$\\dfrac16$ és la diferència, no el primer terme. El primer terme és "
+     "$\\dfrac12-\\dfrac16$."),
    D(llista([F(1, 3), F(1, 2), F(2, 3), F(5, 6), F(11, 12), F(1, 1)]),
      "TERME_MAL_CALCULAT",
      "Revisa el cinquè terme: $\\dfrac56+\\dfrac16=\\dfrac{6}{6}=1$, "
@@ -617,10 +604,9 @@ Q("53a", 53, "a", B2, tipus="A",
 Q("53b", 53, "b", B2, tipus="A",
   enunciat=r"$\square;\;1{,}5;\;\square;\;2{,}5;\;\square$",
   correcta=llista([F(1, 1), F(15, 10), F(2, 1), F(25, 10), F(3, 1)]),
-  distractors=[D(llista([F(5, 10), F(15, 10), F(2, 1), F(25, 10), F(35, 10)]),
-     "ENTER_AL_NUMERADOR",
-     "El primer terme s'obté restant $d$ al segon terme, "
-     "$1{,}5-0{,}5$, no dividint-lo."),
+  distractors=[D("$\\dfrac{1}{2}, \\dfrac{3}{2}, 2, \\dfrac{5}{2}, 3$", "PAS_INTERMEDI_PER_RESPOSTA",
+     "$0{,}5$ és la diferència, no el primer terme. El primer terme és "
+     "$1{,}5-0{,}5$."),
    D(llista([F(1, 1), F(15, 10), F(2, 1), F(25, 10), F(35, 10)]),
      "COMPARA_TERMES",
      "Revisa el darrer terme: $2{,}5+0{,}5=3$, no $3{,}5$."),
@@ -642,10 +628,9 @@ Q("53b", 53, "b", B2, tipus="A",
 Q("53c", 53, "c", B2, tipus="A",
   enunciat=r"$\square,\;\dfrac14,\;\square,\;\square,\;\dfrac12,\;\square$",
   correcta=llista([F(1, 6), F(1, 4), F(1, 3), F(5, 12), F(1, 2), F(7, 12)]),
-  distractors=[D(llista([F(1, 12), F(1, 4), F(1, 3), F(5, 12), F(1, 2), F(7, 12)]),
-     "ENTER_AL_NUMERADOR",
-     "El primer terme s'obté restant $d$ al segon terme, "
-     "$\\dfrac14-\\dfrac{1}{12}$, no dividint-lo."),
+  distractors=[D(llista([F(1, 12), F(1, 4), F(1, 3), F(5, 12), F(1, 2), F(7, 12)]), "PAS_INTERMEDI_PER_RESPOSTA",
+     "$\\dfrac{1}{12}$ és la diferència, no el primer terme. El primer terme "
+     "és $\\dfrac14-\\dfrac{1}{12}$."),
    D(llista([F(1, 6), F(1, 4), F(1, 3), F(5, 12), F(1, 2), F(2, 3)]),
      "SIGNE_FINAL",
      "Revisa el darrer terme: $\\dfrac12+\\dfrac{1}{12}=\\dfrac{7}{12}"
@@ -675,10 +660,9 @@ E54 = ("Calcula la diferència o la raó de les progressions següents i "
 Q("54a", 54, "a", B2, tipus="A",
   enunciat=r"$3,\;6,\;12,\;24,\dots$",
   correcta=r"$r=2,\;\;a_n=3\cdot2^{\,n-1}$",
-  distractors=[DT(r"$d=3,\;\;a_n=3+(n-1)\cdot3$", "PROGRESSIO_INVENTADA",
-      extra="Els primers dos termes sí que sumarien $3$, però "
-            "$12-6=6\\ne3$: la diferència no és constant, així que no "
-            "és una progressió ARITMÈTICA."),
+  distractors=[D(r"$d=3,\;\;a_n=3+(n-1)\cdot3$", "PROGRESSIO_INVENTADA",
+     "De $3$ a $6$ se sumen $3$, però de $6$ a $12$ se sumen $6$. La "
+     "diferència no és constant: no és una progressió ARITMÈTICA."),
    D(r"$r=2,\;\;a_n=3+2^{\,n-1}$", "POTENCIA_DE_SUMA",
      "El terme general d'una PG és un PRODUCTE, $a_1\\cdot r^{n-1}$, "
      "no una suma."),
@@ -740,10 +724,9 @@ Q("54c", 54, "c", B2, tipus="A",
 Q("54d", 54, "d", B2, tipus="A",
   enunciat=r"$16,\;8,\;4,\;2,\;1,\dots$",
   correcta=r"$r=\dfrac12,\;\;a_n=16\cdot\left(\dfrac12\right)^{n-1}$",
-  distractors=[DT(r"$d=-8,\;\;a_n=16-(n-1)\cdot8$", "PROGRESSIO_INVENTADA",
-      extra="El primer parell de termes sí que resta $8$, però "
-            "$4-8=-4\\ne-8$: la diferència no és constant, així que "
-            "no és una progressió ARITMÈTICA."),
+  distractors=[D(r"$d=-8,\;\;a_n=16-(n-1)\cdot8$", "PROGRESSIO_INVENTADA",
+     "De $16$ a $8$ es resten $8$, però de $8$ a $4$ es resten $4$. La "
+     "diferència no és constant: no és una progressió ARITMÈTICA."),
    D(r"$r=2,\;\;a_n=16\cdot2^{\,n-1}$", "INVERTIDA",
      "Has invertit la raó: la successió va disminuint, així que $r$ "
      "ha de ser més petita que $1$, no $2$."),
@@ -965,12 +948,9 @@ Q("57c", 57, "c", B3, tipus="A",
   enunciat=r"Termes $a_{100}$ i $a_{101}$ de $\dfrac23,\;\dfrac29,\;\dfrac2{27},"
   r"\;\dfrac2{81},\dots$",
   correcta=r"$a_{100}=\dfrac{2}{3^{100}},\;\;a_{101}=\dfrac{2}{3^{101}}$",
-  distractors=[D(r"$a_{100}=\dfrac{2}{3^{101}},\;\;a_{101}=\dfrac{2}{3^{102}}$",
-     "DESPLACAMENT_INDEX",
-     "L'exponent que cal fer servir per a $a_{100}$ és $100-1=99$, "
-     "que és el que dona $3^{100}$ al denominador un cop escrit amb "
-     "$a_1=\\dfrac23$: revisa el desplaçament amb un cas petit "
-     "abans, com $a_2=\\dfrac29=\\dfrac2{3^2}$."),
+  distractors=[D(r"$a_{100}=\dfrac{2}{3^{101}},\;\;a_{101}=\dfrac{2}{3^{102}}$", "DESPLACAMENT_INDEX",
+     "T'has desplaçat un lloc. Comprova-ho amb un terme petit: "
+     "$a_2=\\dfrac29=\\dfrac{2}{3^2}$, no $\\dfrac{2}{3^3}$."),
    D(r"$a_{100}=\dfrac{2}{3^{99}},\;\;a_{101}=\dfrac{2}{3^{100}}$",
      "FACTOR_OBLIDAT",
      "Falta comptar el factor $\\dfrac23$ inicial dins de la potència "
@@ -1258,10 +1238,8 @@ Q("60", 60, "", B4, tipus="A",
      "Aquest és el valor de $r^{n-1}=3^{12}$, un pas intermedi del "
      "càlcul; el que es demana és la posició $n$ que ocupa el terme, "
      "no aquest valor."),
-   D("18", "ORDRE_RESTA",
-     "Revisa l'equació: cal aïllar $n$ de $3^{n-1}=531\\,441$ trobant "
-     "quin exponent dona aquest resultat, no sumar exponents "
-     "arbitraris.")],
+   D("$11$", "ORDRE_RESTA",
+     "Has restat $1$ en comptes de sumar-lo: si $n-1=12$, aleshores $n=12+1$.")],
   pistes=["Iguala $a_n=7\\cdot3^{\\,n-1}$ a $3\\,720\\,087$ i aïlla la "
    "potència de $3$.",
    "$3^{\\,n-1}=3\\,720\\,087:7=531\\,441$. Comprova quina potència "
@@ -1376,7 +1354,7 @@ E326 = ("En aquesta progressió aritmètica, escriu quant val el terme "
 Q("326a", 326, "a", B2, tipus="A",
   enunciat=r"$2,\;6,\;10,\;14,\;\dots$",
   correcta="18",
-  distractors=[D("28", "RAONAMENT_ADDITIU",
+  distractors=[D("28", "RAO_MAL_APLICADA",
      "Has multiplicat per $2$. Això seria una progressió GEOMÈTRICA; en una "
      "aritmètica es SUMA sempre el mateix, i aquí se sumen $4$."),
    D("16", "TERME_MAL_CALCULAT",
@@ -1408,8 +1386,8 @@ Q("326c", 326, "c", B2, tipus="A",
   distractors=[D("15", "RAO_MAL_APLICADA",
      "Has multiplicat $5\\cdot 3$. En una progressió aritmètica la "
      "diferència se SUMA; multiplicar seria una de geomètrica."),
-   DT("3", "PRIMER_TERME_PER_DIFERENCIA",
-      extra="Aquí passa al contrari: has donat $d$ en lloc del terme."),
+   D("3", "PRIMER_TERME_PER_DIFERENCIA",
+     "$3$ és la diferència, $d$. Es demana $a_2$, el segon terme."),
    D("5", "PAS_INTERMEDI_PER_RESPOSTA",
      "Has repetit $a_1$. El que es demana és el terme següent.")],
   pistes=["Per passar d'un terme al següent se suma $d$.",
@@ -1439,10 +1417,10 @@ E346 = ("Calcula el terme que es demana substituint el valor de $n$ al terme "
 Q("346a", 346, "a", B1, tipus="A",
   enunciat=r"$a_n=3n+1$. Calcula $a_2$.",
   correcta="$a_2=7$",
-  distractors=[DT("$a_2=4$", "DESPLACAMENT_INDEX",
-      extra="$4$ és $a_1$, el primer terme."),
-   DT("$a_2=10$", "DESPLACAMENT_INDEX",
-      extra="$10$ és $a_3$, el tercer terme."),
+  distractors=[D("$a_2=4$", "DESPLACAMENT_INDEX",
+     "$4$ és $a_1$, el primer terme."),
+   D("$a_2=10$", "DESPLACAMENT_INDEX",
+     "$10$ és $a_3$, el tercer terme."),
    D("$a_2=9$", "JERARQUIA",
      "Has fet $3\\cdot(2+1)$. Primer es multiplica, $3\\cdot2=6$, i després "
      "se suma $1$.")],
@@ -1456,8 +1434,8 @@ Q("346b", 346, "b", B1, tipus="A",
   correcta="$a_5=25$",
   distractors=[DT("$a_5=10$", "POTENCIA_COM_PRODUCTE",
       extra="$5^2=5\\cdot5$, no $2\\cdot5$."),
-   DT("$a_5=16$", "DESPLACAMENT_INDEX",
-      extra="$16$ és $a_4$."),
+   D("$a_5=16$", "DESPLACAMENT_INDEX",
+     "$16$ és $a_4$."),
    DT("$a_5=32$", "BASE_EXPONENT_INTERCANVIATS",
       extra="Has calculat $2^5$, i és $5^2$.")],
   pistes=["Substitueix $n=5$ a l'expressió.",

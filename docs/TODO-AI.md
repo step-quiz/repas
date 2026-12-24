@@ -390,7 +390,12 @@ already says everything, followed by a generic text that repeats or contradicts 
 `REGLA_NOMES_QUOCIENT`); «Has restat en l'ordre equivocat» where nothing is subtracted; values needing two errors when the
 message names one. The items of sheet 1 come from generators (`FQ` in `c_fraccions.py`, where a text starting with `PROPI` is
 the whole message; `item_periodic`, `item_tipus`, `item_mcm`): fix the generator, never `data/`.
-**Next:** sheets 3 and 4, then in order (5–12; sheet 12's options are already clean, its messages are not read in full).
+**Round 2 (2026-12-24): sheets 3 and 4 read in full**: 55 items changed (58 options, 15 tails cut). Mostly values that the message
+does not produce: hand-typed lists of terms in `c_successions.py` (exercises 47–48) and three generator bugs in
+`c_polinomis.py`: `RUFFINI_QUOCIENT_GRAU` («un grau de més») added 1 to the leading coefficient instead of raising the degree;
+the «arrel oposada» options of `67d`–`67f` only flipped signs; `68c`/`68d` told the student to change the dividend's sign and
+never said that the remainder changes sign too. Check every value by computing the wrong calculation, never by eye.
+**Next:** sheets 5 and 6, then in order (7–12; sheet 12's options are already clean, its messages are not read in full).
 
 ## Invariants — do not break these
 

@@ -50,8 +50,8 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="it"><div class="cap"><span class="cod">346a</span><span class="tip">tipus A · dificultat 1 (trivial)</span></div>
 <div class="enun">$a_n=3n+1$. Calcula $a_2$.</div>
 <ol class="op"><li><span class="ok">$a_2=7$</span> — resposta correcta</li>
-<li>$a_2=4$<br><span class="err">DESPLACAMENT_INDEX</span><span class="fb">$4$ és $a_1$, el primer terme. Revisa a partir de quin valor de $n$ comences a substituir, o quin exponent li correspon: t'has desplaçat una posició.</span></li>
-<li>$a_2=10$<br><span class="err">DESPLACAMENT_INDEX</span><span class="fb">$10$ és $a_3$, el tercer terme. Revisa a partir de quin valor de $n$ comences a substituir, o quin exponent li correspon: t'has desplaçat una posició.</span></li>
+<li>$a_2=4$<br><span class="err">DESPLACAMENT_INDEX</span><span class="fb">$4$ és $a_1$, el primer terme.</span></li>
+<li>$a_2=10$<br><span class="err">DESPLACAMENT_INDEX</span><span class="fb">$10$ és $a_3$, el tercer terme.</span></li>
 <li>$a_2=9$<br><span class="err">JERARQUIA</span><span class="fb">Has fet $3\cdot(2+1)$. Primer es multiplica, $3\cdot2=6$, i després se suma $1$.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Substitueix $n=2$ a l'expressió.</li><li>$a_2=3\cdot2+1$.</li></ol>
@@ -61,7 +61,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="enun">$a_n=n^2$. Calcula $a_5$.</div>
 <ol class="op"><li><span class="ok">$a_5=25$</span> — resposta correcta</li>
 <li>$a_5=10$<br><span class="err">POTENCIA_COM_PRODUCTE</span><span class="fb">$5^2=5\cdot5$, no $2\cdot5$. $x^2$ no és $2x$: és $x\cdot x$. Prova-ho amb $x=3$, que dona $9$ i no $6$.</span></li>
-<li>$a_5=16$<br><span class="err">DESPLACAMENT_INDEX</span><span class="fb">$16$ és $a_4$. Revisa a partir de quin valor de $n$ comences a substituir, o quin exponent li correspon: t'has desplaçat una posició.</span></li>
+<li>$a_5=16$<br><span class="err">DESPLACAMENT_INDEX</span><span class="fb">$16$ és $a_4$.</span></li>
 <li>$a_5=32$<br><span class="err">BASE_EXPONENT_INTERCANVIATS</span><span class="fb">Has calculat $2^5$, i és $5^2$. Has canviat de lloc la base i l'exponent: no és el mateix $a^b$ que $b^a$.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Substitueix $n=5$ a l'expressió.</li><li>$a_5=5^2=5\cdot5$.</li></ol>
@@ -72,7 +72,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="enun">$a_n = 2^n$</div>
 <ol class="op"><li><span class="ok">$2, 4, 8, 16, 32$</span> — resposta correcta</li>
 <li>$2, 4, 6, 8, 10$<br><span class="err">EXPONENT_COM_PRODUCTE</span><span class="fb">Has calculat $2\cdot n$ en lloc de $2^n$: aquí l'exponent és $n$, no un factor.</span></li>
-<li>$1, 2, 3, 4, 5$<br><span class="err">BASE_EXPONENT_INTERCANVIATS</span><span class="fb">Has calculat $n^2$ en lloc de $2^n$: la base és $2$ (fixa) i l'exponent és $n$ (variable), no a l'inrevés.</span></li>
+<li>$1, 4, 9, 16, 25$<br><span class="err">BASE_EXPONENT_INTERCANVIATS</span><span class="fb">Has calculat $n^2$ en lloc de $2^n$: la base és $2$ (fixa) i l'exponent és $n$ (variable), no a l'inrevés.</span></li>
 <li>$4, 8, 16, 32, 64$<br><span class="err">DESPLACAMENT_INDEX</span><span class="fb">Has començat a $n=2$ en lloc de $n=1$: el primer terme és $a_1$, no $a_2$.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Substitueix $n=1,2,3,4,5$ un per un a $a_n=2^n$.</li><li>$a_1=2^1=2$, $a_2=2^2=4$, $a_3=2^3=8$, i així successivament.</li></ol>
@@ -81,9 +81,9 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="it"><div class="cap"><span class="cod">47b</span><span class="tip">tipus A · dificultat 2 (directa)</span></div>
 <div class="enun">$a_n = (-3)^{n+2}$</div>
 <ol class="op"><li><span class="ok">$-27, 81, -243, 729, -2187$</span> — resposta correcta</li>
-<li>$-3, 9, -27, 81, -243$<br><span class="err">EXPONENT_SENSE_DESPLACAR</span><span class="fb">Has calculat $(-3)^n$ en lloc de $(-3)^{n+2}$: no t'has quedat l'exponent $+2$ de l'enunciat.</span></li>
+<li>$-3, 9, -27, 81, -243$<br><span class="err">EXPONENT_SENSE_DESPLACAR</span><span class="fb">Has calculat $(-3)^n$: t'has deixat el $+2$ de l'exponent.</span></li>
 <li>$27, 81, 243, 729, 2187$<br><span class="err">BASE_SIGNE_PERDUT</span><span class="fb">El resultat ha de conservar el signe de la base $-3$: com que l'exponent $n+2$ és a vegades senar, el resultat també ha de ser negatiu en aquests casos.</span></li>
-<li>$-9, 81, -729, 6561, -59049$<br><span class="err">EXPONENT_MULTIPLICAT</span><span class="fb">Has calculat $(-3)^{2n}$ en lloc de $(-3)^{n+2}$: l'exponent és $n+2$ (una suma), no $2n$ (un producte).</span></li>
+<li>$9, 81, 729, 6561, 59049$<br><span class="err">EXPONENT_MULTIPLICAT</span><span class="fb">Has calculat $(-3)^{2n}$ en lloc de $(-3)^{n+2}$: l'exponent és $n+2$ (una suma), no $2n$ (un producte).</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Per a cada $n$, l'exponent és $n+2$: per $n=1$ és $3$; per $n=2$ és $4$, etc.</li><li>$a_1=(-3)^3=-27$, $a_2=(-3)^4=81$, $a_3=(-3)^5=-243$...</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>$a_n=(-3)^{n+2}\Rightarrow a_1=(-3)^3=-27,\;a_2=(-3)^4=81,\;a_3=(-3)^5=-243,\;a_4=(-3)^6=729,\;a_5=(-3)^7=-2187$</li></ol>
@@ -91,9 +91,9 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="it"><div class="cap"><span class="cod">47c</span><span class="tip">tipus A · dificultat 2 (directa)</span></div>
 <div class="enun">$a_n = 5 - 3n$</div>
 <ol class="op"><li><span class="ok">$2, -1, -4, -7, -10$</span> — resposta correcta</li>
-<li>$2, -1, -3, -4, -5$<br><span class="err">PROGRESSIO_INVENTADA</span><span class="fb">Els termes no s'han calculat un per un a partir de $a_n=5-3n$: revisa cada substitució per separat.</span></li>
-<li>$4, 7, 10, 13, 16$<br><span class="err">SIGNE_PRODUCTE</span><span class="fb">Has calculat $5+3n$ en lloc de $5-3n$: el terme $3n$ es resta, no se suma.</span></li>
-<li>$-2, -5, -8, -11, -14$<br><span class="err">SIGNE_FINAL</span><span class="fb">Cada terme té el signe canviat: revisa el càlcul de $5-3n$ per a cada $n$, sobretot quan $3n$ supera $5$.</span></li>
+<li>$2, 4, 6, 8, 10$<br><span class="err">JERARQUIA</span><span class="fb">Has fet primer la resta, $(5-3)\cdot n$. Primer es multiplica $3n$, i després es resta.</span></li>
+<li>$8, 11, 14, 17, 20$<br><span class="err">SIGNE_PRODUCTE</span><span class="fb">Has calculat $5+3n$ en lloc de $5-3n$: el terme $3n$ es resta, no se suma.</span></li>
+<li>$-2, 1, 4, 7, 10$<br><span class="err">SIGNE_FINAL</span><span class="fb">Has calculat $3n-5$ en lloc de $5-3n$: cada terme surt amb el signe canviat.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Substitueix $n=1,2,3,4,5$ a $5-3n$.</li><li>$a_1=5-3=2$, $a_2=5-6=-1$, $a_3=5-9=-4$...</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>$a_n=5-3n\Rightarrow a_1=2,\;a_2=-1,\;a_3=-4,\;a_4=-7,\;a_5=-10$</li></ol>
@@ -101,9 +101,9 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="it"><div class="cap"><span class="cod">47d</span><span class="tip">tipus A · dificultat 2 (directa)</span></div>
 <div class="enun">$a_n = 2 + 4(n+1)$</div>
 <ol class="op"><li><span class="ok">$10, 14, 18, 22, 26$</span> — resposta correcta</li>
-<li>$7, 11, 15, 19, 23$<br><span class="err">MENYS_PARENTESI</span><span class="fb">Aquí amb un $+$: has distribuït el $4$ només al primer terme de dins del parèntesi ($4n$) i has deixat el $+1$ sense multiplicar. El signe $-$ davant d'un parèntesi canvia el signe de TOTS els termes de dins, no només del primer.</span></li>
+<li>$7, 11, 15, 19, 23$<br><span class="err">DISTRIBUCIO_INCOMPLETA</span><span class="fb">Has multiplicat el $4$ només per la $n$. També multiplica l'$1$: $4(n+1)=4n+4$.</span></li>
 <li>$6, 10, 14, 18, 22$<br><span class="err">DESPLACAMENT_INDEX</span><span class="fb">Has calculat $2+4n$ en lloc de $2+4(n+1)$: t'has deixat pel camí el $+1$ de dins del parèntesi.</span></li>
-<li>$9, 13, 17, 21, 25$<br><span class="err">JERARQUIA</span><span class="fb">Cal multiplicar $4$ per tot el parèntesi $(n+1)$ abans de sumar el $2$: repassa l'ordre de les operacions.</span></li>
+<li>$12, 18, 24, 30, 36$<br><span class="err">JERARQUIA</span><span class="fb">Has sumat primer $2+4$. Primer es multiplica $4(n+1)$, i després se suma el $2$.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Primer distribueix: $2+4(n+1)=2+4n+4=4n+6$.</li><li>$a_1=4\cdot1+6=10$, $a_2=4\cdot2+6=14$, $a_3=4\cdot3+6=18$...</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>$a_n=2+4(n+1)=4n+6\Rightarrow a_1=10,\;a_2=14,\;a_3=18,\;a_4=22,\;a_5=26$</li></ol>
@@ -112,7 +112,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="enun">$a_n = 2\cdot\left(\dfrac{1}{3}\right)^{n-1}$</div>
 <ol class="op"><li><span class="ok">$2, \dfrac{2}{3}, \dfrac{2}{9}, \dfrac{2}{27}, \dfrac{2}{81}$</span> — resposta correcta</li>
 <li>$\dfrac{2}{3}, \dfrac{2}{9}, \dfrac{2}{27}, \dfrac{2}{81}, \dfrac{2}{243}$<br><span class="err">DESPLACAMENT_INDEX</span><span class="fb">Has començat a $n=2$ en lloc de $n=1$: per $n=1$ l'exponent és $n-1=0$, i qualsevol base elevada a $0$ val $1$.</span></li>
-<li>$\dfrac{1}{3}, \dfrac{1}{9}, \dfrac{1}{27}, \dfrac{1}{81}, \dfrac{1}{243}$<br><span class="err">FACTOR_OBLIDAT</span><span class="fb">T'has deixat pel camí el factor $2$ de davant: cada terme és $2\cdot\left(\dfrac13\right)^{n-1}$, no només la potència.</span></li>
+<li>$1, \dfrac{1}{3}, \dfrac{1}{9}, \dfrac{1}{27}, \dfrac{1}{81}$<br><span class="err">FACTOR_OBLIDAT</span><span class="fb">T'has deixat pel camí el factor $2$ de davant: cada terme és $2\cdot\left(\dfrac13\right)^{n-1}$, no només la potència.</span></li>
 <li>$2, 6, 18, 54, 162$<br><span class="err">FRACCIO_NO_INVERTIDA</span><span class="fb">Has multiplicat per $3$ en lloc de per $\dfrac13$ a cada pas: revisa quina és la base de la potència.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Per $n=1$, l'exponent $n-1$ val $0$: $\left(\dfrac13\right)^0=1$.</li><li>$a_1=2\cdot1=2$, $a_2=2\cdot\dfrac13=\dfrac23$, $a_3=2\cdot\dfrac19=\dfrac29$...</li></ol>
@@ -121,9 +121,9 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="it"><div class="cap"><span class="cod">47f</span><span class="tip">tipus A · dificultat 2 (directa)</span></div>
 <div class="enun">$a_n = n^2 + 3n - 2$</div>
 <ol class="op"><li><span class="ok">$2, 8, 16, 26, 38$</span> — resposta correcta</li>
-<li>$2, 5, 10, 17, 26$<br><span class="err">PARENTESI_NO_DISTRIBUIT</span><span class="fb">Has calculat $n^2+3n$ i has restat el $2$ només al primer terme: el $-2$ s'ha de restar a cada terme, no només al primer.</span></li>
-<li>$2, 10, 24, 44, 70$<br><span class="err">JERARQUIA</span><span class="fb">Revisa l'ordre de les operacions: primer $n^2$, després $3n$, i finalment sumes i restes — no multipliquis $n^2$ per $3$.</span></li>
-<li>$0, 4, 10, 18, 28$<br><span class="err">DESPLACAMENT_INDEX</span><span class="fb">Has calculat des de $n=0$ en lloc de $n=1$: el primer terme d'una successió és $a_1$.</span></li>
+<li>$2, 10, 18, 28, 40$<br><span class="err">PARENTESI_NO_DISTRIBUIT</span><span class="fb">Has calculat $n^2+3n$ i has restat el $2$ només al primer terme: el $-2$ s'ha de restar a cada terme, no només al primer.</span></li>
+<li>$2, 12, 34, 74, 138$<br><span class="err">JERARQUIA</span><span class="fb">Has fet $(n^2+3)\cdot n-2$. El $3$ només multiplica la $n$: són $n^2$ i $3n$ per separat.</span></li>
+<li>$-2, 2, 8, 16, 26$<br><span class="err">DESPLACAMENT_INDEX</span><span class="fb">Has calculat des de $n=0$ en lloc de $n=1$: el primer terme d'una successió és $a_1$.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Substitueix $n=1,2,3,4,5$ a $n^2+3n-2$.</li><li>$a_1=1+3-2=2$, $a_2=4+6-2=8$, $a_3=9+9-2=16$...</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>$a_n=n^2+3n-2\Rightarrow a_1=2,\;a_2=8,\;a_3=16,\;a_4=26,\;a_5=38$</li></ol>
@@ -132,8 +132,8 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="enun">$a_n = \dfrac{n+3}{n^2}$</div>
 <ol class="op"><li><span class="ok">$4, \dfrac{5}{4}, \dfrac{2}{3}, \dfrac{7}{16}, \dfrac{8}{25}$</span> — resposta correcta</li>
 <li>$4, \dfrac{5}{4}, \dfrac{2}{3}, \dfrac{7}{16}, \dfrac{1}{3}$<br><span class="err">SIMPLIFICACIO_INVENTADA</span><span class="fb">Al cinquè terme, $\dfrac{8}{25}$ ja està simplificat del tot: $8$ i $25$ no tenen cap factor comú, no es pot reduir més.</span></li>
-<li>$4, \dfrac{5}{2}, 2, \dfrac{7}{4}, \dfrac{8}{5}$<br><span class="err">ENTER_MULTIPLICA_DENOMINADOR</span><span class="fb">Has dividit $n^2$ entre $n$ en lloc d'elevar-lo al quadrat: el denominador és $n^2$, no $n$.</span></li>
-<li>$4, \dfrac{1}{4}, \dfrac{2}{9}, \dfrac{7}{16}, \dfrac{8}{25}$<br><span class="err">SIGNE_FINAL</span><span class="fb">Revisa el segon terme: $\dfrac{2+3}{2^2}=\dfrac54$, no $\dfrac14$.</span></li>
+<li>$4, \dfrac{5}{2}, 2, \dfrac{7}{4}, \dfrac{8}{5}$<br><span class="err">ENTER_MULTIPLICA_DENOMINADOR</span><span class="fb">Has dividit entre $n$ en lloc de dividir entre $n^2$.</span></li>
+<li>$2, \dfrac{5}{4}, 1, \dfrac{7}{8}, \dfrac{4}{5}$<br><span class="err">POTENCIA_COM_PRODUCTE</span><span class="fb">Has calculat $2n$ en lloc de $n^2$: $3^2=3\cdot 3$, no $2\cdot 3$.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Calcula per separat numerador ($n+3$) i denominador ($n^2$) per a cada $n$.</li><li>$a_1=\dfrac{1+3}{1}=4$, $a_2=\dfrac{2+3}{4}=\dfrac54$, $a_3=\dfrac{3+3}{9}=\dfrac{6}{9}=\dfrac23$...</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>$a_n=\dfrac{n+3}{n^2}\Rightarrow a_1=4,\;a_2=\dfrac54,\;a_3=\dfrac23,\;a_4=\dfrac{7}{16},\;a_5=\dfrac{8}{25}$</li></ol>
@@ -142,9 +142,9 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="it"><div class="cap"><span class="cod">48a</span><span class="tip">tipus A · dificultat 3 (encadenada)</span></div>
 <div class="enun">$a_1=1,\;a_2=3,\;a_n=a_{n-2}-a_{n-1}$</div>
 <ol class="op"><li><span class="ok">$1, 3, -2, 5, -7$</span> — resposta correcta</li>
-<li>$1, 3, 4, 7, 11$<br><span class="err">REGLA_NOMES_QUOCIENT</span><span class="fb">Has sumat els dos termes anteriors ($a_{n-2}+a_{n-1}$) en lloc de restar-los, tal com diu la fórmula $a_n=a_{n-2}-a_{n-1}$.</span></li>
-<li>$1, 3, 2, -1, 3$<br><span class="err">ORDRE_RESTA</span><span class="fb">Has restat en l'ordre equivocat, $a_{n-1}-a_{n-2}$: la fórmula diu $a_{n-2}-a_{n-1}$ (el terme més antic menys el més recent).</span></li>
-<li>$1, 3, -2, -5, -3$<br><span class="err">PROGRESSIO_INVENTADA</span><span class="fb">A partir del tercer terme, cada nou terme s'ha de calcular amb $a_{n-2}-a_{n-1}$, no seguint cap altre patró.</span></li>
+<li>$1, 3, 4, 7, 11$<br><span class="err">SUMA_EN_LLOC_RESTA</span><span class="fb">Has sumat els dos termes anteriors ($a_{n-2}+a_{n-1}$) en lloc de restar-los, tal com diu la fórmula $a_n=a_{n-2}-a_{n-1}$.</span></li>
+<li>$1, 3, 2, -1, -3$<br><span class="err">ORDRE_RESTA</span><span class="fb">Has restat en l'ordre equivocat, $a_{n-1}-a_{n-2}$: la fórmula diu $a_{n-2}-a_{n-1}$ (el terme més antic menys el més recent).</span></li>
+<li>$1, 3, -2, -5, -3$<br><span class="err">ORDRE_RESTA</span><span class="fb">El tercer terme és bo, però després has canviat l'ordre de la resta: $a_4=a_2-a_3=3-(-2)=5$.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Cada terme nou és el terme de fa dues posicions menys el terme immediatament anterior.</li><li>$a_3=a_1-a_2=1-3=-2$. $a_4=a_2-a_3=3-(-2)=5$. $a_5=a_3-a_4=-2-5=-7$.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>$a_3=a_1-a_2=1-3=-2$</li><li>$a_4=a_2-a_3=3-(-2)=5$</li><li>$a_5=a_3-a_4=-2-5=-7$</li><li>Els cinc primers termes són $1,\;3,\;-2,\;5,\;-7$</li></ol>
@@ -152,7 +152,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="it"><div class="cap"><span class="cod">48b</span><span class="tip">tipus A · dificultat 3 (encadenada)</span></div>
 <div class="enun">$b_1=2,\;b_2=4,\;b_n=\dfrac{b_{n-1}}{b_{n-2}}$</div>
 <ol class="op"><li><span class="ok">$2, 4, 2, \dfrac{1}{2}, \dfrac{1}{4}$</span> — resposta correcta</li>
-<li>$2, 4, \dfrac{1}{2}, 2, \dfrac{1}{4}$<br><span class="err">ORDRE_RESTA</span><span class="fb">Has invertit quin terme va al numerador: la fórmula diu $\dfrac{b_{n-1}}{b_{n-2}}$, el més recent a dalt.</span></li>
+<li>$2, 4, \dfrac{1}{2}, 8, \dfrac{1}{16}$<br><span class="err">ORDRE_RESTA</span><span class="fb">Has invertit quin terme va al numerador: la fórmula diu $\dfrac{b_{n-1}}{b_{n-2}}$, el més recent a dalt.</span></li>
 <li>$2, 4, 6, 10, 16$<br><span class="err">REGLA_NOMES_QUOCIENT</span><span class="fb">Has sumat els dos termes anteriors en lloc de dividir-los, tal com diu la fórmula $b_n=\dfrac{b_{n-1}}{b_{n-2}}$.</span></li>
 <li>$2, 4, 2, \dfrac{1}{4}, \dfrac{1}{8}$<br><span class="err">PROGRESSIO_INVENTADA</span><span class="fb">El quart terme no segueix la fórmula: revisa'l fent $b_4=\dfrac{b_3}{b_2}$ amb els valors ja calculats.</span></li>
 </ol>
@@ -162,9 +162,9 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="it"><div class="cap"><span class="cod">48c</span><span class="tip">tipus A · dificultat 3 (encadenada)</span></div>
 <div class="enun">$c_1=-1,\;c_2=0,\;c_3=1,\;c_n=c_{n-1}+c_{n-2}+c_{n-3}$</div>
 <ol class="op"><li><span class="ok">$-1, 0, 1, 0, 1$</span> — resposta correcta</li>
-<li>$-1, 0, 1, -2, 2$<br><span class="err">SIGNE_SUMA</span><span class="fb">Revisa els signes en sumar els tres termes anteriors: $c_4=c_3+c_2+c_1=1+0+(-1)$.</span></li>
-<li>$-1, 0, 1, 2, 3$<br><span class="err">FACTOR_OBLIDAT</span><span class="fb">Falta sumar-hi un dels tres termes anteriors: la fórmula suma TRES termes, $c_{n-1}+c_{n-2}+c_{n-3}$, no només dos.</span></li>
-<li>$-1, 0, 1, 1, 0$<br><span class="err">ORDRE_RESTA</span><span class="fb">Revisa quin terme correspon a cada posició en sumar $c_{n-1}+c_{n-2}+c_{n-3}$: l'ordre de la suma no altera el resultat, però cal agafar els tres termes correctes.</span></li>
+<li>$-1, 0, 1, 2, 3$<br><span class="err">SIGNE_SUMA</span><span class="fb">El primer terme és $-1$, amb el signe menys: $c_4=1+0+(-1)=0$, no $2$.</span></li>
+<li>$-1, 0, 1, 1, 2$<br><span class="err">FACTOR_OBLIDAT</span><span class="fb">Falta sumar-hi un dels tres termes anteriors: la fórmula suma TRES termes, $c_{n-1}+c_{n-2}+c_{n-3}$, no només dos.</span></li>
+<li>$-1, 0, 1, 0, 0$<br><span class="err">TERME_MAL_CALCULAT</span><span class="fb">Al cinquè terme has sumat tots els anteriors. La fórmula només suma els tres últims: $c_5=0+1+0=1$.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>A partir del quart terme, cada nou terme és la suma dels tres anteriors.</li><li>$c_4=c_3+c_2+c_1=1+0+(-1)=0$. $c_5=c_4+c_3+c_2=0+1+0=1$.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>$c_4=c_3+c_2+c_1=1+0+(-1)=0$</li><li>$c_5=c_4+c_3+c_2=0+1+0=1$</li><li>Els cinc primers termes són $-1,\;0,\;1,\;0,\;1$</li></ol>
@@ -193,8 +193,8 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="it"><div class="cap"><span class="cod">49b</span><span class="tip">tipus A · dificultat 3 (encadenada)</span></div>
 <div class="enun">$\sqrt2,\;2\sqrt2,\;3\sqrt2,\;4\sqrt2,\dots$</div>
 <ol class="op"><li><span class="ok">$d=\sqrt2,\;\;a_n=n\sqrt2$</span> — resposta correcta</li>
-<li>$d=2,\;\;a_n=\sqrt2+(n-1)\cdot2$<br><span class="err">COMPARA_TERMES</span><span class="fb">La diferència entre termes consecutius és $\sqrt2$ (el factor que multiplica cada vegada), no el nombre $2$ que acompanya $\sqrt2$.</span></li>
-<li>$d=\sqrt2,\;\;a_n=\sqrt2+(n-1)$<br><span class="err">ENTER_AL_NUMERADOR</span><span class="fb">Al terme general, la diferència $\sqrt2$ ha de multiplicar tot el $(n-1)$, no sumar-s'hi soles.</span></li>
+<li>$d=2,\;\;a_n=\sqrt2+(n-1)\cdot2$<br><span class="err">COMPARA_TERMES</span><span class="fb">La diferència és $2\sqrt2-\sqrt2=\sqrt2$, no $2$.</span></li>
+<li>$d=\sqrt2,\;\;a_n=\sqrt2+(n-1)$<br><span class="err">ENTER_AL_NUMERADOR</span><span class="fb">T'has deixat de multiplicar per la diferència: se suma $(n-1)\cdot\sqrt2$, no $n-1$.</span></li>
 <li>$d=2\sqrt2,\;\;a_n=n\cdot2\sqrt2$<br><span class="err">DESPLACAMENT_INDEX</span><span class="fb">$2\sqrt2-\sqrt2=\sqrt2$, no $2\sqrt2$: revisa la resta de dos termes consecutius.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>La diferència és un terme menys l'anterior: $2\sqrt2-\sqrt2$.</li><li>$d=2\sqrt2-\sqrt2=\sqrt2$. Com que $a_1=\sqrt2$, $a_n=\sqrt2+(n-1)\sqrt2=n\sqrt2$.</li></ol>
@@ -245,7 +245,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="enun">Terme $a_{30}$ de $2,\;4,\;6,\;8,\;10,\dots$</div>
 <ol class="op"><li><span class="ok">$60$</span> — resposta correcta</li>
 <li>$58$<br><span class="err">DESPLACAMENT_INDEX</span><span class="fb">Has calculat $2\cdot(30-1)$ en lloc de $2\cdot30$: amb $a_n=2n$ no cal restar $1$ a l'índex.</span></li>
-<li>$62$<br><span class="err">ENTER_AL_NUMERADOR</span><span class="fb">Has sumat el primer terme dues vegades: amb $a_n=2n$ només cal substituir $n=30$.</span></li>
+<li>$62$<br><span class="err">ENTER_AL_NUMERADOR</span><span class="fb">Has calculat $2+30\cdot 2$. Amb $a_n=2n$ només cal substituir $n=30$.</span></li>
 <li>$900$<br><span class="err">BASE_EXPONENT_INTERCANVIATS</span><span class="fb">Has calculat $n^2$ en lloc de $2n$: el terme general d'aquesta PA és $a_n=2n$, no una potència.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Amb $a_n=2n$, substitueix $n=30$.</li><li>$a_{30}=2\cdot30$.</li></ol>
@@ -308,7 +308,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="it"><div class="cap"><span class="cod">326a</span><span class="tip">tipus A · dificultat 1 (trivial)</span></div>
 <div class="enun">$2,\;6,\;10,\;14,\;\dots$</div>
 <ol class="op"><li><span class="ok">$18$</span> — resposta correcta</li>
-<li>$28$<br><span class="err">RAONAMENT_ADDITIU</span><span class="fb">Has multiplicat per $2$. Això seria una progressió GEOMÈTRICA; en una aritmètica es SUMA sempre el mateix, i aquí se sumen $4$.</span></li>
+<li>$28$<br><span class="err">RAO_MAL_APLICADA</span><span class="fb">Has multiplicat per $2$. Això seria una progressió GEOMÈTRICA; en una aritmètica es SUMA sempre el mateix, i aquí se sumen $4$.</span></li>
 <li>$16$<br><span class="err">TERME_MAL_CALCULAT</span><span class="fb">La diferència és $4$, no $2$: mira $6-2$, $10-6$, $14-10$.</span></li>
 <li>$20$<br><span class="err">TERME_MAL_CALCULAT</span><span class="fb">Has sumat $6$. La diferència constant és $4$.</span></li>
 </ol>
@@ -329,7 +329,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="enun">Una progressió aritmètica té $a_1=5$ i $d=3$. Quant val $a_2$?</div>
 <ol class="op"><li><span class="ok">$8$</span> — resposta correcta</li>
 <li>$15$<br><span class="err">RAO_MAL_APLICADA</span><span class="fb">Has multiplicat $5\cdot 3$. En una progressió aritmètica la diferència se SUMA; multiplicar seria una de geomètrica.</span></li>
-<li>$3$<br><span class="err">PRIMER_TERME_PER_DIFERENCIA</span><span class="fb">Aquí passa al contrari: has donat $d$ en lloc del terme. Has donat el primer terme de la progressió, no la diferència. La diferència $d$ és el que se suma per passar d'un terme al següent: resta dos termes consecutius i la tindràs.</span></li>
+<li>$3$<br><span class="err">PRIMER_TERME_PER_DIFERENCIA</span><span class="fb">$3$ és la diferència, $d$. Es demana $a_2$, el segon terme.</span></li>
 <li>$5$<br><span class="err">PAS_INTERMEDI_PER_RESPOSTA</span><span class="fb">Has repetit $a_1$. El que es demana és el terme següent.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Per passar d'un terme al següent se suma $d$.</li><li>$a_2=a_1+d=5+3$.</li></ol>
@@ -360,7 +360,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="enun">$\dfrac12,\;1,\;\dfrac32,\;2,\dots$</div>
 <ol class="op"><li><span class="ok">$a_n=\dfrac12+(n-1)\cdot\dfrac12$</span> — resposta correcta</li>
 <li>$a_n=\dfrac12+(n-1)\cdot2$<br><span class="err">INVERTIDA</span><span class="fb">La diferència és $\dfrac12$, no $2$: has invertit la fracció en calcular $d$.</span></li>
-<li>$a_n=\dfrac12+n\cdot\dfrac12$<br><span class="err">DESPLACAMENT_INDEX</span><span class="fb">Falta el $-1$ de l'exponent d'ordre: aquesta fórmula dona $1,\dfrac32,2\dots$, un lloc avançada. Comprova-la sempre amb $n=1$, que ha de tornar el primer terme ($\dfrac12$).</span></li>
+<li>$a_n=\dfrac12+n\cdot\dfrac12$<br><span class="err">DESPLACAMENT_INDEX</span><span class="fb">El terme general és $a_1+(n-1)d$, no $a_1+nd$. Comprova-ho amb $n=1$: ha de donar $\dfrac12$, el primer terme, i et dona $1$.</span></li>
 <li>$a_n=1+(n-1)\cdot\dfrac12$<br><span class="err">COMPARA_TERMES</span><span class="fb">El primer terme de la successió és $\dfrac12$, no $1$ (aquest és el segon terme).</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>La diferència és un terme menys l'anterior: $1-\dfrac12$.</li><li>$d=1-\dfrac12=\dfrac12$. El primer terme és $a_1=\dfrac12$.</li></ol>
@@ -382,7 +382,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="it"><div class="cap"><span class="cod">54a</span><span class="tip">tipus A · dificultat 3 (encadenada)</span></div>
 <div class="enun">$3,\;6,\;12,\;24,\dots$</div>
 <ol class="op"><li><span class="ok">$r=2,\;\;a_n=3\cdot2^{\,n-1}$</span> — resposta correcta</li>
-<li>$d=3,\;\;a_n=3+(n-1)\cdot3$<br><span class="err">PROGRESSIO_INVENTADA</span><span class="fb">Els primers dos termes sí que sumarien $3$, però $12-6=6\ne3$: la diferència no és constant, així que no és una progressió ARITMÈTICA. El terme s'ha de calcular seguint estrictament la regla que defineix la successió (el terme general o la relació de recurrència), no un patró aproximat o inventat.</span></li>
+<li>$d=3,\;\;a_n=3+(n-1)\cdot3$<br><span class="err">PROGRESSIO_INVENTADA</span><span class="fb">De $3$ a $6$ se sumen $3$, però de $6$ a $12$ se sumen $6$. La diferència no és constant: no és una progressió ARITMÈTICA.</span></li>
 <li>$r=2,\;\;a_n=3+2^{\,n-1}$<br><span class="err">POTENCIA_DE_SUMA</span><span class="fb">El terme general d'una PG és un PRODUCTE, $a_1\cdot r^{n-1}$, no una suma.</span></li>
 <li>$r=2,\;\;a_n=3\cdot2^{\,n}$<br><span class="err">DESPLACAMENT_INDEX</span><span class="fb">L'exponent del terme general és $n-1$, no $n$: per $n=1$ l'exponent ha de ser $0$.</span></li>
 </ol>
@@ -412,7 +412,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="it"><div class="cap"><span class="cod">54d</span><span class="tip">tipus A · dificultat 3 (encadenada)</span></div>
 <div class="enun">$16,\;8,\;4,\;2,\;1,\dots$</div>
 <ol class="op"><li><span class="ok">$r=\dfrac12,\;\;a_n=16\cdot\left(\dfrac12\right)^{n-1}$</span> — resposta correcta</li>
-<li>$d=-8,\;\;a_n=16-(n-1)\cdot8$<br><span class="err">PROGRESSIO_INVENTADA</span><span class="fb">El primer parell de termes sí que resta $8$, però $4-8=-4\ne-8$: la diferència no és constant, així que no és una progressió ARITMÈTICA. El terme s'ha de calcular seguint estrictament la regla que defineix la successió (el terme general o la relació de recurrència), no un patró aproximat o inventat.</span></li>
+<li>$d=-8,\;\;a_n=16-(n-1)\cdot8$<br><span class="err">PROGRESSIO_INVENTADA</span><span class="fb">De $16$ a $8$ es resten $8$, però de $8$ a $4$ es resten $4$. La diferència no és constant: no és una progressió ARITMÈTICA.</span></li>
 <li>$r=2,\;\;a_n=16\cdot2^{\,n-1}$<br><span class="err">INVERTIDA</span><span class="fb">Has invertit la raó: la successió va disminuint, així que $r$ ha de ser més petita que $1$, no $2$.</span></li>
 <li>$r=\dfrac12,\;\;a_n=16\cdot\left(\dfrac12\right)^{n}$<br><span class="err">DESPLACAMENT_INDEX</span><span class="fb">L'exponent del terme general és $n-1$, no $n$: per $n=1$ l'exponent ha de ser $0$.</span></li>
 </ol>
@@ -443,7 +443,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="it"><div class="cap"><span class="cod">53a</span><span class="tip">tipus A · dificultat 4 (completa)</span></div>
 <div class="enun">$\square,\;\dfrac12,\;\square,\;\dfrac56,\;\square,\;\square$</div>
 <ol class="op"><li><span class="ok">$\dfrac{1}{3}, \dfrac{1}{2}, \dfrac{2}{3}, \dfrac{5}{6}, 1, \dfrac{7}{6}$</span> — resposta correcta</li>
-<li>$\dfrac{1}{6}, \dfrac{1}{2}, \dfrac{2}{3}, \dfrac{5}{6}, 1, \dfrac{7}{6}$<br><span class="err">ENTER_AL_NUMERADOR</span><span class="fb">El primer terme s'obté restant $d$ al segon terme, $\dfrac12-\dfrac16$, no dividint-lo.</span></li>
+<li>$\dfrac{1}{6}, \dfrac{1}{2}, \dfrac{2}{3}, \dfrac{5}{6}, 1, \dfrac{7}{6}$<br><span class="err">PAS_INTERMEDI_PER_RESPOSTA</span><span class="fb">$\dfrac16$ és la diferència, no el primer terme. El primer terme és $\dfrac12-\dfrac16$.</span></li>
 <li>$\dfrac{1}{3}, \dfrac{1}{2}, \dfrac{2}{3}, \dfrac{5}{6}, \dfrac{11}{12}, 1$<br><span class="err">TERME_MAL_CALCULAT</span><span class="fb">Revisa el cinquè terme: $\dfrac56+\dfrac16=\dfrac{6}{6}=1$, no $\dfrac{11}{12}$.</span></li>
 <li>$\dfrac{1}{3}, \dfrac{1}{2}, \dfrac{2}{3}, \dfrac{5}{6}, \dfrac{7}{6}, \dfrac{4}{3}$<br><span class="err">DESPLACAMENT_INDEX</span><span class="fb">Revisa la posició del cinquè terme: entre el quart ($\dfrac56$) i el cinquè hi ha d'haver un pas de $d$, no dos.</span></li>
 </ol>
@@ -453,7 +453,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="it"><div class="cap"><span class="cod">53b</span><span class="tip">tipus A · dificultat 4 (completa)</span></div>
 <div class="enun">$\square;\;1{,}5;\;\square;\;2{,}5;\;\square$</div>
 <ol class="op"><li><span class="ok">$1, \dfrac{3}{2}, 2, \dfrac{5}{2}, 3$</span> — resposta correcta</li>
-<li>$\dfrac{1}{2}, \dfrac{3}{2}, 2, \dfrac{5}{2}, \dfrac{7}{2}$<br><span class="err">ENTER_AL_NUMERADOR</span><span class="fb">El primer terme s'obté restant $d$ al segon terme, $1{,}5-0{,}5$, no dividint-lo.</span></li>
+<li>$\dfrac{1}{2}, \dfrac{3}{2}, 2, \dfrac{5}{2}, 3$<br><span class="err">PAS_INTERMEDI_PER_RESPOSTA</span><span class="fb">$0{,}5$ és la diferència, no el primer terme. El primer terme és $1{,}5-0{,}5$.</span></li>
 <li>$1, \dfrac{3}{2}, 2, \dfrac{5}{2}, \dfrac{7}{2}$<br><span class="err">COMPARA_TERMES</span><span class="fb">Revisa el darrer terme: $2{,}5+0{,}5=3$, no $3{,}5$.</span></li>
 <li>$0, \dfrac{3}{2}, 3, \dfrac{5}{2}, 4$<br><span class="err">SIGNE_FINAL</span><span class="fb">Revisa la diferència entre els dos termes coneguts: $2d=2{,}5-1{,}5=1\Rightarrow d=0{,}5$, no $1{,}5$.</span></li>
 </ol>
@@ -463,7 +463,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="it"><div class="cap"><span class="cod">53c</span><span class="tip">tipus A · dificultat 4 (completa)</span></div>
 <div class="enun">$\square,\;\dfrac14,\;\square,\;\square,\;\dfrac12,\;\square$</div>
 <ol class="op"><li><span class="ok">$\dfrac{1}{6}, \dfrac{1}{4}, \dfrac{1}{3}, \dfrac{5}{12}, \dfrac{1}{2}, \dfrac{7}{12}$</span> — resposta correcta</li>
-<li>$\dfrac{1}{12}, \dfrac{1}{4}, \dfrac{1}{3}, \dfrac{5}{12}, \dfrac{1}{2}, \dfrac{7}{12}$<br><span class="err">ENTER_AL_NUMERADOR</span><span class="fb">El primer terme s'obté restant $d$ al segon terme, $\dfrac14-\dfrac{1}{12}$, no dividint-lo.</span></li>
+<li>$\dfrac{1}{12}, \dfrac{1}{4}, \dfrac{1}{3}, \dfrac{5}{12}, \dfrac{1}{2}, \dfrac{7}{12}$<br><span class="err">PAS_INTERMEDI_PER_RESPOSTA</span><span class="fb">$\dfrac{1}{12}$ és la diferència, no el primer terme. El primer terme és $\dfrac14-\dfrac{1}{12}$.</span></li>
 <li>$\dfrac{1}{6}, \dfrac{1}{4}, \dfrac{1}{3}, \dfrac{5}{12}, \dfrac{1}{2}, \dfrac{2}{3}$<br><span class="err">SIGNE_FINAL</span><span class="fb">Revisa el darrer terme: $\dfrac12+\dfrac{1}{12}=\dfrac{7}{12}$, no $\dfrac23$.</span></li>
 <li>$\dfrac{1}{6}, \dfrac{1}{4}, \dfrac{3}{8}, \dfrac{1}{2}, \dfrac{1}{2}, \dfrac{7}{12}$<br><span class="err">DESPLACAMENT_INDEX</span><span class="fb">Revisa la posició del tercer terme: entre el segon ($\dfrac14$) i el cinquè ($\dfrac12$) hi ha exactament tres passos de $d$, no dos.</span></li>
 </ol>
@@ -547,7 +547,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="it"><div class="cap"><span class="cod">57c</span><span class="tip">tipus A · dificultat 3 (encadenada)</span></div>
 <div class="enun">Termes $a_{100}$ i $a_{101}$ de $\dfrac23,\;\dfrac29,\;\dfrac2{27},\;\dfrac2{81},\dots$</div>
 <ol class="op"><li><span class="ok">$a_{100}=\dfrac{2}{3^{100}},\;\;a_{101}=\dfrac{2}{3^{101}}$</span> — resposta correcta</li>
-<li>$a_{100}=\dfrac{2}{3^{101}},\;\;a_{101}=\dfrac{2}{3^{102}}$<br><span class="err">DESPLACAMENT_INDEX</span><span class="fb">L'exponent que cal fer servir per a $a_{100}$ és $100-1=99$, que és el que dona $3^{100}$ al denominador un cop escrit amb $a_1=\dfrac23$: revisa el desplaçament amb un cas petit abans, com $a_2=\dfrac29=\dfrac2{3^2}$.</span></li>
+<li>$a_{100}=\dfrac{2}{3^{101}},\;\;a_{101}=\dfrac{2}{3^{102}}$<br><span class="err">DESPLACAMENT_INDEX</span><span class="fb">T'has desplaçat un lloc. Comprova-ho amb un terme petit: $a_2=\dfrac29=\dfrac{2}{3^2}$, no $\dfrac{2}{3^3}$.</span></li>
 <li>$a_{100}=\dfrac{2}{3^{99}},\;\;a_{101}=\dfrac{2}{3^{100}}$<br><span class="err">FACTOR_OBLIDAT</span><span class="fb">Falta comptar el factor $\dfrac23$ inicial dins de la potència de $3$ del denominador: $a_2=\dfrac23\cdot\dfrac13=\dfrac2{3^2}$, no $\dfrac2{3^1}$.</span></li>
 <li>$a_{100}=3^{99},\;\;a_{101}=3^{100}$<br><span class="err">INVERTIDA</span><span class="fb">Els termes de la successió van fent-se cada vegada més petits (la raó és $\dfrac13$, menor que $1$): no poden valer nombres enters cada vegada més grans.</span></li>
 </ol>
@@ -655,7 +655,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <ol class="op"><li><span class="ok">$13$</span> — resposta correcta</li>
 <li>$12$<br><span class="err">DESPLACAMENT_INDEX</span><span class="fb">$3^{12}=531\,441$ (el resultat de dividir $3\,720\,087$ entre $7$), però l'exponent $12$ correspon a $n-1$, no a $n$: cal sumar-hi $1$ per trobar $n$.</span></li>
 <li>$531441$<br><span class="err">COMPARA_TERMES</span><span class="fb">Aquest és el valor de $r^{n-1}=3^{12}$, un pas intermedi del càlcul; el que es demana és la posició $n$ que ocupa el terme, no aquest valor.</span></li>
-<li>$18$<br><span class="err">ORDRE_RESTA</span><span class="fb">Revisa l'equació: cal aïllar $n$ de $3^{n-1}=531\,441$ trobant quin exponent dona aquest resultat, no sumar exponents arbitraris.</span></li>
+<li>$11$<br><span class="err">ORDRE_RESTA</span><span class="fb">Has restat $1$ en comptes de sumar-lo: si $n-1=12$, aleshores $n=12+1$.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Iguala $a_n=7\cdot3^{\,n-1}$ a $3\,720\,087$ i aïlla la potència de $3$.</li><li>$3^{\,n-1}=3\,720\,087:7=531\,441$. Comprova quina potència de $3$ dona aquest valor.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>$7\cdot3^{\,n-1}=3\,720\,087\Rightarrow3^{\,n-1}=3\,720\,087:7=531\,441$</li><li>$531\,441=3^{12}$, per tant $n-1=12$</li><li>$n=13$: és el tretzè terme</li></ol>
@@ -680,33 +680,34 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <h2>Catàleg d'errors utilitzats</h2><table><tr><th>Etiqueta</th><th>Vegades</th><th>Preguntes</th></tr>
 <tr><td><code>DESPLACAMENT_INDEX</code></td><td>37</td><td>346a, 346a, 346b, 47a, 47d, 47e, 47f, 48d, 49a, 49b, 49c, 49d, 50b, 50c…</td></tr>
 <tr><td><code>COMPARA_TERMES</code></td><td>19</td><td>49a, 49b, 51a, 325a, 325b, 325c, 52a, 52b, 52c, 52d, 54c, 53b, 347b, 55…</td></tr>
-<tr><td><code>PROGRESSIO_INVENTADA</code></td><td>14</td><td>47c, 48a, 48b, 48d, 49d, 50b, 54a, 54b, 54c, 54d, 54e, 54f, 58a, 59a</td></tr>
 <tr><td><code>VEREDICTE_INVERTIT</code></td><td>14</td><td>50a, 50a, 51a, 57a, 57a, 58d, 59a, 59b, 59b, 59c, 59c, 59d, 59d, 59d</td></tr>
-<tr><td><code>SIGNE_FINAL</code></td><td>13</td><td>47c, 47g, 49a, 49c, 49c, 49d, 51b, 52b, 54b, 54e, 54f, 53b, 53c</td></tr>
+<tr><td><code>SIGNE_FINAL</code></td><td>12</td><td>47c, 49a, 49c, 49c, 49d, 51b, 52b, 54b, 54e, 54f, 53b, 53c</td></tr>
+<tr><td><code>PROGRESSIO_INVENTADA</code></td><td>12</td><td>48b, 48d, 49d, 50b, 54a, 54b, 54c, 54d, 54e, 54f, 58a, 59a</td></tr>
 <tr><td><code>INVERTIDA</code></td><td>9</td><td>51b, 52c, 54d, 347a, 347b, 57b, 57c, 55, 58b</td></tr>
-<tr><td><code>ORDRE_RESTA</code></td><td>8</td><td>48a, 48b, 48c, 325a, 325b, 325c, 56a, 60</td></tr>
-<tr><td><code>RAO_MAL_APLICADA</code></td><td>7</td><td>326c, 347a, 347b, 58a, 58b, 58c, 58d</td></tr>
-<tr><td><code>TERME_MAL_CALCULAT</code></td><td>6</td><td>326a, 326a, 326b, 326b, 54c, 53a</td></tr>
-<tr><td><code>ENTER_AL_NUMERADOR</code></td><td>5</td><td>49b, 50c, 53a, 53b, 53c</td></tr>
-<tr><td><code>RAONAMENT_ADDITIU</code></td><td>5</td><td>50a, 51a, 326a, 57a, 59b</td></tr>
+<tr><td><code>ORDRE_RESTA</code></td><td>8</td><td>48a, 48a, 48b, 325a, 325b, 325c, 56a, 60</td></tr>
+<tr><td><code>RAO_MAL_APLICADA</code></td><td>8</td><td>326a, 326c, 347a, 347b, 58a, 58b, 58c, 58d</td></tr>
+<tr><td><code>TERME_MAL_CALCULAT</code></td><td>7</td><td>48c, 326a, 326a, 326b, 326b, 54c, 53a</td></tr>
+<tr><td><code>PAS_INTERMEDI_PER_RESPOSTA</code></td><td>6</td><td>326b, 326c, 53a, 53b, 53c, 58d</td></tr>
+<tr><td><code>JERARQUIA</code></td><td>4</td><td>346a, 47c, 47d, 47f</td></tr>
 <tr><td><code>FACTOR_OBLIDAT</code></td><td>4</td><td>47e, 48c, 57b, 57c</td></tr>
+<tr><td><code>RAONAMENT_ADDITIU</code></td><td>4</td><td>50a, 51a, 57a, 59b</td></tr>
 <tr><td><code>PRIMER_TERME_PER_DIFERENCIA</code></td><td>4</td><td>325a, 325b, 326c, 347a</td></tr>
 <tr><td><code>POTENCIA_DE_SUMA</code></td><td>4</td><td>54a, 56a, 56b, 56c</td></tr>
-<tr><td><code>JERARQUIA</code></td><td>3</td><td>346a, 47d, 47f</td></tr>
 <tr><td><code>BASE_EXPONENT_INTERCANVIATS</code></td><td>3</td><td>346b, 47a, 50c</td></tr>
 <tr><td><code>EXPONENT_COM_PRODUCTE</code></td><td>3</td><td>47a, 48d, 50b</td></tr>
-<tr><td><code>PAS_INTERMEDI_PER_RESPOSTA</code></td><td>3</td><td>326b, 326c, 58d</td></tr>
+<tr><td><code>POTENCIA_COM_PRODUCTE</code></td><td>2</td><td>346b, 47g</td></tr>
 <tr><td><code>ENTER_MULTIPLICA_DENOMINADOR</code></td><td>2</td><td>47g, 52d</td></tr>
-<tr><td><code>REGLA_NOMES_QUOCIENT</code></td><td>2</td><td>48a, 48b</td></tr>
-<tr><td><code>POTENCIA_COM_PRODUCTE</code></td><td>1</td><td>346b</td></tr>
+<tr><td><code>ENTER_AL_NUMERADOR</code></td><td>2</td><td>49b, 50c</td></tr>
 <tr><td><code>EXPONENT_SENSE_DESPLACAR</code></td><td>1</td><td>47b</td></tr>
 <tr><td><code>BASE_SIGNE_PERDUT</code></td><td>1</td><td>47b</td></tr>
 <tr><td><code>EXPONENT_MULTIPLICAT</code></td><td>1</td><td>47b</td></tr>
 <tr><td><code>SIGNE_PRODUCTE</code></td><td>1</td><td>47c</td></tr>
-<tr><td><code>MENYS_PARENTESI</code></td><td>1</td><td>47d</td></tr>
+<tr><td><code>DISTRIBUCIO_INCOMPLETA</code></td><td>1</td><td>47d</td></tr>
 <tr><td><code>FRACCIO_NO_INVERTIDA</code></td><td>1</td><td>47e</td></tr>
 <tr><td><code>PARENTESI_NO_DISTRIBUIT</code></td><td>1</td><td>47f</td></tr>
 <tr><td><code>SIMPLIFICACIO_INVENTADA</code></td><td>1</td><td>47g</td></tr>
+<tr><td><code>SUMA_EN_LLOC_RESTA</code></td><td>1</td><td>48a</td></tr>
+<tr><td><code>REGLA_NOMES_QUOCIENT</code></td><td>1</td><td>48b</td></tr>
 <tr><td><code>SIGNE_SUMA</code></td><td>1</td><td>48c</td></tr>
 <tr><td><code>RESTA_NEGATIU</code></td><td>1</td><td>325c</td></tr>
 <tr><td><code>ARITMETICA_PAS_INTERMEDI</code></td><td>1</td><td>52a</td></tr>

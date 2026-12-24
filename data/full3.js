@@ -101,6 +101,7 @@ window.FULL = {
   "COMPARA_TERMES": "Dues fraccions equivalents gairebé mai tenen els mateixos termes: el que ha de coincidir és el valor, no les xifres.",
   "CONDICIO_ENUNCIAT_IGNORADA": "El càlcul pot donar més d'una solució, però l'enunciat en demana una que compleixi una condició concreta. Abans de respondre, comprova que la teva compleix TOTES les condicions de l'enunciat.",
   "DESPLACAMENT_INDEX": "Revisa a partir de quin valor de $n$ comences a substituir, o quin exponent li correspon: t'has desplaçat una posició.",
+  "DISTRIBUCIO_INCOMPLETA": "En multiplicar un polinomi per un altre, cada terme del primer s'ha de multiplicar per TOTS els termes del segon, no només per un.",
   "ENTER_AL_NUMERADOR": "Has sumat l'enter directament al numerador. Un enter és una fracció de denominador $1$: cal reduir-lo a denominador comú abans de sumar.",
   "ENTER_MULTIPLICA_DENOMINADOR": "En multiplicar un enter per una fracció, l'enter multiplica NOMÉS el numerador; el denominador no canvia.",
   "EXPONENTS_MULTIPLICATS": "En multiplicar potències de la mateixa base, els exponents se SUMEN, no es multipliquen: $a^m\\cdot a^n=a^{m+n}$.",
@@ -111,7 +112,6 @@ window.FULL = {
   "FRACCIO_NO_INVERTIDA": "Per elevar una fracció a un exponent negatiu cal INVERTIR la fracció i fer l'exponent positiu: $\\left(\\dfrac{a}{b}\\right)^{-n}=\\left(\\dfrac{b}{a}\\right)^n$.",
   "INVERTIDA": "Has invertit la fracció. Simplificar no canvia quin terme és a dalt i quin a baix.",
   "JERARQUIA": "Primer les multiplicacions i divisions; després, les sumes i restes.",
-  "MENYS_PARENTESI": "El signe $-$ davant d'un parèntesi canvia el signe de TOTS els termes de dins, no només del primer.",
   "ORDRE_RESTA": "Has restat en l'ordre equivocat: revisa quin terme ha d'anar primer.",
   "PARENTESI_NO_DISTRIBUIT": "No has canviat cap signe en treure el parèntesi. Restar un parèntesi vol dir restar-ne tots els termes.",
   "PAS_INTERMEDI_PER_RESPOSTA": "El valor que has triat és correcte, però és un pas intermedi, no el que et demanen. Torna a llegir la pregunta i mira quina magnitud has d'acabar donant: sovint només falta una operació més.",
@@ -128,6 +128,7 @@ window.FULL = {
   "SIGNE_PRODUCTE": "Revisa la regla dels signes del producte: signes diferents donen resultat negatiu.",
   "SIGNE_SUMA": "Revisa el signe del terme que se suma: sumar un negatiu fa disminuir.",
   "SIMPLIFICACIO_INVENTADA": "Has simplificat una fracció que ja era irreductible. Comprova que el numerador i el denominador tinguin algun factor comú abans de tocar-la.",
+  "SUMA_EN_LLOC_RESTA": "Sumar un nombre negatiu és restar-lo.",
   "TERME_MAL_CALCULAT": "Un dels termes no surt: comprova'l substituint-lo al terme general o sumant-hi la diferència des de l'anterior.",
   "VEREDICTE_INVERTIT": "El veredicte (cert/fals, o sí/no) que has triat és l'oposat del correcte: torna a comprovar la condició amb els valors concrets de l'enunciat."
  },
@@ -152,7 +153,7 @@ window.FULL = {
     "$a_2=3\\cdot2+1$."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDIsICJkaWFnIjogWyIkMTAkIMOpcyAkYV8zJCwgZWwgdGVyY2VyIHRlcm1lLiBSZXZpc2EgYSBwYXJ0aXIgZGUgcXVpbiB2YWxvciBkZSAkbiQgY29tZW5jZXMgYSBzdWJzdGl0dWlyLCBvIHF1aW4gZXhwb25lbnQgbGkgY29ycmVzcG9uOiB0J2hhcyBkZXNwbGHDp2F0IHVuYSBwb3NpY2nDsy4iLCAiSGFzIGZldCAkM1xcY2RvdCgyKzEpJC4gUHJpbWVyIGVzIG11bHRpcGxpY2EsICQzXFxjZG90Mj02JCwgaSBkZXNwcsOpcyBzZSBzdW1hICQxJC4iLCAiIiwgIiQ0JCDDqXMgJGFfMSQsIGVsIHByaW1lciB0ZXJtZS4gUmV2aXNhIGEgcGFydGlyIGRlIHF1aW4gdmFsb3IgZGUgJG4kIGNvbWVuY2VzIGEgc3Vic3RpdHVpciwgbyBxdWluIGV4cG9uZW50IGxpIGNvcnJlc3BvbjogdCdoYXMgZGVzcGxhw6dhdCB1bmEgcG9zaWNpw7MuIl0sICJlcnIiOiBbIkRFU1BMQUNBTUVOVF9JTkRFWCIsICJKRVJBUlFVSUEiLCAiIiwgIkRFU1BMQUNBTUVOVF9JTkRFWCJdLCAicmVzIjogWyIkYV8yPTNcXGNkb3QyKzE9NisxPTckIl19"
+   "clau": "eyJvayI6IDIsICJkaWFnIjogWyIkMTAkIMOpcyAkYV8zJCwgZWwgdGVyY2VyIHRlcm1lLiIsICJIYXMgZmV0ICQzXFxjZG90KDIrMSkkLiBQcmltZXIgZXMgbXVsdGlwbGljYSwgJDNcXGNkb3QyPTYkLCBpIGRlc3Byw6lzIHNlIHN1bWEgJDEkLiIsICIiLCAiJDQkIMOpcyAkYV8xJCwgZWwgcHJpbWVyIHRlcm1lLiJdLCAiZXJyIjogWyJERVNQTEFDQU1FTlRfSU5ERVgiLCAiSkVSQVJRVUlBIiwgIiIsICJERVNQTEFDQU1FTlRfSU5ERVgiXSwgInJlcyI6IFsiJGFfMj0zXFxjZG90MisxPTYrMT03JCJdfQ=="
   },
   {
    "id": "346b",
@@ -174,7 +175,7 @@ window.FULL = {
     "$a_5=5^2=5\\cdot5$."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDAsICJkaWFnIjogWyIiLCAiJDVeMj01XFxjZG90NSQsIG5vICQyXFxjZG90NSQuICR4XjIkIG5vIMOpcyAkMngkOiDDqXMgJHhcXGNkb3QgeCQuIFByb3ZhLWhvIGFtYiAkeD0zJCwgcXVlIGRvbmEgJDkkIGkgbm8gJDYkLiIsICJIYXMgY2FsY3VsYXQgJDJeNSQsIGkgw6lzICQ1XjIkLiBIYXMgY2FudmlhdCBkZSBsbG9jIGxhIGJhc2UgaSBsJ2V4cG9uZW50OiBubyDDqXMgZWwgbWF0ZWl4ICRhXmIkIHF1ZSAkYl5hJC4iLCAiJDE2JCDDqXMgJGFfNCQuIFJldmlzYSBhIHBhcnRpciBkZSBxdWluIHZhbG9yIGRlICRuJCBjb21lbmNlcyBhIHN1YnN0aXR1aXIsIG8gcXVpbiBleHBvbmVudCBsaSBjb3JyZXNwb246IHQnaGFzIGRlc3BsYcOnYXQgdW5hIHBvc2ljacOzLiJdLCAiZXJyIjogWyIiLCAiUE9URU5DSUFfQ09NX1BST0RVQ1RFIiwgIkJBU0VfRVhQT05FTlRfSU5URVJDQU5WSUFUUyIsICJERVNQTEFDQU1FTlRfSU5ERVgiXSwgInJlcyI6IFsiJGFfNT01XjI9MjUkIl19"
+   "clau": "eyJvayI6IDAsICJkaWFnIjogWyIiLCAiJDVeMj01XFxjZG90NSQsIG5vICQyXFxjZG90NSQuICR4XjIkIG5vIMOpcyAkMngkOiDDqXMgJHhcXGNkb3QgeCQuIFByb3ZhLWhvIGFtYiAkeD0zJCwgcXVlIGRvbmEgJDkkIGkgbm8gJDYkLiIsICJIYXMgY2FsY3VsYXQgJDJeNSQsIGkgw6lzICQ1XjIkLiBIYXMgY2FudmlhdCBkZSBsbG9jIGxhIGJhc2UgaSBsJ2V4cG9uZW50OiBubyDDqXMgZWwgbWF0ZWl4ICRhXmIkIHF1ZSAkYl5hJC4iLCAiJDE2JCDDqXMgJGFfNCQuIl0sICJlcnIiOiBbIiIsICJQT1RFTkNJQV9DT01fUFJPRFVDVEUiLCAiQkFTRV9FWFBPTkVOVF9JTlRFUkNBTlZJQVRTIiwgIkRFU1BMQUNBTUVOVF9JTkRFWCJdLCAicmVzIjogWyIkYV81PTVeMj0yNSQiXX0="
   },
   {
    "id": "47a",
@@ -187,7 +188,7 @@ window.FULL = {
    "enunciat": "$a_n = 2^n$",
    "opcions": [
     "$4, 8, 16, 32, 64$",
-    "$1, 2, 3, 4, 5$",
+    "$1, 4, 9, 16, 25$",
     "$2, 4, 6, 8, 10$",
     "$2, 4, 8, 16, 32$"
    ],
@@ -210,7 +211,7 @@ window.FULL = {
    "opcions": [
     "$-3, 9, -27, 81, -243$",
     "$27, 81, 243, 729, 2187$",
-    "$-9, 81, -729, 6561, -59049$",
+    "$9, 81, 729, 6561, 59049$",
     "$-27, 81, -243, 729, -2187$"
    ],
    "pistes": [
@@ -218,7 +219,7 @@ window.FULL = {
     "$a_1=(-3)^3=-27$, $a_2=(-3)^4=81$, $a_3=(-3)^5=-243$..."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDMsICJkaWFnIjogWyJIYXMgY2FsY3VsYXQgJCgtMylebiQgZW4gbGxvYyBkZSAkKC0zKV57bisyfSQ6IG5vIHQnaGFzIHF1ZWRhdCBsJ2V4cG9uZW50ICQrMiQgZGUgbCdlbnVuY2lhdC4iLCAiRWwgcmVzdWx0YXQgaGEgZGUgY29uc2VydmFyIGVsIHNpZ25lIGRlIGxhIGJhc2UgJC0zJDogY29tIHF1ZSBsJ2V4cG9uZW50ICRuKzIkIMOpcyBhIHZlZ2FkZXMgc2VuYXIsIGVsIHJlc3VsdGF0IHRhbWLDqSBoYSBkZSBzZXIgbmVnYXRpdSBlbiBhcXVlc3RzIGNhc29zLiIsICJIYXMgY2FsY3VsYXQgJCgtMyleezJufSQgZW4gbGxvYyBkZSAkKC0zKV57bisyfSQ6IGwnZXhwb25lbnQgw6lzICRuKzIkICh1bmEgc3VtYSksIG5vICQybiQgKHVuIHByb2R1Y3RlKS4iLCAiIl0sICJlcnIiOiBbIkVYUE9ORU5UX1NFTlNFX0RFU1BMQUNBUiIsICJCQVNFX1NJR05FX1BFUkRVVCIsICJFWFBPTkVOVF9NVUxUSVBMSUNBVCIsICIiXSwgInJlcyI6IFsiJGFfbj0oLTMpXntuKzJ9XFxSaWdodGFycm93IGFfMT0oLTMpXjM9LTI3LFxcO2FfMj0oLTMpXjQ9ODEsXFw7YV8zPSgtMyleNT0tMjQzLFxcO2FfND0oLTMpXjY9NzI5LFxcO2FfNT0oLTMpXjc9LTIxODckIl19"
+   "clau": "eyJvayI6IDMsICJkaWFnIjogWyJIYXMgY2FsY3VsYXQgJCgtMylebiQ6IHQnaGFzIGRlaXhhdCBlbCAkKzIkIGRlIGwnZXhwb25lbnQuIiwgIkVsIHJlc3VsdGF0IGhhIGRlIGNvbnNlcnZhciBlbCBzaWduZSBkZSBsYSBiYXNlICQtMyQ6IGNvbSBxdWUgbCdleHBvbmVudCAkbisyJCDDqXMgYSB2ZWdhZGVzIHNlbmFyLCBlbCByZXN1bHRhdCB0YW1iw6kgaGEgZGUgc2VyIG5lZ2F0aXUgZW4gYXF1ZXN0cyBjYXNvcy4iLCAiSGFzIGNhbGN1bGF0ICQoLTMpXnsybn0kIGVuIGxsb2MgZGUgJCgtMylee24rMn0kOiBsJ2V4cG9uZW50IMOpcyAkbisyJCAodW5hIHN1bWEpLCBubyAkMm4kICh1biBwcm9kdWN0ZSkuIiwgIiJdLCAiZXJyIjogWyJFWFBPTkVOVF9TRU5TRV9ERVNQTEFDQVIiLCAiQkFTRV9TSUdORV9QRVJEVVQiLCAiRVhQT05FTlRfTVVMVElQTElDQVQiLCAiIl0sICJyZXMiOiBbIiRhX249KC0zKV57bisyfVxcUmlnaHRhcnJvdyBhXzE9KC0zKV4zPS0yNyxcXDthXzI9KC0zKV40PTgxLFxcO2FfMz0oLTMpXjU9LTI0MyxcXDthXzQ9KC0zKV42PTcyOSxcXDthXzU9KC0zKV43PS0yMTg3JCJdfQ=="
   },
   {
    "id": "47c",
@@ -230,17 +231,17 @@ window.FULL = {
    "encapcalament": "Troba els cinc primers termes de la successió el terme general de la qual és:",
    "enunciat": "$a_n = 5 - 3n$",
    "opcions": [
-    "$-2, -5, -8, -11, -14$",
-    "$4, 7, 10, 13, 16$",
+    "$-2, 1, 4, 7, 10$",
+    "$8, 11, 14, 17, 20$",
     "$2, -1, -4, -7, -10$",
-    "$2, -1, -3, -4, -5$"
+    "$2, 4, 6, 8, 10$"
    ],
    "pistes": [
     "Substitueix $n=1,2,3,4,5$ a $5-3n$.",
     "$a_1=5-3=2$, $a_2=5-6=-1$, $a_3=5-9=-4$..."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJDYWRhIHRlcm1lIHTDqSBlbCBzaWduZSBjYW52aWF0OiByZXZpc2EgZWwgY8OgbGN1bCBkZSAkNS0zbiQgcGVyIGEgY2FkYSAkbiQsIHNvYnJldG90IHF1YW4gJDNuJCBzdXBlcmEgJDUkLiIsICJIYXMgY2FsY3VsYXQgJDUrM24kIGVuIGxsb2MgZGUgJDUtM24kOiBlbCB0ZXJtZSAkM24kIGVzIHJlc3RhLCBubyBzZSBzdW1hLiIsICIiLCAiRWxzIHRlcm1lcyBubyBzJ2hhbiBjYWxjdWxhdCB1biBwZXIgdW4gYSBwYXJ0aXIgZGUgJGFfbj01LTNuJDogcmV2aXNhIGNhZGEgc3Vic3RpdHVjacOzIHBlciBzZXBhcmF0LiJdLCAiZXJyIjogWyJTSUdORV9GSU5BTCIsICJTSUdORV9QUk9EVUNURSIsICIiLCAiUFJPR1JFU1NJT19JTlZFTlRBREEiXSwgInJlcyI6IFsiJGFfbj01LTNuXFxSaWdodGFycm93IGFfMT0yLFxcO2FfMj0tMSxcXDthXzM9LTQsXFw7YV80PS03LFxcO2FfNT0tMTAkIl19"
+   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJIYXMgY2FsY3VsYXQgJDNuLTUkIGVuIGxsb2MgZGUgJDUtM24kOiBjYWRhIHRlcm1lIHN1cnQgYW1iIGVsIHNpZ25lIGNhbnZpYXQuIiwgIkhhcyBjYWxjdWxhdCAkNSszbiQgZW4gbGxvYyBkZSAkNS0zbiQ6IGVsIHRlcm1lICQzbiQgZXMgcmVzdGEsIG5vIHNlIHN1bWEuIiwgIiIsICJIYXMgZmV0IHByaW1lciBsYSByZXN0YSwgJCg1LTMpXFxjZG90IG4kLiBQcmltZXIgZXMgbXVsdGlwbGljYSAkM24kLCBpIGRlc3Byw6lzIGVzIHJlc3RhLiJdLCAiZXJyIjogWyJTSUdORV9GSU5BTCIsICJTSUdORV9QUk9EVUNURSIsICIiLCAiSkVSQVJRVUlBIl0sICJyZXMiOiBbIiRhX249NS0zblxcUmlnaHRhcnJvdyBhXzE9MixcXDthXzI9LTEsXFw7YV8zPS00LFxcO2FfND0tNyxcXDthXzU9LTEwJCJdfQ=="
   },
   {
    "id": "47d",
@@ -253,7 +254,7 @@ window.FULL = {
    "enunciat": "$a_n = 2 + 4(n+1)$",
    "opcions": [
     "$7, 11, 15, 19, 23$",
-    "$9, 13, 17, 21, 25$",
+    "$12, 18, 24, 30, 36$",
     "$10, 14, 18, 22, 26$",
     "$6, 10, 14, 18, 22$"
    ],
@@ -262,7 +263,7 @@ window.FULL = {
     "$a_1=4\\cdot1+6=10$, $a_2=4\\cdot2+6=14$, $a_3=4\\cdot3+6=18$..."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJBcXXDrSBhbWIgdW4gJCskOiBoYXMgZGlzdHJpYnXDr3QgZWwgJDQkIG5vbcOpcyBhbCBwcmltZXIgdGVybWUgZGUgZGlucyBkZWwgcGFyw6hudGVzaSAoJDRuJCkgaSBoYXMgZGVpeGF0IGVsICQrMSQgc2Vuc2UgbXVsdGlwbGljYXIuIEVsIHNpZ25lICQtJCBkYXZhbnQgZCd1biBwYXLDqG50ZXNpIGNhbnZpYSBlbCBzaWduZSBkZSBUT1RTIGVscyB0ZXJtZXMgZGUgZGlucywgbm8gbm9tw6lzIGRlbCBwcmltZXIuIiwgIkNhbCBtdWx0aXBsaWNhciAkNCQgcGVyIHRvdCBlbCBwYXLDqG50ZXNpICQobisxKSQgYWJhbnMgZGUgc3VtYXIgZWwgJDIkOiByZXBhc3NhIGwnb3JkcmUgZGUgbGVzIG9wZXJhY2lvbnMuIiwgIiIsICJIYXMgY2FsY3VsYXQgJDIrNG4kIGVuIGxsb2MgZGUgJDIrNChuKzEpJDogdCdoYXMgZGVpeGF0IHBlbCBjYW3DrSBlbCAkKzEkIGRlIGRpbnMgZGVsIHBhcsOobnRlc2kuIl0sICJlcnIiOiBbIk1FTllTX1BBUkVOVEVTSSIsICJKRVJBUlFVSUEiLCAiIiwgIkRFU1BMQUNBTUVOVF9JTkRFWCJdLCAicmVzIjogWyIkYV9uPTIrNChuKzEpPTRuKzZcXFJpZ2h0YXJyb3cgYV8xPTEwLFxcO2FfMj0xNCxcXDthXzM9MTgsXFw7YV80PTIyLFxcO2FfNT0yNiQiXX0="
+   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJIYXMgbXVsdGlwbGljYXQgZWwgJDQkIG5vbcOpcyBwZXIgbGEgJG4kLiBUYW1iw6kgbXVsdGlwbGljYSBsJyQxJDogJDQobisxKT00bis0JC4iLCAiSGFzIHN1bWF0IHByaW1lciAkMis0JC4gUHJpbWVyIGVzIG11bHRpcGxpY2EgJDQobisxKSQsIGkgZGVzcHLDqXMgc2Ugc3VtYSBlbCAkMiQuIiwgIiIsICJIYXMgY2FsY3VsYXQgJDIrNG4kIGVuIGxsb2MgZGUgJDIrNChuKzEpJDogdCdoYXMgZGVpeGF0IHBlbCBjYW3DrSBlbCAkKzEkIGRlIGRpbnMgZGVsIHBhcsOobnRlc2kuIl0sICJlcnIiOiBbIkRJU1RSSUJVQ0lPX0lOQ09NUExFVEEiLCAiSkVSQVJRVUlBIiwgIiIsICJERVNQTEFDQU1FTlRfSU5ERVgiXSwgInJlcyI6IFsiJGFfbj0yKzQobisxKT00bis2XFxSaWdodGFycm93IGFfMT0xMCxcXDthXzI9MTQsXFw7YV8zPTE4LFxcO2FfND0yMixcXDthXzU9MjYkIl19"
   },
   {
    "id": "47e",
@@ -277,7 +278,7 @@ window.FULL = {
     "$2, \\dfrac{2}{3}, \\dfrac{2}{9}, \\dfrac{2}{27}, \\dfrac{2}{81}$",
     "$\\dfrac{2}{3}, \\dfrac{2}{9}, \\dfrac{2}{27}, \\dfrac{2}{81}, \\dfrac{2}{243}$",
     "$2, 6, 18, 54, 162$",
-    "$\\dfrac{1}{3}, \\dfrac{1}{9}, \\dfrac{1}{27}, \\dfrac{1}{81}, \\dfrac{1}{243}$"
+    "$1, \\dfrac{1}{3}, \\dfrac{1}{9}, \\dfrac{1}{27}, \\dfrac{1}{81}$"
    ],
    "pistes": [
     "Per $n=1$, l'exponent $n-1$ val $0$: $\\left(\\dfrac13\\right)^0=1$.",
@@ -297,16 +298,16 @@ window.FULL = {
    "enunciat": "$a_n = n^2 + 3n - 2$",
    "opcions": [
     "$2, 8, 16, 26, 38$",
-    "$2, 5, 10, 17, 26$",
-    "$0, 4, 10, 18, 28$",
-    "$2, 10, 24, 44, 70$"
+    "$2, 10, 18, 28, 40$",
+    "$-2, 2, 8, 16, 26$",
+    "$2, 12, 34, 74, 138$"
    ],
    "pistes": [
     "Substitueix $n=1,2,3,4,5$ a $n^2+3n-2$.",
     "$a_1=1+3-2=2$, $a_2=4+6-2=8$, $a_3=9+9-2=16$..."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDAsICJkaWFnIjogWyIiLCAiSGFzIGNhbGN1bGF0ICRuXjIrM24kIGkgaGFzIHJlc3RhdCBlbCAkMiQgbm9tw6lzIGFsIHByaW1lciB0ZXJtZTogZWwgJC0yJCBzJ2hhIGRlIHJlc3RhciBhIGNhZGEgdGVybWUsIG5vIG5vbcOpcyBhbCBwcmltZXIuIiwgIkhhcyBjYWxjdWxhdCBkZXMgZGUgJG49MCQgZW4gbGxvYyBkZSAkbj0xJDogZWwgcHJpbWVyIHRlcm1lIGQndW5hIHN1Y2Nlc3Npw7Mgw6lzICRhXzEkLiIsICJSZXZpc2EgbCdvcmRyZSBkZSBsZXMgb3BlcmFjaW9uczogcHJpbWVyICRuXjIkLCBkZXNwcsOpcyAkM24kLCBpIGZpbmFsbWVudCBzdW1lcyBpIHJlc3RlcyDigJQgbm8gbXVsdGlwbGlxdWlzICRuXjIkIHBlciAkMyQuIl0sICJlcnIiOiBbIiIsICJQQVJFTlRFU0lfTk9fRElTVFJJQlVJVCIsICJERVNQTEFDQU1FTlRfSU5ERVgiLCAiSkVSQVJRVUlBIl0sICJyZXMiOiBbIiRhX249bl4yKzNuLTJcXFJpZ2h0YXJyb3cgYV8xPTIsXFw7YV8yPTgsXFw7YV8zPTE2LFxcO2FfND0yNixcXDthXzU9MzgkIl19"
+   "clau": "eyJvayI6IDAsICJkaWFnIjogWyIiLCAiSGFzIGNhbGN1bGF0ICRuXjIrM24kIGkgaGFzIHJlc3RhdCBlbCAkMiQgbm9tw6lzIGFsIHByaW1lciB0ZXJtZTogZWwgJC0yJCBzJ2hhIGRlIHJlc3RhciBhIGNhZGEgdGVybWUsIG5vIG5vbcOpcyBhbCBwcmltZXIuIiwgIkhhcyBjYWxjdWxhdCBkZXMgZGUgJG49MCQgZW4gbGxvYyBkZSAkbj0xJDogZWwgcHJpbWVyIHRlcm1lIGQndW5hIHN1Y2Nlc3Npw7Mgw6lzICRhXzEkLiIsICJIYXMgZmV0ICQobl4yKzMpXFxjZG90IG4tMiQuIEVsICQzJCBub23DqXMgbXVsdGlwbGljYSBsYSAkbiQ6IHPDs24gJG5eMiQgaSAkM24kIHBlciBzZXBhcmF0LiJdLCAiZXJyIjogWyIiLCAiUEFSRU5URVNJX05PX0RJU1RSSUJVSVQiLCAiREVTUExBQ0FNRU5UX0lOREVYIiwgIkpFUkFSUVVJQSJdLCAicmVzIjogWyIkYV9uPW5eMiszbi0yXFxSaWdodGFycm93IGFfMT0yLFxcO2FfMj04LFxcO2FfMz0xNixcXDthXzQ9MjYsXFw7YV81PTM4JCJdfQ=="
   },
   {
    "id": "47g",
@@ -318,7 +319,7 @@ window.FULL = {
    "encapcalament": "Troba els cinc primers termes de la successió el terme general de la qual és:",
    "enunciat": "$a_n = \\dfrac{n+3}{n^2}$",
    "opcions": [
-    "$4, \\dfrac{1}{4}, \\dfrac{2}{9}, \\dfrac{7}{16}, \\dfrac{8}{25}$",
+    "$2, \\dfrac{5}{4}, 1, \\dfrac{7}{8}, \\dfrac{4}{5}$",
     "$4, \\dfrac{5}{4}, \\dfrac{2}{3}, \\dfrac{7}{16}, \\dfrac{8}{25}$",
     "$4, \\dfrac{5}{2}, 2, \\dfrac{7}{4}, \\dfrac{8}{5}$",
     "$4, \\dfrac{5}{4}, \\dfrac{2}{3}, \\dfrac{7}{16}, \\dfrac{1}{3}$"
@@ -328,7 +329,7 @@ window.FULL = {
     "$a_1=\\dfrac{1+3}{1}=4$, $a_2=\\dfrac{2+3}{4}=\\dfrac54$, $a_3=\\dfrac{3+3}{9}=\\dfrac{6}{9}=\\dfrac23$..."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJSZXZpc2EgZWwgc2Vnb24gdGVybWU6ICRcXGRmcmFjezIrM317Ml4yfT1cXGRmcmFjNTQkLCBubyAkXFxkZnJhYzE0JC4iLCAiIiwgIkhhcyBkaXZpZGl0ICRuXjIkIGVudHJlICRuJCBlbiBsbG9jIGQnZWxldmFyLWxvIGFsIHF1YWRyYXQ6IGVsIGRlbm9taW5hZG9yIMOpcyAkbl4yJCwgbm8gJG4kLiIsICJBbCBjaW5xdcOoIHRlcm1lLCAkXFxkZnJhY3s4fXsyNX0kIGphIGVzdMOgIHNpbXBsaWZpY2F0IGRlbCB0b3Q6ICQ4JCBpICQyNSQgbm8gdGVuZW4gY2FwIGZhY3RvciBjb23Duiwgbm8gZXMgcG90IHJlZHVpciBtw6lzLiJdLCAiZXJyIjogWyJTSUdORV9GSU5BTCIsICIiLCAiRU5URVJfTVVMVElQTElDQV9ERU5PTUlOQURPUiIsICJTSU1QTElGSUNBQ0lPX0lOVkVOVEFEQSJdLCAicmVzIjogWyIkYV9uPVxcZGZyYWN7biszfXtuXjJ9XFxSaWdodGFycm93IGFfMT00LFxcO2FfMj1cXGRmcmFjNTQsXFw7YV8zPVxcZGZyYWMyMyxcXDthXzQ9XFxkZnJhY3s3fXsxNn0sXFw7YV81PVxcZGZyYWN7OH17MjV9JCJdfQ=="
+   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJIYXMgY2FsY3VsYXQgJDJuJCBlbiBsbG9jIGRlICRuXjIkOiAkM14yPTNcXGNkb3QgMyQsIG5vICQyXFxjZG90IDMkLiIsICIiLCAiSGFzIGRpdmlkaXQgZW50cmUgJG4kIGVuIGxsb2MgZGUgZGl2aWRpciBlbnRyZSAkbl4yJC4iLCAiQWwgY2lucXXDqCB0ZXJtZSwgJFxcZGZyYWN7OH17MjV9JCBqYSBlc3TDoCBzaW1wbGlmaWNhdCBkZWwgdG90OiAkOCQgaSAkMjUkIG5vIHRlbmVuIGNhcCBmYWN0b3IgY29tw7osIG5vIGVzIHBvdCByZWR1aXIgbcOpcy4iXSwgImVyciI6IFsiUE9URU5DSUFfQ09NX1BST0RVQ1RFIiwgIiIsICJFTlRFUl9NVUxUSVBMSUNBX0RFTk9NSU5BRE9SIiwgIlNJTVBMSUZJQ0FDSU9fSU5WRU5UQURBIl0sICJyZXMiOiBbIiRhX249XFxkZnJhY3tuKzN9e25eMn1cXFJpZ2h0YXJyb3cgYV8xPTQsXFw7YV8yPVxcZGZyYWM1NCxcXDthXzM9XFxkZnJhYzIzLFxcO2FfND1cXGRmcmFjezd9ezE2fSxcXDthXzU9XFxkZnJhY3s4fXsyNX0kIl19"
   },
   {
    "id": "48a",
@@ -340,7 +341,7 @@ window.FULL = {
    "encapcalament": "Busca els cinc primers termes de les successions recurrents següents.",
    "enunciat": "$a_1=1,\\;a_2=3,\\;a_n=a_{n-2}-a_{n-1}$",
    "opcions": [
-    "$1, 3, 2, -1, 3$",
+    "$1, 3, 2, -1, -3$",
     "$1, 3, -2, 5, -7$",
     "$1, 3, -2, -5, -3$",
     "$1, 3, 4, 7, 11$"
@@ -350,7 +351,7 @@ window.FULL = {
     "$a_3=a_1-a_2=1-3=-2$. $a_4=a_2-a_3=3-(-2)=5$. $a_5=a_3-a_4=-2-5=-7$."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJIYXMgcmVzdGF0IGVuIGwnb3JkcmUgZXF1aXZvY2F0LCAkYV97bi0xfS1hX3tuLTJ9JDogbGEgZsOzcm11bGEgZGl1ICRhX3tuLTJ9LWFfe24tMX0kIChlbCB0ZXJtZSBtw6lzIGFudGljIG1lbnlzIGVsIG3DqXMgcmVjZW50KS4iLCAiIiwgIkEgcGFydGlyIGRlbCB0ZXJjZXIgdGVybWUsIGNhZGEgbm91IHRlcm1lIHMnaGEgZGUgY2FsY3VsYXIgYW1iICRhX3tuLTJ9LWFfe24tMX0kLCBubyBzZWd1aW50IGNhcCBhbHRyZSBwYXRyw7MuIiwgIkhhcyBzdW1hdCBlbHMgZG9zIHRlcm1lcyBhbnRlcmlvcnMgKCRhX3tuLTJ9K2Ffe24tMX0kKSBlbiBsbG9jIGRlIHJlc3Rhci1sb3MsIHRhbCBjb20gZGl1IGxhIGbDs3JtdWxhICRhX249YV97bi0yfS1hX3tuLTF9JC4iXSwgImVyciI6IFsiT1JEUkVfUkVTVEEiLCAiIiwgIlBST0dSRVNTSU9fSU5WRU5UQURBIiwgIlJFR0xBX05PTUVTX1FVT0NJRU5UIl0sICJyZXMiOiBbIiRhXzM9YV8xLWFfMj0xLTM9LTIkIiwgIiRhXzQ9YV8yLWFfMz0zLSgtMik9NSQiLCAiJGFfNT1hXzMtYV80PS0yLTU9LTckIiwgIkVscyBjaW5jIHByaW1lcnMgdGVybWVzIHPDs24gJDEsXFw7MyxcXDstMixcXDs1LFxcOy03JCJdfQ=="
+   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJIYXMgcmVzdGF0IGVuIGwnb3JkcmUgZXF1aXZvY2F0LCAkYV97bi0xfS1hX3tuLTJ9JDogbGEgZsOzcm11bGEgZGl1ICRhX3tuLTJ9LWFfe24tMX0kIChlbCB0ZXJtZSBtw6lzIGFudGljIG1lbnlzIGVsIG3DqXMgcmVjZW50KS4iLCAiIiwgIkVsIHRlcmNlciB0ZXJtZSDDqXMgYm8sIHBlcsOyIGRlc3Byw6lzIGhhcyBjYW52aWF0IGwnb3JkcmUgZGUgbGEgcmVzdGE6ICRhXzQ9YV8yLWFfMz0zLSgtMik9NSQuIiwgIkhhcyBzdW1hdCBlbHMgZG9zIHRlcm1lcyBhbnRlcmlvcnMgKCRhX3tuLTJ9K2Ffe24tMX0kKSBlbiBsbG9jIGRlIHJlc3Rhci1sb3MsIHRhbCBjb20gZGl1IGxhIGbDs3JtdWxhICRhX249YV97bi0yfS1hX3tuLTF9JC4iXSwgImVyciI6IFsiT1JEUkVfUkVTVEEiLCAiIiwgIk9SRFJFX1JFU1RBIiwgIlNVTUFfRU5fTExPQ19SRVNUQSJdLCAicmVzIjogWyIkYV8zPWFfMS1hXzI9MS0zPS0yJCIsICIkYV80PWFfMi1hXzM9My0oLTIpPTUkIiwgIiRhXzU9YV8zLWFfND0tMi01PS03JCIsICJFbHMgY2luYyBwcmltZXJzIHRlcm1lcyBzw7NuICQxLFxcOzMsXFw7LTIsXFw7NSxcXDstNyQiXX0="
   },
   {
    "id": "48b",
@@ -362,7 +363,7 @@ window.FULL = {
    "encapcalament": "Busca els cinc primers termes de les successions recurrents següents.",
    "enunciat": "$b_1=2,\\;b_2=4,\\;b_n=\\dfrac{b_{n-1}}{b_{n-2}}$",
    "opcions": [
-    "$2, 4, \\dfrac{1}{2}, 2, \\dfrac{1}{4}$",
+    "$2, 4, \\dfrac{1}{2}, 8, \\dfrac{1}{16}$",
     "$2, 4, 2, \\dfrac{1}{2}, \\dfrac{1}{4}$",
     "$2, 4, 2, \\dfrac{1}{4}, \\dfrac{1}{8}$",
     "$2, 4, 6, 10, 16$"
@@ -384,17 +385,17 @@ window.FULL = {
    "encapcalament": "Busca els cinc primers termes de les successions recurrents següents.",
    "enunciat": "$c_1=-1,\\;c_2=0,\\;c_3=1,\\;c_n=c_{n-1}+c_{n-2}+c_{n-3}$",
    "opcions": [
-    "$-1, 0, 1, -2, 2$",
-    "$-1, 0, 1, 1, 0$",
+    "$-1, 0, 1, 2, 3$",
+    "$-1, 0, 1, 0, 0$",
     "$-1, 0, 1, 0, 1$",
-    "$-1, 0, 1, 2, 3$"
+    "$-1, 0, 1, 1, 2$"
    ],
    "pistes": [
     "A partir del quart terme, cada nou terme és la suma dels tres anteriors.",
     "$c_4=c_3+c_2+c_1=1+0+(-1)=0$. $c_5=c_4+c_3+c_2=0+1+0=1$."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJSZXZpc2EgZWxzIHNpZ25lcyBlbiBzdW1hciBlbHMgdHJlcyB0ZXJtZXMgYW50ZXJpb3JzOiAkY180PWNfMytjXzIrY18xPTErMCsoLTEpJC4iLCAiUmV2aXNhIHF1aW4gdGVybWUgY29ycmVzcG9uIGEgY2FkYSBwb3NpY2nDsyBlbiBzdW1hciAkY197bi0xfStjX3tuLTJ9K2Nfe24tM30kOiBsJ29yZHJlIGRlIGxhIHN1bWEgbm8gYWx0ZXJhIGVsIHJlc3VsdGF0LCBwZXLDsiBjYWwgYWdhZmFyIGVscyB0cmVzIHRlcm1lcyBjb3JyZWN0ZXMuIiwgIiIsICJGYWx0YSBzdW1hci1oaSB1biBkZWxzIHRyZXMgdGVybWVzIGFudGVyaW9yczogbGEgZsOzcm11bGEgc3VtYSBUUkVTIHRlcm1lcywgJGNfe24tMX0rY197bi0yfStjX3tuLTN9JCwgbm8gbm9tw6lzIGRvcy4iXSwgImVyciI6IFsiU0lHTkVfU1VNQSIsICJPUkRSRV9SRVNUQSIsICIiLCAiRkFDVE9SX09CTElEQVQiXSwgInJlcyI6IFsiJGNfND1jXzMrY18yK2NfMT0xKzArKC0xKT0wJCIsICIkY181PWNfNCtjXzMrY18yPTArMSswPTEkIiwgIkVscyBjaW5jIHByaW1lcnMgdGVybWVzIHPDs24gJC0xLFxcOzAsXFw7MSxcXDswLFxcOzEkIl19"
+   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJFbCBwcmltZXIgdGVybWUgw6lzICQtMSQsIGFtYiBlbCBzaWduZSBtZW55czogJGNfND0xKzArKC0xKT0wJCwgbm8gJDIkLiIsICJBbCBjaW5xdcOoIHRlcm1lIGhhcyBzdW1hdCB0b3RzIGVscyBhbnRlcmlvcnMuIExhIGbDs3JtdWxhIG5vbcOpcyBzdW1hIGVscyB0cmVzIMO6bHRpbXM6ICRjXzU9MCsxKzA9MSQuIiwgIiIsICJGYWx0YSBzdW1hci1oaSB1biBkZWxzIHRyZXMgdGVybWVzIGFudGVyaW9yczogbGEgZsOzcm11bGEgc3VtYSBUUkVTIHRlcm1lcywgJGNfe24tMX0rY197bi0yfStjX3tuLTN9JCwgbm8gbm9tw6lzIGRvcy4iXSwgImVyciI6IFsiU0lHTkVfU1VNQSIsICJURVJNRV9NQUxfQ0FMQ1VMQVQiLCAiIiwgIkZBQ1RPUl9PQkxJREFUIl0sICJyZXMiOiBbIiRjXzQ9Y18zK2NfMitjXzE9MSswKygtMSk9MCQiLCAiJGNfNT1jXzQrY18zK2NfMj0wKzErMD0xJCIsICJFbHMgY2luYyBwcmltZXJzIHRlcm1lcyBzw7NuICQtMSxcXDswLFxcOzEsXFw7MCxcXDsxJCJdfQ=="
   },
   {
    "id": "48d",
@@ -460,7 +461,7 @@ window.FULL = {
     "$d=2\\sqrt2-\\sqrt2=\\sqrt2$. Com que $a_1=\\sqrt2$, $a_n=\\sqrt2+(n-1)\\sqrt2=n\\sqrt2$."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDMsICJkaWFnIjogWyJBbCB0ZXJtZSBnZW5lcmFsLCBsYSBkaWZlcsOobmNpYSAkXFxzcXJ0MiQgaGEgZGUgbXVsdGlwbGljYXIgdG90IGVsICQobi0xKSQsIG5vIHN1bWFyLXMnaGkgc29sZXMuIiwgIkxhIGRpZmVyw6huY2lhIGVudHJlIHRlcm1lcyBjb25zZWN1dGl1cyDDqXMgJFxcc3FydDIkIChlbCBmYWN0b3IgcXVlIG11bHRpcGxpY2EgY2FkYSB2ZWdhZGEpLCBubyBlbCBub21icmUgJDIkIHF1ZSBhY29tcGFueWEgJFxcc3FydDIkLiIsICIkMlxcc3FydDItXFxzcXJ0Mj1cXHNxcnQyJCwgbm8gJDJcXHNxcnQyJDogcmV2aXNhIGxhIHJlc3RhIGRlIGRvcyB0ZXJtZXMgY29uc2VjdXRpdXMuIiwgIiJdLCAiZXJyIjogWyJFTlRFUl9BTF9OVU1FUkFET1IiLCAiQ09NUEFSQV9URVJNRVMiLCAiREVTUExBQ0FNRU5UX0lOREVYIiwgIiJdLCAicmVzIjogWyIkZD0yXFxzcXJ0Mi1cXHNxcnQyPVxcc3FydDIkIiwgIiRhX249YV8xKyhuLTEpZD1cXHNxcnQyKyhuLTEpXFxzcXJ0Mj1cXHNxcnQyXFxiaWdsKDErKG4tMSlcXGJpZ3IpPW5cXHNxcnQyJCJdfQ=="
+   "clau": "eyJvayI6IDMsICJkaWFnIjogWyJUJ2hhcyBkZWl4YXQgZGUgbXVsdGlwbGljYXIgcGVyIGxhIGRpZmVyw6huY2lhOiBzZSBzdW1hICQobi0xKVxcY2RvdFxcc3FydDIkLCBubyAkbi0xJC4iLCAiTGEgZGlmZXLDqG5jaWEgw6lzICQyXFxzcXJ0Mi1cXHNxcnQyPVxcc3FydDIkLCBubyAkMiQuIiwgIiQyXFxzcXJ0Mi1cXHNxcnQyPVxcc3FydDIkLCBubyAkMlxcc3FydDIkOiByZXZpc2EgbGEgcmVzdGEgZGUgZG9zIHRlcm1lcyBjb25zZWN1dGl1cy4iLCAiIl0sICJlcnIiOiBbIkVOVEVSX0FMX05VTUVSQURPUiIsICJDT01QQVJBX1RFUk1FUyIsICJERVNQTEFDQU1FTlRfSU5ERVgiLCAiIl0sICJyZXMiOiBbIiRkPTJcXHNxcnQyLVxcc3FydDI9XFxzcXJ0MiQiLCAiJGFfbj1hXzErKG4tMSlkPVxcc3FydDIrKG4tMSlcXHNxcnQyPVxcc3FydDJcXGJpZ2woMSsobi0xKVxcYmlncik9blxcc3FydDIkIl19"
   },
   {
    "id": "49c",
@@ -570,7 +571,7 @@ window.FULL = {
     "$a_{30}=2\\cdot30$."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDMsICJkaWFnIjogWyJIYXMgY2FsY3VsYXQgJG5eMiQgZW4gbGxvYyBkZSAkMm4kOiBlbCB0ZXJtZSBnZW5lcmFsIGQnYXF1ZXN0YSBQQSDDqXMgJGFfbj0ybiQsIG5vIHVuYSBwb3TDqG5jaWEuIiwgIkhhcyBjYWxjdWxhdCAkMlxcY2RvdCgzMC0xKSQgZW4gbGxvYyBkZSAkMlxcY2RvdDMwJDogYW1iICRhX249Mm4kIG5vIGNhbCByZXN0YXIgJDEkIGEgbCfDrW5kZXguIiwgIkhhcyBzdW1hdCBlbCBwcmltZXIgdGVybWUgZHVlcyB2ZWdhZGVzOiBhbWIgJGFfbj0ybiQgbm9tw6lzIGNhbCBzdWJzdGl0dWlyICRuPTMwJC4iLCAiIl0sICJlcnIiOiBbIkJBU0VfRVhQT05FTlRfSU5URVJDQU5WSUFUUyIsICJERVNQTEFDQU1FTlRfSU5ERVgiLCAiRU5URVJfQUxfTlVNRVJBRE9SIiwgIiJdLCAicmVzIjogWyIkYV9uPTJuXFxSaWdodGFycm93IGFfezMwfT0yXFxjZG90MzA9NjAkIl19"
+   "clau": "eyJvayI6IDMsICJkaWFnIjogWyJIYXMgY2FsY3VsYXQgJG5eMiQgZW4gbGxvYyBkZSAkMm4kOiBlbCB0ZXJtZSBnZW5lcmFsIGQnYXF1ZXN0YSBQQSDDqXMgJGFfbj0ybiQsIG5vIHVuYSBwb3TDqG5jaWEuIiwgIkhhcyBjYWxjdWxhdCAkMlxcY2RvdCgzMC0xKSQgZW4gbGxvYyBkZSAkMlxcY2RvdDMwJDogYW1iICRhX249Mm4kIG5vIGNhbCByZXN0YXIgJDEkIGEgbCfDrW5kZXguIiwgIkhhcyBjYWxjdWxhdCAkMiszMFxcY2RvdCAyJC4gQW1iICRhX249Mm4kIG5vbcOpcyBjYWwgc3Vic3RpdHVpciAkbj0zMCQuIiwgIiJdLCAiZXJyIjogWyJCQVNFX0VYUE9ORU5UX0lOVEVSQ0FOVklBVFMiLCAiREVTUExBQ0FNRU5UX0lOREVYIiwgIkVOVEVSX0FMX05VTUVSQURPUiIsICIiXSwgInJlcyI6IFsiJGFfbj0yblxcUmlnaHRhcnJvdyBhX3szMH09MlxcY2RvdDMwPTYwJCJdfQ=="
   },
   {
    "id": "51a",
@@ -702,7 +703,7 @@ window.FULL = {
     "$d=4$; ara suma-la a l'últim terme que et donen."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDAsICJkaWFnIjogWyIiLCAiSGFzIHN1bWF0ICQ2JC4gTGEgZGlmZXLDqG5jaWEgY29uc3RhbnQgw6lzICQ0JC4iLCAiTGEgZGlmZXLDqG5jaWEgw6lzICQ0JCwgbm8gJDIkOiBtaXJhICQ2LTIkLCAkMTAtNiQsICQxNC0xMCQuIiwgIkhhcyBtdWx0aXBsaWNhdCBwZXIgJDIkLiBBaXjDsiBzZXJpYSB1bmEgcHJvZ3Jlc3Npw7MgR0VPTcOIVFJJQ0E7IGVuIHVuYSBhcml0bcOodGljYSBlcyBTVU1BIHNlbXByZSBlbCBtYXRlaXgsIGkgYXF1w60gc2Ugc3VtZW4gJDQkLiJdLCAiZXJyIjogWyIiLCAiVEVSTUVfTUFMX0NBTENVTEFUIiwgIlRFUk1FX01BTF9DQUxDVUxBVCIsICJSQU9OQU1FTlRfQURESVRJVSJdLCAicmVzIjogWyIkZD02LTI9NCQ7ICRhXzU9MTQrND0xOCQiXX0="
+   "clau": "eyJvayI6IDAsICJkaWFnIjogWyIiLCAiSGFzIHN1bWF0ICQ2JC4gTGEgZGlmZXLDqG5jaWEgY29uc3RhbnQgw6lzICQ0JC4iLCAiTGEgZGlmZXLDqG5jaWEgw6lzICQ0JCwgbm8gJDIkOiBtaXJhICQ2LTIkLCAkMTAtNiQsICQxNC0xMCQuIiwgIkhhcyBtdWx0aXBsaWNhdCBwZXIgJDIkLiBBaXjDsiBzZXJpYSB1bmEgcHJvZ3Jlc3Npw7MgR0VPTcOIVFJJQ0E7IGVuIHVuYSBhcml0bcOodGljYSBlcyBTVU1BIHNlbXByZSBlbCBtYXRlaXgsIGkgYXF1w60gc2Ugc3VtZW4gJDQkLiJdLCAiZXJyIjogWyIiLCAiVEVSTUVfTUFMX0NBTENVTEFUIiwgIlRFUk1FX01BTF9DQUxDVUxBVCIsICJSQU9fTUFMX0FQTElDQURBIl0sICJyZXMiOiBbIiRkPTYtMj00JDsgJGFfNT0xNCs0PTE4JCJdfQ=="
   },
   {
    "id": "326b",
@@ -746,7 +747,7 @@ window.FULL = {
     "$a_2=a_1+d=5+3$."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJIYXMgcmVwZXRpdCAkYV8xJC4gRWwgcXVlIGVzIGRlbWFuYSDDqXMgZWwgdGVybWUgc2Vnw7xlbnQuIiwgIiIsICJIYXMgbXVsdGlwbGljYXQgJDVcXGNkb3QgMyQuIEVuIHVuYSBwcm9ncmVzc2nDsyBhcml0bcOodGljYSBsYSBkaWZlcsOobmNpYSBzZSBTVU1BOyBtdWx0aXBsaWNhciBzZXJpYSB1bmEgZGUgZ2VvbcOodHJpY2EuIiwgIkFxdcOtIHBhc3NhIGFsIGNvbnRyYXJpOiBoYXMgZG9uYXQgJGQkIGVuIGxsb2MgZGVsIHRlcm1lLiBIYXMgZG9uYXQgZWwgcHJpbWVyIHRlcm1lIGRlIGxhIHByb2dyZXNzacOzLCBubyBsYSBkaWZlcsOobmNpYS4gTGEgZGlmZXLDqG5jaWEgJGQkIMOpcyBlbCBxdWUgc2Ugc3VtYSBwZXIgcGFzc2FyIGQndW4gdGVybWUgYWwgc2Vnw7xlbnQ6IHJlc3RhIGRvcyB0ZXJtZXMgY29uc2VjdXRpdXMgaSBsYSB0aW5kcsOgcy4iXSwgImVyciI6IFsiUEFTX0lOVEVSTUVESV9QRVJfUkVTUE9TVEEiLCAiIiwgIlJBT19NQUxfQVBMSUNBREEiLCAiUFJJTUVSX1RFUk1FX1BFUl9ESUZFUkVOQ0lBIl0sICJyZXMiOiBbIiRhXzI9YV8xK2Q9NSszPTgkIl19"
+   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJIYXMgcmVwZXRpdCAkYV8xJC4gRWwgcXVlIGVzIGRlbWFuYSDDqXMgZWwgdGVybWUgc2Vnw7xlbnQuIiwgIiIsICJIYXMgbXVsdGlwbGljYXQgJDVcXGNkb3QgMyQuIEVuIHVuYSBwcm9ncmVzc2nDsyBhcml0bcOodGljYSBsYSBkaWZlcsOobmNpYSBzZSBTVU1BOyBtdWx0aXBsaWNhciBzZXJpYSB1bmEgZGUgZ2VvbcOodHJpY2EuIiwgIiQzJCDDqXMgbGEgZGlmZXLDqG5jaWEsICRkJC4gRXMgZGVtYW5hICRhXzIkLCBlbCBzZWdvbiB0ZXJtZS4iXSwgImVyciI6IFsiUEFTX0lOVEVSTUVESV9QRVJfUkVTUE9TVEEiLCAiIiwgIlJBT19NQUxfQVBMSUNBREEiLCAiUFJJTUVSX1RFUk1FX1BFUl9ESUZFUkVOQ0lBIl0sICJyZXMiOiBbIiRhXzI9YV8xK2Q9NSszPTgkIl19"
   },
   {
    "id": "52a",
@@ -812,7 +813,7 @@ window.FULL = {
     "$d=1-\\dfrac12=\\dfrac12$. El primer terme és $a_1=\\dfrac12$."
    ],
    "nota": "Dona el terme general en la forma $a_n=a_1+(n-1)\\cdot d$, sense simplificar: és la forma que practica aquest exercici i la que trobaràs entre les opcions.",
-   "clau": "eyJvayI6IDMsICJkaWFnIjogWyJMYSBkaWZlcsOobmNpYSDDqXMgJFxcZGZyYWMxMiQsIG5vICQyJDogaGFzIGludmVydGl0IGxhIGZyYWNjacOzIGVuIGNhbGN1bGFyICRkJC4iLCAiRmFsdGEgZWwgJC0xJCBkZSBsJ2V4cG9uZW50IGQnb3JkcmU6IGFxdWVzdGEgZsOzcm11bGEgZG9uYSAkMSxcXGRmcmFjMzIsMlxcZG90cyQsIHVuIGxsb2MgYXZhbsOnYWRhLiBDb21wcm92YS1sYSBzZW1wcmUgYW1iICRuPTEkLCBxdWUgaGEgZGUgdG9ybmFyIGVsIHByaW1lciB0ZXJtZSAoJFxcZGZyYWMxMiQpLiIsICJFbCBwcmltZXIgdGVybWUgZGUgbGEgc3VjY2Vzc2nDsyDDqXMgJFxcZGZyYWMxMiQsIG5vICQxJCAoYXF1ZXN0IMOpcyBlbCBzZWdvbiB0ZXJtZSkuIiwgIiJdLCAiZXJyIjogWyJJTlZFUlRJREEiLCAiREVTUExBQ0FNRU5UX0lOREVYIiwgIkNPTVBBUkFfVEVSTUVTIiwgIiJdLCAicmVzIjogWyIkZD0xLVxcZGZyYWMxMj1cXGRmcmFjMTIkIChlcyBtYW50w6kgaWd1YWw6ICRcXGRmcmFjMzItMT1cXGRmcmFjMTIkKSIsICIkYV9uPWFfMSsobi0xKWQ9XFxkZnJhYzEyKyhuLTEpXFxjZG90XFxkZnJhYzEyJCJdLCAiY29tIjogIlNpIHNpbXBsaWZpcXVlcyBldCBxdWVkYSAkYV9uPVxcZGZyYWN7bn17Mn0kLCBxdWUgw6lzIGlndWFsIGRlIGNvcnJlY3RhLiBDb21wcm92YS1obyBhbWIgJG49MSQgaSAkbj0yJDogZG9uYSAkXFxkZnJhYzEyJCBpICQxJCwgZWxzIGRvcyBwcmltZXJzIHRlcm1lcy4ifQ=="
+   "clau": "eyJvayI6IDMsICJkaWFnIjogWyJMYSBkaWZlcsOobmNpYSDDqXMgJFxcZGZyYWMxMiQsIG5vICQyJDogaGFzIGludmVydGl0IGxhIGZyYWNjacOzIGVuIGNhbGN1bGFyICRkJC4iLCAiRWwgdGVybWUgZ2VuZXJhbCDDqXMgJGFfMSsobi0xKWQkLCBubyAkYV8xK25kJC4gQ29tcHJvdmEtaG8gYW1iICRuPTEkOiBoYSBkZSBkb25hciAkXFxkZnJhYzEyJCwgZWwgcHJpbWVyIHRlcm1lLCBpIGV0IGRvbmEgJDEkLiIsICJFbCBwcmltZXIgdGVybWUgZGUgbGEgc3VjY2Vzc2nDsyDDqXMgJFxcZGZyYWMxMiQsIG5vICQxJCAoYXF1ZXN0IMOpcyBlbCBzZWdvbiB0ZXJtZSkuIiwgIiJdLCAiZXJyIjogWyJJTlZFUlRJREEiLCAiREVTUExBQ0FNRU5UX0lOREVYIiwgIkNPTVBBUkFfVEVSTUVTIiwgIiJdLCAicmVzIjogWyIkZD0xLVxcZGZyYWMxMj1cXGRmcmFjMTIkIChlcyBtYW50w6kgaWd1YWw6ICRcXGRmcmFjMzItMT1cXGRmcmFjMTIkKSIsICIkYV9uPWFfMSsobi0xKWQ9XFxkZnJhYzEyKyhuLTEpXFxjZG90XFxkZnJhYzEyJCJdLCAiY29tIjogIlNpIHNpbXBsaWZpcXVlcyBldCBxdWVkYSAkYV9uPVxcZGZyYWN7bn17Mn0kLCBxdWUgw6lzIGlndWFsIGRlIGNvcnJlY3RhLiBDb21wcm92YS1obyBhbWIgJG49MSQgaSAkbj0yJDogZG9uYSAkXFxkZnJhYzEyJCBpICQxJCwgZWxzIGRvcyBwcmltZXJzIHRlcm1lcy4ifQ=="
   },
   {
    "id": "52d",
@@ -856,7 +857,7 @@ window.FULL = {
     "$6:3=2$, $12:6=2$, $24:12=2$: la raó és constant, $r=2$, és una progressió GEOMÈTRICA."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDMsICJkaWFnIjogWyJFbHMgcHJpbWVycyBkb3MgdGVybWVzIHPDrSBxdWUgc3VtYXJpZW4gJDMkLCBwZXLDsiAkMTItNj02XFxuZTMkOiBsYSBkaWZlcsOobmNpYSBubyDDqXMgY29uc3RhbnQsIGFpeMOtIHF1ZSBubyDDqXMgdW5hIHByb2dyZXNzacOzIEFSSVRNw4hUSUNBLiBFbCB0ZXJtZSBzJ2hhIGRlIGNhbGN1bGFyIHNlZ3VpbnQgZXN0cmljdGFtZW50IGxhIHJlZ2xhIHF1ZSBkZWZpbmVpeCBsYSBzdWNjZXNzacOzIChlbCB0ZXJtZSBnZW5lcmFsIG8gbGEgcmVsYWNpw7MgZGUgcmVjdXJyw6huY2lhKSwgbm8gdW4gcGF0csOzIGFwcm94aW1hdCBvIGludmVudGF0LiIsICJFbCB0ZXJtZSBnZW5lcmFsIGQndW5hIFBHIMOpcyB1biBQUk9EVUNURSwgJGFfMVxcY2RvdCByXntuLTF9JCwgbm8gdW5hIHN1bWEuIiwgIkwnZXhwb25lbnQgZGVsIHRlcm1lIGdlbmVyYWwgw6lzICRuLTEkLCBubyAkbiQ6IHBlciAkbj0xJCBsJ2V4cG9uZW50IGhhIGRlIHNlciAkMCQuIiwgIiJdLCAiZXJyIjogWyJQUk9HUkVTU0lPX0lOVkVOVEFEQSIsICJQT1RFTkNJQV9ERV9TVU1BIiwgIkRFU1BMQUNBTUVOVF9JTkRFWCIsICIiXSwgInJlcyI6IFsiJDY6Mz0yJCwgJDEyOjY9MiQsICQyNDoxMj0yJDogcmHDsyBjb25zdGFudCwgJHI9MiQiLCAiJGFfbj1hXzFcXGNkb3Qgcl57XFwsbi0xfT0zXFxjZG90Ml57XFwsbi0xfSQiXX0="
+   "clau": "eyJvayI6IDMsICJkaWFnIjogWyJEZSAkMyQgYSAkNiQgc2Ugc3VtZW4gJDMkLCBwZXLDsiBkZSAkNiQgYSAkMTIkIHNlIHN1bWVuICQ2JC4gTGEgZGlmZXLDqG5jaWEgbm8gw6lzIGNvbnN0YW50OiBubyDDqXMgdW5hIHByb2dyZXNzacOzIEFSSVRNw4hUSUNBLiIsICJFbCB0ZXJtZSBnZW5lcmFsIGQndW5hIFBHIMOpcyB1biBQUk9EVUNURSwgJGFfMVxcY2RvdCByXntuLTF9JCwgbm8gdW5hIHN1bWEuIiwgIkwnZXhwb25lbnQgZGVsIHRlcm1lIGdlbmVyYWwgw6lzICRuLTEkLCBubyAkbiQ6IHBlciAkbj0xJCBsJ2V4cG9uZW50IGhhIGRlIHNlciAkMCQuIiwgIiJdLCAiZXJyIjogWyJQUk9HUkVTU0lPX0lOVkVOVEFEQSIsICJQT1RFTkNJQV9ERV9TVU1BIiwgIkRFU1BMQUNBTUVOVF9JTkRFWCIsICIiXSwgInJlcyI6IFsiJDY6Mz0yJCwgJDEyOjY9MiQsICQyNDoxMj0yJDogcmHDsyBjb25zdGFudCwgJHI9MiQiLCAiJGFfbj1hXzFcXGNkb3Qgcl57XFwsbi0xfT0zXFxjZG90Ml57XFwsbi0xfSQiXX0="
   },
   {
    "id": "54b",
@@ -922,7 +923,7 @@ window.FULL = {
     "$8:16=\\dfrac12$, $4:8=\\dfrac12$, $2:4=\\dfrac12$: raó constant, $r=\\dfrac12$, és una progressió GEOMÈTRICA."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJFbCBwcmltZXIgcGFyZWxsIGRlIHRlcm1lcyBzw60gcXVlIHJlc3RhICQ4JCwgcGVyw7IgJDQtOD0tNFxcbmUtOCQ6IGxhIGRpZmVyw6huY2lhIG5vIMOpcyBjb25zdGFudCwgYWl4w60gcXVlIG5vIMOpcyB1bmEgcHJvZ3Jlc3Npw7MgQVJJVE3DiFRJQ0EuIEVsIHRlcm1lIHMnaGEgZGUgY2FsY3VsYXIgc2VndWludCBlc3RyaWN0YW1lbnQgbGEgcmVnbGEgcXVlIGRlZmluZWl4IGxhIHN1Y2Nlc3Npw7MgKGVsIHRlcm1lIGdlbmVyYWwgbyBsYSByZWxhY2nDsyBkZSByZWN1cnLDqG5jaWEpLCBubyB1biBwYXRyw7MgYXByb3hpbWF0IG8gaW52ZW50YXQuIiwgIkhhcyBpbnZlcnRpdCBsYSByYcOzOiBsYSBzdWNjZXNzacOzIHZhIGRpc21pbnVpbnQsIGFpeMOtIHF1ZSAkciQgaGEgZGUgc2VyIG3DqXMgcGV0aXRhIHF1ZSAkMSQsIG5vICQyJC4iLCAiIiwgIkwnZXhwb25lbnQgZGVsIHRlcm1lIGdlbmVyYWwgw6lzICRuLTEkLCBubyAkbiQ6IHBlciAkbj0xJCBsJ2V4cG9uZW50IGhhIGRlIHNlciAkMCQuIl0sICJlcnIiOiBbIlBST0dSRVNTSU9fSU5WRU5UQURBIiwgIklOVkVSVElEQSIsICIiLCAiREVTUExBQ0FNRU5UX0lOREVYIl0sICJyZXMiOiBbIiQ4OjE2PVxcZGZyYWMxMiQsICQ0Ojg9XFxkZnJhYzEyJCwgJDI6ND1cXGRmcmFjMTIkLCAkMToyPVxcZGZyYWMxMiQ6IHJhw7MgY29uc3RhbnQsICRyPVxcZGZyYWMxMiQiLCAiJGFfbj1hXzFcXGNkb3Qgcl57XFwsbi0xfT0xNlxcY2RvdFxcbGVmdChcXGRmcmFjMTJcXHJpZ2h0KV57bi0xfSQiXX0="
+   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJEZSAkMTYkIGEgJDgkIGVzIHJlc3RlbiAkOCQsIHBlcsOyIGRlICQ4JCBhICQ0JCBlcyByZXN0ZW4gJDQkLiBMYSBkaWZlcsOobmNpYSBubyDDqXMgY29uc3RhbnQ6IG5vIMOpcyB1bmEgcHJvZ3Jlc3Npw7MgQVJJVE3DiFRJQ0EuIiwgIkhhcyBpbnZlcnRpdCBsYSByYcOzOiBsYSBzdWNjZXNzacOzIHZhIGRpc21pbnVpbnQsIGFpeMOtIHF1ZSAkciQgaGEgZGUgc2VyIG3DqXMgcGV0aXRhIHF1ZSAkMSQsIG5vICQyJC4iLCAiIiwgIkwnZXhwb25lbnQgZGVsIHRlcm1lIGdlbmVyYWwgw6lzICRuLTEkLCBubyAkbiQ6IHBlciAkbj0xJCBsJ2V4cG9uZW50IGhhIGRlIHNlciAkMCQuIl0sICJlcnIiOiBbIlBST0dSRVNTSU9fSU5WRU5UQURBIiwgIklOVkVSVElEQSIsICIiLCAiREVTUExBQ0FNRU5UX0lOREVYIl0sICJyZXMiOiBbIiQ4OjE2PVxcZGZyYWMxMiQsICQ0Ojg9XFxkZnJhYzEyJCwgJDI6ND1cXGRmcmFjMTIkLCAkMToyPVxcZGZyYWMxMiQ6IHJhw7MgY29uc3RhbnQsICRyPVxcZGZyYWMxMiQiLCAiJGFfbj1hXzFcXGNkb3Qgcl57XFwsbi0xfT0xNlxcY2RvdFxcbGVmdChcXGRmcmFjMTJcXHJpZ2h0KV57bi0xfSQiXX0="
   },
   {
    "id": "54e",
@@ -988,7 +989,7 @@ window.FULL = {
     "$2d=\\dfrac56-\\dfrac12=\\dfrac13\\Rightarrow d=\\dfrac16$. A partir d'aquí, suma o resta $\\dfrac16$ per completar."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDAsICJkaWFnIjogWyIiLCAiRWwgcHJpbWVyIHRlcm1lIHMnb2J0w6kgcmVzdGFudCAkZCQgYWwgc2Vnb24gdGVybWUsICRcXGRmcmFjMTItXFxkZnJhYzE2JCwgbm8gZGl2aWRpbnQtbG8uIiwgIlJldmlzYSBsYSBwb3NpY2nDsyBkZWwgY2lucXXDqCB0ZXJtZTogZW50cmUgZWwgcXVhcnQgKCRcXGRmcmFjNTYkKSBpIGVsIGNpbnF1w6ggaGkgaGEgZCdoYXZlciB1biBwYXMgZGUgJGQkLCBubyBkb3MuIiwgIlJldmlzYSBlbCBjaW5xdcOoIHRlcm1lOiAkXFxkZnJhYzU2K1xcZGZyYWMxNj1cXGRmcmFjezZ9ezZ9PTEkLCBubyAkXFxkZnJhY3sxMX17MTJ9JC4iXSwgImVyciI6IFsiIiwgIkVOVEVSX0FMX05VTUVSQURPUiIsICJERVNQTEFDQU1FTlRfSU5ERVgiLCAiVEVSTUVfTUFMX0NBTENVTEFUIl0sICJyZXMiOiBbIiQyZD1cXGRmcmFjNTYtXFxkZnJhYzEyPVxcZGZyYWMxM1xcUmlnaHRhcnJvdyBkPVxcZGZyYWMxNiQiLCAiJGFfMT1hXzItZD1cXGRmcmFjMTItXFxkZnJhYzE2PVxcZGZyYWMxMyQiLCAiJGFfMz1hXzIrZD1cXGRmcmFjMTIrXFxkZnJhYzE2PVxcZGZyYWMyMyQiLCAiJGFfNT1hXzQrZD1cXGRmcmFjNTYrXFxkZnJhYzE2PTEkLCAkYV82PWFfNStkPTErXFxkZnJhYzE2PVxcZGZyYWM3NiQiLCAiRWxzIHNpcyB0ZXJtZXMgc8OzbiAkXFxkZnJhYzEzLFxcO1xcZGZyYWMxMixcXDtcXGRmcmFjMjMsXFw7XFxkZnJhYzU2LFxcOzEsXFw7XFxkZnJhYzc2JCJdfQ=="
+   "clau": "eyJvayI6IDAsICJkaWFnIjogWyIiLCAiJFxcZGZyYWMxNiQgw6lzIGxhIGRpZmVyw6huY2lhLCBubyBlbCBwcmltZXIgdGVybWUuIEVsIHByaW1lciB0ZXJtZSDDqXMgJFxcZGZyYWMxMi1cXGRmcmFjMTYkLiIsICJSZXZpc2EgbGEgcG9zaWNpw7MgZGVsIGNpbnF1w6ggdGVybWU6IGVudHJlIGVsIHF1YXJ0ICgkXFxkZnJhYzU2JCkgaSBlbCBjaW5xdcOoIGhpIGhhIGQnaGF2ZXIgdW4gcGFzIGRlICRkJCwgbm8gZG9zLiIsICJSZXZpc2EgZWwgY2lucXXDqCB0ZXJtZTogJFxcZGZyYWM1NitcXGRmcmFjMTY9XFxkZnJhY3s2fXs2fT0xJCwgbm8gJFxcZGZyYWN7MTF9ezEyfSQuIl0sICJlcnIiOiBbIiIsICJQQVNfSU5URVJNRURJX1BFUl9SRVNQT1NUQSIsICJERVNQTEFDQU1FTlRfSU5ERVgiLCAiVEVSTUVfTUFMX0NBTENVTEFUIl0sICJyZXMiOiBbIiQyZD1cXGRmcmFjNTYtXFxkZnJhYzEyPVxcZGZyYWMxM1xcUmlnaHRhcnJvdyBkPVxcZGZyYWMxNiQiLCAiJGFfMT1hXzItZD1cXGRmcmFjMTItXFxkZnJhYzE2PVxcZGZyYWMxMyQiLCAiJGFfMz1hXzIrZD1cXGRmcmFjMTIrXFxkZnJhYzE2PVxcZGZyYWMyMyQiLCAiJGFfNT1hXzQrZD1cXGRmcmFjNTYrXFxkZnJhYzE2PTEkLCAkYV82PWFfNStkPTErXFxkZnJhYzE2PVxcZGZyYWM3NiQiLCAiRWxzIHNpcyB0ZXJtZXMgc8OzbiAkXFxkZnJhYzEzLFxcO1xcZGZyYWMxMixcXDtcXGRmcmFjMjMsXFw7XFxkZnJhYzU2LFxcOzEsXFw7XFxkZnJhYzc2JCJdfQ=="
   },
   {
    "id": "53b",
@@ -1002,7 +1003,7 @@ window.FULL = {
    "opcions": [
     "$1, \\dfrac{3}{2}, 2, \\dfrac{5}{2}, 3$",
     "$1, \\dfrac{3}{2}, 2, \\dfrac{5}{2}, \\dfrac{7}{2}$",
-    "$\\dfrac{1}{2}, \\dfrac{3}{2}, 2, \\dfrac{5}{2}, \\dfrac{7}{2}$",
+    "$\\dfrac{1}{2}, \\dfrac{3}{2}, 2, \\dfrac{5}{2}, 3$",
     "$0, \\dfrac{3}{2}, 3, \\dfrac{5}{2}, 4$"
    ],
    "pistes": [
@@ -1010,7 +1011,7 @@ window.FULL = {
     "$2d=2{,}5-1{,}5=1\\Rightarrow d=0{,}5$. A partir d'aquí, suma o resta $0{,}5$ per completar."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDAsICJkaWFnIjogWyIiLCAiUmV2aXNhIGVsIGRhcnJlciB0ZXJtZTogJDJ7LH01KzB7LH01PTMkLCBubyAkM3ssfTUkLiIsICJFbCBwcmltZXIgdGVybWUgcydvYnTDqSByZXN0YW50ICRkJCBhbCBzZWdvbiB0ZXJtZSwgJDF7LH01LTB7LH01JCwgbm8gZGl2aWRpbnQtbG8uIiwgIlJldmlzYSBsYSBkaWZlcsOobmNpYSBlbnRyZSBlbHMgZG9zIHRlcm1lcyBjb25lZ3V0czogJDJkPTJ7LH01LTF7LH01PTFcXFJpZ2h0YXJyb3cgZD0weyx9NSQsIG5vICQxeyx9NSQuIl0sICJlcnIiOiBbIiIsICJDT01QQVJBX1RFUk1FUyIsICJFTlRFUl9BTF9OVU1FUkFET1IiLCAiU0lHTkVfRklOQUwiXSwgInJlcyI6IFsiJDJkPTJ7LH01LTF7LH01PTFcXFJpZ2h0YXJyb3cgZD0weyx9NSQiLCAiJGFfMT1hXzItZD0xeyx9NS0weyx9NT0xJCIsICIkYV8zPWFfMitkPTF7LH01KzB7LH01PTIkIiwgIiRhXzU9YV80K2Q9MnssfTUrMHssfTU9MyQiLCAiRWxzIGNpbmMgdGVybWVzIHPDs24gJDEsXFw7MXssfTUsXFw7MixcXDsyeyx9NSxcXDszJCJdfQ=="
+   "clau": "eyJvayI6IDAsICJkaWFnIjogWyIiLCAiUmV2aXNhIGVsIGRhcnJlciB0ZXJtZTogJDJ7LH01KzB7LH01PTMkLCBubyAkM3ssfTUkLiIsICIkMHssfTUkIMOpcyBsYSBkaWZlcsOobmNpYSwgbm8gZWwgcHJpbWVyIHRlcm1lLiBFbCBwcmltZXIgdGVybWUgw6lzICQxeyx9NS0weyx9NSQuIiwgIlJldmlzYSBsYSBkaWZlcsOobmNpYSBlbnRyZSBlbHMgZG9zIHRlcm1lcyBjb25lZ3V0czogJDJkPTJ7LH01LTF7LH01PTFcXFJpZ2h0YXJyb3cgZD0weyx9NSQsIG5vICQxeyx9NSQuIl0sICJlcnIiOiBbIiIsICJDT01QQVJBX1RFUk1FUyIsICJQQVNfSU5URVJNRURJX1BFUl9SRVNQT1NUQSIsICJTSUdORV9GSU5BTCJdLCAicmVzIjogWyIkMmQ9MnssfTUtMXssfTU9MVxcUmlnaHRhcnJvdyBkPTB7LH01JCIsICIkYV8xPWFfMi1kPTF7LH01LTB7LH01PTEkIiwgIiRhXzM9YV8yK2Q9MXssfTUrMHssfTU9MiQiLCAiJGFfNT1hXzQrZD0yeyx9NSsweyx9NT0zJCIsICJFbHMgY2luYyB0ZXJtZXMgc8OzbiAkMSxcXDsxeyx9NSxcXDsyLFxcOzJ7LH01LFxcOzMkIl19"
   },
   {
    "id": "53c",
@@ -1032,7 +1033,7 @@ window.FULL = {
     "$3d=\\dfrac12-\\dfrac14=\\dfrac14\\Rightarrow d=\\dfrac{1}{12}$. A partir d'aquí, suma o resta $\\dfrac{1}{12}$ per completar."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJSZXZpc2EgbGEgcG9zaWNpw7MgZGVsIHRlcmNlciB0ZXJtZTogZW50cmUgZWwgc2Vnb24gKCRcXGRmcmFjMTQkKSBpIGVsIGNpbnF1w6ggKCRcXGRmcmFjMTIkKSBoaSBoYSBleGFjdGFtZW50IHRyZXMgcGFzc29zIGRlICRkJCwgbm8gZG9zLiIsICJFbCBwcmltZXIgdGVybWUgcydvYnTDqSByZXN0YW50ICRkJCBhbCBzZWdvbiB0ZXJtZSwgJFxcZGZyYWMxNC1cXGRmcmFjezF9ezEyfSQsIG5vIGRpdmlkaW50LWxvLiIsICIiLCAiUmV2aXNhIGVsIGRhcnJlciB0ZXJtZTogJFxcZGZyYWMxMitcXGRmcmFjezF9ezEyfT1cXGRmcmFjezd9ezEyfSQsIG5vICRcXGRmcmFjMjMkLiJdLCAiZXJyIjogWyJERVNQTEFDQU1FTlRfSU5ERVgiLCAiRU5URVJfQUxfTlVNRVJBRE9SIiwgIiIsICJTSUdORV9GSU5BTCJdLCAicmVzIjogWyIkM2Q9XFxkZnJhYzEyLVxcZGZyYWMxND1cXGRmcmFjMTRcXFJpZ2h0YXJyb3cgZD1cXGRmcmFjezF9ezEyfSQiLCAiJGFfMT1hXzItZD1cXGRmcmFjMTQtXFxkZnJhY3sxfXsxMn09XFxkZnJhYzE2JCIsICIkYV8zPWFfMitkPVxcZGZyYWMxNCtcXGRmcmFjezF9ezEyfT1cXGRmcmFjMTMkIiwgIiRhXzQ9YV8zK2Q9XFxkZnJhYzEzK1xcZGZyYWN7MX17MTJ9PVxcZGZyYWN7NX17MTJ9JCIsICIkYV82PWFfNStkPVxcZGZyYWMxMitcXGRmcmFjezF9ezEyfT1cXGRmcmFjezd9ezEyfSQiLCAiRWxzIHNpcyB0ZXJtZXMgc8OzbiAkXFxkZnJhYzE2LFxcO1xcZGZyYWMxNCxcXDtcXGRmcmFjMTMsXFw7XFxkZnJhY3s1fXsxMn0sXFw7XFxkZnJhYzEyLFxcO1xcZGZyYWN7N317MTJ9JCJdfQ=="
+   "clau": "eyJvayI6IDIsICJkaWFnIjogWyJSZXZpc2EgbGEgcG9zaWNpw7MgZGVsIHRlcmNlciB0ZXJtZTogZW50cmUgZWwgc2Vnb24gKCRcXGRmcmFjMTQkKSBpIGVsIGNpbnF1w6ggKCRcXGRmcmFjMTIkKSBoaSBoYSBleGFjdGFtZW50IHRyZXMgcGFzc29zIGRlICRkJCwgbm8gZG9zLiIsICIkXFxkZnJhY3sxfXsxMn0kIMOpcyBsYSBkaWZlcsOobmNpYSwgbm8gZWwgcHJpbWVyIHRlcm1lLiBFbCBwcmltZXIgdGVybWUgw6lzICRcXGRmcmFjMTQtXFxkZnJhY3sxfXsxMn0kLiIsICIiLCAiUmV2aXNhIGVsIGRhcnJlciB0ZXJtZTogJFxcZGZyYWMxMitcXGRmcmFjezF9ezEyfT1cXGRmcmFjezd9ezEyfSQsIG5vICRcXGRmcmFjMjMkLiJdLCAiZXJyIjogWyJERVNQTEFDQU1FTlRfSU5ERVgiLCAiUEFTX0lOVEVSTUVESV9QRVJfUkVTUE9TVEEiLCAiIiwgIlNJR05FX0ZJTkFMIl0sICJyZXMiOiBbIiQzZD1cXGRmcmFjMTItXFxkZnJhYzE0PVxcZGZyYWMxNFxcUmlnaHRhcnJvdyBkPVxcZGZyYWN7MX17MTJ9JCIsICIkYV8xPWFfMi1kPVxcZGZyYWMxNC1cXGRmcmFjezF9ezEyfT1cXGRmcmFjMTYkIiwgIiRhXzM9YV8yK2Q9XFxkZnJhYzE0K1xcZGZyYWN7MX17MTJ9PVxcZGZyYWMxMyQiLCAiJGFfND1hXzMrZD1cXGRmcmFjMTMrXFxkZnJhY3sxfXsxMn09XFxkZnJhY3s1fXsxMn0kIiwgIiRhXzY9YV81K2Q9XFxkZnJhYzEyK1xcZGZyYWN7MX17MTJ9PVxcZGZyYWN7N317MTJ9JCIsICJFbHMgc2lzIHRlcm1lcyBzw7NuICRcXGRmcmFjMTYsXFw7XFxkZnJhYzE0LFxcO1xcZGZyYWMxMyxcXDtcXGRmcmFjezV9ezEyfSxcXDtcXGRmcmFjMTIsXFw7XFxkZnJhY3s3fXsxMn0kIl19"
   },
   {
    "id": "347a",
@@ -1208,7 +1209,7 @@ window.FULL = {
     "El patró és $a_n=\\dfrac{2}{3^{\\,n}}$: substitueix $n=100$ i $n=101$."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDAsICJkaWFnIjogWyIiLCAiRmFsdGEgY29tcHRhciBlbCBmYWN0b3IgJFxcZGZyYWMyMyQgaW5pY2lhbCBkaW5zIGRlIGxhIHBvdMOobmNpYSBkZSAkMyQgZGVsIGRlbm9taW5hZG9yOiAkYV8yPVxcZGZyYWMyM1xcY2RvdFxcZGZyYWMxMz1cXGRmcmFjMnszXjJ9JCwgbm8gJFxcZGZyYWMyezNeMX0kLiIsICJMJ2V4cG9uZW50IHF1ZSBjYWwgZmVyIHNlcnZpciBwZXIgYSAkYV97MTAwfSQgw6lzICQxMDAtMT05OSQsIHF1ZSDDqXMgZWwgcXVlIGRvbmEgJDNeezEwMH0kIGFsIGRlbm9taW5hZG9yIHVuIGNvcCBlc2NyaXQgYW1iICRhXzE9XFxkZnJhYzIzJDogcmV2aXNhIGVsIGRlc3BsYcOnYW1lbnQgYW1iIHVuIGNhcyBwZXRpdCBhYmFucywgY29tICRhXzI9XFxkZnJhYzI5PVxcZGZyYWMyezNeMn0kLiIsICJFbHMgdGVybWVzIGRlIGxhIHN1Y2Nlc3Npw7MgdmFuIGZlbnQtc2UgY2FkYSB2ZWdhZGEgbcOpcyBwZXRpdHMgKGxhIHJhw7Mgw6lzICRcXGRmcmFjMTMkLCBtZW5vciBxdWUgJDEkKTogbm8gcG9kZW4gdmFsZXIgbm9tYnJlcyBlbnRlcnMgY2FkYSB2ZWdhZGEgbcOpcyBncmFucy4iXSwgImVyciI6IFsiIiwgIkZBQ1RPUl9PQkxJREFUIiwgIkRFU1BMQUNBTUVOVF9JTkRFWCIsICJJTlZFUlRJREEiXSwgInJlcyI6IFsiQ29tIHF1ZSAkYV8xPVxcZGZyYWMyMz1cXGRmcmFjMnszXjF9JCwgJGFfMj1cXGRmcmFjMnszXjJ9JC4uLiBlbCBwYXRyw7Mgw6lzICRhX249XFxkZnJhY3syfXszXntcXCxufX0kIiwgIiRhX3sxMDB9PVxcZGZyYWN7Mn17M157MTAwfX0kIGkgJGFfezEwMX09XFxkZnJhY3syfXszXnsxMDF9fSQiXX0="
+   "clau": "eyJvayI6IDAsICJkaWFnIjogWyIiLCAiRmFsdGEgY29tcHRhciBlbCBmYWN0b3IgJFxcZGZyYWMyMyQgaW5pY2lhbCBkaW5zIGRlIGxhIHBvdMOobmNpYSBkZSAkMyQgZGVsIGRlbm9taW5hZG9yOiAkYV8yPVxcZGZyYWMyM1xcY2RvdFxcZGZyYWMxMz1cXGRmcmFjMnszXjJ9JCwgbm8gJFxcZGZyYWMyezNeMX0kLiIsICJUJ2hhcyBkZXNwbGHDp2F0IHVuIGxsb2MuIENvbXByb3ZhLWhvIGFtYiB1biB0ZXJtZSBwZXRpdDogJGFfMj1cXGRmcmFjMjk9XFxkZnJhY3syfXszXjJ9JCwgbm8gJFxcZGZyYWN7Mn17M14zfSQuIiwgIkVscyB0ZXJtZXMgZGUgbGEgc3VjY2Vzc2nDsyB2YW4gZmVudC1zZSBjYWRhIHZlZ2FkYSBtw6lzIHBldGl0cyAobGEgcmHDsyDDqXMgJFxcZGZyYWMxMyQsIG1lbm9yIHF1ZSAkMSQpOiBubyBwb2RlbiB2YWxlciBub21icmVzIGVudGVycyBjYWRhIHZlZ2FkYSBtw6lzIGdyYW5zLiJdLCAiZXJyIjogWyIiLCAiRkFDVE9SX09CTElEQVQiLCAiREVTUExBQ0FNRU5UX0lOREVYIiwgIklOVkVSVElEQSJdLCAicmVzIjogWyJDb20gcXVlICRhXzE9XFxkZnJhYzIzPVxcZGZyYWMyezNeMX0kLCAkYV8yPVxcZGZyYWMyezNeMn0kLi4uIGVsIHBhdHLDsyDDqXMgJGFfbj1cXGRmcmFjezJ9ezNee1xcLG59fSQiLCAiJGFfezEwMH09XFxkZnJhY3syfXszXnsxMDB9fSQgaSAkYV97MTAxfT1cXGRmcmFjezJ9ezNeezEwMX19JCJdfQ=="
   },
   {
    "id": "55",
@@ -1422,14 +1423,14 @@ window.FULL = {
     "$531441$",
     "$13$",
     "$12$",
-    "$18$"
+    "$11$"
    ],
    "pistes": [
     "Iguala $a_n=7\\cdot3^{\\,n-1}$ a $3\\,720\\,087$ i aïlla la potència de $3$.",
     "$3^{\\,n-1}=3\\,720\\,087:7=531\\,441$. Comprova quina potència de $3$ dona aquest valor."
    ],
    "nota": "",
-   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJBcXVlc3Qgw6lzIGVsIHZhbG9yIGRlICRyXntuLTF9PTNeezEyfSQsIHVuIHBhcyBpbnRlcm1lZGkgZGVsIGPDoGxjdWw7IGVsIHF1ZSBlcyBkZW1hbmEgw6lzIGxhIHBvc2ljacOzICRuJCBxdWUgb2N1cGEgZWwgdGVybWUsIG5vIGFxdWVzdCB2YWxvci4iLCAiIiwgIiQzXnsxMn09NTMxXFwsNDQxJCAoZWwgcmVzdWx0YXQgZGUgZGl2aWRpciAkM1xcLDcyMFxcLDA4NyQgZW50cmUgJDckKSwgcGVyw7IgbCdleHBvbmVudCAkMTIkIGNvcnJlc3BvbiBhICRuLTEkLCBubyBhICRuJDogY2FsIHN1bWFyLWhpICQxJCBwZXIgdHJvYmFyICRuJC4iLCAiUmV2aXNhIGwnZXF1YWNpw7M6IGNhbCBhw69sbGFyICRuJCBkZSAkM157bi0xfT01MzFcXCw0NDEkIHRyb2JhbnQgcXVpbiBleHBvbmVudCBkb25hIGFxdWVzdCByZXN1bHRhdCwgbm8gc3VtYXIgZXhwb25lbnRzIGFyYml0cmFyaXMuIl0sICJlcnIiOiBbIkNPTVBBUkFfVEVSTUVTIiwgIiIsICJERVNQTEFDQU1FTlRfSU5ERVgiLCAiT1JEUkVfUkVTVEEiXSwgInJlcyI6IFsiJDdcXGNkb3QzXntcXCxuLTF9PTNcXCw3MjBcXCwwODdcXFJpZ2h0YXJyb3czXntcXCxuLTF9PTNcXCw3MjBcXCwwODc6Nz01MzFcXCw0NDEkIiwgIiQ1MzFcXCw0NDE9M157MTJ9JCwgcGVyIHRhbnQgJG4tMT0xMiQiLCAiJG49MTMkOiDDqXMgZWwgdHJldHrDqCB0ZXJtZSJdfQ=="
+   "clau": "eyJvayI6IDEsICJkaWFnIjogWyJBcXVlc3Qgw6lzIGVsIHZhbG9yIGRlICRyXntuLTF9PTNeezEyfSQsIHVuIHBhcyBpbnRlcm1lZGkgZGVsIGPDoGxjdWw7IGVsIHF1ZSBlcyBkZW1hbmEgw6lzIGxhIHBvc2ljacOzICRuJCBxdWUgb2N1cGEgZWwgdGVybWUsIG5vIGFxdWVzdCB2YWxvci4iLCAiIiwgIiQzXnsxMn09NTMxXFwsNDQxJCAoZWwgcmVzdWx0YXQgZGUgZGl2aWRpciAkM1xcLDcyMFxcLDA4NyQgZW50cmUgJDckKSwgcGVyw7IgbCdleHBvbmVudCAkMTIkIGNvcnJlc3BvbiBhICRuLTEkLCBubyBhICRuJDogY2FsIHN1bWFyLWhpICQxJCBwZXIgdHJvYmFyICRuJC4iLCAiSGFzIHJlc3RhdCAkMSQgZW4gY29tcHRlcyBkZSBzdW1hci1sbzogc2kgJG4tMT0xMiQsIGFsZXNob3JlcyAkbj0xMisxJC4iXSwgImVyciI6IFsiQ09NUEFSQV9URVJNRVMiLCAiIiwgIkRFU1BMQUNBTUVOVF9JTkRFWCIsICJPUkRSRV9SRVNUQSJdLCAicmVzIjogWyIkN1xcY2RvdDNee1xcLG4tMX09M1xcLDcyMFxcLDA4N1xcUmlnaHRhcnJvdzNee1xcLG4tMX09M1xcLDcyMFxcLDA4Nzo3PTUzMVxcLDQ0MSQiLCAiJDUzMVxcLDQ0MT0zXnsxMn0kLCBwZXIgdGFudCAkbi0xPTEyJCIsICIkbj0xMyQ6IMOpcyBlbCB0cmV0esOoIHRlcm1lIl19"
   },
   {
    "id": "61",

@@ -352,9 +352,8 @@ def item66(letra, coefs, arrel, ex_txt):
     d1 = qr_tex(q_mal, r_mal)
     # Distractor 2: residu amb signe canviat
     d2 = qr_tex(q, -r)
-    # Distractor 3: quocient amb un grau de més (no s'ha avançat prou,
-    # queda un terme de més barrejat)
-    d3 = qr_tex(expand(q + x ** (len(coefs) - 2)), r)
+    # Distractor 3: els coeficients bons, llegits amb un grau de més
+    d3 = qr_tex(expand(q * x), r)
     return Q("66%s" % letra, 66, letra, B2, tipus="A",
       enunciat=ex_txt,
       correcta=correcta,
@@ -411,13 +410,13 @@ def item67_simple(letra, coefs, arrel, ex_txt):
            "taula.") if r != 0 else (
            "L'última suma de la taula no és correcta: revisa el darrer "
            "pas de Ruffini.")
-    d3 = qr_tex(expand(q + x ** (len(coefs) - 2)), r)
+    d3 = qr_tex(expand(q * x), r)
     return Q("67%s" % letra, 67, letra, B2, tipus="A",
       enunciat=ex_txt,
       correcta=correcta,
       distractors=[D(d1, "RUFFINI_SIGNE_ARREL",
-         "Si el divisor és $x-(%d)$, l'arrel amb què es multiplica a "
-         "Ruffini és $%d$, no $%d$." % (arrel, arrel, -arrel)),
+         "Si el divisor és $%s$, l'arrel amb què es multiplica a "
+         "Ruffini és $%d$, no $%d$." % (divisor_tex(arrel), arrel, -arrel)),
        D(d2, err2, fb2),
        D(d3, "RUFFINI_QUOCIENT_GRAU",
          "El quocient té un grau de més: en dividir per un binomi de "
@@ -446,13 +445,12 @@ Q("67d", 67, "d", B2, tipus="A",
   enunciat=r"$(9-x^2):(3-x)$",
   correcta=qr_tex(q67d, r67d),
   distractors=[D(qr_tex(-q67d, r67d), "FACTOR_COMU_SIGNE",
-     "El divisor és $3-x=-(x-3)$: cal aplicar Ruffini amb l'arrel $3$ "
-     "sobre $x^2-9$ (l'oposat del dividend) i després tornar a canviar "
-     "el signe del quocient. T'has deixat aquest segon canvi de signe."),
+     "Has dividit entre $x-3$. El divisor és $3-x=-(x-3)$: falta canviar el "
+     "signe del quocient."),
    D(qr_tex(expand(q67d + x), r67d), "RUFFINI_PAS_MAL",
      "El terme de grau $1$ del quocient no és correcte: revisa la "
      "taula de Ruffini pas a pas."),
-   D(qr_tex(expand(q67d + 1), r67d), "RUFFINI_SIGNE_ARREL",
+   D(qr_tex(*div(-D67d, pol(1, 3), x)), "RUFFINI_SIGNE_ARREL",
      "Has aplicat Ruffini amb l'arrel $-3$ en lloc de $3$: el divisor "
      "$3-x$ equival a $-(x-3)$, amb arrel $3$.")],
   pistes=[r"El divisor $3-x$ no és de la forma $x-a$ directa: reescriu-lo com "
@@ -482,7 +480,7 @@ Q("67e", 67, "e", B2, tipus="A",
      "final s'ha de dividir per $2$."),
    D(qr_tex(q67e, -r67e), "DIVISIO_QUOCIENT_RESIDU_CANVIATS",
      "El residu té el signe canviat."),
-   D(qr_tex(expand(q_ruffini_e * -1), r_ruffini_e), "RUFFINI_SIGNE_ARREL",
+   D(qr_tex(expand(div(D67e, pol(1, 1), x)[0] / 2), div(D67e, pol(1, 1), x)[1]), "RUFFINI_SIGNE_ARREL",
      "Has aplicat Ruffini amb l'arrel $-1$ en lloc de $1$: el factor és "
      "$(x-1)$, no $(x+1)$.")],
   pistes=[r"El divisor $2x-2=2(x-1)$ no té coeficient líder $1$: treu-ne el "
@@ -495,7 +493,7 @@ Q("67e", 67, "e", B2, tipus="A",
    % (poli_tex_raw(q_ruffini_e), r_tex_raw(r_ruffini_e), poli_tex_raw(q67e), r_tex_raw(r67e))],
   ex_text=E67,
   nota="El divisor $2x-2$ té coeficient líder $2$, no $1$: la regla de "
-       "Ruffini \"pura\" només s'aplica directament a divisors $x-a$. "
+       "Ruffini «pura» només s'aplica directament a divisors $x-a$. "
        "Es resol traient-ne el factor comú, $2x-2=2(x-1)$, aplicant "
        "Ruffini amb $(x-1)$, i dividint el quocient resultant entre "
        "$2$ (el residu es manté igual).")
@@ -514,7 +512,7 @@ Q("67f", 67, "f", B2, tipus="A",
      "per $3$."),
    D(qr_tex(q67f, -r67f), "DIVISIO_QUOCIENT_RESIDU_CANVIATS",
      "El residu té el signe canviat."),
-   D(qr_tex(expand(q_ruffini_f * -1), r_ruffini_f), "RUFFINI_SIGNE_ARREL",
+   D(qr_tex(expand(div(D67f, pol(1, -2), x)[0] / 3), div(D67f, pol(1, -2), x)[1]), "RUFFINI_SIGNE_ARREL",
      "Has aplicat Ruffini amb l'arrel $2$ en lloc de $-2$: el factor és "
      "$(x+2)$, no $(x-2)$.")],
   pistes=[r"El divisor $3x+6=3(x+2)$ no té coeficient líder $1$: treu-ne el "
@@ -563,8 +561,9 @@ Q("68b", 68, "b", B2, tipus="A",
      "Si el divisor és $x+2$, l'arrel per Ruffini és $-2$, no $2$."),
    D(qr_tex(q68b, -r68b), "DIVISIO_QUOCIENT_RESIDU_CANVIATS",
      "El residu té el signe canviat."),
-   D(qr_tex(expand(q68b + x ** 3), r68b), "RUFFINI_QUOCIENT_GRAU",
-     "El quocient no és correcte: revisa el terme de grau $3$.")],
+   D(qr_tex(expand(q68b * x), r68b), "RUFFINI_QUOCIENT_GRAU",
+     "El quocient té un grau de més: el dividend és de grau $5$, i el quocient "
+     "ha de ser de grau $4$.")],
   pistes=["El dividend $-3-x^5$ té molts coeficients $0$ (no hi ha termes en "
    "$x^4$, $x^3$, $x^2$, $x$): no te'ls saltis a la taula.",
    "Aplica Ruffini amb l'arrel $-2$."],
@@ -580,20 +579,24 @@ Q("68c", 68, "c", B2, tipus="A",
   enunciat=r"$(-3x^6+2x^5-x^4):(-x-1)$",
   correcta=qr_tex(q68c, r68c),
   distractors=[D(qr_tex(q68c_mal, r68c_mal), "FACTOR_COMU_SIGNE",
-     "Has aplicat Ruffini directament amb l'arrel $-1$ sense reescriure "
-     "abans el divisor $-x-1$ com $-(x+1)$: cal canviar de signe el "
-     "dividend i el quocient final."),
+     "Has dividit entre $x+1$. El divisor és $-x-1=-(x+1)$: falta canviar el "
+     "signe del quocient."),
    D(qr_tex(q68c, -r68c), "DIVISIO_QUOCIENT_RESIDU_CANVIATS",
-     "El residu té el signe canviat."),
+     "Aquest és el residu de $(3x^6-2x^5+x^4):(x+1)$. Has canviat el signe del "
+     "dividend, i el residu també canvia de signe."),
    D(qr_tex(*div(D68c, pol(-1, 1), x)), "RUFFINI_SIGNE_ARREL",
      "Has fet servir l'arrel $1$ en lloc de $-1$: el divisor $-x-1$ "
      "equival a $-(x+1)$, amb arrel $-1$.")],
-  pistes=[r"El divisor $-x-1=-(x+1)$ no és de la forma $x-a$ directa: "
-   r"reescriu-lo com $-(x+1)$.",
-   r"Divideix $-3x^6+2x^5-x^4$ i $-x-1$ pel mateix factor $-1$: "
-   r"$(3x^6-2x^5+x^4):(x+1)$, i aplica Ruffini amb l'arrel $-1$."],
-  resolucio=[r"$(-3x^6+2x^5-x^4):(-x-1)=(3x^6-2x^5+x^4):(x+1)$; per Ruffini amb "
-   r"arrel $-1$: quocient $%s$ i residu $%s$" % (poli_tex_raw(q68c), r_tex_raw(r68c))],
+  pistes=["El divisor $-x-1=-(x+1)$ no és de la forma $x-a$ directa: "
+   "reescriu-lo com $-(x+1)$.",
+   "Divideix $-3x^6+2x^5-x^4$ i $-x-1$ pel mateix factor $-1$: "
+   "$(3x^6-2x^5+x^4):(x+1)$, i aplica Ruffini amb l'arrel $-1$. El quocient ja "
+   "és el bo; el residu, canvia'l de signe."],
+  resolucio=["$(-3x^6+2x^5-x^4):(-x-1)$ té el mateix quocient que "
+   "$(3x^6-2x^5+x^4):(x+1)$. Per Ruffini, amb l'arrel $-1$: quocient "
+   "$3x^{5}-5x^{4}+6x^{3}-6x^{2}+6x-6$ i residu $6$.",
+   "Hem canviat el signe del dividend: el residu de la divisió de l'enunciat "
+   "és $-6$."],
   ex_text=E68,
   nota="El divisor $-x-1$ té el coeficient de $x$ negatiu: es reescriu "
        "com $-(x+1)$, dividint dividend i divisor pel mateix factor "
@@ -610,19 +613,24 @@ Q("68d", 68, "d", B2, tipus="A",
      "El divisor $3-x=-(x-3)$: has dividit directament sense reescriure "
      "el divisor, i t'has deixat el canvi de signe del quocient."),
    D(qr_tex(q68d, -r68d), "DIVISIO_QUOCIENT_RESIDU_CANVIATS",
-     "El residu té el signe canviat."),
+     "Aquest és el residu de $(6x^6-3x^3+9x^2-1):(x-3)$. Has canviat el signe "
+     "del dividend, i el residu també canvia de signe."),
    D(qr_tex(expand(q68d + x), r68d), "RUFFINI_PAS_MAL",
      "El terme de grau $1$ del quocient no és correcte: revisa el pas "
      "corresponent de la taula de Ruffini.")],
-  pistes=[r"El divisor $3-x=-(x-3)$: reescriu-lo abans d'aplicar Ruffini.",
-   r"$(1+3x^3-6x^6-9x^2):(3-x)=(6x^6-3x^3+9x^2-1):(x-3)$ (dividend i "
-   r"divisor multiplicats per $-1$). Aplica Ruffini amb l'arrel $3$."],
-  resolucio=[r"Reescrivint el divisor, $(1+3x^3-6x^6-9x^2):(3-x)$ dona per Ruffini "
-   r"quocient $%s$ i residu $%s$" % (poli_tex_raw(q68d), r_tex_raw(r68d))],
+  pistes=["El divisor $3-x=-(x-3)$: reescriu-lo abans d'aplicar Ruffini.",
+   "$(1+3x^3-6x^6-9x^2):(3-x)=(6x^6-3x^3+9x^2-1):(x-3)$ (dividend i divisor "
+   "multiplicats per $-1$). Aplica Ruffini amb l'arrel $3$. El quocient ja és "
+   "el bo; el residu, canvia'l de signe."],
+  resolucio=["$(1+3x^3-6x^6-9x^2):(3-x)$ té el mateix quocient que "
+   "$(6x^6-3x^3+9x^2-1):(x-3)$. Per Ruffini, amb l'arrel $3$: quocient "
+   "$6x^{5}+18x^{4}+54x^{3}+159x^{2}+486x+1458$ i residu $4373$.",
+   "Hem canviat el signe del dividend: el residu de la divisió de l'enunciat "
+   "és $-4373$."],
   ex_text=E68,
-  nota="Igual que a l'apartat c) de l'exercici 67, el divisor $3-x$ té "
-       "el signe de $x$ canviat: cal reescriure'l com $-(x-3)$ abans "
-       "d'aplicar Ruffini.")
+  nota="Igual que a l'apartat d) de l'exercici 67, el divisor $3-x$ té el "
+  "signe de $x$ canviat: cal reescriure'l com $-(x-3)$ abans d'aplicar "
+  "Ruffini.")
 
 
 E69 = (r"A la taula de Ruffini següent hi manquen algunes dades "
@@ -653,10 +661,9 @@ Q("69a", 69, "a", B2, tipus="A",
   distractors=[D(qr_tex(*div(pol(*coefs_a), pol(1, -1), x)), "RUFFINI_SIGNE_ARREL",
      "Has multiplicat per $1$ a cada pas en lloc de per $-1$: si el "
      "divisor és $x+1=x-(-1)$, l'arrel per Ruffini és $-1$."),
-   D(qr_tex(pol(*[coefs_a[0], coefs_a[1], q69a[2] + 1]), r69a),
-     "RUFFINI_PAS_MAL",
-     "Alguna suma intermèdia de la taula no és correcta: revisa el "
-     "tercer pas (producte i suma corresponents)."),
+   D(qr_tex(pol(*coefs_a[:-1]), coefs_a[-1]), "RUFFINI_PAS_MAL",
+     "Has copiat els coeficients del dividend. A cada columna s'hi ha de sumar "
+     "el producte: $4+3\\cdot(-1)=1$."),
    D(qr_tex(pol(3, 1, -1), 1), "RUFFINI_RESIDU_COM_QUOCIENT",
      "El residu no és $1$: la divisió és exacta (residu $0$), ja que "
      "l'últim pas de la taula dona $-1\\cdot(-1)+(-1)=0$.")],
@@ -687,10 +694,9 @@ Q("69b", 69, "b", B2, tipus="A",
      "DIVISIO_QUOCIENT_RESIDU_CANVIATS",
      "El valor de $\\square$ és correcte, però el residu té el signe "
      "canviat."),
-   D(r"$\square=%d$; " % arrel_b + qr_tex(pol(q69b[0], q69b[1] + 2, q69b[2]), r69b),
-     "RUFFINI_PAS_MAL",
-     "El valor de $\\square$ és correcte, però algun pas posterior de "
-     "la taula no s'ha completat bé.")],
+   D(r"$\square=%d$; " % arrel_b + qr_tex(pol(q69b[0], q69b[1] + 2, q69b[2]), r69b), "RUFFINI_PAS_MAL",
+     "L'enunciat ja diu que la segona casella val $-1$: al quocient hi va "
+     "$-x$, no $+x$.")],
   pistes=[r"La segona casella de la fila inferior és $4\cdot\square+3$: "
    r"iguala-la a $%d$ i aïlla $\square$." % sumes_b[1],
    r"Amb $\square=%d$, completa la resta de la taula de Ruffini com "
@@ -767,10 +773,9 @@ Q("69d", 69, "d", B2, tipus="A",
      "DIVISIO_QUOCIENT_RESIDU_CANVIATS",
      "El valor de $\\square$ és correcte, però el residu té el signe "
      "canviat."),
-   D(r"$\square=%d$; " % square_d + qr_tex(pol(q69d[0], q69d[1] - 4, q69d[2]), r69d),
-     "RUFFINI_PAS_MAL",
-     "El valor de $\\square$ és correcte, però algun pas posterior de "
-     "la taula no s'ha completat bé.")],
+   D(r"$\square=%d$; " % square_d + qr_tex(pol(q69d[0], q69d[1] - 4, q69d[2]), r69d), "RUFFINI_PAS_MAL",
+     "L'enunciat ja diu que la segona casella val $8$: al quocient hi va $8x$, "
+     "no $4x$.")],
   pistes=[r"La segona casella de la fila inferior és $\square\cdot(-4)$: "
    r"iguala-la a $%d$ i aïlla $\square$." % sumes_d[1],
    r"Amb $\square=%d$, completa la resta de la taula de Ruffini com "
@@ -1230,8 +1235,8 @@ Q("74g", 74, "g", B4, tipus="A",
   enunciat=r"$(-x-7)(x-7)$",
   correcta=r"$(7-x)(7+x)$",
   distractors=[D(r"$(x-7)(x+7)$", "IGUALTAT_NOTABLE_SIGNE",
-     "El primer factor és $-x-7=-(x+7)$, no $x-7$: el signe global "
-     "canvia el resultat final."),
+     "El primer factor és $-x-7=-(x+7)$, no $x+7$: el signe menys canvia el "
+     "resultat."),
    D(r"$x^2-49$", "IGUALTAT_NOTABLE_SIGNE",
      "El desenvolupament correcte dona $49-x^2$, no $x^2-49$: revisa "
      "el signe global en treure el $-1$ comú del primer factor."),
@@ -1303,7 +1308,7 @@ Q("327a", 327, "a", B1, tipus="A",
      "$3x+1x=4x$."),
    D("$4x^2-3$", "GRAUS_MAL_AGRUPATS",
      "En sumar termes semblants, els exponents NO se sumen: $3x+x=4x$, no "
-     "$4x^2$. El que se sumen són els coeficients.")],
+     "$4x^2$. Se sumen els coeficients.")],
   pistes=["Ajunta les $x$ amb les $x$ i els números amb els números.",
    "$3x+x=4x$ i $2-5=-3$."],
   resolucio=[r"$(3x+2)+(x-5)=3x+x+2-5=4x-3$"],
@@ -1330,9 +1335,9 @@ Q("327b", 327, "b", B1, tipus="A",
 Q("327c", 327, "c", B1, tipus="A",
   enunciat=r"$(5x-1)-(2x+3)$",
   correcta="$3x-4$",
-  distractors=[DT("$3x+2$", "PARENTESI_NO_DISTRIBUIT_POLI",
-      extra="El menys de davant del parèntesi afecta TOTS dos termes: "
-            "$-(2x+3)=-2x-3$, de manera que $-1-3=-4$."),
+  distractors=[D("$3x+2$", "PARENTESI_NO_DISTRIBUIT_POLI",
+     "El menys de davant del parèntesi afecta TOTS dos termes: "
+     "$-(2x+3)=-2x-3$, de manera que $-1-3=-4$."),
    D("$7x-4$", "SIGNE_SUMA",
      "Has sumat les $x$ en lloc de restar-les: $5x-2x=3x$."),
    D("$3x-2$", "ORDRE_RESTA",
@@ -1346,9 +1351,8 @@ Q("327c", 327, "c", B1, tipus="A",
 Q("327d", 327, "d", B1, tipus="A",
   enunciat=r"$(x^2-2)-(x^2+6)$",
   correcta="$-8$",
-  distractors=[DT("$4$", "PARENTESI_NO_DISTRIBUIT_POLI",
-      extra="El $+6$ es converteix en $-6$ en treure el parèntesi: "
-            "$-2-6=-8$."),
+  distractors=[D("$4$", "PARENTESI_NO_DISTRIBUIT_POLI",
+     "El $+6$ es converteix en $-6$ en treure el parèntesi: $-2-6=-8$."),
    D("$2x^2-8$", "SIGNE_SUMA",
      "Has sumat els $x^2$ en lloc de restar-los. $x^2-x^2=0$, i el terme "
      "desapareix."),
@@ -1369,8 +1373,8 @@ E328 = "Aplica la propietat distributiva i simplifica."
 Q("328a", 328, "a", B1, tipus="A",
   enunciat=r"$2x(x+3)$",
   correcta="$2x^2+6x$",
-  distractors=[DT("$2x^2+3$", "DISTRIBUCIO_INCOMPLETA",
-      extra="El $2x$ ha de multiplicar els DOS termes de dins: també el $3$."),
+  distractors=[D("$2x^2+3$", "DISTRIBUCIO_INCOMPLETA",
+     "El $2x$ ha de multiplicar els DOS termes de dins: també el $3$."),
    D("$2x^2+6$", "DISTRIBUCIO_INCOMPLETA",
      "Has multiplicat bé els números ($2\\cdot 3=6$) però hi has perdut la "
      "$x$: $2x\\cdot 3=6x$."),
@@ -1387,9 +1391,8 @@ Q("328b", 328, "b", B1, tipus="A",
   correcta="$-3x^2+6x$",
   distractors=[D("$-3x^2-6x$", "SIGNE_PRODUCTE",
      "Menys per menys fa més: $-3\\cdot(-2x)=+6x$."),
-   DT("$-3x^2+2x$", "DISTRIBUCIO_INCOMPLETA",
-      extra="Al segon terme t'ha faltat multiplicar pel $3$: "
-            "$-3\\cdot(-2x)=6x$."),
+   D("$-3x^2+2x$", "DISTRIBUCIO_INCOMPLETA",
+     "Al segon terme t'ha faltat multiplicar pel $3$: $-3\\cdot(-2x)=6x$."),
    D("$3x^2-6x$", "SIGNE_FINAL",
      "Has canviat de signe tot el resultat. El primer terme és "
      "$-3\\cdot x^2=-3x^2$, negatiu.")],
@@ -1441,8 +1444,8 @@ Q("330a", 330, "a", B2, tipus="A",
   correcta="0",
   distractors=[DT("6", "RUFFINI_SIGNE_ARREL",
       extra="Has avaluat a $x=-1$. El divisor és $x-1$, o sigui $a=+1$."),
-   DT("2", "TERME_INDEPENDENT_IGNORAT",
-      extra="Has donat el terme independent del polinomi sense avaluar-lo."),
+   D("2", "TERME_INDEPENDENT_IGNORAT",
+     "Has donat el terme independent del polinomi sense avaluar-lo."),
    D("1", "RUFFINI_RESIDU_COM_QUOCIENT",
      "L'$1$ és el valor de $a$, no el residu. El residu és $P(1)$.")],
   pistes=["El divisor és $x-1$: el valor que s'ha de substituir és $a=1$.",
@@ -1456,8 +1459,8 @@ Q("330b", 330, "b", B2, tipus="A",
   distractors=[DT("2", "RUFFINI_SIGNE_ARREL",
       extra="Has avaluat a $x=1$. El divisor és $x+1$, que és $x-(-1)$: "
             "$a=-1$."),
-   DT("1", "TERME_INDEPENDENT_IGNORAT",
-      extra="Has donat el terme independent sense avaluar."),
+   D("1", "TERME_INDEPENDENT_IGNORAT",
+     "Has donat el terme independent sense avaluar."),
    D("-1", "RUFFINI_SIGNE_ARREL",
      "El $-1$ és el valor de $a$, no el residu: el residu és $P(-1)$.")],
   pistes=["$x+1$ es llegeix com $x-(-1)$: el valor a substituir és $-1$.",
@@ -1471,8 +1474,8 @@ Q("330c", 330, "c", B2, tipus="A",
   distractors=[DT("7", "RUFFINI_SIGNE_ARREL",
       extra="Has avaluat a $x=-2$: $4-2+5=7$. El divisor és $x-2$, o sigui "
             "$a=+2$."),
-   DT("5", "TERME_INDEPENDENT_IGNORAT",
-      extra="Has donat el terme independent sense avaluar-hi res."),
+   D("5", "TERME_INDEPENDENT_IGNORAT",
+     "Has donat el terme independent sense avaluar-hi res."),
    D("0", "RUFFINI_RESIDU_COM_QUOCIENT",
      "No totes les divisions són exactes: aquí el residu no és zero. "
      "Calcula $P(2)$ i comprova-ho.")],
@@ -1491,12 +1494,11 @@ E331 = ("Aplica la regla de Ruffini i digues quin és el polinomi quocient "
 Q("331a", 331, "a", B2, tipus="A",
   enunciat=r"$(x^2-3x+2):(x-1)$",
   correcta="$x-2$",
-  distractors=[DT("$x+2$", "RUFFINI_SIGNE_ARREL",
-      extra="Has baixat un $-1$ a la caixa de Ruffini. Amb divisor $x-1$ "
-            "hi va $+1$."),
-   DT("$x^2-2$", "RUFFINI_QUOCIENT_GRAU",
-      extra="El quocient té un grau MENYS que el dividend: de grau 2 es "
-            "passa a grau 1."),
+  distractors=[D("$x-4$", "RUFFINI_SIGNE_ARREL",
+     "Has fet servir l'arrel $-1$. Amb el divisor $x-1$, l'arrel és $1$."),
+   D("$x^2-2x$", "RUFFINI_QUOCIENT_GRAU",
+     "El quocient té un grau menys que el dividend: de grau $2$ es passa a "
+     "grau $1$."),
    D("$x-3$", "RUFFINI_PAS_MAL",
      "Has copiat el coeficient $-3$ del dividend. A Ruffini, el segon "
      "coeficient del quocient és $-3+1=-2$.")],
@@ -1530,11 +1532,11 @@ E348 = ("Desenvolupa aquesta igualtat notable. Recorda: "
 Q("348a", 348, "a", B3, tipus="A",
   enunciat=r"$(x+3)^2$",
   correcta=r"$x^2+6x+9$",
-  distractors=[DT(r"$x^2+9$", "QUADRAT_INCOMPLET",
-      extra="T'has deixat el terme del mig, el doble producte $2\\cdot x\\cdot3$."),
+  distractors=[D(r"$x^2+9$", "QUADRAT_INCOMPLET",
+     "T'has deixat el terme del mig, el doble producte $2\\cdot x\\cdot3$."),
    DT(r"$x^2+3x+9$", "IGUALTAT_NOTABLE_DOBLE_OBLIDAT"),
-   DT(r"$x^2-6x+9$", "IGUALTAT_NOTABLE_SIGNE",
-      extra="Aquí és una SUMA: el terme del mig és positiu.")],
+   D(r"$x^2-6x+9$", "IGUALTAT_NOTABLE_SIGNE",
+     "Aquí és una SUMA: el terme del mig és positiu.")],
   pistes=["Aquí $a=x$ i $b=3$.",
    "$x^2+2\\cdot x\\cdot3+3^2$."],
   resolucio=[r"$(x+3)^2=x^2+2\cdot x\cdot3+3^2=x^2+6x+9$"],
@@ -1544,9 +1546,9 @@ Q("348b", 348, "b", B3, tipus="A",
   enunciat=r"$(x-5)^2$",
   correcta=r"$x^2-10x+25$",
   distractors=[DT(r"$x^2+10x+25$", "IGUALTAT_NOTABLE_SIGNE"),
-   DT(r"$x^2-25$", "QUADRAT_INCOMPLET",
-      extra="Has elevat cada terme al quadrat i t'has deixat el doble "
-            "producte. A més, $(-5)^2=+25$."),
+   D(r"$x^2-25$", "QUADRAT_INCOMPLET",
+     "Has elevat cada terme al quadrat i t'has deixat el doble producte. A "
+     "més, $(-5)^2=+25$."),
    DT(r"$x^2-5x+25$", "IGUALTAT_NOTABLE_DOBLE_OBLIDAT")],
   pistes=["Aquí $a=x$ i $b=5$, i és el quadrat d'una RESTA.",
    "$x^2-2\\cdot x\\cdot5+5^2$."],
@@ -1560,8 +1562,8 @@ E349 = ("Treu factor comú en aquesta expressió: escriu-la com el factor "
 Q("349a", 349, "a", B4, tipus="A",
   enunciat=r"$5x+10$",
   correcta=r"$5(x+2)$",
-  distractors=[DT(r"$5(x+10)$", "FACTOR_COMU_MAL_DIVIDIT",
-      extra="El $10$ també s'ha de dividir per $5$."),
+  distractors=[D(r"$5(x+10)$", "FACTOR_COMU_MAL_DIVIDIT",
+     "El $10$ també s'ha de dividir per $5$."),
    D(r"$2(x+5)$", "FACTOR_COMU_MAL_DIVIDIT",
      "Si desfàs el parèntesi, $2(x+5)=2x+10$, que no és $5x+10$. El "
      "factor comú és el $5$."),
@@ -1577,8 +1579,8 @@ Q("349a", 349, "a", B4, tipus="A",
 Q("349b", 349, "b", B4, tipus="A",
   enunciat=r"$x^2+7x$",
   correcta=r"$x(x+7)$",
-  distractors=[DT(r"$x(x^2+7)$", "FACTOR_COMU_MAL_DIVIDIT",
-      extra="$x^2$ dividit per $x$ és $x$, no $x^2$."),
+  distractors=[D(r"$x(x^2+7)$", "FACTOR_COMU_MAL_DIVIDIT",
+     "$x^2$ dividit per $x$ és $x$, no $x^2$."),
    D(r"$x(x+7x)$", "FACTOR_COMU_MAL_DIVIDIT",
      "$7x$ dividit per $x$ és $7$: la $x$ ja és fora del parèntesi."),
    D(r"$8x^3$", "GRAUS_MAL_AGRUPATS",

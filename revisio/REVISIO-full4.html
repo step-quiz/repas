@@ -52,7 +52,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <ol class="op"><li><span class="ok">$4x-3$</span> — resposta correcta</li>
 <li>$4x+7$<br><span class="err">SIGNE_SUMA</span><span class="fb">Has sumat el $5$ en lloc de restar-lo: el segon parèntesi porta $-5$, i $2+(-5)=-3$.</span></li>
 <li>$3x-3$<br><span class="err">TERME_OBLIDAT_OPERACIO</span><span class="fb">T'has deixat la $x$ del segon parèntesi. Una $x$ sola val $1x$: $3x+1x=4x$.</span></li>
-<li>$4x^2-3$<br><span class="err">GRAUS_MAL_AGRUPATS</span><span class="fb">En sumar termes semblants, els exponents NO se sumen: $3x+x=4x$, no $4x^2$. El que se sumen són els coeficients.</span></li>
+<li>$4x^2-3$<br><span class="err">GRAUS_MAL_AGRUPATS</span><span class="fb">En sumar termes semblants, els exponents NO se sumen: $3x+x=4x$, no $4x^2$. Se sumen els coeficients.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Ajunta les $x$ amb les $x$ i els números amb els números.</li><li>$3x+x=4x$ i $2-5=-3$.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>$(3x+2)+(x-5)=3x+x+2-5=4x-3$</li></ol>
@@ -70,7 +70,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="it"><div class="cap"><span class="cod">327c</span><span class="tip">tipus A · dificultat 1 (trivial)</span></div>
 <div class="enun">$(5x-1)-(2x+3)$</div>
 <ol class="op"><li><span class="ok">$3x-4$</span> — resposta correcta</li>
-<li>$3x+2$<br><span class="err">PARENTESI_NO_DISTRIBUIT_POLI</span><span class="fb">El menys de davant del parèntesi afecta TOTS dos termes: $-(2x+3)=-2x-3$, de manera que $-1-3=-4$. Restar un polinomi és restar-ne TOTS els termes, no només el primer. Revisa el signe de cada terme del polinomi que restes.</span></li>
+<li>$3x+2$<br><span class="err">PARENTESI_NO_DISTRIBUIT_POLI</span><span class="fb">El menys de davant del parèntesi afecta TOTS dos termes: $-(2x+3)=-2x-3$, de manera que $-1-3=-4$.</span></li>
 <li>$7x-4$<br><span class="err">SIGNE_SUMA</span><span class="fb">Has sumat les $x$ en lloc de restar-les: $5x-2x=3x$.</span></li>
 <li>$3x-2$<br><span class="err">ORDRE_RESTA</span><span class="fb">Revisa els termes sense $x$: és $-1-3$, que fa $-4$.</span></li>
 </ol>
@@ -80,7 +80,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="it"><div class="cap"><span class="cod">327d</span><span class="tip">tipus A · dificultat 1 (trivial)</span></div>
 <div class="enun">$(x^2-2)-(x^2+6)$</div>
 <ol class="op"><li><span class="ok">$-8$</span> — resposta correcta</li>
-<li>$4$<br><span class="err">PARENTESI_NO_DISTRIBUIT_POLI</span><span class="fb">El $+6$ es converteix en $-6$ en treure el parèntesi: $-2-6=-8$. Restar un polinomi és restar-ne TOTS els termes, no només el primer. Revisa el signe de cada terme del polinomi que restes.</span></li>
+<li>$4$<br><span class="err">PARENTESI_NO_DISTRIBUIT_POLI</span><span class="fb">El $+6$ es converteix en $-6$ en treure el parèntesi: $-2-6=-8$.</span></li>
 <li>$2x^2-8$<br><span class="err">SIGNE_SUMA</span><span class="fb">Has sumat els $x^2$ en lloc de restar-los. $x^2-x^2=0$, i el terme desapareix.</span></li>
 <li>$-4$<br><span class="err">ORDRE_RESTA</span><span class="fb">Revisa la resta dels números: $-2-6=-8$.</span></li>
 </ol>
@@ -92,7 +92,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="it"><div class="cap"><span class="cod">328a</span><span class="tip">tipus A · dificultat 1 (trivial)</span></div>
 <div class="enun">$2x(x+3)$</div>
 <ol class="op"><li><span class="ok">$2x^2+6x$</span> — resposta correcta</li>
-<li>$2x^2+3$<br><span class="err">DISTRIBUCIO_INCOMPLETA</span><span class="fb">El $2x$ ha de multiplicar els DOS termes de dins: també el $3$. En multiplicar un polinomi per un altre, cada terme del primer s'ha de multiplicar per TOTS els termes del segon, no només per un.</span></li>
+<li>$2x^2+3$<br><span class="err">DISTRIBUCIO_INCOMPLETA</span><span class="fb">El $2x$ ha de multiplicar els DOS termes de dins: també el $3$.</span></li>
 <li>$2x^2+6$<br><span class="err">DISTRIBUCIO_INCOMPLETA</span><span class="fb">Has multiplicat bé els números ($2\cdot 3=6$) però hi has perdut la $x$: $2x\cdot 3=6x$.</span></li>
 <li>$2x+6x$<br><span class="err">GRAU_PRODUCTE_MAL</span><span class="fb">$2x\cdot x=2x^2$: en multiplicar dues $x$, els exponents se sumen i el grau puja.</span></li>
 </ol>
@@ -103,7 +103,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="enun">$-3(x^2-2x)$</div>
 <ol class="op"><li><span class="ok">$-3x^2+6x$</span> — resposta correcta</li>
 <li>$-3x^2-6x$<br><span class="err">SIGNE_PRODUCTE</span><span class="fb">Menys per menys fa més: $-3\cdot(-2x)=+6x$.</span></li>
-<li>$-3x^2+2x$<br><span class="err">DISTRIBUCIO_INCOMPLETA</span><span class="fb">Al segon terme t'ha faltat multiplicar pel $3$: $-3\cdot(-2x)=6x$. En multiplicar un polinomi per un altre, cada terme del primer s'ha de multiplicar per TOTS els termes del segon, no només per un.</span></li>
+<li>$-3x^2+2x$<br><span class="err">DISTRIBUCIO_INCOMPLETA</span><span class="fb">Al segon terme t'ha faltat multiplicar pel $3$: $-3\cdot(-2x)=6x$.</span></li>
 <li>$3x^2-6x$<br><span class="err">SIGNE_FINAL</span><span class="fb">Has canviat de signe tot el resultat. El primer terme és $-3\cdot x^2=-3x^2$, negatiu.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>El $-3$ multiplica els dos termes, amb el seu signe.</li><li>$-3\cdot x^2=-3x^2$ i $-3\cdot(-2x)=+6x$.</li></ol>
@@ -279,7 +279,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="enun">$(x^2-3x+2):(x-1)$</div>
 <ol class="op"><li><span class="ok">$0$</span> — resposta correcta</li>
 <li>$6$<br><span class="err">RUFFINI_SIGNE_ARREL</span><span class="fb">Has avaluat a $x=-1$. El divisor és $x-1$, o sigui $a=+1$. A la regla de Ruffini es fa servir l'oposat del terme independent del divisor: si el divisor és $x-a$, es baixa multiplicant per $a$, no per $-a$.</span></li>
-<li>$2$<br><span class="err">TERME_INDEPENDENT_IGNORAT</span><span class="fb">Has donat el terme independent del polinomi sense avaluar-lo. T'has deixat el terme independent. Encara que vagi sol, forma part de la funció.</span></li>
+<li>$2$<br><span class="err">TERME_INDEPENDENT_IGNORAT</span><span class="fb">Has donat el terme independent del polinomi sense avaluar-lo.</span></li>
 <li>$1$<br><span class="err">RUFFINI_RESIDU_COM_QUOCIENT</span><span class="fb">L'$1$ és el valor de $a$, no el residu. El residu és $P(1)$.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>El divisor és $x-1$: el valor que s'ha de substituir és $a=1$.</li><li>Calcula $P(1)=1^2-3\cdot 1+2$.</li></ol>
@@ -289,7 +289,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="enun">$(x^3+1):(x+1)$</div>
 <ol class="op"><li><span class="ok">$0$</span> — resposta correcta</li>
 <li>$2$<br><span class="err">RUFFINI_SIGNE_ARREL</span><span class="fb">Has avaluat a $x=1$. El divisor és $x+1$, que és $x-(-1)$: $a=-1$. A la regla de Ruffini es fa servir l'oposat del terme independent del divisor: si el divisor és $x-a$, es baixa multiplicant per $a$, no per $-a$.</span></li>
-<li>$1$<br><span class="err">TERME_INDEPENDENT_IGNORAT</span><span class="fb">Has donat el terme independent sense avaluar. T'has deixat el terme independent. Encara que vagi sol, forma part de la funció.</span></li>
+<li>$1$<br><span class="err">TERME_INDEPENDENT_IGNORAT</span><span class="fb">Has donat el terme independent sense avaluar.</span></li>
 <li>$-1$<br><span class="err">RUFFINI_SIGNE_ARREL</span><span class="fb">El $-1$ és el valor de $a$, no el residu: el residu és $P(-1)$.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>$x+1$ es llegeix com $x-(-1)$: el valor a substituir és $-1$.</li><li>Calcula $P(-1)=(-1)^3+1$.</li></ol>
@@ -299,7 +299,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="enun">$(x^2+x+5):(x-2)$</div>
 <ol class="op"><li><span class="ok">$11$</span> — resposta correcta</li>
 <li>$7$<br><span class="err">RUFFINI_SIGNE_ARREL</span><span class="fb">Has avaluat a $x=-2$: $4-2+5=7$. El divisor és $x-2$, o sigui $a=+2$. A la regla de Ruffini es fa servir l'oposat del terme independent del divisor: si el divisor és $x-a$, es baixa multiplicant per $a$, no per $-a$.</span></li>
-<li>$5$<br><span class="err">TERME_INDEPENDENT_IGNORAT</span><span class="fb">Has donat el terme independent sense avaluar-hi res. T'has deixat el terme independent. Encara que vagi sol, forma part de la funció.</span></li>
+<li>$5$<br><span class="err">TERME_INDEPENDENT_IGNORAT</span><span class="fb">Has donat el terme independent sense avaluar-hi res.</span></li>
 <li>$0$<br><span class="err">RUFFINI_RESIDU_COM_QUOCIENT</span><span class="fb">No totes les divisions són exactes: aquí el residu no és zero. Calcula $P(2)$ i comprova-ho.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>El divisor és $x-2$: substitueix $x=2$.</li><li>$P(2)=2^2+2+5$.</li></ol>
@@ -310,8 +310,8 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="it"><div class="cap"><span class="cod">331a</span><span class="tip">tipus A · dificultat 2 (directa)</span></div>
 <div class="enun">$(x^2-3x+2):(x-1)$</div>
 <ol class="op"><li><span class="ok">$x-2$</span> — resposta correcta</li>
-<li>$x+2$<br><span class="err">RUFFINI_SIGNE_ARREL</span><span class="fb">Has baixat un $-1$ a la caixa de Ruffini. Amb divisor $x-1$ hi va $+1$. A la regla de Ruffini es fa servir l'oposat del terme independent del divisor: si el divisor és $x-a$, es baixa multiplicant per $a$, no per $-a$.</span></li>
-<li>$x^2-2$<br><span class="err">RUFFINI_QUOCIENT_GRAU</span><span class="fb">El quocient té un grau MENYS que el dividend: de grau 2 es passa a grau 1. El quocient d'una divisió de Ruffini té un grau menys que el dividend, no el mateix grau.</span></li>
+<li>$x-4$<br><span class="err">RUFFINI_SIGNE_ARREL</span><span class="fb">Has fet servir l'arrel $-1$. Amb el divisor $x-1$, l'arrel és $1$.</span></li>
+<li>$x^2-2x$<br><span class="err">RUFFINI_QUOCIENT_GRAU</span><span class="fb">El quocient té un grau menys que el dividend: de grau $2$ es passa a grau $1$.</span></li>
 <li>$x-3$<br><span class="err">RUFFINI_PAS_MAL</span><span class="fb">Has copiat el coeficient $-3$ del dividend. A Ruffini, el segon coeficient del quocient és $-3+1=-2$.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Posa els coeficients $1$, $-3$, $2$ a la fila de dalt i, a l'esquerra, l'arrel del divisor: amb $x-1$, és $1$.</li><li>Baixa el primer coeficient, multiplica'l per l'arrel i suma'l al següent: $-3+1\cdot1$. Els números de baix, menys l'últim, són els coeficients del quocient.</li></ol>
@@ -344,7 +344,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <ol class="op"><li><span class="ok">$\text{quocient: }x^{4}+x^{3}+x^{2}+3x+9\text{; residu: }11$</span> — resposta correcta</li>
 <li>$\text{quocient: }x^{4}-3x^{3}+5x^{2}-9x+21\text{; residu: }-49$<br><span class="err">RUFFINI_SIGNE_ARREL</span><span class="fb">Si el divisor és $x-2$, l'arrel amb què es multiplica a Ruffini és $2$, no $-2$.</span></li>
 <li>$\text{quocient: }x^{4}+x^{3}+x^{2}+3x+9\text{; residu: }-11$<br><span class="err">DIVISIO_QUOCIENT_RESIDU_CANVIATS</span><span class="fb">El residu té el signe canviat: revisa l'última suma de la taula.</span></li>
-<li>$\text{quocient: }2x^{4}+x^{3}+x^{2}+3x+9\text{; residu: }11$<br><span class="err">RUFFINI_QUOCIENT_GRAU</span><span class="fb">El quocient té un grau de més: en dividir per $x-2$ (grau $1$), el quocient ha de tenir un grau menys que el dividend.</span></li>
+<li>$\text{quocient: }x^{5}+x^{4}+x^{3}+3x^{2}+9x\text{; residu: }11$<br><span class="err">RUFFINI_QUOCIENT_GRAU</span><span class="fb">El quocient té un grau de més: en dividir per $x-2$ (grau $1$), el quocient ha de tenir un grau menys que el dividend.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Escriu els coeficients del dividend (amb un $0$ als graus que no hi surten) i aplica Ruffini amb l'arrel $2$.</li><li>Baixa el primer coeficient, multiplica'l per $2$ i suma'l al següent; repeteix fins al final. L'últim número és el residu.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>Quocient $x^{4}+x^{3}+x^{2}+3x+9$ i residu $11$</li></ol>
@@ -354,7 +354,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <ol class="op"><li><span class="ok">$\text{quocient: }x^{3}-x^{2}+3x-4\text{; residu: }1$</span> — resposta correcta</li>
 <li>$\text{quocient: }x^{3}+x^{2}+3x+2\text{; residu: }-1$<br><span class="err">RUFFINI_SIGNE_ARREL</span><span class="fb">Si el divisor és $x+1$, l'arrel amb què es multiplica a Ruffini és $-1$, no $1$.</span></li>
 <li>$\text{quocient: }x^{3}-x^{2}+3x-4\text{; residu: }-1$<br><span class="err">DIVISIO_QUOCIENT_RESIDU_CANVIATS</span><span class="fb">El residu té el signe canviat: revisa l'última suma de la taula.</span></li>
-<li>$\text{quocient: }2x^{3}-x^{2}+3x-4\text{; residu: }1$<br><span class="err">RUFFINI_QUOCIENT_GRAU</span><span class="fb">El quocient té un grau de més: en dividir per $x+1$ (grau $1$), el quocient ha de tenir un grau menys que el dividend.</span></li>
+<li>$\text{quocient: }x^{4}-x^{3}+3x^{2}-4x\text{; residu: }1$<br><span class="err">RUFFINI_QUOCIENT_GRAU</span><span class="fb">El quocient té un grau de més: en dividir per $x+1$ (grau $1$), el quocient ha de tenir un grau menys que el dividend.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Escriu els coeficients del dividend (amb un $0$ als graus que no hi surten) i aplica Ruffini amb l'arrel $-1$.</li><li>Baixa el primer coeficient, multiplica'l per $-1$ i suma'l al següent; repeteix fins al final. L'últim número és el residu.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>Quocient $x^{3}-x^{2}+3x-4$ i residu $1$</li></ol>
@@ -364,7 +364,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <ol class="op"><li><span class="ok">$\text{quocient: }2x^{3}+5x^{2}+15x+46\text{; residu: }141$</span> — resposta correcta</li>
 <li>$\text{quocient: }2x^{3}-7x^{2}+21x-62\text{; residu: }189$<br><span class="err">RUFFINI_SIGNE_ARREL</span><span class="fb">Si el divisor és $x-3$, l'arrel amb què es multiplica a Ruffini és $3$, no $-3$.</span></li>
 <li>$\text{quocient: }2x^{3}+5x^{2}+15x+46\text{; residu: }-141$<br><span class="err">DIVISIO_QUOCIENT_RESIDU_CANVIATS</span><span class="fb">El residu té el signe canviat: revisa l'última suma de la taula.</span></li>
-<li>$\text{quocient: }3x^{3}+5x^{2}+15x+46\text{; residu: }141$<br><span class="err">RUFFINI_QUOCIENT_GRAU</span><span class="fb">El quocient té un grau de més: en dividir per $x-3$ (grau $1$), el quocient ha de tenir un grau menys que el dividend.</span></li>
+<li>$\text{quocient: }2x^{4}+5x^{3}+15x^{2}+46x\text{; residu: }141$<br><span class="err">RUFFINI_QUOCIENT_GRAU</span><span class="fb">El quocient té un grau de més: en dividir per $x-3$ (grau $1$), el quocient ha de tenir un grau menys que el dividend.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Escriu els coeficients del dividend (amb un $0$ als graus que no hi surten) i aplica Ruffini amb l'arrel $3$.</li><li>Baixa el primer coeficient, multiplica'l per $3$ i suma'l al següent; repeteix fins al final. L'últim número és el residu.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>Quocient $2x^{3}+5x^{2}+15x+46$ i residu $141$</li></ol>
@@ -374,7 +374,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <ol class="op"><li><span class="ok">$\text{quocient: }x^{2}-x-6\text{; residu: }5$</span> — resposta correcta</li>
 <li>$\text{quocient: }x^{2}+3x-2\text{; residu: }-11$<br><span class="err">RUFFINI_SIGNE_ARREL</span><span class="fb">Si el divisor és $x+2$, l'arrel amb què es multiplica a Ruffini és $-2$, no $2$.</span></li>
 <li>$\text{quocient: }x^{2}-x-6\text{; residu: }-5$<br><span class="err">DIVISIO_QUOCIENT_RESIDU_CANVIATS</span><span class="fb">El residu té el signe canviat: revisa l'última suma de la taula.</span></li>
-<li>$\text{quocient: }2x^{2}-x-6\text{; residu: }5$<br><span class="err">RUFFINI_QUOCIENT_GRAU</span><span class="fb">El quocient té un grau de més: en dividir per $x+2$ (grau $1$), el quocient ha de tenir un grau menys que el dividend.</span></li>
+<li>$\text{quocient: }x^{3}-x^{2}-6x\text{; residu: }5$<br><span class="err">RUFFINI_QUOCIENT_GRAU</span><span class="fb">El quocient té un grau de més: en dividir per $x+2$ (grau $1$), el quocient ha de tenir un grau menys que el dividend.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Escriu els coeficients del dividend (amb un $0$ als graus que no hi surten) i aplica Ruffini amb l'arrel $-2$.</li><li>Baixa el primer coeficient, multiplica'l per $-2$ i suma'l al següent; repeteix fins al final. L'últim número és el residu.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>Quocient $x^{2}-x-6$ i residu $5$</li></ol>
@@ -384,7 +384,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <ol class="op"><li><span class="ok">$\text{quocient: }x^{2}-8x+38\text{; residu: }-161$</span> — resposta correcta</li>
 <li>$\text{quocient: }x^{2}+6\text{; residu: }15$<br><span class="err">RUFFINI_SIGNE_ARREL</span><span class="fb">Si el divisor és $x+4$, l'arrel amb què es multiplica a Ruffini és $-4$, no $4$.</span></li>
 <li>$\text{quocient: }x^{2}-8x+38\text{; residu: }161$<br><span class="err">DIVISIO_QUOCIENT_RESIDU_CANVIATS</span><span class="fb">El residu té el signe canviat: revisa l'última suma de la taula.</span></li>
-<li>$\text{quocient: }2x^{2}-8x+38\text{; residu: }-161$<br><span class="err">RUFFINI_QUOCIENT_GRAU</span><span class="fb">El quocient té un grau de més: en dividir per $x+4$ (grau $1$), el quocient ha de tenir un grau menys que el dividend.</span></li>
+<li>$\text{quocient: }x^{3}-8x^{2}+38x\text{; residu: }-161$<br><span class="err">RUFFINI_QUOCIENT_GRAU</span><span class="fb">El quocient té un grau de més: en dividir per $x+4$ (grau $1$), el quocient ha de tenir un grau menys que el dividend.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Escriu els coeficients del dividend (amb un $0$ als graus que no hi surten) i aplica Ruffini amb l'arrel $-4$.</li><li>Baixa el primer coeficient, multiplica'l per $-4$ i suma'l al següent; repeteix fins al final. L'últim número és el residu.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>Quocient $x^{2}-8x+38$ i residu $-161$</li></ol>
@@ -405,7 +405,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <ol class="op"><li><span class="ok">$\text{quocient: }-x^{4}+2x^{3}-4x^{2}+8x-16\text{; residu: }29$</span> — resposta correcta</li>
 <li>$\text{quocient: }-x^{4}-2x^{3}-4x^{2}-8x-16\text{; residu: }-35$<br><span class="err">RUFFINI_SIGNE_ARREL</span><span class="fb">Si el divisor és $x+2$, l'arrel per Ruffini és $-2$, no $2$.</span></li>
 <li>$\text{quocient: }-x^{4}+2x^{3}-4x^{2}+8x-16\text{; residu: }-29$<br><span class="err">DIVISIO_QUOCIENT_RESIDU_CANVIATS</span><span class="fb">El residu té el signe canviat.</span></li>
-<li>$\text{quocient: }-x^{4}+3x^{3}-4x^{2}+8x-16\text{; residu: }29$<br><span class="err">RUFFINI_QUOCIENT_GRAU</span><span class="fb">El quocient no és correcte: revisa el terme de grau $3$.</span></li>
+<li>$\text{quocient: }-x^{5}+2x^{4}-4x^{3}+8x^{2}-16x\text{; residu: }29$<br><span class="err">RUFFINI_QUOCIENT_GRAU</span><span class="fb">El quocient té un grau de més: el dividend és de grau $5$, i el quocient ha de ser de grau $4$.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>El dividend $-3-x^5$ té molts coeficients $0$ (no hi ha termes en $x^4$, $x^3$, $x^2$, $x$): no te'ls saltis a la taula.</li><li>Aplica Ruffini amb l'arrel $-2$.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>Quocient $-x^{4}+2x^{3}-4x^{2}+8x-16$ i residu $29$</li></ol>
@@ -413,32 +413,32 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="it"><div class="cap"><span class="cod">68c</span><span class="tip">tipus A · dificultat 3 (encadenada)</span></div>
 <div class="enun">$(-3x^6+2x^5-x^4):(-x-1)$</div>
 <ol class="op"><li><span class="ok">$\text{quocient: }3x^{5}-5x^{4}+6x^{3}-6x^{2}+6x-6\text{; residu: }-6$</span> — resposta correcta</li>
-<li>$\text{quocient: }-3x^{5}+5x^{4}-6x^{3}+6x^{2}-6x+6\text{; residu: }-6$<br><span class="err">FACTOR_COMU_SIGNE</span><span class="fb">Has aplicat Ruffini directament amb l'arrel $-1$ sense reescriure abans el divisor $-x-1$ com $-(x+1)$: cal canviar de signe el dividend i el quocient final.</span></li>
-<li>$\text{quocient: }3x^{5}-5x^{4}+6x^{3}-6x^{2}+6x-6\text{; residu: }6$<br><span class="err">DIVISIO_QUOCIENT_RESIDU_CANVIATS</span><span class="fb">El residu té el signe canviat.</span></li>
+<li>$\text{quocient: }-3x^{5}+5x^{4}-6x^{3}+6x^{2}-6x+6\text{; residu: }-6$<br><span class="err">FACTOR_COMU_SIGNE</span><span class="fb">Has dividit entre $x+1$. El divisor és $-x-1=-(x+1)$: falta canviar el signe del quocient.</span></li>
+<li>$\text{quocient: }3x^{5}-5x^{4}+6x^{3}-6x^{2}+6x-6\text{; residu: }6$<br><span class="err">DIVISIO_QUOCIENT_RESIDU_CANVIATS</span><span class="fb">Aquest és el residu de $(3x^6-2x^5+x^4):(x+1)$. Has canviat el signe del dividend, i el residu també canvia de signe.</span></li>
 <li>$\text{quocient: }3x^{5}+x^{4}+2x^{3}+2x^{2}+2x+2\text{; residu: }-2$<br><span class="err">RUFFINI_SIGNE_ARREL</span><span class="fb">Has fet servir l'arrel $1$ en lloc de $-1$: el divisor $-x-1$ equival a $-(x+1)$, amb arrel $-1$.</span></li>
 </ol>
-<p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>El divisor $-x-1=-(x+1)$ no és de la forma $x-a$ directa: reescriu-lo com $-(x+1)$.</li><li>Divideix $-3x^6+2x^5-x^4$ i $-x-1$ pel mateix factor $-1$: $(3x^6-2x^5+x^4):(x+1)$, i aplica Ruffini amb l'arrel $-1$.</li></ol>
-<p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>$(-3x^6+2x^5-x^4):(-x-1)=(3x^6-2x^5+x^4):(x+1)$; per Ruffini amb arrel $-1$: quocient $3x^{5}-5x^{4}+6x^{3}-6x^{2}+6x-6$ i residu $-6$</li></ol>
+<p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>El divisor $-x-1=-(x+1)$ no és de la forma $x-a$ directa: reescriu-lo com $-(x+1)$.</li><li>Divideix $-3x^6+2x^5-x^4$ i $-x-1$ pel mateix factor $-1$: $(3x^6-2x^5+x^4):(x+1)$, i aplica Ruffini amb l'arrel $-1$. El quocient ja és el bo; el residu, canvia'l de signe.</li></ol>
+<p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>$(-3x^6+2x^5-x^4):(-x-1)$ té el mateix quocient que $(3x^6-2x^5+x^4):(x+1)$. Per Ruffini, amb l'arrel $-1$: quocient $3x^{5}-5x^{4}+6x^{3}-6x^{2}+6x-6$ i residu $6$.</li><li>Hem canviat el signe del dividend: el residu de la divisió de l'enunciat és $-6$.</li></ol>
 <p class="nota"><strong>Nota:</strong> El divisor $-x-1$ té el coeficient de $x$ negatiu: es reescriu com $-(x+1)$, dividint dividend i divisor pel mateix factor $-1$, i s'aplica Ruffini amb l'arrel $-1$.</p>
 </div>
 <div class="it"><div class="cap"><span class="cod">68d</span><span class="tip">tipus A · dificultat 3 (encadenada)</span></div>
 <div class="enun">$(1+3x^3-6x^6-9x^2):(3-x)$</div>
 <ol class="op"><li><span class="ok">$\text{quocient: }6x^{5}+18x^{4}+54x^{3}+159x^{2}+486x+1458\text{; residu: }-4373$</span> — resposta correcta</li>
 <li>$\text{quocient: }-6x^{5}-18x^{4}-54x^{3}-159x^{2}-486x-1458\text{; residu: }-4373$<br><span class="err">FACTOR_COMU_SIGNE</span><span class="fb">El divisor $3-x=-(x-3)$: has dividit directament sense reescriure el divisor, i t'has deixat el canvi de signe del quocient.</span></li>
-<li>$\text{quocient: }6x^{5}+18x^{4}+54x^{3}+159x^{2}+486x+1458\text{; residu: }4373$<br><span class="err">DIVISIO_QUOCIENT_RESIDU_CANVIATS</span><span class="fb">El residu té el signe canviat.</span></li>
+<li>$\text{quocient: }6x^{5}+18x^{4}+54x^{3}+159x^{2}+486x+1458\text{; residu: }4373$<br><span class="err">DIVISIO_QUOCIENT_RESIDU_CANVIATS</span><span class="fb">Aquest és el residu de $(6x^6-3x^3+9x^2-1):(x-3)$. Has canviat el signe del dividend, i el residu també canvia de signe.</span></li>
 <li>$\text{quocient: }6x^{5}+18x^{4}+54x^{3}+159x^{2}+487x+1458\text{; residu: }-4373$<br><span class="err">RUFFINI_PAS_MAL</span><span class="fb">El terme de grau $1$ del quocient no és correcte: revisa el pas corresponent de la taula de Ruffini.</span></li>
 </ol>
-<p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>El divisor $3-x=-(x-3)$: reescriu-lo abans d'aplicar Ruffini.</li><li>$(1+3x^3-6x^6-9x^2):(3-x)=(6x^6-3x^3+9x^2-1):(x-3)$ (dividend i divisor multiplicats per $-1$). Aplica Ruffini amb l'arrel $3$.</li></ol>
-<p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>Reescrivint el divisor, $(1+3x^3-6x^6-9x^2):(3-x)$ dona per Ruffini quocient $6x^{5}+18x^{4}+54x^{3}+159x^{2}+486x+1458$ i residu $-4373$</li></ol>
-<p class="nota"><strong>Nota:</strong> Igual que a l'apartat c) de l'exercici 67, el divisor $3-x$ té el signe de $x$ canviat: cal reescriure'l com $-(x-3)$ abans d'aplicar Ruffini.</p>
+<p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>El divisor $3-x=-(x-3)$: reescriu-lo abans d'aplicar Ruffini.</li><li>$(1+3x^3-6x^6-9x^2):(3-x)=(6x^6-3x^3+9x^2-1):(x-3)$ (dividend i divisor multiplicats per $-1$). Aplica Ruffini amb l'arrel $3$. El quocient ja és el bo; el residu, canvia'l de signe.</li></ol>
+<p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>$(1+3x^3-6x^6-9x^2):(3-x)$ té el mateix quocient que $(6x^6-3x^3+9x^2-1):(x-3)$. Per Ruffini, amb l'arrel $3$: quocient $6x^{5}+18x^{4}+54x^{3}+159x^{2}+486x+1458$ i residu $4373$.</li><li>Hem canviat el signe del dividend: el residu de la divisió de l'enunciat és $-4373$.</li></ol>
+<p class="nota"><strong>Nota:</strong> Igual que a l'apartat d) de l'exercici 67, el divisor $3-x$ té el signe de $x$ canviat: cal reescriure'l com $-(x-3)$ abans d'aplicar Ruffini.</p>
 </div>
 <p class="sec"><strong>Exercici 67.</strong> Fes les divisions següents mitjançant la regla de Ruffini.</p>
 <div class="it"><div class="cap"><span class="cod">67a</span><span class="tip">tipus A · dificultat 4 (completa)</span></div>
 <div class="enun">$(4x^7-2x^3+x^5):(x+2)$</div>
 <ol class="op"><li><span class="ok">$\text{quocient: }4x^{6}-8x^{5}+17x^{4}-34x^{3}+66x^{2}-132x+264\text{; residu: }-528$</span> — resposta correcta</li>
-<li>$\text{quocient: }4x^{6}+8x^{5}+17x^{4}+34x^{3}+66x^{2}+132x+264\text{; residu: }528$<br><span class="err">RUFFINI_SIGNE_ARREL</span><span class="fb">Si el divisor és $x-(-2)$, l'arrel amb què es multiplica a Ruffini és $-2$, no $2$.</span></li>
+<li>$\text{quocient: }4x^{6}+8x^{5}+17x^{4}+34x^{3}+66x^{2}+132x+264\text{; residu: }528$<br><span class="err">RUFFINI_SIGNE_ARREL</span><span class="fb">Si el divisor és $x+2$, l'arrel amb què es multiplica a Ruffini és $-2$, no $2$.</span></li>
 <li>$\text{quocient: }4x^{6}-8x^{5}+17x^{4}-34x^{3}+66x^{2}-132x+264\text{; residu: }528$<br><span class="err">DIVISIO_QUOCIENT_RESIDU_CANVIATS</span><span class="fb">El residu té el signe canviat: revisa l'última suma de la taula.</span></li>
-<li>$\text{quocient: }5x^{6}-8x^{5}+17x^{4}-34x^{3}+66x^{2}-132x+264\text{; residu: }-528$<br><span class="err">RUFFINI_QUOCIENT_GRAU</span><span class="fb">El quocient té un grau de més: en dividir per un binomi de grau $1$, el quocient ha de tenir un grau menys que el dividend.</span></li>
+<li>$\text{quocient: }4x^{7}-8x^{6}+17x^{5}-34x^{4}+66x^{3}-132x^{2}+264x\text{; residu: }-528$<br><span class="err">RUFFINI_QUOCIENT_GRAU</span><span class="fb">El quocient té un grau de més: en dividir per un binomi de grau $1$, el quocient ha de tenir un grau menys que el dividend.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Escriu primer el dividend ordenat de grau més gran a més petit, amb un $0$ als graus que no hi surten.</li><li>Aplica Ruffini amb l'arrel $-2$: baixa, multiplica, suma, i repeteix.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>Quocient $4x^{6}-8x^{5}+17x^{4}-34x^{3}+66x^{2}-132x+264$ i residu $-528$</li></ol>
@@ -446,9 +446,9 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="it"><div class="cap"><span class="cod">67b</span><span class="tip">tipus A · dificultat 4 (completa)</span></div>
 <div class="enun">$(1-x^5):(x-1)$</div>
 <ol class="op"><li><span class="ok">$\text{quocient: }-x^{4}-x^{3}-x^{2}-x-1\text{; residu: }0$</span> — resposta correcta</li>
-<li>$\text{quocient: }-x^{4}+x^{3}-x^{2}+x-1\text{; residu: }2$<br><span class="err">RUFFINI_SIGNE_ARREL</span><span class="fb">Si el divisor és $x-(1)$, l'arrel amb què es multiplica a Ruffini és $1$, no $-1$.</span></li>
+<li>$\text{quocient: }-x^{4}+x^{3}-x^{2}+x-1\text{; residu: }2$<br><span class="err">RUFFINI_SIGNE_ARREL</span><span class="fb">Si el divisor és $x-1$, l'arrel amb què es multiplica a Ruffini és $1$, no $-1$.</span></li>
 <li>$\text{quocient: }-x^{4}-x^{3}-x^{2}-x-1\text{; residu: }1$<br><span class="err">RUFFINI_PAS_MAL</span><span class="fb">L'última suma de la taula no és correcta: revisa el darrer pas de Ruffini.</span></li>
-<li>$\text{quocient: }-x^{3}-x^{2}-x-1\text{; residu: }0$<br><span class="err">RUFFINI_QUOCIENT_GRAU</span><span class="fb">El quocient té un grau de més: en dividir per un binomi de grau $1$, el quocient ha de tenir un grau menys que el dividend.</span></li>
+<li>$\text{quocient: }-x^{5}-x^{4}-x^{3}-x^{2}-x\text{; residu: }0$<br><span class="err">RUFFINI_QUOCIENT_GRAU</span><span class="fb">El quocient té un grau de més: en dividir per un binomi de grau $1$, el quocient ha de tenir un grau menys que el dividend.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Escriu primer el dividend ordenat de grau més gran a més petit, amb un $0$ als graus que no hi surten.</li><li>Aplica Ruffini amb l'arrel $1$: baixa, multiplica, suma, i repeteix.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>Quocient $-x^{4}-x^{3}-x^{2}-x-1$ i residu $0$</li></ol>
@@ -456,9 +456,9 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="it"><div class="cap"><span class="cod">67c</span><span class="tip">tipus A · dificultat 4 (completa)</span></div>
 <div class="enun">$(3x+2x^2-x^5+6x^6):(x+1)$</div>
 <ol class="op"><li><span class="ok">$\text{quocient: }6x^{5}-7x^{4}+7x^{3}-7x^{2}+9x-6\text{; residu: }6$</span> — resposta correcta</li>
-<li>$\text{quocient: }6x^{5}+5x^{4}+5x^{3}+5x^{2}+7x+10\text{; residu: }10$<br><span class="err">RUFFINI_SIGNE_ARREL</span><span class="fb">Si el divisor és $x-(-1)$, l'arrel amb què es multiplica a Ruffini és $-1$, no $1$.</span></li>
+<li>$\text{quocient: }6x^{5}+5x^{4}+5x^{3}+5x^{2}+7x+10\text{; residu: }10$<br><span class="err">RUFFINI_SIGNE_ARREL</span><span class="fb">Si el divisor és $x+1$, l'arrel amb què es multiplica a Ruffini és $-1$, no $1$.</span></li>
 <li>$\text{quocient: }6x^{5}-7x^{4}+7x^{3}-7x^{2}+9x-6\text{; residu: }-6$<br><span class="err">DIVISIO_QUOCIENT_RESIDU_CANVIATS</span><span class="fb">El residu té el signe canviat: revisa l'última suma de la taula.</span></li>
-<li>$\text{quocient: }7x^{5}-7x^{4}+7x^{3}-7x^{2}+9x-6\text{; residu: }6$<br><span class="err">RUFFINI_QUOCIENT_GRAU</span><span class="fb">El quocient té un grau de més: en dividir per un binomi de grau $1$, el quocient ha de tenir un grau menys que el dividend.</span></li>
+<li>$\text{quocient: }6x^{6}-7x^{5}+7x^{4}-7x^{3}+9x^{2}-6x\text{; residu: }6$<br><span class="err">RUFFINI_QUOCIENT_GRAU</span><span class="fb">El quocient té un grau de més: en dividir per un binomi de grau $1$, el quocient ha de tenir un grau menys que el dividend.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Escriu primer el dividend ordenat de grau més gran a més petit, amb un $0$ als graus que no hi surten.</li><li>Aplica Ruffini amb l'arrel $-1$: baixa, multiplica, suma, i repeteix.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>Quocient $6x^{5}-7x^{4}+7x^{3}-7x^{2}+9x-6$ i residu $6$</li></ol>
@@ -466,9 +466,9 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="it"><div class="cap"><span class="cod">67d</span><span class="tip">tipus A · dificultat 4 (completa)</span></div>
 <div class="enun">$(9-x^2):(3-x)$</div>
 <ol class="op"><li><span class="ok">$\text{quocient: }x+3\text{; residu: }0$</span> — resposta correcta</li>
-<li>$\text{quocient: }-x-3\text{; residu: }0$<br><span class="err">FACTOR_COMU_SIGNE</span><span class="fb">El divisor és $3-x=-(x-3)$: cal aplicar Ruffini amb l'arrel $3$ sobre $x^2-9$ (l'oposat del dividend) i després tornar a canviar el signe del quocient. T'has deixat aquest segon canvi de signe.</span></li>
+<li>$\text{quocient: }-x-3\text{; residu: }0$<br><span class="err">FACTOR_COMU_SIGNE</span><span class="fb">Has dividit entre $x-3$. El divisor és $3-x=-(x-3)$: falta canviar el signe del quocient.</span></li>
 <li>$\text{quocient: }2x+3\text{; residu: }0$<br><span class="err">RUFFINI_PAS_MAL</span><span class="fb">El terme de grau $1$ del quocient no és correcte: revisa la taula de Ruffini pas a pas.</span></li>
-<li>$\text{quocient: }x+4\text{; residu: }0$<br><span class="err">RUFFINI_SIGNE_ARREL</span><span class="fb">Has aplicat Ruffini amb l'arrel $-3$ en lloc de $3$: el divisor $3-x$ equival a $-(x-3)$, amb arrel $3$.</span></li>
+<li>$\text{quocient: }x-3\text{; residu: }0$<br><span class="err">RUFFINI_SIGNE_ARREL</span><span class="fb">Has aplicat Ruffini amb l'arrel $-3$ en lloc de $3$: el divisor $3-x$ equival a $-(x-3)$, amb arrel $3$.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>El divisor $3-x$ no és de la forma $x-a$ directa: reescriu-lo com $3-x=-(x-3)$.</li><li>$(9-x^2):(3-x)=(x^2-9):(x-3)$ (el signe es cancel·la a numerador i denominador). Aplica Ruffini amb l'arrel $3$.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>$(9-x^2):(3-x)=(x^2-9):(x-3)$, i per Ruffini amb arrel $3$ surt quocient $x+3$ i residu $0$</li></ol>
@@ -479,18 +479,18 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <ol class="op"><li><span class="ok">$\text{quocient: }\dfrac{1}{2}x^{2}+\dfrac{1}{2}x-\dfrac{1}{2}\text{; residu: }5$</span> — resposta correcta</li>
 <li>$\text{quocient: }x^{2}+x-1\text{; residu: }5$<br><span class="err">RUFFINI_DIVISOR_NO_MONIC</span><span class="fb">Has aplicat Ruffini amb l'arrel $1$ (de $x-1$) però sense tenir en compte que el divisor és $2x-2=2(x-1)$, no $x-1$: el quocient final s'ha de dividir per $2$.</span></li>
 <li>$\text{quocient: }\dfrac{1}{2}x^{2}+\dfrac{1}{2}x-\dfrac{1}{2}\text{; residu: }-5$<br><span class="err">DIVISIO_QUOCIENT_RESIDU_CANVIATS</span><span class="fb">El residu té el signe canviat.</span></li>
-<li>$\text{quocient: }-x^{2}-x+1\text{; residu: }5$<br><span class="err">RUFFINI_SIGNE_ARREL</span><span class="fb">Has aplicat Ruffini amb l'arrel $-1$ en lloc de $1$: el factor és $(x-1)$, no $(x+1)$.</span></li>
+<li>$\text{quocient: }\dfrac{1}{2}x^{2}-\dfrac{1}{2}x-\dfrac{1}{2}\text{; residu: }7$<br><span class="err">RUFFINI_SIGNE_ARREL</span><span class="fb">Has aplicat Ruffini amb l'arrel $-1$ en lloc de $1$: el factor és $(x-1)$, no $(x+1)$.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>El divisor $2x-2=2(x-1)$ no té coeficient líder $1$: treu-ne el factor $2$ abans d'aplicar Ruffini.</li><li>Aplica Ruffini a $(x^3-2x+6):(x-1)$ amb arrel $1$, i divideix després el quocient obtingut entre $2$ (el residu no canvia).</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>$(x^3-2x+6):(x-1)$ per Ruffini dona quocient $x^{2}+x-1$ i residu $5$; com que el divisor real és el doble, $2x-2$, el quocient final es divideix entre $2$: $\dfrac{1}{2}x^{2}+\dfrac{1}{2}x-\dfrac{1}{2}$, residu $5$</li></ol>
-<p class="nota"><strong>Nota:</strong> El divisor $2x-2$ té coeficient líder $2$, no $1$: la regla de Ruffini "pura" només s'aplica directament a divisors $x-a$. Es resol traient-ne el factor comú, $2x-2=2(x-1)$, aplicant Ruffini amb $(x-1)$, i dividint el quocient resultant entre $2$ (el residu es manté igual).</p>
+<p class="nota"><strong>Nota:</strong> El divisor $2x-2$ té coeficient líder $2$, no $1$: la regla de Ruffini «pura» només s'aplica directament a divisors $x-a$. Es resol traient-ne el factor comú, $2x-2=2(x-1)$, aplicant Ruffini amb $(x-1)$, i dividint el quocient resultant entre $2$ (el residu es manté igual).</p>
 </div>
 <div class="it"><div class="cap"><span class="cod">67f</span><span class="tip">tipus A · dificultat 4 (completa)</span></div>
 <div class="enun">$(-x^4+3x^2-x+1):(3x+6)$</div>
 <ol class="op"><li><span class="ok">$\text{quocient: }-\dfrac{1}{3}x^{3}+\dfrac{2}{3}x^{2}-\dfrac{1}{3}x+\dfrac{1}{3}\text{; residu: }-1$</span> — resposta correcta</li>
 <li>$\text{quocient: }-x^{3}+2x^{2}-x+1\text{; residu: }-1$<br><span class="err">RUFFINI_DIVISOR_NO_MONIC</span><span class="fb">Has aplicat Ruffini amb l'arrel $-2$ (de $x+2$) però el divisor és $3x+6=3(x+2)$, no $x+2$: el quocient final s'ha de dividir per $3$.</span></li>
 <li>$\text{quocient: }-\dfrac{1}{3}x^{3}+\dfrac{2}{3}x^{2}-\dfrac{1}{3}x+\dfrac{1}{3}\text{; residu: }1$<br><span class="err">DIVISIO_QUOCIENT_RESIDU_CANVIATS</span><span class="fb">El residu té el signe canviat.</span></li>
-<li>$\text{quocient: }x^{3}-2x^{2}+x-1\text{; residu: }-1$<br><span class="err">RUFFINI_SIGNE_ARREL</span><span class="fb">Has aplicat Ruffini amb l'arrel $2$ en lloc de $-2$: el factor és $(x+2)$, no $(x-2)$.</span></li>
+<li>$\text{quocient: }-\dfrac{1}{3}x^{3}-\dfrac{2}{3}x^{2}-\dfrac{1}{3}x-1\text{; residu: }-5$<br><span class="err">RUFFINI_SIGNE_ARREL</span><span class="fb">Has aplicat Ruffini amb l'arrel $2$ en lloc de $-2$: el factor és $(x+2)$, no $(x-2)$.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>El divisor $3x+6=3(x+2)$ no té coeficient líder $1$: treu-ne el factor $3$ abans d'aplicar Ruffini.</li><li>Aplica Ruffini amb arrel $-2$ i divideix després el quocient entre $3$ (el residu no canvia).</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>$(-x^4+3x^2-x+1):(x+2)$ per Ruffini dona quocient $-x^{3}+2x^{2}-x+1$ i residu $-1$; dividit el quocient entre $3$ (divisor real $3x+6$): $-\dfrac{1}{3}x^{3}+\dfrac{2}{3}x^{2}-\dfrac{1}{3}x+\dfrac{1}{3}$, residu $-1$</li></ol>
@@ -501,7 +501,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="enun">Dividend $3x^{3}+4x^{2}-1$, divisor $x+1$:</div>
 <ol class="op"><li><span class="ok">$\text{quocient: }3x^{2}+x-1\text{; residu: }0$</span> — resposta correcta</li>
 <li>$\text{quocient: }3x^{2}+7x+7\text{; residu: }6$<br><span class="err">RUFFINI_SIGNE_ARREL</span><span class="fb">Has multiplicat per $1$ a cada pas en lloc de per $-1$: si el divisor és $x+1=x-(-1)$, l'arrel per Ruffini és $-1$.</span></li>
-<li>$\text{quocient: }3x^{2}+4x\text{; residu: }0$<br><span class="err">RUFFINI_PAS_MAL</span><span class="fb">Alguna suma intermèdia de la taula no és correcta: revisa el tercer pas (producte i suma corresponents).</span></li>
+<li>$\text{quocient: }3x^{2}+4x\text{; residu: }-1$<br><span class="err">RUFFINI_PAS_MAL</span><span class="fb">Has copiat els coeficients del dividend. A cada columna s'hi ha de sumar el producte: $4+3\cdot(-1)=1$.</span></li>
 <li>$\text{quocient: }3x^{2}+x-1\text{; residu: }1$<br><span class="err">RUFFINI_RESIDU_COM_QUOCIENT</span><span class="fb">El residu no és $1$: la divisió és exacta (residu $0$), ja que l'últim pas de la taula dona $-1\cdot(-1)+(-1)=0$.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Baixa el primer coeficient ($3$), multiplica'l per l'arrel ($-1$) i suma el resultat al següent coeficient; repeteix fins al final.</li><li>L'últim número de la fila inferior és el residu; els altres, en ordre, són els coeficients del quocient.</li></ol>
@@ -512,7 +512,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <ol class="op"><li><span class="ok">$\square=-1$; $\text{quocient: }4x^{2}-x+3\text{; residu: }-2$</span> — resposta correcta</li>
 <li>$\square=1$; $\text{quocient: }4x^{2}+7x+9\text{; residu: }10$<br><span class="err">RUFFINI_SIGNE_ARREL</span><span class="fb">Si $4\cdot\square+3=-1$, aïllant surt $\square=-1$, no $1$: revisa el signe en resoldre l'equació.</span></li>
 <li>$\square=-1$; $\text{quocient: }4x^{2}-x+3\text{; residu: }2$<br><span class="err">DIVISIO_QUOCIENT_RESIDU_CANVIATS</span><span class="fb">El valor de $\square$ és correcte, però el residu té el signe canviat.</span></li>
-<li>$\square=-1$; $\text{quocient: }4x^{2}+x+3\text{; residu: }-2$<br><span class="err">RUFFINI_PAS_MAL</span><span class="fb">El valor de $\square$ és correcte, però algun pas posterior de la taula no s'ha completat bé.</span></li>
+<li>$\square=-1$; $\text{quocient: }4x^{2}+x+3\text{; residu: }-2$<br><span class="err">RUFFINI_PAS_MAL</span><span class="fb">L'enunciat ja diu que la segona casella val $-1$: al quocient hi va $-x$, no $+x$.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>La segona casella de la fila inferior és $4\cdot\square+3$: iguala-la a $-1$ i aïlla $\square$.</li><li>Amb $\square=-1$, completa la resta de la taula de Ruffini com sempre.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>De $4\cdot\square+3=-1$ surt $\square=-1$; amb aquesta arrel, quocient $4x^{2}-x+3$ i residu $-2$</li></ol>
@@ -533,7 +533,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <ol class="op"><li><span class="ok">$\square=-2$; $\text{quocient: }-2x^{2}+8x-32\text{; residu: }125$</span> — resposta correcta</li>
 <li>$\square=2$; $\text{quocient: }2x^{2}-8x+32\text{; residu: }-131$<br><span class="err">RUFFINI_SIGNE_ARREL</span><span class="fb">Si $\square\cdot(-4)=8$, aïllant surt $\square=-2$, no $2$: revisa el signe en resoldre l'equació.</span></li>
 <li>$\square=-2$; $\text{quocient: }-2x^{2}+8x-32\text{; residu: }-125$<br><span class="err">DIVISIO_QUOCIENT_RESIDU_CANVIATS</span><span class="fb">El valor de $\square$ és correcte, però el residu té el signe canviat.</span></li>
-<li>$\square=-2$; $\text{quocient: }-2x^{2}+4x-32\text{; residu: }125$<br><span class="err">RUFFINI_PAS_MAL</span><span class="fb">El valor de $\square$ és correcte, però algun pas posterior de la taula no s'ha completat bé.</span></li>
+<li>$\square=-2$; $\text{quocient: }-2x^{2}+4x-32\text{; residu: }125$<br><span class="err">RUFFINI_PAS_MAL</span><span class="fb">L'enunciat ja diu que la segona casella val $8$: al quocient hi va $8x$, no $4x$.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>La segona casella de la fila inferior és $\square\cdot(-4)$: iguala-la a $8$ i aïlla $\square$.</li><li>Amb $\square=-2$, completa la resta de la taula de Ruffini com sempre.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>De $\square\cdot(-4)=8$ surt $\square=-2$; amb aquesta arrel, quocient $-2x^{2}+8x-32$ i residu $125$</li></ol>
@@ -543,9 +543,9 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="it"><div class="cap"><span class="cod">348a</span><span class="tip">tipus A · dificultat 1 (trivial)</span></div>
 <div class="enun">$(x+3)^2$</div>
 <ol class="op"><li><span class="ok">$x^2+6x+9$</span> — resposta correcta</li>
-<li>$x^2+9$<br><span class="err">QUADRAT_INCOMPLET</span><span class="fb">T'has deixat el terme del mig, el doble producte $2\cdot x\cdot3$. Per reconèixer un quadrat perfecte calen els TRES termes: el quadrat del primer, el doble producte, i el quadrat del segon. Revisa que hi són tots.</span></li>
+<li>$x^2+9$<br><span class="err">QUADRAT_INCOMPLET</span><span class="fb">T'has deixat el terme del mig, el doble producte $2\cdot x\cdot3$.</span></li>
 <li>$x^2+3x+9$<br><span class="err">IGUALTAT_NOTABLE_DOBLE_OBLIDAT</span><span class="fb">Al quadrat d'una suma o d'una resta, el terme del mig és el DOBLE producte, $2ab$, no només $ab$.</span></li>
-<li>$x^2-6x+9$<br><span class="err">IGUALTAT_NOTABLE_SIGNE</span><span class="fb">Aquí és una SUMA: el terme del mig és positiu. Revisa el signe del terme del mig: $(a-b)^2=a^2-2ab+b^2$, amb el terme del mig NEGATIU, a diferència de $(a+b)^2$.</span></li>
+<li>$x^2-6x+9$<br><span class="err">IGUALTAT_NOTABLE_SIGNE</span><span class="fb">Aquí és una SUMA: el terme del mig és positiu.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Aquí $a=x$ i $b=3$.</li><li>$x^2+2\cdot x\cdot3+3^2$.</li></ol>
 <p class="sec"><strong>Resolució:</strong></p><ol class="res"><li>$(x+3)^2=x^2+2\cdot x\cdot3+3^2=x^2+6x+9$</li></ol>
@@ -554,7 +554,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="enun">$(x-5)^2$</div>
 <ol class="op"><li><span class="ok">$x^2-10x+25$</span> — resposta correcta</li>
 <li>$x^2+10x+25$<br><span class="err">IGUALTAT_NOTABLE_SIGNE</span><span class="fb">Revisa el signe del terme del mig: $(a-b)^2=a^2-2ab+b^2$, amb el terme del mig NEGATIU, a diferència de $(a+b)^2$.</span></li>
-<li>$x^2-25$<br><span class="err">QUADRAT_INCOMPLET</span><span class="fb">Has elevat cada terme al quadrat i t'has deixat el doble producte. A més, $(-5)^2=+25$. Per reconèixer un quadrat perfecte calen els TRES termes: el quadrat del primer, el doble producte, i el quadrat del segon. Revisa que hi són tots.</span></li>
+<li>$x^2-25$<br><span class="err">QUADRAT_INCOMPLET</span><span class="fb">Has elevat cada terme al quadrat i t'has deixat el doble producte. A més, $(-5)^2=+25$.</span></li>
 <li>$x^2-5x+25$<br><span class="err">IGUALTAT_NOTABLE_DOBLE_OBLIDAT</span><span class="fb">Al quadrat d'una suma o d'una resta, el terme del mig és el DOBLE producte, $2ab$, no només $ab$.</span></li>
 </ol>
 <p class="sec"><strong>Pistes:</strong></p><ol class="res"><li>Aquí $a=x$ i $b=5$, i és el quadrat d'una RESTA.</li><li>$x^2-2\cdot x\cdot5+5^2$.</li></ol>
@@ -688,7 +688,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="it"><div class="cap"><span class="cod">349a</span><span class="tip">tipus A · dificultat 1 (trivial)</span></div>
 <div class="enun">$5x+10$</div>
 <ol class="op"><li><span class="ok">$5(x+2)$</span> — resposta correcta</li>
-<li>$5(x+10)$<br><span class="err">FACTOR_COMU_MAL_DIVIDIT</span><span class="fb">El $10$ també s'ha de dividir per $5$. En treure factor comú, cada terme s'ha de dividir pel factor comú: algun terme de dins del parèntesi no s'ha dividit correctament.</span></li>
+<li>$5(x+10)$<br><span class="err">FACTOR_COMU_MAL_DIVIDIT</span><span class="fb">El $10$ també s'ha de dividir per $5$.</span></li>
 <li>$2(x+5)$<br><span class="err">FACTOR_COMU_MAL_DIVIDIT</span><span class="fb">Si desfàs el parèntesi, $2(x+5)=2x+10$, que no és $5x+10$. El factor comú és el $5$.</span></li>
 <li>$15x$<br><span class="err">GRAUS_MAL_AGRUPATS</span><span class="fb">$5x$ i $10$ no són termes semblants (un porta $x$ i l'altre no): no es poden sumar.</span></li>
 </ol>
@@ -698,7 +698,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="it"><div class="cap"><span class="cod">349b</span><span class="tip">tipus A · dificultat 1 (trivial)</span></div>
 <div class="enun">$x^2+7x$</div>
 <ol class="op"><li><span class="ok">$x(x+7)$</span> — resposta correcta</li>
-<li>$x(x^2+7)$<br><span class="err">FACTOR_COMU_MAL_DIVIDIT</span><span class="fb">$x^2$ dividit per $x$ és $x$, no $x^2$. En treure factor comú, cada terme s'ha de dividir pel factor comú: algun terme de dins del parèntesi no s'ha dividit correctament.</span></li>
+<li>$x(x^2+7)$<br><span class="err">FACTOR_COMU_MAL_DIVIDIT</span><span class="fb">$x^2$ dividit per $x$ és $x$, no $x^2$.</span></li>
 <li>$x(x+7x)$<br><span class="err">FACTOR_COMU_MAL_DIVIDIT</span><span class="fb">$7x$ dividit per $x$ és $7$: la $x$ ja és fora del parèntesi.</span></li>
 <li>$8x^3$<br><span class="err">GRAUS_MAL_AGRUPATS</span><span class="fb">$x^2$ i $7x$ no són termes semblants (tenen graus diferents): no es poden sumar.</span></li>
 </ol>
@@ -810,7 +810,7 @@ td,th{border:1px solid #D8DFE8;padding:.3rem .5rem;text-align:left}
 <div class="it"><div class="cap"><span class="cod">74g</span><span class="tip">tipus A · dificultat 4 (completa)</span></div>
 <div class="enun">$(-x-7)(x-7)$</div>
 <ol class="op"><li><span class="ok">$(7-x)(7+x)$</span> — resposta correcta</li>
-<li>$(x-7)(x+7)$<br><span class="err">IGUALTAT_NOTABLE_SIGNE</span><span class="fb">El primer factor és $-x-7=-(x+7)$, no $x-7$: el signe global canvia el resultat final.</span></li>
+<li>$(x-7)(x+7)$<br><span class="err">IGUALTAT_NOTABLE_SIGNE</span><span class="fb">El primer factor és $-x-7=-(x+7)$, no $x+7$: el signe menys canvia el resultat.</span></li>
 <li>$x^2-49$<br><span class="err">IGUALTAT_NOTABLE_SIGNE</span><span class="fb">El desenvolupament correcte dona $49-x^2$, no $x^2-49$: revisa el signe global en treure el $-1$ comú del primer factor.</span></li>
 <li>$-(7-x)(7+x)$<br><span class="err">FACTOR_COMU_SIGNE</span><span class="fb">Hi sobra un signe menys: en treure el $-1$ comú de $-x-7$ i reordenar-ho a $(7-x)(7+x)$, aquest menys ja s'ha fet servir. Comprova-ho amb $x=0$: l'expressió original val $+49$.</span></li>
 </ol>
