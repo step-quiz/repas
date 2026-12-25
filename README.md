@@ -132,6 +132,10 @@ A l'arrel només hi ha el lloc que es publica i el que cal per treballar-hi.
     js/codi.js            codi de verificació: generació I lectura
     js/codi-ui.js         el panell del codi que veu l'alumne
     js/desa-local.js      Desa / Carrega / Copia la feina i l'avís en tancar
+    js/frases.js          la revisió de les frases del David (`?frases=1`; també css/frases.css):
+                          sota cada frase, una casella per canviar-la, i «Copiar les frases»
+                          (JSON al porta-retalls). El mateix codi que a la guia i a operacions;
+                          el carrega js/nucli.js, només en aquest mode: un alumne no el rep mai
     js/guia.js            «Torna a la Maryam»: només si la Maryam (guia.step-quiz.net)
                           obre el full amb &guia=<testimoni> (vegeu la capçalera del fitxer);
                           a la còpia de GitHub (step-quiz.github.io/repas/), torna a la
@@ -526,8 +530,8 @@ així, i endevinar-les seria pitjor que deixar-les fora.
 sh tests/executa.sh
 ```
 
-532 comprovacions, més les quatre bateries del mini-examen i 15 més amb un
-navegador real si hi ha Playwright (`test_visibilitat_real.js`). Les de Python i
+532 comprovacions, més les quatre bateries del mini-examen i 21 més amb un
+navegador real si hi ha Playwright (`test_visibilitat_real.js` i `frases_navegador.test.js`). Les de Python i
 les del codi de verificació no demanen instal·lar res: `unittest` de la
 biblioteca estàndard i Node pelat. Cinc blocs (analitzador, accessibilitat,
 flux de la resolució, botons dels recursos i les pàgines dels exercicis a

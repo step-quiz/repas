@@ -51,6 +51,7 @@ SymPy (`pip install sympy`).
 | `codi_ui.test.js` | 40 | El que el botó Codi diu a l'alumne: quants exercicis porta i quants se'n demanen, sense trams; recuperar un codi, amb el test inicial, i que substituir-ho tot buida els 12 fulls i el test |
 | `desa_local.test.js` | 34 | Desa, Carrega i Copia la feina; la pregunta «És teva?» si aquí n'hi ha que el fitxer no porta; i l'avís en tancar sense haver desat |
 | `guia*.test.js`, `contracte-guia.test.js`, `preguntes.test.js` | — | Un full obert per la Maryam: què torna, el contracte amb la guia i, en un navegador real, que res no es perdi si la xarxa falla en tornar |
+| `frases_navegador.test.js` | — | La revisió de les frases (`?frases=1`), en un navegador real: un alumne no en carrega res, les caselles, el JSON, i la llista de la Maryam dins de la seva capa |
 | `pagines.test.js` | 22 | Un sol nom, descripció i icona a totes les pàgines, i 404.html; en un navegador real, el test inicial que continua on era i que el codi porta des de totes les pàgines, el primer cop d'un full i les pantalles estretes |
 | `mini_examen*.test.js` | — | Quatre bateries del mini-examen estàndard |
 | `teoria.test.js` | 11 | Els enllaços al llibre: si no és al costat, se'n baixa els índexs. Sense xarxa se salten a l'ordinador i fallen a GitHub |

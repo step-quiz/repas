@@ -454,3 +454,24 @@ window.RE = (function () {
     descartaAMitges: descartaAMitges, recuperaAMitges: recuperaAMitges
   };
 })();
+
+/* ── la revisió de les frases (?frases=1; el David, 25/12/2026) ────────────
+
+   Sota cada frase de la pàgina, una casella per canviar-la: js/frases.js, que
+   només es carrega en aquest mode (un mòdul: per això, un <script> i no un
+   import, que un navegador vell no sabria llegir). Dura mentre dura la
+   pestanya, perquè d'un full es passa a cada exercici; `?frases=0` el treu. */
+(function () {
+  "use strict";
+  if (typeof location === "undefined") return; // les proves sense navegador
+  var q = /[?&]frases=([01])(?:&|$)/.exec(location.search), va = !!q && q[1] === "1";
+  try {
+    if (q) sessionStorage.setItem("repas-eso:frases", q[1]);
+    va = sessionStorage.getItem("repas-eso:frases") === "1";
+  } catch (e) { /* sense memòria: només aquesta pàgina */ }
+  if (!va) return;
+  var s = document.createElement("script");
+  s.type = "module";
+  s.src = "js/frases.js";
+  document.head.appendChild(s);
+})();

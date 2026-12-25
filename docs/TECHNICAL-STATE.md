@@ -1019,7 +1019,8 @@ the way.
 `nucli.js` (state, shared rendering) · `inici.js` · `hub.js` · `practica.js` ·
 `calendari.js` · `teoria.js` · `proves-inicials.js` · `diagnostic.js` · `diagnostic-dades.js` ·
 `resultat.js` · `itinerari.js` · `itinerari-dades.js` · `codi.js` ·
-`codi-ui.js` · `codi-taules.js` *(generated)*
+`codi-ui.js` · `codi-taules.js` *(generated)* · `frases.js` (the sentence review, only with `?frases=1`; the same code as
+guia's and operacions')
 
 ## Documentation
 

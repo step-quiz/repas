@@ -77,6 +77,10 @@ node tests/preguntes.test.js || fallades=1
 node tests/guia_navegador.test.js || fallades=1
 
 echo
+echo "── Navegador real: la revisió de les frases (?frases=1) ──────"
+node tests/frases_navegador.test.js || fallades=1
+
+echo
 echo "── Totes les pàgines: nom, icona, 404 i pantalles estretes ───"
 node tests/pagines.test.js || fallades=1
 
